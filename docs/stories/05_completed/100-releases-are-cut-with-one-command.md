@@ -71,3 +71,13 @@ are missing:
   runner; nothing was published. With the user's choice, the unpublished
   tag was deleted and `v0.1.0` re-tagged at the fixed commit, which released
   with the test job skipped since CI had passed.
+- **The skill bumps the version** (asked for after the first release):
+  - The user picks patch (the default), minor, major or a number.
+  - The `bump-version` script sets `[workspace.package]`'s version and
+    refreshes the workspace's `Cargo.lock` entries, which `--locked` release
+    builds need.
+  - The bump is committed and pushed on `main` as "Release vX.Y.Z". CI runs
+    on it, and the tag goes on that commit.
+  - No branch and no merge. CI is not skipped, since the release only skips
+    its tests when CI passed on the tagged commit.
+

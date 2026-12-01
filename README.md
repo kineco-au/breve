@@ -354,6 +354,7 @@ docker compose run --rm dev cargo run-script <name>
 | `midi-read-fixtures`     | Rewrites `tests/fixtures/midi/read/`, what each real MIDI file there reads as; review the diff                                                                                                                                           |
 | `musicxml-read-fixtures` | Rewrites `tests/fixtures/musicxml/read/`, what each file of the MusicXML test suite and `exports/` reads as; review the diff                                                                                                             |
 | `cli-docs`               | Rewrites `docs/cli/` (a README and one file per command) from the help of `breve` and `breve-render`; a test fails when it is out of date                                                                                                |
+| `bump-version` | Sets the workspace's version to `VERSION` (`VERSION=0.1.1`), in `Cargo.toml` and `Cargo.lock`; the `release` skill uses it |
 | `package`                | Builds the Linux release archive in `out/package/`, as the release workflow does, to try `install.sh` locally (`BREVE_ARCHIVE=…`)                                                                                                        |
 | `roundtrip-sweep`        | Round-trips `CASES` generated scores (5000) through MusicXML without stopping at a failure, and prints each kind of failure with its count and smallest example                                                                          |
 | `pdf-fixtures`           | Writes a PDF of every render fixture and spec example to `out/pdf/`, with a PNG of each first page (pdftoppm), for review                                                                                                                |
@@ -380,8 +381,10 @@ tests.
 To cut a release, use the `release` skill (`/release` in Claude Code). It:
 
 - checks that `main` is clean, pushed and green;
-- tags `v` plus the workspace's version, after you confirm;
-- pushes the tag and watches the workflow through to the published release.
+- asks for the new version, a patch bump by default;
+- commits the bump to `main` (the `bump-version` script) and waits for CI;
+- tags it, pushes the tag, and watches the workflow through to the
+  published release.
 
 The `package` script builds the Linux archive in the dev container, to try
 `install.sh` locally.
