@@ -1,0 +1,19 @@
+% report: 1 × the repeats and jumps, which do not make a playable form
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 0 key=C meter=4/4 len=1/4
+MusicXMLPart: C5/4
+
+bar 1
+MusicXMLPart: C5/1
+
+bar 2 len=3/4
+MusicXMLPart: C5/2.
+
+bar 3 len=1/4
+MusicXMLPart: C5/4
+
+bar 4
+MusicXMLPart: C5/1

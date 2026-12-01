@@ -1,0 +1,3 @@
+% expect 3:6: bar 1: voice "v10" is not v1 to v9
+bar 1  key=C  meter=4/4
+Pf.R v10: C5/1

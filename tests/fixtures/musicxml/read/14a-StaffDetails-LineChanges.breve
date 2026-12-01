@@ -1,0 +1,22 @@
+% report: 5 × staff-details (bars 1, 1, 2, 3, 4 on Part1, Part2); 2 layout elements not kept
+breve 0.1
+
+instrument Part1 name="Part 1"
+instrument Part2 name="Part 2"
+group Part1 Part2
+
+bar 1 key=C meter=4/4
+Part1: G4/1
+Part2: G4/1
+
+bar 2
+Part1: G4/1
+Part2: G4/2 G4
+
+bar 3
+Part1: G4/1
+Part2: G4/2 G4
+
+bar 4
+Part1: G4/1
+Part2: G4/1

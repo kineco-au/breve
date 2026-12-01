@@ -1,0 +1,20 @@
+% report: 6 layout elements not kept
+breve 0.1
+
+instrument P1 name="P1"
+
+bar 1 key=C meter=4/4
+P1: C5/8 A4 C5 A4 C5 G4 B4 r
+P1 lyrics: Me- _ _ lis- ma _ _
+
+bar 2
+P1: C5/8 A4 C5 A4 C5 G4 B4 r
+P1 lyrics: Me- _ _ lis- ma _ _
+
+bar 3
+P1: (C5/8 A4 C5) A4 (C5 G4 B4) r
+P1 lyrics: Me- _ _ lis- ma _ _
+
+bar 4 barline=final
+P1: (C5/8 A4 C5 A4 C5 G4 B4) r
+P1 lyrics: Me- _ _ lis- ma _ _

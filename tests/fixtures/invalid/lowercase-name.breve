@@ -1,0 +1,2 @@
+% expect 2:12: expected a name starting with a capital letter, found "tempo"
+instrument tempo "Tempo"  clef=treble

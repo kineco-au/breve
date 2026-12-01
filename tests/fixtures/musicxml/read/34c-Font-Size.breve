@@ -1,0 +1,28 @@
+% report: 10 × technical (bars 1, 2, 5 on P1); 8 × accidental-mark (bars 1, 2 on P1); 1 × percussion clef (bar 2 on P1); 1 × unpitched note, read as a rest (bar 2 on P1); 1 × key without fifths (bar 7 on P1); 1 × key change inside a measure (bar 7 on P1); 2 × a voice's bar Breve cannot spell, read as a whole-bar rest (bars 3, 4 on P1); 8 layout elements not kept
+% break: system before bar 3
+% break: system before bar 6
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+
+bar 1 key=C meter=15/8
+P1: G#4/4.!acc!tr Gb4!acc!tr F#4!acc!tr Fb4!acc!tr E#4!acc!tr
+
+bar 2
+P1: G#4/4.!acc!tr Gb4!acc!tr F#4!acc!tr r r
+
+bar 3
+P1: R
+
+bar 4
+P1: R
+
+bar 5 rehearsal=A
+P1: ff F4/4. F4 4:2{^"Adagio" F4/4 F4 F4 F4} s/16 F4/4. s/16 s/8
+P1 lyrics: _ _ _ _ _ _ lyrics
+
+bar 6
+P1: 8va( ped( F5/8 F5 F5 8va) ped) tr( F4/4. F4 tr) ^"cresc." F4 F4
+
+bar 7 meter=6/8 barline=final
+P1: F4/4. <breath> <clef=bass> F3

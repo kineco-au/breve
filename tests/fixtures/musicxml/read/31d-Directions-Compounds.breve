@@ -1,0 +1,36 @@
+% report: 1 × metronome (bar 1 on MusicXMLPart)
+% break: system before bar 4
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+tempo: @1 "Adagio"
+MusicXMLPart: C4/2 f _"molto" C4
+MusicXMLPart lyrics: Adagio molto↓
+MusicXMLPart lyrics 2: long=100 f
+
+bar 2
+MusicXMLPart: p _"subito" C4/2 f ^"molto" C4
+MusicXMLPart lyrics: p↓ "molto f↑"
+MusicXMLPart lyrics 2: subito (rectangle)
+
+bar 3
+MusicXMLPart: cresc( ppp C4/2 cresc) fff C4
+MusicXMLPart lyrics: ppp↓- to
+MusicXMLPart lyrics 2: cresc.- fff↓
+
+bar 4
+MusicXMLPart: ^"cresc." C4/2 f ^"meno" C4
+MusicXMLPart lyrics: cresc.↑- to
+MusicXMLPart lyrics 2: dashes- "meno f↑"
+
+bar 5 rehearsal=12
+MusicXMLPart: C4/2 _"bold italic" C4
+MusicXMLPart lyrics: "reh. 12+bis" bold+
+MusicXMLPart lyrics 2: (square) italic
+
+bar 6 label=coda barline=final
+MusicXMLPart: C4/2 C4
+MusicXMLPart lyrics: segno coda
+MusicXMLPart lyrics 2: _ ×2

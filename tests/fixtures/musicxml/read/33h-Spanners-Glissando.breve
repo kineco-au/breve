@@ -1,0 +1,24 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+
+bar 1 key=C meter=4/4
+P1: G4/4~gliss F5 G4~gliss F5
+P1 lyrics: default glissando solid (+text)
+
+bar 2
+P1: G4/4~gliss F5 G4~gliss F5
+P1 lyrics: dashed _ dotted _
+
+bar 3
+P1: G4/4~gliss F5 G4~port F5
+P1 lyrics: wavy _ default slide
+
+bar 4
+P1: G4/4~port F5 G4~port F5
+P1 lyrics: solid (+text) dashed _
+
+bar 5 barline=final
+P1: G4/4~port F5 G4~port F5
+P1 lyrics: dotted _ wavy _

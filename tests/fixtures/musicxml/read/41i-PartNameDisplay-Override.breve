@@ -1,0 +1,14 @@
+% report: 2 layout elements not kept
+% break: system before bar 2
+breve 0.1
+
+instrument Abbrev name="Part name" abbr="Abbrev."
+instrument Abbrev2 name="Part name" abbr="Abbrev."
+
+bar 1 key=C meter=4/4
+Abbrev: C4/1
+Abbrev2: C4/1
+
+bar 2
+Abbrev: C4/1
+Abbrev2: C4/1

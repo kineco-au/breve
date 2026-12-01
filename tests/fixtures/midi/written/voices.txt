@@ -1,0 +1,28 @@
+Parallel Metrical(u15(480))
+track 0
+  0 time 4/4
+  0 key 0 false
+  0 tempo 120.0
+  0 end
+track 1
+  0 name Pf R
+  0 program 0 1
+  0 on 0 60 80
+  0 on 0 64 80
+  0 on 0 67 80
+  960 on 0 72 80
+  960 on 0 76 80
+  960 on 0 79 80
+  1728 off 0 60
+  1728 off 0 64
+  1728 off 0 67
+  1824 off 0 72
+  1824 off 0 76
+  1824 off 0 79
+  1824 end
+track 2
+  0 name Pf L
+  0 program 0 1
+  0 on 0 48 80
+  1728 off 0 48
+  1728 end

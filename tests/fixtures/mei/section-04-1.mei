@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Sonatina</title>
+        <composer>A. Composer</composer>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv xml:id="mdiv">
+        <score xml:id="score">
+          <scoreDef xml:id="scoredef">
+            <pgHead func="first">
+              <rend halign="center" valign="top">
+                <rend fontsize="x-large">Sonatina</rend>
+              </rend>
+              <rend halign="right" valign="bottom">A. Composer</rend>
+            </pgHead>
+            <pgHead func="all">
+              <rend halign="center" valign="top">
+                <rend fontsize="small">Sonatina</rend>
+              </rend>
+              <rend halign="right" valign="top">
+                <num label="page">#</num>
+              </rend>
+            </pgHead>
+            <staffGrp xml:id="staffgrp">
+              <staffDef xml:id="staffdef-1" n="1" lines="5" clef.shape="G" clef.line="2">
+                <label xml:id="label-1">Flute</label>
+              </staffDef>
+              <staffDef xml:id="staffdef-2" n="2" lines="5" clef.shape="G" clef.line="2">
+                <label xml:id="label-2">Violin</label>
+              </staffDef>
+              <staffGrp xml:id="staffgrp-3" symbol="brace" bar.thru="true">
+                <label xml:id="label-grp-3">Piano</label>
+                <staffDef xml:id="staffdef-3" n="3" lines="5" clef.shape="G" clef.line="2"/>
+                <staffDef xml:id="staffdef-4" n="4" lines="5" clef.shape="F" clef.line="4"/>
+              </staffGrp>
+              <staffDef xml:id="staffdef-5" n="5" lines="5" clef.shape="F" clef.line="4">
+                <label xml:id="label-5">Cello</label>
+              </staffDef>
+            </staffGrp>
+          </scoreDef>
+          <section xml:id="section"/>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

@@ -1,0 +1,10 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=E meter=4/4
+MusicXMLPart: D#4/1
+
+bar 2 key=Ab barline=final
+MusicXMLPart: Db4/4 Eb4 Ab4 Bb4

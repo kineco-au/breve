@@ -1,0 +1,10 @@
+% report: 8 × microtone (bars 1, 2 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: Cbb4/4 Db4 E#4 Fx4
+
+bar 2 barline=final
+MusicXMLPart: Cbb5/4 Db5 E#5 Fx5

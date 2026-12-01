@@ -1,0 +1,18 @@
+breve 0.1
+instrument Fl name="Flute" clef=treble
+instrument Ob name="Oboe" clef=treble
+instrument Vn1 name="Violin I" clef=treble
+instrument Vn2 name="Violin II" clef=treble
+instrument Va name="Viola" clef=alto
+instrument Vc name="Cello" clef=bass
+group Fl Ob
+group Vn1 Vn2 Va Vc
+subgroup Vn1 Vn2
+
+bar 1 key=C meter=4/4
+Fl: C5/1
+Ob: E5/1
+Vn1: G5/1
+Vn2: E5/1
+Va: C4/1
+Vc: C3/1

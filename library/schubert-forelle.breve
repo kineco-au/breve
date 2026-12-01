@@ -1,0 +1,346 @@
+breve 0.1
+title "Die Forelle, D. 550"
+composer "Franz Schubert"
+
+instrument SingstimmeVo name="Singstimme Voice" clef=treble
+instrument Pianoforte name="Pianoforte" staves=R,L clef=treble,bass
+ext midi program SingstimmeVo=69 Pianoforte=1
+
+bar 0 key=Db meter=2/4 len=1/8
+SingstimmeVo: ^"Etwas lebhaft" Ab4/8
+SingstimmeVo lyrics: In
+Pianoforte.R: R
+Pianoforte.L: R
+
+bar 1 repeat=start
+SingstimmeVo: Db5/8 Db5 F5 F5
+SingstimmeVo lyrics: ei- nem Bäch- lein
+SingstimmeVo lyrics 2: Fi- scher mit der
+Pianoforte.R: 6{p r/16 (Ab3 F4 Db4 Ab4 F4} Db5/8!acc Ab4)
+Pianoforte.L: Db3/8!stacc [F3 Ab3]!stacc Db3!stacc [F3 Ab3 Db4]!stacc
+
+bar 2
+SingstimmeVo: Db5/4 Ab4/8 r/16 Ab4
+SingstimmeVo lyrics: hel- le da
+SingstimmeVo lyrics 2: Ru- te wohl
+Pianoforte.R: 6{r/16 (Ab3 F4 Db4 Ab4 F4} Db5/8!acc Ab4)
+Pianoforte.L: Db3/8!stacc [F3 Ab3]!stacc Db3!stacc [F3 Ab3 Db4]!stacc
+
+bar 3
+SingstimmeVo: Ab4/8. Ab4/16 Eb5 Db5 C5 Bb4
+SingstimmeVo lyrics: schoss in fro- _ her _
+SingstimmeVo lyrics 2: an dem U- _ fer _
+Pianoforte.R: 6{r/16 (Ab3 Gb4 Eb4 Ab4 Gb4} Eb5/8!acc Ab4)
+Pianoforte.L: Ab2/8 [Gb3 Ab3 C4] Ab2 [Gb3 Ab3 C4]
+
+bar 4
+SingstimmeVo: Ab4/4 r/8 Ab4
+SingstimmeVo lyrics: Eil’ die
+SingstimmeVo lyrics 2: stand, und
+Pianoforte.R: 6{r/16 (Ab3 Gb4 Eb4 Ab4 Gb4} Eb5/8!acc Ab4)
+Pianoforte.L: Ab2/8 [Gb3 Ab3 C4] Ab2 [Gb3 Ab3 C4]
+
+bar 5
+SingstimmeVo: Db5/8. Db5/16 F5/8 F5
+SingstimmeVo lyrics: lau- ni- sche Fo-
+SingstimmeVo lyrics 2: sah’s mit kal- tem
+Pianoforte.R: 6{r/16 (Ab3 F4 Db4 Ab4 F4} Db5/8!acc Ab4)
+Pianoforte.L: Db3/8 [F3 Ab3] Db3 [F3 Ab3 Db4]
+
+bar 6
+SingstimmeVo: Db5/4 Ab4/8 Db5
+SingstimmeVo lyrics: rel- le vor-
+SingstimmeVo lyrics 2: Blu- te, wie
+Pianoforte.R: 6{r/16 (Ab3 F4 Db4 Ab4 F4} Db5/8!acc Ab4)
+Pianoforte.L: Db3/8 [F3 Ab3] Db3 [F3 Ab3 Db4]
+
+bar 7
+SingstimmeVo: C5/8 Bb4/16 C5 Db5/8 G4
+SingstimmeVo lyrics: ü- ber _ wie ein
+SingstimmeVo lyrics 2: sich das _ Fisch- lein
+Pianoforte.R: 6{r/16 (C4 Ab4 Eb4 C5 Ab4} Eb5/8!acc G4)
+Pianoforte.L: Eb2/8 [Eb3 Ab3 C4] Eb2 [Eb3 Bb3 Db4]
+
+bar 8
+SingstimmeVo: Ab4/4 r/8 Ab4
+SingstimmeVo lyrics: Pfeil. Ich
+SingstimmeVo lyrics 2: wand. So
+Pianoforte.R: 6{r/16 (Ab3 Eb4 C4 Ab4 Eb4} C5/8!acc Ab4)
+Pianoforte.L: Ab2/8 [Eb3 Ab3 C4] Ab2 [Eb3 Ab3 C4]
+
+bar 9
+SingstimmeVo: C5/8 C5 Db5/16 C5 Bb4 C5
+SingstimmeVo lyrics: stand an dem _ Ge- _
+SingstimmeVo lyrics 2: lang dem Was- _ ser _
+Pianoforte.R: 6{r/16 (C4 Eb4 Gb4 G4 Ab4} Bb4/8!acc Ab4)
+Pianoforte.L: Ab2/8 [Gb3 Ab3 C4] Ab2 [Gb3 Ab3 C4]
+
+bar 10
+SingstimmeVo: Db5/4 Ab4/8 Db5
+SingstimmeVo lyrics: sta- de und
+SingstimmeVo lyrics 2: Hel- le, so
+Pianoforte.R: 6{r/16 (Db4 F4 Gb4 G4 Ab4} F5/8!acc Db5)
+Pianoforte.L: Db3/8 [F3 Ab3 Db4] Db3 [F3 Ab3 Db4]
+
+bar 11
+SingstimmeVo: C5/8 C5 C5/16 Gb5 Eb5 C5
+SingstimmeVo lyrics: sah in sü- _ sser _
+SingstimmeVo lyrics 2: dacht ich, nicht _ ge- _
+Pianoforte.R: 6{r/16 (C4 Eb4 Gb4 G4 Ab4} Bb4/8!acc Ab4)
+Pianoforte.L: Ab2/8 [Gb3 Ab3 C4] Ab2 [Gb3 Ab3 C4]
+
+bar 12
+SingstimmeVo: Db5/4. Db5/8
+SingstimmeVo lyrics: Ruh’ des
+SingstimmeVo lyrics 2: bricht, so
+Pianoforte.R: 6{r/16 (Db4 F4 Gb4 G4 Ab4} F5/8!acc Db5)
+Pianoforte.L: Db3/8 [F3 Ab3 Db4] Db3 [F3 Ab3 Db4]
+
+bar 13
+SingstimmeVo: Bb4/8 Bb4 Bb4 Db5
+SingstimmeVo lyrics: mun- tern Fisch- leins
+SingstimmeVo lyrics 2: fängt er die Fo-
+Pianoforte.R: 6{r/16 (Db4 Gb4 Bb4 Cb5 C5} Eb5/8!acc Db5)
+Pianoforte.L: Gb2/8 [Gb3 Bb3 Db4] Gb2 [Gb3 Bb3 Db4]
+
+bar 14
+SingstimmeVo: Db5/4 Ab4/8 Ab4
+SingstimmeVo lyrics: Ba- de im
+SingstimmeVo lyrics 2: rel- le mit
+Pianoforte.R: 6{r/16 (Db4 F4 Gb4 G4 Ab4} F5/8!acc Db5)
+Pianoforte.L: Db3/8 [F3 Ab3 Db4] Db3 [F3 Ab3 Db4]
+
+bar 15
+SingstimmeVo: Ab4/8. Ab4/16 Eb5/8 C5
+SingstimmeVo lyrics: kla- ren Bäch- lein
+SingstimmeVo lyrics 2: sei- ner An- gel
+Pianoforte.R: 6{r/16 (Eb4 Gb4 G4 Ab4 C5} Gb5/8!acc Eb5)
+Pianoforte.L: Ab2/8 [Gb3 Ab3 C4] Ab2 [Gb3 Ab3 C4]
+
+bar 16
+SingstimmeVo: Db5/4. Db5/8
+SingstimmeVo lyrics: zu, des
+SingstimmeVo lyrics 2: nicht, so
+Pianoforte.R: 6{r/16 (Db4 F4 Gb4 G4 Ab4} F5/8!acc Db5)
+Pianoforte.L: Db3/8 [F3 Ab3 Db4] Db3 [F3 Ab3 Db4]
+
+bar 17
+SingstimmeVo: C5/16 Bb4 Bb4/8 Bb4/16 Db5 C5 Eb5
+SingstimmeVo lyrics: mun- _ tern Fisch- _ leins _
+SingstimmeVo lyrics 2: fängt _ er die _ Fo- _
+Pianoforte.R: 6{r/16 (Db4 Gb4 Bb4 Cb5 C5} Eb5/8!acc Db5)
+Pianoforte.L: Gb2/8 [Gb3 Bb3 Db4] Gb2 [Gb3 Bb3 Db4]
+
+bar 18
+SingstimmeVo: Db5/4 Ab4/8 Ab4
+SingstimmeVo lyrics: Ba- de im
+SingstimmeVo lyrics 2: rel- le mit
+Pianoforte.R: 6{r/16 (Db4 F4 Gb4 G4 Ab4} Eb5/8!acc Db5)
+Pianoforte.L: Db3/8 [F3 Ab3 Db4] Db3 [F3 Ab3 Db4]
+
+bar 19
+SingstimmeVo: Ab4/8. Ab4/16 Eb5/8 C5
+SingstimmeVo lyrics: kla- ren Bäch- lein
+SingstimmeVo lyrics 2: sei- ner An- gel
+Pianoforte.R: 6{r/16 (Eb4 Gb4 G4 Ab4 C5} Gb5/8!acc Eb5)
+Pianoforte.L: Ab2/8 [Gb3 Ab3 C4] Ab2 [Gb3 Ab3 C4]
+
+bar 20
+SingstimmeVo: Db5/4 r
+SingstimmeVo lyrics: zu.
+SingstimmeVo lyrics 2: nicht.
+Pianoforte.R: 6{r/16 (Db4 F4 Gb4 G4 Ab4} F5/8!acc Db5)
+Pianoforte.L: Db3/8 [F3 Ab3 Db4] Db3 [F3 Ab3 Db4]
+
+bar 21
+SingstimmeVo: R
+Pianoforte.R v1: p r/8 (Db5/4 F5/8)
+Pianoforte.R v2: [F4 Ab4]/4 [F4 Ab4]
+Pianoforte.L: 6{r/16 (Db3 F3 Gb3 G3 Ab3} Db4/8!acc Ab3)
+
+bar 22
+SingstimmeVo: R
+Pianoforte.R v1: r/8 (Db5/4 F5/8)
+Pianoforte.R v2: [F4 Ab4]/4 [F4 Ab4]
+Pianoforte.L: 6{r/16 (Db3 F3 Gb3 G3 Ab3} Db4/8!acc Ab3)
+
+bar 23
+SingstimmeVo: R
+Pianoforte.R v1: r/8 (Db4/4 F4/8)
+Pianoforte.R v2: [F3 Ab3]/4 [F3 Ab3]
+Pianoforte.L: 6{pp r/16 (Db2 F2 Gb2 G2 Ab2} Db3/8!acc Ab2)
+
+bar 24 repeat=end passes=1
+SingstimmeVo: r/4 r/8 Ab4
+SingstimmeVo lyrics: Ein
+Pianoforte.R v1: r/8 (Db4/4 F4/8)
+Pianoforte.R v2: [F3 Ab3]/4 [F3 Ab3]
+Pianoforte.L: 6{r/16 (Db2 F2 Gb2 G2 Ab2} Db3/8!acc Ab2)
+
+bar 25 passes=2
+SingstimmeVo: r/4 r/8 F4
+SingstimmeVo lyrics: Doch
+Pianoforte.R v1: r/8 (Db4/4 F4/8)
+Pianoforte.R v2: [F3 Ab3]/4 [F3 Ab3]
+Pianoforte.L: 6{r/16 (Db2 F2 Gb2 G2 Ab2} Db3/8!acc Ab2)
+
+bar 26
+SingstimmeVo: F4/8 F4 C5 C5
+SingstimmeVo lyrics: end- lich ward dem
+Pianoforte.R: 6{r/16 (C4 F4 Eb4 Gb4 F4)} 6{r (C4 F4 Eb4 Gb4 F4)}
+Pianoforte.L: A2/8!stacc [C3 Eb3 F3]!stacc A2!stacc [C3 Eb3 F3]!stacc
+
+bar 27
+SingstimmeVo: Db5/4 Bb4
+SingstimmeVo lyrics: Die- be
+Pianoforte.R: 6{r/16 (Bb3 F4 Db4 Gb4 F4)} 6{r (Bb3 F4 Db4 Gb4 F4)}
+Pianoforte.L: Bb2/8!stacc [Db3 F3]!stacc Bb2!stacc [Db3 F3]!stacc
+
+bar 28
+SingstimmeVo: r/8 F4 F4/8. C5/16
+SingstimmeVo lyrics: die Zeit zu
+Pianoforte.R: 6{r/16 _"cresc." (C4 F4 Eb4 Gb4 F4)} 6{r (C4 F4 Eb4 Gb4 F4)}
+Pianoforte.L: A2/8!stacc [C3 Eb3 F3]!stacc A2!stacc [C3 Eb3 F3]!stacc
+
+bar 29
+SingstimmeVo: Db5/4 r
+SingstimmeVo lyrics: lang,
+Pianoforte.R: 6{r/16 (Bb3 F4 Db4 Gb4 F4)} 6{r (Bb3 F4 Db4 Gb4 F4)}
+Pianoforte.L: Bb2/8!stacc [Db3 F3]!stacc Bb2!stacc [Db3 F3]!stacc
+
+bar 30
+SingstimmeVo: r/8 Db5 Db5 Db5
+SingstimmeVo lyrics: er macht das
+Pianoforte.R: 6{p (Bb3/16 Eb4 Db4 Bb3 Fb4 Db4)} 6{(Bb3 Eb4 Db4 Bb3 Fb4 Db4)}
+Pianoforte.L: [G2 Db3 Eb3]/8!stacc [Ab2 Db3 Fb3]!stacc [G2 Db3 Eb3]!stacc [Ab2 Db3 Fb3]!stacc
+
+bar 31
+SingstimmeVo: Db5/8 Db5 Db5 Db5
+SingstimmeVo lyrics: Bäch- lien tü- ckisch
+Pianoforte.R: 6{(Bb3/16 Eb4 Db4 Bb3 _"cresc." Fb4 Db4)} 6{(Bb3 Eb4 Db4 Bb3 Fb4 Db4)}
+Pianoforte.L: [G2 Db3 Eb3]/8!stacc [Ab2 Db3 Fb3]!stacc [G2 Db3 Eb3]!stacc [Ab2 Db3 Fb3]!stacc
+
+bar 32
+SingstimmeVo: Db5/4 Bb4/8 r/16 Bb4
+SingstimmeVo lyrics: trü- be, und
+Pianoforte.R: 6{(Bb3/16 Eb4 Db4 Bb3 Fb4 Db4)} 6{(Bb3 Eb4 Db4 Bb3 Fb4 Db4)}
+Pianoforte.L: [G2 Db3 Eb3]/8!stacc [Ab2 Db3 Fb3]!stacc [G2 Db3 Eb3]!stacc [Ab2 Db3 Fb3]!stacc
+
+bar 33
+SingstimmeVo: Eb5/4~ Eb5/16 Bb4 G4 Eb4
+SingstimmeVo lyrics: eh’ ich es ge-
+Pianoforte.R: p r/16 ([Bb3 Db4 Eb4]!stacc [Bb3 Db4 Eb4]!stacc [Bb3 Db4 Eb4]!stacc) [Bb3 Db4 Eb4]!stacc r r/8
+Pianoforte.L: r/16 ([G2 Eb3]!stacc [G2 Eb3]!stacc [G2 Eb3]!stacc) [G2 Eb3]!stacc r r/8
+
+bar 34
+SingstimmeVo: C5/4 r/8 Ab4
+SingstimmeVo lyrics: dacht, so
+Pianoforte.R: r/16 ([Ab3 C4 Eb4]!stacc [Ab3 C4 Eb4]!stacc [Ab3 C4 Eb4]!stacc) [Ab3 C4 Eb4]!stacc r r/8
+Pianoforte.L: r/16 ([Gb2 Eb3]!stacc [Gb2 Eb3]!stacc [Gb2 Eb3]!stacc) [Gb2 Eb3]!stacc r r/8
+
+bar 35
+SingstimmeVo: Db5/8. Db5/16 C5/8. C5/16
+SingstimmeVo lyrics: zuck- te sei- ne
+Pianoforte.R: r/16 [Ab3 Db4]!stacc [Ab3 Db4]!stacc r r [Ab3 C4]!stacc [Ab3 C4]!stacc r
+Pianoforte.L: [F2 F3]/8 r/16 F3!stacc Eb3/8!stacc r/16 Eb3!stacc
+
+bar 36
+SingstimmeVo: F5/8 Bb4 r Bb4
+SingstimmeVo lyrics: Ru- te, das
+Pianoforte.R: <clef=bass> r/16 [F3 Ab3 Bb3] [F3 Ab3 Bb3] r r [Eb3 G3 Bb3] [Eb3 G3 Bb3] r
+Pianoforte.L: D3/8!stacc r/16 D3!stacc Db3/8!stacc r/16 Db3
+
+bar 37
+SingstimmeVo: Eb5/4 Eb5/8 E5
+SingstimmeVo lyrics: Fisch- lein, das
+Pianoforte.R: cresc( [Eb3 Ab3 Eb4]/16 [Eb3 Ab3 Eb4] [Eb3 Ab3 Eb4] [Eb3 Ab3 Eb4] [Eb3 Ab3 Eb4] [Eb3 Ab3 Eb4] [Gb3 Ab3 E4] [Gb3 Ab3 E4] cresc)
+Pianoforte.L: C3/16 C3 C3 C3 C3 C3 C3 C3
+
+bar 38
+SingstimmeVo: F5/8 Db5 C5 Eb5
+SingstimmeVo lyrics: Fisch- lein zap- pelt
+Pianoforte.R: dim( [F3 Ab3 F4]/16 [F3 Ab3 F4] [F3 Ab3 Db4] [F3 Ab3 Db4] [Eb3 Ab3 C4] [Eb3 Ab3 C4] [Gb3 Ab3 Eb4] [Gb3 Ab3 Eb4] dim)
+Pianoforte.L: Db3/16 Db3 F2 F2 Ab2 Ab2 Ab1 Ab1
+
+bar 39
+SingstimmeVo: Db5/4 r/8 Db5
+SingstimmeVo lyrics: d’ran, und
+Pianoforte.R: 6{<clef=treble> r/16 (Db4 F4 Gb4 G4 Ab4} F5/8!acc Db5)
+Pianoforte.L: Db3/8 [F3 Ab3 Db4] Db3 [F3 Ab3 Db4]
+
+bar 40
+SingstimmeVo: Bb4/8 Bb4 Bb4 Db5
+SingstimmeVo lyrics: ich mit re- gem
+Pianoforte.R: 6{r/16 (Db4 Gb4 Bb4 Cb5 C5} Eb5/8!acc Db5)
+Pianoforte.L: Gb2/8 [Gb3 Bb3 Db4] Gb2 [Gb3 Bb3 Db4]
+
+bar 41
+SingstimmeVo: Db5/4 Ab4/8 Ab4
+SingstimmeVo lyrics: Blu- te sah
+Pianoforte.R: 6{r/16 (Db4 F4 Gb4 G4 Ab4} F5/8!acc Db5)
+Pianoforte.L: Db3/8 [F3 Ab3 Db4] Db3 [F3 Ab3 Db4]
+
+bar 42
+SingstimmeVo: Ab4/8. Ab4/16 Eb5/8 C5
+SingstimmeVo lyrics: die Be- trog’- ne
+Pianoforte.R: 6{r/16 (Eb4 Gb4 G4 Ab4 C5} Gb5/8!acc Eb5)
+Pianoforte.L: Ab2/8 [Gb3 Ab3 C4] Ab2 [Gb3 Ab3 C4]
+
+bar 43
+SingstimmeVo: Db5/4. Db5/8
+SingstimmeVo lyrics: an, und
+Pianoforte.R: 6{r/16 (Db4 F4 Gb4 G4 Ab4} F5/8!acc Db5)
+Pianoforte.L: Db3/8 [F3 Ab3 Db4] Db3 [F3 Ab3 Db4]
+
+bar 44
+SingstimmeVo: C5/16 Bb4 Bb4/8 Bb4/16 Db5 C5 Eb5
+SingstimmeVo lyrics: ich _ mit re- _ gem _
+Pianoforte.R: 6{r/16 (Db4 Gb4 Bb4 Cb5 C5} Eb5/8!acc Db5)
+Pianoforte.L: Gb2/8 [Gb3 Bb3 Db4] Gb2 [Gb3 Bb3 Db4]
+
+bar 45
+SingstimmeVo: Db5/4 Ab4/8 Ab4
+SingstimmeVo lyrics: Blu- te sah
+Pianoforte.R: 6{r/16 (Db4 F4 Gb4 G4 Ab4} F5/8!acc Db5)
+Pianoforte.L: Db3/8 [F3 Ab3 Db4] Db3 [F3 Ab3 Db4]
+
+bar 46
+SingstimmeVo: Ab4/8. Ab4/16 Eb5/8 C5
+SingstimmeVo lyrics: die Be- trog’- ne
+Pianoforte.R: 6{r/16 (Eb4 Gb4 G4 Ab4 C5} Gb5/8!acc Eb5)
+Pianoforte.L: Ab2/8 [Gb3 Ab3 C4] Ab2 [Gb3 Ab3 C4]
+
+bar 47
+SingstimmeVo: Db5/4 r
+SingstimmeVo lyrics: an.
+Pianoforte.R: 6{r/16 (Db4 F4 Gb4 G4 Ab4} F5/8!acc Db5)
+Pianoforte.L: Db3/8 [F3 Ab3 Db4] Db3 [F3 Ab3 Db4]
+
+bar 48
+SingstimmeVo: R
+Pianoforte.R v1: r/8 (Db5/4 F5/8)
+Pianoforte.R v2: [F4 Ab4]/4 [F4 Ab4]
+Pianoforte.L: 6{r/16 (Db3 F3 Gb3 G3 Ab3} Db4/8!acc Ab3)
+
+bar 49
+SingstimmeVo: R
+Pianoforte.R v1: r/8 (Db5/4 F5/8)
+Pianoforte.R v2: [F4 Ab4]/4 [F4 Ab4]
+Pianoforte.L: 6{r/16 (Db3 F3 Gb3 G3 Ab3} Db4/8!acc Ab3)
+
+bar 50
+SingstimmeVo: R
+Pianoforte.R v1: r/8 (Db4/4 F4/8)
+Pianoforte.R v2: [F3 Ab3]/4 [F3 Ab3]
+Pianoforte.L: 6{pp r/16 (Db2 F2 Gb2 G2 Ab2} Db3/8!acc Ab2)
+
+bar 51
+SingstimmeVo: R
+Pianoforte.R v1: r/8 (Db4/4 F4/8)
+Pianoforte.R v2: [F3 Ab3]/4 [F3 Ab3]
+Pianoforte.L: 6{r/16 (Db2 F2 Gb2 G2 Ab2} Db3/8!acc Ab2)
+
+bar 52 barline=final
+SingstimmeVo: R!ferm
+Pianoforte.R: [F3 Ab3 Db4]/2!ferm!arp
+Pianoforte.L: [Db2 Ab2 Db3]/2!ferm!arp

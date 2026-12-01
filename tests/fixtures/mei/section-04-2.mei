@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title/>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv xml:id="mdiv">
+        <score xml:id="score">
+          <scoreDef xml:id="scoredef">
+            <pgHead func="first"/>
+            <pgHead func="all">
+              <rend halign="right" valign="top">
+                <num label="page">#</num>
+              </rend>
+            </pgHead>
+            <staffGrp xml:id="staffgrp">
+              <staffGrp xml:id="group-0" symbol="bracket" bar.thru="true">
+                <staffDef xml:id="staffdef-1" n="1" lines="5" clef.shape="G" clef.line="2">
+                  <label xml:id="label-1">Flute</label>
+                </staffDef>
+                <staffDef xml:id="staffdef-2" n="2" lines="5" clef.shape="G" clef.line="2">
+                  <label xml:id="label-2">Oboe</label>
+                </staffDef>
+              </staffGrp>
+              <staffGrp xml:id="group-2" symbol="bracket" bar.thru="true">
+                <staffGrp xml:id="subgroup-2" symbol="bracketsq" bar.thru="true">
+                  <staffDef xml:id="staffdef-3" n="3" lines="5" clef.shape="G" clef.line="2">
+                    <label xml:id="label-3">Violin I</label>
+                  </staffDef>
+                  <staffDef xml:id="staffdef-4" n="4" lines="5" clef.shape="G" clef.line="2">
+                    <label xml:id="label-4">Violin II</label>
+                  </staffDef>
+                </staffGrp>
+                <staffDef xml:id="staffdef-5" n="5" lines="5" clef.shape="C" clef.line="3">
+                  <label xml:id="label-5">Viola</label>
+                </staffDef>
+                <staffDef xml:id="staffdef-6" n="6" lines="5" clef.shape="F" clef.line="4">
+                  <label xml:id="label-6">Cello</label>
+                </staffDef>
+              </staffGrp>
+            </staffGrp>
+          </scoreDef>
+          <section xml:id="section"/>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

@@ -1,0 +1,15 @@
+breve 0.1
+title "Clefs"
+composer "A. Tester"
+
+instrument Fl name="Flute" clef=treble
+instrument Va name="Viola" clef=alto
+instrument Vc name="Cello" clef=tenor
+instrument Pf name="Piano" staves=R,L clef=treble,bass
+
+bar 1 key=C meter=4/4
+Fl: C5/1
+Va: C4/1
+Vc: C4/1
+Pf.R: E5/1
+Pf.L: C3/1

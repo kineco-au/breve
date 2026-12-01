@@ -1,0 +1,54 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+breve = { path = "crates/breve" }
+breve-render = { path = "crates/breve-render" }
+clap = { version = "4.6", features = ["derive", "string"] }
+proptest = "1.6"
+quick-xml = "0.37"
+roxmltree = "0.20"
+krilla = "0.8"
+krilla-svg = "0.8"
+lopdf = "0.47"
+usvg = "0.47"
+zip = { version = "=9.6.1", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+midly = { version = "0.5", default-features = false, features = ["std"] }
+serde_json = "1"
+wasm-bindgen = "0.2.130"
+wasm-bindgen-test = "0.3.80"
+
+[workspace.metadata.scripts]
+fmt = "cargo fmt --all"
+fmt-check = "cargo fmt --all --check"
+lint = "cargo clippy --workspace --all-targets -- -D warnings && cargo clippy -p breve-wasm --target wasm32-unknown-unknown -- -D warnings"
+test = "cargo test --workspace && cargo run-script test-wasm"
+test-wasm = "wasm-pack test --node crates/breve-wasm"
+test-lib = "cargo test -p breve"
+check = "cargo run-script fmt-check && cargo run-script lint"
+coverage = "cargo llvm-cov --workspace --jobs 2 --html --output-dir out/coverage && cargo llvm-cov report --summary-only"
+wasm = "wasm-pack build crates/breve-wasm --target web"
+build = "cargo build --workspace && cargo run-script wasm"
+midi-read-fixtures = "BREVE_BLESS=1 cargo test -p breve --test midi_read real_files_read_as_their_expected_breve"
+library = "cargo build -q -p breve-cli && mkdir -p out/library library/skipped && for f in library/sources/*.mxl library/sources/*.mid; do n=$(basename ${f%.*}); ${CARGO_TARGET_DIR:-target}/debug/breve convert $f out/library/$n.breve --verbose 2> out/library/$n.err || { cat out/library/$n.err; exit 1; }; grep ': skipped \\|: layout ' out/library/$n.err | sed 's|^[^:]*: ||' > library/skipped/$n.txt; if [ -f library/sources/$n.header ]; then sed -e \"1r library/sources/$n.header\" -e '/^title /d' -e '/^composer /d' out/library/$n.breve > library/$n.breve; else cp out/library/$n.breve library/$n.breve; fi; echo $n: $(grep -c '^bar ' library/$n.breve) bars, $(wc -l < library/skipped/$n.txt) skipped; done"
+midi-audio = "o=${OUT:-out/midi-audio} && mkdir -p $o && for f in ${IN:-tests/fixtures/midi/written}/*.mid; do n=$(basename $f .mid); fluidsynth -ni -q -r 44100 -F $o/$n.wav ${SOUNDFONT:-/usr/share/sounds/sf3/MuseScore_General.sf3} $f && sox $o/$n.wav -n remix - rate 6k spectrogram -x 1600 -y 513 -z 90 -t $n -o $o/$n.png || exit 1; done"
+midi-fixtures = "BREVE_BLESS=1 cargo test -p breve --test midi every_fixture_matches_its_golden_file"
+mei-fixtures = "BREVE_BLESS=1 cargo test -p breve --test mei every_spec_example_matches_its_golden_file"
+roundtrip-sweep = "BREVE_SWEEP=${CASES:-5000} cargo test -p breve --test musicxml_roundtrip sweep -- --ignored --nocapture"
+musicxml-fixtures = "BREVE_BLESS=1 cargo test -p breve --test musicxml every_fixture_matches_its_golden_file"
+musicxml-read-fixtures = "BREVE_BLESS=1 cargo test -p breve --test musicxml_read every_file_reads_as_its_expected_breve"
+pdf-fixtures = "BREVE_PDF_OUT=out/pdf cargo test -p breve-render --test pdf review_pdfs && for f in out/pdf/*.pdf; do pdftoppm -png -r 60 -f 1 -l 1 $f ${f%.pdf} || exit 1; done"
+render-review = "mkdir -p out/render && for f in tests/fixtures/svg/*.svg; do rsvg-convert -b white -w 1400 $f -o out/render/$(basename $f .svg).png || exit 1; done"
+svg-fixtures = "BREVE_BLESS=1 cargo test -p breve-render --test render every_fixture_matches_its_snapshot"
+spec-fixtures = '''mkdir -p tests/fixtures/spec && rm -f tests/fixtures/spec/*.breve && awk '/^## [0-9]+\./ { sec = sprintf("%02d", $2 + 0); n[sec] = 0 } /^```breve$/ { inb = 1; n[sec]++; f = sprintf("tests/fixtures/spec/section-%s-%d.breve", sec, n[sec]); next } /^```$/ && inb { inb = 0; close(f); next } inb { print > f }' spec/SPEC.md'''
+
+# Line tables only: the test binaries that link Verovio ran the linker out of
+# memory in the dev container with full debug info.
+[profile.dev]
+debug = "line-tables-only"

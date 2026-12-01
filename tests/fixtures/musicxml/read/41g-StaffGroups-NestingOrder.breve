@@ -1,0 +1,34 @@
+% report: 4 × part-group nested in a subgroup; 13 layout elements not kept
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+instrument P2 name="P2" clef=treble
+instrument P3 name="P3" clef=treble
+instrument P4 name="P4" clef=treble
+instrument P5 name="P5" clef=treble
+instrument P6 name="P6" clef=treble
+instrument P7 name="P7" clef=treble
+instrument P8 name="P8" clef=treble
+group P1 P2 P3 P4 P5 P6 P7 P8
+subgroup P1 P2 P3 P4
+subgroup P5 P6 P7 P8
+
+bar 1 key=C meter=4/4
+P1: R
+P2: R
+P3: R
+P4: R
+P5: R
+P6: R
+P7: R
+P8: R
+
+bar 2 barline=final
+P1: R
+P2: R
+P3: R
+P4: R
+P5: R
+P6: R
+P7: R
+P8: R

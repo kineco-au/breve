@@ -1,0 +1,8 @@
+% report: 25 layout elements not kept
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" staves=R,L clef=treble,bass
+
+bar 1 key=C meter=4/4
+MusicXMLPart.R: F4/4 G4 3{A4 B4 C5}
+MusicXMLPart.L: A2/8 B2 3{C3 D3 E3} A2/16 B2 C3 D3 3{E3 F3 G3} 3{A3 B3 C4}

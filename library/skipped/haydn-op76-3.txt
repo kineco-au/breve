@@ -1,0 +1,111 @@
+skipped work-number
+skipped creator (arranger)
+skipped rights
+skipped notehead none, bar 16, Violin1
+skipped cautionary accidental, bar 80, Violin1
+skipped notehead none, bar 100, Violin1
+skipped notehead none, bar 131, Violin1
+skipped notehead none, bar 135, Violin1
+skipped notehead none, bar 215, Violin1
+skipped notehead none, bar 219, Violin1
+skipped cautionary accidental, bar 345, Violin1
+skipped cautionary accidental, bar 346, Violin1
+skipped cautionary accidental, bar 355, Violin1
+skipped cautionary accidental, bar 367, Violin1
+skipped notehead none, bar 367, Violin1
+skipped notehead none, bar 367, Violin1
+skipped cautionary accidental, bar 388, Violin1
+skipped cautionary accidental, bar 392, Violin1
+skipped cautionary accidental, bar 407, Violin1
+skipped cautionary accidental, bar 409, Violin1
+skipped cautionary accidental, bar 433, Violin1
+skipped cautionary accidental, bar 448, Violin1
+skipped cautionary accidental, bar 451, Violin1
+skipped cautionary accidental, bar 454, Violin1
+skipped cautionary accidental, bar 464, Violin1
+skipped cautionary accidental, bar 479, Violin1
+skipped cautionary accidental, bar 483, Violin1
+skipped notehead none, bar 152, Violin2
+skipped notehead none, bar 156, Violin2
+skipped cautionary accidental, bar 230, Violin2
+skipped cautionary accidental, bar 351, Violin2
+skipped cautionary accidental, bar 362, Violin2
+skipped cautionary accidental, bar 372, Violin2
+skipped cautionary accidental, bar 391, Violin2
+skipped cautionary accidental, bar 425, Violin2
+skipped cautionary accidental, bar 436, Violin2
+skipped cautionary accidental, bar 470, Violin2
+skipped cautionary accidental, bar 485, Violin2
+skipped cautionary accidental, bar 49, Viola
+skipped notehead none, bar 194, Viola
+skipped notehead none, bar 198, Viola
+skipped cautionary accidental, bar 233, Viola
+skipped cautionary accidental, bar 348, Viola
+skipped cautionary accidental, bar 370, Viola
+skipped cautionary accidental, bar 373, Viola
+skipped cautionary accidental, bar 383, Viola
+skipped cautionary accidental, bar 448, Viola
+skipped cautionary accidental, bar 456, Viola
+skipped cautionary accidental, bar 467, Viola
+skipped notehead none, bar 173, Violoncello
+skipped notehead none, bar 177, Violoncello
+skipped cautionary accidental, bar 367, Violoncello
+skipped cautionary accidental, bar 437, Violoncello
+skipped cautionary accidental, bar 488, Violoncello
+skipped cautionary accidental, bar 488, Violoncello
+skipped other-dynamics (dynamic), bar 69, Violoncello
+skipped slur across voices or on grace notes, bar 80, Violin1
+skipped slur across voices or on grace notes, bar 81, Violin1
+skipped slur across voices or on grace notes, bar 81, Violin1
+skipped slur across voices or on grace notes, bar 81, Violin1
+skipped slur across voices or on grace notes, bar 96, Violin1
+skipped slur across voices or on grace notes, bar 111, Violin1
+skipped slur across voices or on grace notes, bar 111, Violin1
+skipped slur across voices or on grace notes, bar 111, Violin2
+skipped slur across voices or on grace notes, bar 111, Violin2
+skipped slur across voices or on grace notes, bar 111, Viola
+skipped slur across voices or on grace notes, bar 111, Viola
+skipped slur across voices or on grace notes, bar 111, Violoncello
+skipped slur across voices or on grace notes, bar 111, Violoncello
+skipped other-dynamics (dynamic), bar 128, Violin1
+skipped other-dynamics (dynamic), bar 128, Violin2
+skipped other-dynamics (dynamic), bar 128, Viola
+skipped other-dynamics (dynamic), bar 128, Violoncello
+skipped slur across voices or on grace notes, bar 143, Violin1
+skipped slur across voices or on grace notes, bar 164, Violin2
+skipped slur across voices or on grace notes, bar 168, Violin2
+skipped slur across voices or on grace notes, bar 182, Violin1
+skipped slur across voices or on grace notes, bar 183, Violin1
+skipped slur across voices or on grace notes, bar 185, Violoncello
+skipped slur across voices or on grace notes, bar 186, Violin1
+skipped slur across voices or on grace notes, bar 187, Violin1
+skipped slur across voices or on grace notes, bar 189, Violoncello
+skipped slur across voices or on grace notes, bar 206, Viola
+skipped slur across voices or on grace notes, bar 210, Viola
+skipped slur across voices or on grace notes, bar 227, Violin1
+skipped slur across voices or on grace notes, bar 227, Viola
+skipped slur across voices or on grace notes, bar 231, Violin1
+skipped slur across voices or on grace notes, bar 231, Violin2
+skipped slur across voices or on grace notes, bar 256, Violin1
+skipped slur across voices or on grace notes, bar 293, Violin1
+skipped slur across voices or on grace notes, bar 331, Violin1
+skipped words "♮" between notes, bar 367, Violin1
+skipped slur across voices or on grace notes, bar 481, Violin1
+skipped slur across voices or on grace notes, bar 485, Violin1
+skipped span that is never closed, Violin1
+skipped span that is never closed, Violoncello
+skipped span that is never closed, Violin2
+skipped span that is never closed, Viola
+skipped tie or glissando to no matching note, bar 115
+skipped tie or glissando to no matching note, bar 57
+skipped tie or glissando to no matching note, bar 22
+layout display-step × 2
+layout display-octave × 2
+layout defaults × 1
+layout credit × 30
+layout group-symbol × 1
+layout group-barline × 1
+layout system-layout × 120
+layout stem × 9186
+layout beam × 7739
+layout staff-layout × 360

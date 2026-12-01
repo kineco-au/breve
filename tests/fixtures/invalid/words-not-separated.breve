@@ -1,0 +1,3 @@
+% expect 3:9: bar 1: two words not separated by a space
+bar 1  key=C  meter=4/4
+Vn: C5/4D5/4 E5/2

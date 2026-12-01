@@ -1,0 +1,11 @@
+% report: 4 × frame (chord diagram) (bar 1 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" staves=R,L clef=treble,bass
+
+bar 1 key=C meter=4/4 barline=final
+chords: @1 C @2 D7 @3 Ebm9 @4 Cm7add11
+MusicXMLPart.R v1: D5/4 D5 D5 D5
+MusicXMLPart.R v2: F4/4 F4 F4 F4
+MusicXMLPart.L v1: D3/4 D3 D3 D3
+MusicXMLPart.L v2: B2/4 B2 B2 B2

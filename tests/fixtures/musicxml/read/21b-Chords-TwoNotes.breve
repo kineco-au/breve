@@ -1,0 +1,13 @@
+% report: 2 × tie on only some of a chord's notes (bar 2)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: [F4 A4]/4 [F4 A4] [F4 A4] [F4 A4]
+
+bar 2
+MusicXMLPart: [F4 A4]/4~ [F4 A4]~ [F4 A4]~ [F4 A4]
+
+bar 3
+MusicXMLPart: [F4 D5]/4~ [F4 D5] [F4 D5]~ [F4 D5]

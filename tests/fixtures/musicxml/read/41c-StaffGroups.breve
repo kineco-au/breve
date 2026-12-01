@@ -1,0 +1,65 @@
+% report: 7 × group-name; 7 × group-abbreviation; 2 × clef-octave-change (bars 1, 1 on Picc, CBn); 1 × instruments (bar 1 on Perc); 1 × percussion clef (bar 1 on Perc); 1 × unpitched note, read as a rest (bar 1 on Perc); 4 × part-group Breve cannot draw; 19 layout elements not kept
+breve 0.1
+
+instrument Picc name="Piccolo" abbr="Picc." clef=treble sounds=+P8
+instrument P2 name="1, 2" clef=treble
+instrument Ob name="Oboe" abbr="Ob." clef=treble
+instrument EHn name="English Horn" abbr="E. Hn." clef=treble sounds=-P5
+instrument EbCl name="Clarinet in Eb" abbr="Eb Cl." clef=treble sounds=+m3
+instrument P6 name="1, 2" clef=treble sounds=-M2
+instrument BCl name="Bass Clarinet" abbr="B. Cl." clef=treble sounds=-M9
+instrument P8 name="1, 2" clef=bass
+instrument CBn name="Contrabassoon" abbr="C. Bn." clef=bass sounds=-P8
+instrument P10 name="1" clef=treble sounds=-P5
+instrument P11 name="2" clef=treble sounds=-P5
+instrument P12 name="1" clef=treble
+instrument P13 name="2" clef=treble
+instrument P14 name="1" clef=bass
+instrument P15 name="2" clef=bass
+instrument Tuba name="Tuba" clef=bass
+instrument Timp name="Timpani" abbr="Timp." clef=bass
+instrument Perc name="Percussion" abbr="Perc."
+instrument Hp name="Harp" abbr="Hp." staves=R,L clef=treble,bass
+instrument Org name="Organ" abbr="Org." staves=S1,S2,S3 clef=treble,bass,bass
+instrument I name="I" clef=treble
+instrument II name="II" clef=treble
+instrument Vla name="Viola" abbr="Vla." clef=alto
+instrument Vc name="Cello" abbr="Vc." clef=bass
+instrument Cb name="Contrabass" abbr="Cb." clef=bass sounds=-P8
+group Picc P2 Ob EHn EbCl P6 BCl P8 CBn
+group P10 P11 P12 P13 P14 P15 Tuba
+group I II Vla Vc Cb
+subgroup P10 P11
+subgroup P12 P13
+subgroup P14 P15
+subgroup I II
+
+bar 1 key=C meter=4/4 barline=final
+Picc: B5/4 r r/2
+P2: F4/4 r r/2
+Ob: A4/4 r r/2
+EHn: F4/4 r r/2
+EbCl: D5/4 r r/2
+P6: E4/4 r r/2
+BCl: A3/4 r r/2
+P8: D3/4 r r/2
+CBn: B1/4 r r/2
+P10: A4/4 r r/2
+P11: C4/4 r r/2
+P12: F4/4 r r/2
+P13: A4/4 r r/2
+P14: B2/4 r r/2
+P15: E3/4 r r/2
+Tuba: E3/4 r r/2
+Timp: F3/4 r r/2
+Perc: r/4 r r/2
+Hp.R: D5/4 r r/2
+Hp.L: A2/4 r r/2
+Org.S1: G4/4 r r/2
+Org.S2: E3/4 r r/2
+Org.S3: E3/4 r r/2
+I: E5/4 r r/2
+II: F4/4 r r/2
+Vla: C4/4 r r/2
+Vc: C3/4 r r/2
+Cb: C2/4 r r/2

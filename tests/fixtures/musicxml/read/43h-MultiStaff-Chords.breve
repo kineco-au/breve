@@ -1,0 +1,16 @@
+% report: 18 layout elements not kept
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" staves=S1,S2,S3 clef=treble,treble,bass
+
+bar 1 key=C meter=3/8
+MusicXMLPart.S1: [C3 G3 C4 E4 G4 C5]/8 <staff=MusicXMLPart.S2> [C3 G3 C4 E4 G4 C5] <staff=MusicXMLPart.S3> [C3 G3 C4 E4 G4 C5]
+
+bar 2
+MusicXMLPart.S1: [C3 G3 C4 E4 G4 C5]/8 <staff=MusicXMLPart.S2> [C3 G3 C4 E4 G4 C5] <staff=MusicXMLPart.S3> [C3 G3 C4 E4 G4 C5]
+
+bar 3
+MusicXMLPart.S1: [C3 G3 C4 E4 G4 C5]/8 <staff=MusicXMLPart.S2> [C3 G3 C4 E4 G4 C5] <staff=MusicXMLPart.S3> [C3 G3 C4 E4 G4 C5]
+
+bar 4 meter=4/8
+MusicXMLPart.S1 v2: [C4 E4 G4 C5]/8 <staff=MusicXMLPart.S2> [C3 E3 G3 C4] <staff=MusicXMLPart.S1> [C4 E4 G4 C5] <staff=MusicXMLPart.S2> [C3 E3 G3 C4]

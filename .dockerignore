@@ -1,0 +1,6 @@
+.git
+.data
+out
+target
+pkg
+**/pkg

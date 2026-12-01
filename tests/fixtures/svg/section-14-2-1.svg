@@ -1,0 +1,132 @@
+<svg viewBox="0 0 2100 2970" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="v1">
+   <desc>Engraved by Verovio 6.4.1</desc>
+   <defs>
+      <g id="E062-v1">
+         <path transform="scale(1,-1)" d="M582 -120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM582 120c0 32 26 58 58 58s58 -26 58 -58s-26 -58 -58 -58s-58 26 -58 58zM158 96c51 0 73 -14 88 -49l16 -39c0 -17 -2 -30 -7 -40c-3 -11 -10 -21 -19 -31c-17 -18 -49 -43 -84 -43 c-55 0 -77 13 -112 44c-24 21 -35 55 -35 100c0 46 14 81 32 112c30 52 71 79 137 93l36 6l26 2c154 0 235 -68 274 -182c11 -32 18 -68 18 -107c0 -103 -26 -182 -68 -250c-89 -145 -234 -230 -412 -288l-30 -5c-9 0 -14 3 -14 8c3 10 5 11 10 16c35 15 70 30 96 44l78 43 c96 57 162 136 197 258c9 33 17 60 22 100c3 22 5 35 6 39c-7 69 -16 115 -23 140s-4 22 -16 40c-8 12 -19 23 -31 34c-24 21 -62 44 -118 44c-48 0 -84 -8 -113 -28c-28 -19 -42 -44 -42 -73v-16c2 -5 3 -9 4 -11c24 22 52 39 84 39z" />
+      </g>
+      <g id="E084-v1">
+         <path transform="scale(1,-1)" d="M20 -78c84 97 114 180 134 329h170c-13 -32 -82 -132 -99 -151l-84 -97c-33 -36 -59 -63 -80 -81h162v102l127 123v-225h57v-39h-57v-34c0 -43 19 -65 57 -65v-34h-244v36c48 0 60 26 60 70v27h-203v39z" />
+      </g>
+      <g id="E0A4-v1">
+         <path transform="scale(1,-1)" d="M0 -39c0 68 73 172 200 172c66 0 114 -37 114 -95c0 -84 -106 -171 -218 -171c-64 0 -96 30 -96 94z" />
+      </g>
+      <g id="E07B-v1">
+         <path transform="scale(1,-1)" d="M141 406h35v-369c8 4 15 10 30 24c13 15 18 21 22 30s6 20 11 40c2 18 4 35 4 50c6 -27 25 -43 59 -48c59 15 80 49 81 133c0 37 -8 63 -25 81c-15 19 -33 28 -56 28c-32 0 -52 -26 -53 -68c5 10 8 13 31 19c4 0 2 1 13 -3l14 -8l8 -11l6 -15c-3 -26 -18 -39 -45 -39 c-41 0 -63 27 -63 80c8 28 14 38 25 49c7 7 12 12 18 14c2 2 18 7 22 9l27 2l29 2c99 0 155 -52 155 -144l1 -27c0 -42 -17 -78 -49 -108c-15 -12 -34 -23 -60 -32c-24 -7 -50 -10 -81 -10l-75 -71v-28l75 -71c31 0 57 -3 81 -10c26 -9 45 -20 60 -32c32 -30 49 -66 49 -108 l-3 -27c0 -93 -54 -144 -153 -144l-29 2l-27 2c-4 2 -20 7 -22 9c-21 9 -32 26 -43 63c0 53 22 80 63 80c27 0 42 -13 45 -39l-6 -15l-8 -11l-14 -8c-11 -4 -9 -3 -13 -3c-23 6 -26 9 -31 19c1 -42 21 -68 53 -68c23 0 41 9 56 28c17 18 25 44 25 81c-1 84 -22 118 -81 133 c-34 -5 -53 -21 -59 -48c0 15 -2 32 -4 50c-5 20 -7 31 -11 40s-9 15 -22 30c-15 14 -22 20 -30 24v-369h-35v812zM0 406h95v-812h-95v812z" />
+      </g>
+      <g id="E0A3-v1">
+         <path transform="scale(1,-1)" d="M278 64c0 22 -17 39 -43 39c-12 0 -26 -3 -41 -10c-85 -43 -165 -94 -165 -156c5 -25 15 -32 49 -32c67 11 200 95 200 159zM0 -36c0 68 73 174 200 174c66 0 114 -39 114 -97c0 -84 -106 -173 -218 -173c-64 0 -96 32 -96 96z" />
+      </g>
+   </defs>
+   <style type="text/css">#v1 g.ending, #v1 g.fing, #v1 g.reh, #v1 g.tempo {font-weight:bold;}#v1 g.dir, #v1 g.dynam, #v1 g.mNum {font-style:italic;}#v1 g.label {font-weight:normal;}#v1 ellipse, #v1 path, #v1 polygon, #v1 polyline, #v1 rect {stroke:currentColor}#v1 g.cursor {fill:dodgerblue; color:dodgerblue;}#v1 g.cursor.chord {fill:limegreen; color:limegreen;}#v1 g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 21000 29700">
+      <g class="page-margin" transform="translate(500, 500)">
+         <g id="mdiv" class="mdiv pageMilestone" />
+         <g id="score" class="score pageMilestone" />
+         <g id="v2" class="system">
+            <g id="v3" class="label">
+               <text x="636" y="990" text-anchor="end" font-size="0px">
+                  <tspan id="v4" class="text">
+                     <tspan font-size="405px">Vc</tspan>
+                  </tspan>
+               </text>
+            </g>
+            <g id="section" class="section placeholder systemMilestone">
+               <ellipse cx="816" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="m0" class="measure">
+               <g id="m0-s1" class="staff">
+                  <path d="M816 540 L4974 540" stroke-width="13" />
+                  <path d="M816 720 L4974 720" stroke-width="13" />
+                  <path d="M816 900 L4974 900" stroke-width="13" />
+                  <path d="M816 1080 L4974 1080" stroke-width="13" />
+                  <path d="M816 1260 L4974 1260" stroke-width="13" />
+                  <g id="v5" class="clef">
+                     <use xlink:href="#E062-v1" transform="translate(904, 720) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="v6" class="keySig" />
+                  <g id="v7" class="meterSig">
+                     <use xlink:href="#E084-v1" transform="translate(1571, 720) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-v1" transform="translate(1571, 1080) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="m0-s1-l1" class="layer">
+                     <g id="e0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-v1" transform="translate(2133, 990) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="v8" class="stem">
+                           <path d="M2350 962 L2350 360" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="e1" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-v1" transform="translate(2823, 810) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="v9" class="stem">
+                           <path d="M2832 838 L2832 1440" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="m0-s1-l1-k2" class="clef">
+                        <use xlink:href="#E07B-v1" transform="translate(3139, 720) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="e2" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-v1" transform="translate(3581, 630) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="v10" class="stem">
+                           <path d="M3590 658 L3590 1260" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="e3" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-v1" transform="translate(4271, 540) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="v11" class="stem">
+                           <path d="M4280 568 L4280 1170" stroke-width="18" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="v12" class="barLine">
+                  <path d="M4961 540 L4961 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="m1" class="measure">
+               <g id="m1-s1" class="staff">
+                  <path d="M4974 540 L7267 540" stroke-width="13" />
+                  <path d="M4974 720 L7267 720" stroke-width="13" />
+                  <path d="M4974 900 L7267 900" stroke-width="13" />
+                  <path d="M4974 1080 L7267 1080" stroke-width="13" />
+                  <path d="M4974 1260 L7267 1260" stroke-width="13" />
+                  <g class="ledgerLines above">
+                     <path d="M6156 360 L6478 360" stroke-width="22" />
+                  </g>
+                  <g id="m1-s1-l1" class="layer">
+                     <g id="e4" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A3-v1" transform="translate(5154, 450) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="v13" class="stem">
+                           <path d="M5163 475 L5163 1080" stroke-width="18" />
+                        </g>
+                     </g>
+                     <g id="e5" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A3-v1" transform="translate(6204, 360) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="v14" class="stem">
+                           <path d="M6213 385 L6213 990" stroke-width="18" />
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="v15" class="barLine">
+                  <path d="M7254 540 L7254 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="v16" class="systemMilestoneEnd section" />
+         </g>
+         <g id="v17" class="pageMilestoneEnd score" />
+         <g id="v18" class="pageMilestoneEnd mdiv" />
+      </g>
+   </svg>
+</svg>

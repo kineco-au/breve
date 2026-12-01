@@ -1,0 +1,4 @@
+% expect 4:23: bar 1: verse 1 has 3 syllables for 2 notes
+bar 1  key=C  meter=4/4
+Sop: C5/2 D5
+Sop lyrics: Twin- kle star

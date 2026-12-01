@@ -1,0 +1,368 @@
+skipped work-number
+skipped creator (arranger)
+skipped rights
+skipped technical, bar 1, Violin1
+skipped technical, bar 5, Violin1
+skipped technical, bar 75, Violin1
+skipped technical, bar 75, Violin1
+skipped technical, bar 76, Violin1
+skipped technical, bar 76, Violin1
+skipped technical, bar 77, Violin1
+skipped technical, bar 77, Violin1
+skipped technical, bar 77, Violin1
+skipped technical, bar 138, Violin1
+skipped technical, bar 138, Violin1
+skipped technical, bar 139, Violin1
+skipped technical, bar 139, Violin1
+skipped technical, bar 192, Violin1
+skipped technical, bar 193, Violin1
+skipped barline in the middle of a measure, bar 342, Violin1
+skipped barline in the middle of a measure, bar 343, Violin1
+skipped barline in the middle of a measure, bar 344, Violin1
+skipped barline in the middle of a measure, bar 345, Violin1
+skipped barline in the middle of a measure, bar 346, Violin1
+skipped barline in the middle of a measure, bar 347, Violin1
+skipped barline in the middle of a measure, bar 348, Violin1
+skipped barline in the middle of a measure, bar 349, Violin1
+skipped barline in the middle of a measure, bar 350, Violin1
+skipped barline in the middle of a measure, bar 351, Violin1
+skipped barline in the middle of a measure, bar 352, Violin1
+skipped barline in the middle of a measure, bar 353, Violin1
+skipped barline in the middle of a measure, bar 354, Violin1
+skipped barline in the middle of a measure, bar 355, Violin1
+skipped barline in the middle of a measure, bar 356, Violin1
+skipped barline in the middle of a measure, bar 357, Violin1
+skipped barline in the middle of a measure, bar 358, Violin1
+skipped barline in the middle of a measure, bar 359, Violin1
+skipped barline in the middle of a measure, bar 360, Violin1
+skipped barline in the middle of a measure, bar 361, Violin1
+skipped technical, bar 529, Violin1
+skipped technical, bar 746, Violin1
+skipped technical, bar 746, Violin1
+skipped technical, bar 748, Violin1
+skipped technical, bar 748, Violin1
+skipped technical, bar 754, Violin1
+skipped technical, bar 754, Violin1
+skipped technical, bar 756, Violin1
+skipped technical, bar 756, Violin1
+skipped cautionary accidental, bar 826, Violin1
+skipped technical, bar 1, Violin2
+skipped technical, bar 5, Violin2
+skipped technical, bar 75, Violin2
+skipped technical, bar 75, Violin2
+skipped technical, bar 76, Violin2
+skipped technical, bar 76, Violin2
+skipped technical, bar 77, Violin2
+skipped technical, bar 77, Violin2
+skipped technical, bar 77, Violin2
+skipped technical, bar 138, Violin2
+skipped technical, bar 138, Violin2
+skipped technical, bar 139, Violin2
+skipped technical, bar 139, Violin2
+skipped technical, bar 192, Violin2
+skipped technical, bar 193, Violin2
+skipped barline in the middle of a measure, bar 342, Violin2
+skipped barline in the middle of a measure, bar 343, Violin2
+skipped barline in the middle of a measure, bar 344, Violin2
+skipped barline in the middle of a measure, bar 345, Violin2
+skipped barline in the middle of a measure, bar 346, Violin2
+skipped barline in the middle of a measure, bar 347, Violin2
+skipped barline in the middle of a measure, bar 348, Violin2
+skipped barline in the middle of a measure, bar 349, Violin2
+skipped barline in the middle of a measure, bar 350, Violin2
+skipped barline in the middle of a measure, bar 351, Violin2
+skipped barline in the middle of a measure, bar 352, Violin2
+skipped barline in the middle of a measure, bar 353, Violin2
+skipped barline in the middle of a measure, bar 354, Violin2
+skipped barline in the middle of a measure, bar 355, Violin2
+skipped barline in the middle of a measure, bar 356, Violin2
+skipped barline in the middle of a measure, bar 357, Violin2
+skipped barline in the middle of a measure, bar 358, Violin2
+skipped barline in the middle of a measure, bar 359, Violin2
+skipped barline in the middle of a measure, bar 360, Violin2
+skipped barline in the middle of a measure, bar 361, Violin2
+skipped technical, bar 529, Violin2
+skipped cue note, bar 726, Violin2
+skipped cue note, bar 727, Violin2
+skipped technical, bar 746, Violin2
+skipped technical, bar 746, Violin2
+skipped technical, bar 748, Violin2
+skipped technical, bar 748, Violin2
+skipped technical, bar 754, Violin2
+skipped technical, bar 754, Violin2
+skipped technical, bar 756, Violin2
+skipped technical, bar 756, Violin2
+skipped technical, bar 1, Viola
+skipped technical, bar 5, Viola
+skipped technical, bar 75, Viola
+skipped technical, bar 75, Viola
+skipped technical, bar 76, Viola
+skipped technical, bar 76, Viola
+skipped technical, bar 77, Viola
+skipped technical, bar 77, Viola
+skipped technical, bar 77, Viola
+skipped cue note, bar 94, Viola
+skipped technical, bar 138, Viola
+skipped technical, bar 138, Viola
+skipped technical, bar 139, Viola
+skipped technical, bar 139, Viola
+skipped technical, bar 192, Viola
+skipped technical, bar 193, Viola
+skipped barline in the middle of a measure, bar 342, Viola
+skipped barline in the middle of a measure, bar 343, Viola
+skipped barline in the middle of a measure, bar 344, Viola
+skipped barline in the middle of a measure, bar 345, Viola
+skipped barline in the middle of a measure, bar 346, Viola
+skipped barline in the middle of a measure, bar 347, Viola
+skipped barline in the middle of a measure, bar 348, Viola
+skipped barline in the middle of a measure, bar 349, Viola
+skipped barline in the middle of a measure, bar 350, Viola
+skipped barline in the middle of a measure, bar 351, Viola
+skipped barline in the middle of a measure, bar 352, Viola
+skipped barline in the middle of a measure, bar 353, Viola
+skipped barline in the middle of a measure, bar 354, Viola
+skipped barline in the middle of a measure, bar 355, Viola
+skipped barline in the middle of a measure, bar 356, Viola
+skipped barline in the middle of a measure, bar 357, Viola
+skipped barline in the middle of a measure, bar 358, Viola
+skipped barline in the middle of a measure, bar 359, Viola
+skipped barline in the middle of a measure, bar 360, Viola
+skipped barline in the middle of a measure, bar 361, Viola
+skipped technical, bar 529, Viola
+skipped cautionary accidental, bar 634, Viola
+skipped cautionary accidental, bar 671, Viola
+skipped technical, bar 746, Viola
+skipped technical, bar 746, Viola
+skipped technical, bar 748, Viola
+skipped technical, bar 748, Viola
+skipped technical, bar 754, Viola
+skipped technical, bar 754, Viola
+skipped technical, bar 756, Viola
+skipped technical, bar 756, Viola
+skipped technical, bar 1, Violoncello
+skipped technical, bar 5, Violoncello
+skipped technical, bar 75, Violoncello
+skipped technical, bar 75, Violoncello
+skipped technical, bar 76, Violoncello
+skipped technical, bar 76, Violoncello
+skipped technical, bar 77, Violoncello
+skipped technical, bar 77, Violoncello
+skipped technical, bar 77, Violoncello
+skipped cautionary accidental, bar 114, Violoncello
+skipped technical, bar 138, Violoncello
+skipped technical, bar 138, Violoncello
+skipped technical, bar 139, Violoncello
+skipped technical, bar 139, Violoncello
+skipped cue note, bar 157, Violoncello
+skipped cue note, bar 158, Violoncello
+skipped cue note, bar 159, Violoncello
+skipped technical, bar 192, Violoncello
+skipped technical, bar 193, Violoncello
+skipped barline in the middle of a measure, bar 342, Violoncello
+skipped barline in the middle of a measure, bar 343, Violoncello
+skipped barline in the middle of a measure, bar 344, Violoncello
+skipped barline in the middle of a measure, bar 345, Violoncello
+skipped barline in the middle of a measure, bar 346, Violoncello
+skipped barline in the middle of a measure, bar 347, Violoncello
+skipped barline in the middle of a measure, bar 348, Violoncello
+skipped barline in the middle of a measure, bar 349, Violoncello
+skipped barline in the middle of a measure, bar 350, Violoncello
+skipped barline in the middle of a measure, bar 351, Violoncello
+skipped barline in the middle of a measure, bar 352, Violoncello
+skipped barline in the middle of a measure, bar 353, Violoncello
+skipped barline in the middle of a measure, bar 354, Violoncello
+skipped barline in the middle of a measure, bar 355, Violoncello
+skipped barline in the middle of a measure, bar 356, Violoncello
+skipped barline in the middle of a measure, bar 357, Violoncello
+skipped barline in the middle of a measure, bar 358, Violoncello
+skipped barline in the middle of a measure, bar 359, Violoncello
+skipped barline in the middle of a measure, bar 360, Violoncello
+skipped barline in the middle of a measure, bar 361, Violoncello
+skipped technical, bar 529, Violoncello
+skipped technical, bar 746, Violoncello
+skipped technical, bar 746, Violoncello
+skipped technical, bar 748, Violoncello
+skipped technical, bar 748, Violoncello
+skipped technical, bar 754, Violoncello
+skipped technical, bar 754, Violoncello
+skipped technical, bar 756, Violoncello
+skipped technical, bar 756, Violoncello
+skipped technical, bar 847, Violoncello
+skipped other-dynamics (dynamic), bar 13, Violin1
+skipped other-dynamics (dynamic), bar 17, Violoncello
+skipped other-dynamics (dynamic), bar 63, Violin1
+skipped other-dynamics (dynamic), bar 69, Violin1
+skipped words "En serrant le Mouv t ." between notes, bar 71, Violin1
+skipped other-dynamics (dynamic), bar 88, Violin1
+skipped other-dynamics (dynamic), bar 97, Violoncello
+skipped other-dynamics (dynamic), bar 109, Violin1
+skipped other-dynamics (dynamic), bar 109, Violin2
+skipped other-dynamics (dynamic), bar 109, Viola
+skipped other-dynamics (dynamic), bar 109, Violoncello
+skipped other-dynamics (dynamic), bar 119, Violoncello
+skipped slur across voices or on grace notes, bar 140, Violin1
+skipped slur across voices or on grace notes, bar 140, Violin2
+skipped slur across voices or on grace notes, bar 140, Viola
+skipped slur across voices or on grace notes, bar 140, Violoncello
+skipped other-dynamics (dynamic), bar 145, Violin1
+skipped other-dynamics (dynamic), bar 145, Violin2
+skipped other-dynamics (dynamic), bar 145, Viola
+skipped other-dynamics (dynamic), bar 145, Violoncello
+skipped other-dynamics (dynamic), bar 149, Violin1
+skipped other-dynamics (dynamic), bar 149, Violin2
+skipped other-dynamics (dynamic), bar 149, Viola
+skipped other-dynamics (dynamic), bar 149, Violoncello
+skipped other-dynamics (dynamic), bar 151, Violin1
+skipped other-dynamics (dynamic), bar 151, Violin2
+skipped other-dynamics (dynamic), bar 151, Viola
+skipped other-dynamics (dynamic), bar 151, Violoncello
+skipped other-dynamics (dynamic), bar 153, Violin1
+skipped slur across voices or on grace notes, bar 155, Violin1
+skipped trill line across voices or on grace notes, bar 157, Violoncello
+skipped slur across voices or on grace notes, bar 159, Violin1
+skipped other-dynamics (dynamic), bar 203, Violin1
+skipped other-dynamics (dynamic), bar 207, Violin2
+skipped bracket, bar 229, Violin1
+skipped bracket, bar 230, Violin1
+skipped other-dynamics (dynamic), bar 231, Violin1
+skipped other-dynamics (dynamic), bar 241, Violin1
+skipped other-dynamics (dynamic), bar 241, Violin2
+skipped other-dynamics (dynamic), bar 241, Viola
+skipped other-dynamics (dynamic), bar 241, Violoncello
+skipped sfp (dynamic), bar 248, Viola
+skipped sfp (dynamic), bar 248, Violoncello
+skipped sfp (dynamic), bar 249, Violin2
+skipped other-dynamics (dynamic), bar 250, Violin1
+skipped sfp (dynamic), bar 262, Viola
+skipped sfp (dynamic), bar 262, Violoncello
+skipped sfp (dynamic), bar 263, Violin2
+skipped other-dynamics (dynamic), bar 264, Violin1
+skipped other-dynamics (dynamic), bar 298, Violin1
+skipped other-dynamics (dynamic), bar 298, Violin2
+skipped other-dynamics (dynamic), bar 298, Viola
+skipped other-dynamics (dynamic), bar 298, Violoncello
+skipped other-dynamics (dynamic), bar 306, Violin2
+skipped other-dynamics (dynamic), bar 306, Viola
+skipped other-dynamics (dynamic), bar 318, Violin1
+skipped grace notes at the end of a measure, bar 331, Violoncello
+skipped slur across voices or on grace notes, bar 331, Violoncello
+skipped grace notes at the end of a measure, bar 355, Violoncello
+skipped grace notes at the end of a measure, bar 357, Violin1
+skipped other-dynamics (dynamic), bar 357, Violin1
+skipped slur across voices or on grace notes, bar 357, Violin1
+skipped other-dynamics (dynamic), bar 357, Violin2
+skipped grace notes at the end of a measure, bar 357, Viola
+skipped other-dynamics (dynamic), bar 357, Viola
+skipped slur across voices or on grace notes, bar 357, Viola
+skipped other-dynamics (dynamic), bar 357, Violoncello
+skipped other-dynamics (dynamic), bar 360, Violin1
+skipped other-dynamics (dynamic), bar 360, Violin2
+skipped other-dynamics (dynamic), bar 360, Viola
+skipped other-dynamics (dynamic), bar 360, Violoncello
+skipped other-dynamics (dynamic), bar 366, Violoncello
+skipped words "cresc." between notes, bar 382, Violin2
+skipped words "cresc." between notes, bar 382, Violoncello
+skipped words "cresc." between notes, bar 392, Viola
+skipped words "dim." between notes, bar 393, Violoncello
+skipped other-dynamics (dynamic), bar 396, Violin1
+skipped other-dynamics (dynamic), bar 396, Violin2
+skipped other-dynamics (dynamic), bar 396, Viola
+skipped other-dynamics (dynamic), bar 396, Violoncello
+skipped other-dynamics (dynamic), bar 419, Viola
+skipped other-dynamics (dynamic), bar 426, Violoncello
+skipped other-dynamics (dynamic), bar 447, Violin1
+skipped other-dynamics (dynamic), bar 471, Violin1
+skipped other-dynamics (dynamic), bar 471, Viola
+skipped other-dynamics (dynamic), bar 474, Violoncello
+skipped words "dim." between notes, bar 486, Violin1
+skipped words "dim." between notes, bar 486, Violin2
+skipped words "dim." between notes, bar 486, Viola
+skipped words "dim." between notes, bar 486, Violoncello
+skipped other-dynamics (dynamic), bar 487, Violin1
+skipped other-dynamics (dynamic), bar 487, Violin2
+skipped other-dynamics (dynamic), bar 487, Viola
+skipped other-dynamics (dynamic), bar 487, Violoncello
+skipped other-dynamics (dynamic), bar 488, Violin1
+skipped other-dynamics (dynamic), bar 491, Violin1
+skipped other-dynamics (dynamic), bar 491, Violin1
+skipped other-dynamics (dynamic), bar 491, Violin2
+skipped other-dynamics (dynamic), bar 491, Violin2
+skipped other-dynamics (dynamic), bar 491, Viola
+skipped other-dynamics (dynamic), bar 491, Viola
+skipped other-dynamics (dynamic), bar 500, Violin1
+skipped other-dynamics (dynamic), bar 500, Violin2
+skipped other-dynamics (dynamic), bar 500, Viola
+skipped other-dynamics (dynamic), bar 500, Violoncello
+skipped other-dynamics (dynamic), bar 539, Violin1
+skipped other-dynamics (dynamic), bar 543, Violoncello
+skipped other-dynamics (dynamic), bar 567, Violin1
+skipped other-dynamics (dynamic), bar 567, Violin2
+skipped other-dynamics (dynamic), bar 567, Viola
+skipped other-dynamics (dynamic), bar 567, Violoncello
+skipped slur across voices or on grace notes, bar 580, Violin1
+skipped slur across voices or on grace notes, bar 582, Violin1
+skipped words "Poco rit." between notes, bar 616, Violin1
+skipped words "molto dim." between notes, bar 616, Viola
+skipped words "molto dim." between notes, bar 616, Violoncello
+skipped other-dynamics (dynamic), bar 619, Violin1
+skipped other-dynamics (dynamic), bar 651, Violin1
+skipped other-dynamics (dynamic), bar 651, Violin2
+skipped other-dynamics (dynamic), bar 651, Viola
+skipped other-dynamics (dynamic), bar 651, Violoncello
+skipped other-dynamics (dynamic), bar 675, Violin1
+skipped other-dynamics (dynamic), bar 675, Violin2
+skipped other-dynamics (dynamic), bar 699, Violin1
+skipped other-dynamics (dynamic), bar 699, Violin2
+skipped other-dynamics (dynamic), bar 699, Viola
+skipped other-dynamics (dynamic), bar 699, Violoncello
+skipped other-dynamics (dynamic), bar 718, Viola
+skipped other-dynamics (dynamic), bar 718, Violoncello
+skipped other-dynamics (dynamic), bar 726, Violoncello
+skipped grace notes at the end of a measure, bar 727, Violin2
+skipped words "crescendo" between notes, bar 730, Viola
+skipped words "crescendo" between notes, bar 730, Violoncello
+skipped gap Breve cannot spell, bar 820
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 820, Violin1
+skipped other-dynamics (dynamic), bar 820, Violin1
+skipped gap Breve cannot spell, bar 820
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 820, Violin2
+skipped other-dynamics (dynamic), bar 820, Violin2
+skipped gap Breve cannot spell, bar 820
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 820, Viola
+skipped other-dynamics (dynamic), bar 820, Viola
+skipped gap Breve cannot spell, bar 820
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 820, Violoncello
+skipped other-dynamics (dynamic), bar 820, Violoncello
+skipped gap Breve cannot spell, bar 824
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 824, Violin1
+skipped gap Breve cannot spell, bar 824
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 824, Violin2
+skipped gap Breve cannot spell, bar 824
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 824, Viola
+skipped gap Breve cannot spell, bar 824
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 824, Violoncello
+skipped note overlapping the one before in its voice, bar 846, Violin1
+skipped note overlapping the one before in its voice, bar 846, Violin1
+skipped note overlapping the one before in its voice, bar 846, Violin1
+skipped note overlapping the one before in its voice, bar 846, Violin1
+skipped note overlapping the one before in its voice, bar 846, Violin1
+skipped note overlapping the one before in its voice, bar 846, Violin1
+skipped note overlapping the one before in its voice, bar 846, Violin1
+skipped note overlapping the one before in its voice, bar 846, Violin1
+skipped note overlapping the one before in its voice, bar 846, Violin1
+skipped gap Breve cannot spell, bar 846
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 846, Violin1
+skipped span that is never closed, Violin2
+skipped span that is never closed, Violin2
+skipped tie or glissando to no matching note, bar 391
+layout display-step × 1
+layout display-octave × 1
+layout normal-type × 125
+layout tuplet-type × 4
+layout defaults × 1
+layout credit × 44
+layout group-symbol × 1
+layout system-layout × 198
+layout stem × 17629
+layout beam × 14988
+layout staff-layout × 594

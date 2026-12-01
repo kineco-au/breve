@@ -1,0 +1,4 @@
+% expect 3:15: bar 1: @4 falls outside the bar
+bar 1  key=C  meter=3/4
+chords: @1 C  @4 G
+Vn: C5/2.

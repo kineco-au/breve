@@ -1,0 +1,21 @@
+% report: 3 × syllable on a grace note or a note tied into
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+
+bar 1 key=C meter=4/4
+P1: C5/1~
+P1 lyrics: A
+
+bar 2
+P1: C5/1
+
+bar 3
+P1: C5/1~
+P1 lyrics: C
+
+bar 4
+P1: C5/1~
+
+bar 5 barline=final
+P1: C5/1

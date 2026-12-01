@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title/>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv xml:id="mdiv">
+        <score xml:id="score">
+          <scoreDef xml:id="scoredef" keysig="0" meter.count="4" meter.unit="4">
+            <pgHead func="first"/>
+            <pgHead func="all">
+              <rend halign="right" valign="top">
+                <num label="page">#</num>
+              </rend>
+            </pgHead>
+            <staffGrp xml:id="staffgrp">
+              <staffDef xml:id="staffdef-1" n="1" lines="5" clef.shape="G" clef.line="2">
+                <label xml:id="label-1">Violin</label>
+              </staffDef>
+            </staffGrp>
+          </scoreDef>
+          <section xml:id="section">
+            <measure n="1" xml:id="m0">
+              <staff xml:id="m0-s1" n="1">
+                <layer xml:id="m0-s1-l1" n="1">
+                  <note xml:id="e0" pname="c" oct="5" dur="2"/>
+                  <note xml:id="e1" pname="e" oct="5" dur="2"/>
+                </layer>
+              </staff>
+              <reh staff="1" tstamp="1" place="above" xml:id="c0">
+                <rend xml:id="m0-reh-box" rend="box">A</rend>
+              </reh>
+            </measure>
+            <measure n="2" xml:id="m1" right="dbl">
+              <staff xml:id="m1-s1" n="1">
+                <layer xml:id="m1-s1-l1" n="1">
+                  <note xml:id="e2" pname="g" oct="5" dur="1"/>
+                </layer>
+              </staff>
+            </measure>
+            <measure n="3" xml:id="m2" left="rptstart">
+              <staff xml:id="m2-s1" n="1">
+                <layer xml:id="m2-s1-l1" n="1">
+                  <note xml:id="e3" pname="a" oct="5" dur="4"/>
+                  <note xml:id="e4" pname="g" oct="5" dur="4"/>
+                  <note xml:id="e5" pname="f" oct="5" dur="4"/>
+                  <note xml:id="e6" pname="e" oct="5" dur="4"/>
+                </layer>
+              </staff>
+              <repeatMark staff="1" tstamp="1" place="above" func="segno" xml:id="c1"/>
+            </measure>
+            <measure n="4" xml:id="m3" right="rptend">
+              <staff xml:id="m3-s1" n="1">
+                <layer xml:id="m3-s1-l1" n="1">
+                  <note xml:id="e7" pname="d" oct="5" dur="2"/>
+                  <note xml:id="e8" pname="g" oct="5" dur="2"/>
+                </layer>
+              </staff>
+            </measure>
+            <measure n="5" xml:id="m4" left="rptstart">
+              <staff xml:id="m4-s1" n="1">
+                <layer xml:id="m4-s1-l1" n="1">
+                  <note xml:id="e9" pname="e" oct="5" dur="4"/>
+                  <note xml:id="e10" pname="f" oct="5" dur="4"/>
+                  <note xml:id="e11" pname="g" oct="5" dur="4"/>
+                  <note xml:id="e12" pname="a" oct="5" dur="4"/>
+                </layer>
+              </staff>
+              <reh staff="1" tstamp="1" place="above" xml:id="c2">
+                <rend xml:id="m4-reh-box" rend="box">B</rend>
+              </reh>
+            </measure>
+            <ending xml:id="ending-5" n="1" label="1.">
+              <measure n="6" xml:id="m5" right="rptend">
+                <staff xml:id="m5-s1" n="1">
+                  <layer xml:id="m5-s1-l1" n="1">
+                    <note xml:id="e13" pname="b" oct="5" dur="2"/>
+                    <note xml:id="e14" pname="g" oct="5" dur="2"/>
+                  </layer>
+                </staff>
+              </measure>
+            </ending>
+            <ending xml:id="ending-6" n="2" label="2.">
+              <measure n="7" xml:id="m6">
+                <staff xml:id="m6-s1" n="1">
+                  <layer xml:id="m6-s1-l1" n="1">
+                    <note xml:id="e15" pname="a" oct="5" dur="2"/>
+                    <note xml:id="e16" pname="f" oct="5" dur="2"/>
+                  </layer>
+                </staff>
+              </measure>
+            </ending>
+            <measure n="8" xml:id="m7">
+              <staff xml:id="m7-s1" n="1">
+                <layer xml:id="m7-s1-l1" n="1">
+                  <note xml:id="e17" pname="e" oct="5" dur="4"/>
+                  <note xml:id="e18" pname="d" oct="5" dur="4"/>
+                  <note xml:id="e19" pname="c" oct="5" dur="2"/>
+                </layer>
+              </staff>
+              <repeatMark staff="1" tstamp="3" place="above" func="coda" xml:id="c3">To Coda</repeatMark>
+            </measure>
+            <measure n="9" xml:id="m8" right="dbl">
+              <staff xml:id="m8-s1" n="1">
+                <layer xml:id="m8-s1-l1" n="1">
+                  <note xml:id="e20" pname="d" oct="5" dur="1"/>
+                </layer>
+              </staff>
+              <repeatMark staff="1" tstamp="1" place="above" func="dalSegno" xml:id="c4">D.S. al Coda</repeatMark>
+            </measure>
+            <measure n="10" xml:id="m9" left="rptstart">
+              <staff xml:id="m9-s1" n="1">
+                <layer xml:id="m9-s1-l1" n="1">
+                  <note xml:id="e21" pname="c" oct="6" dur="2"/>
+                  <note xml:id="e22" pname="g" oct="5" dur="2"/>
+                </layer>
+              </staff>
+              <repeatMark staff="1" tstamp="1" place="above" func="coda" xml:id="c5"/>
+            </measure>
+            <measure n="11" xml:id="m10" right="rptend">
+              <staff xml:id="m10-s1" n="1">
+                <layer xml:id="m10-s1-l1" n="1">
+                  <note xml:id="e23" pname="e" oct="5" dur="2"/>
+                  <note xml:id="e24" pname="c" oct="5" dur="2"/>
+                </layer>
+              </staff>
+              <dir staff="1" tstamp="3" place="above" xml:id="c6">Play 3 times</dir>
+            </measure>
+            <measure n="12" xml:id="m11" right="end">
+              <staff xml:id="m11-s1" n="1">
+                <layer xml:id="m11-s1-l1" n="1">
+                  <note xml:id="e25" pname="c" oct="5" dur="1"/>
+                </layer>
+              </staff>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

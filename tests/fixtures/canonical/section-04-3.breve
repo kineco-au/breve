@@ -1,0 +1,10 @@
+breve 0.1
+
+instrument Fl name="Flute" clef=treble
+instrument Cl name="Clarinet in B♭" clef=treble sounds=-M2
+instrument Hn name="Horn in F" clef=treble sounds=-P5
+
+bar 1 key=F meter=4/4
+Fl: F5/4 A5 C6 A5
+Cl: A4/4 C5 F5 C5
+Hn: F4/2 C4

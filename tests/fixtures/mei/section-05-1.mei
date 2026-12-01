@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title/>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv xml:id="mdiv">
+        <score xml:id="score">
+          <scoreDef xml:id="scoredef" keysig="2s" meter.count="4" meter.unit="4">
+            <staffGrp xml:id="staffgrp">
+              <staffDef xml:id="staffdef-1" n="1" lines="5" clef.shape="G" clef.line="2">
+                <label xml:id="label-1">Vn</label>
+              </staffDef>
+              <staffGrp xml:id="staffgrp-2" symbol="brace" bar.thru="true">
+                <label xml:id="label-grp-2">Pf</label>
+                <staffDef xml:id="staffdef-2" n="2" lines="5" clef.shape="G" clef.line="2"/>
+                <staffDef xml:id="staffdef-3" n="3" lines="5" clef.shape="F" clef.line="4"/>
+              </staffGrp>
+            </staffGrp>
+          </scoreDef>
+          <section xml:id="section">
+            <measure n="9" xml:id="m0">
+              <staff xml:id="m0-s1" n="1">
+                <layer xml:id="m0-s1-l1" n="1">
+                  <note xml:id="e0" pname="a" oct="4" dur="2"/>
+                  <note xml:id="e1" pname="b" oct="4" dur="4"/>
+                  <note xml:id="e2" pname="c" oct="5" accid.ges="s" dur="4"/>
+                </layer>
+              </staff>
+              <staff xml:id="m0-s2" n="2">
+                <layer xml:id="m0-s2-l1" n="1">
+                  <chord xml:id="e3" dur="2">
+                    <note xml:id="e3-0" pname="d" oct="4"/>
+                    <note xml:id="e3-1" pname="f" oct="4" accid.ges="s"/>
+                    <note xml:id="e3-2" pname="a" oct="4"/>
+                  </chord>
+                  <chord xml:id="e4" dur="2">
+                    <note xml:id="e4-0" pname="d" oct="4"/>
+                    <note xml:id="e4-1" pname="g" oct="4"/>
+                    <note xml:id="e4-2" pname="b" oct="4"/>
+                  </chord>
+                </layer>
+              </staff>
+              <staff xml:id="m0-s3" n="3">
+                <layer xml:id="m0-s3-l1" n="1">
+                  <note xml:id="e5" pname="d" oct="3" dur="2"/>
+                  <note xml:id="e6" pname="b" oct="2" dur="2"/>
+                </layer>
+              </staff>
+              <dynam staff="1" startid="#e0" xml:id="c0">mp</dynam>
+              <dir staff="1" startid="#e0" xml:id="c1">dolce</dir>
+              <trill staff="1" startid="#e0" xml:id="c2"/>
+              <turn staff="1" startid="#e1" xml:id="c3"/>
+              <tempo staff="1" tstamp="1" midi.bpm="72" mm="72" mm.unit="4" xml:id="c4">Andante <rend glyph.auth="smufl"></rend> = 72</tempo>
+              <harm staff="1" tstamp="1" xml:id="c5">D</harm>
+              <harm staff="1" tstamp="3" xml:id="c6">G/B</harm>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

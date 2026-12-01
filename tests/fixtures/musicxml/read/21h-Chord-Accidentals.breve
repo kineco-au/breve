@@ -1,0 +1,7 @@
+% report: 2 × cautionary accidental (bar 1 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4 len=1/4
+MusicXMLPart: [Db4 F#4 A4]/4

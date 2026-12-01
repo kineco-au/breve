@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <identification>
+    <encoding>
+      <software>Breve</software>
+    </encoding>
+  </identification>
+  <part-list>
+    <part-group type="start" number="1">
+      <group-symbol>bracket</group-symbol>
+      <group-barline>yes</group-barline>
+    </part-group>
+    <score-part id="Fl">
+      <part-name>Flute</part-name>
+      <part-abbreviation>Fl</part-abbreviation>
+    </score-part>
+    <score-part id="Ob">
+      <part-name>Oboe</part-name>
+      <part-abbreviation>Ob</part-abbreviation>
+    </score-part>
+    <part-group type="stop" number="1"/>
+    <part-group type="start" number="1">
+      <group-symbol>bracket</group-symbol>
+      <group-barline>yes</group-barline>
+    </part-group>
+    <part-group type="start" number="2">
+      <group-symbol>square</group-symbol>
+      <group-barline>yes</group-barline>
+    </part-group>
+    <score-part id="Vn1">
+      <part-name>Violin I</part-name>
+      <part-abbreviation>Vn1</part-abbreviation>
+    </score-part>
+    <score-part id="Vn2">
+      <part-name>Violin II</part-name>
+      <part-abbreviation>Vn2</part-abbreviation>
+    </score-part>
+    <part-group type="stop" number="2"/>
+    <score-part id="Va">
+      <part-name>Viola</part-name>
+      <part-abbreviation>Va</part-abbreviation>
+    </score-part>
+    <score-part id="Vc">
+      <part-name>Cello</part-name>
+      <part-abbreviation>Vc</part-abbreviation>
+    </score-part>
+    <part-group type="stop" number="1"/>
+  </part-list>
+  <part id="Fl">
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+    </measure>
+  </part>
+  <part id="Ob">
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+    </measure>
+  </part>
+  <part id="Vn1">
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+    </measure>
+  </part>
+  <part id="Vn2">
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+    </measure>
+  </part>
+  <part id="Va">
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <clef>
+          <sign>C</sign>
+          <line>3</line>
+        </clef>
+      </attributes>
+    </measure>
+  </part>
+  <part id="Vc">
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
+    </measure>
+  </part>
+</score-partwise>

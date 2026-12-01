@@ -1,0 +1,27 @@
+% report: 1 × clef-octave-change (bar 1 on Displayedcfi); 1 × transpose after the first measure (bar 1 on Displayedcfi)
+breve 0.1
+
+instrument EbCl name="Clarinet in Eb" abbr="Eb Cl." clef=treble sounds=+m3
+instrument BbCl name="Clarinet in Bb" abbr="Bb Cl." clef=treble sounds=-M2
+instrument ACl name="Clarinet in A" abbr="A Cl." clef=treble sounds=-m3
+instrument Hn name="Horn in F" abbr="Hn." clef=treble sounds=-P5
+instrument Hn2 name="Horn in Eb" abbr="Hn." clef=treble sounds=-M6
+instrument PiccTpt name="Piccolo Trumpet in A" abbr="Picc.Tpt." clef=treble sounds=+M6
+instrument BbTpt name="Trumpet in Bb" abbr="Bb Tpt." clef=treble sounds=-M2
+instrument CTpt name="Trumpet in C" abbr="C Tpt." clef=treble
+instrument DTpt name="Trumpet in D" abbr="D Tpt." clef=treble sounds=+M2
+instrument Displayedcfi name="displayed c’=fis’’’" clef=bass
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=G meter=4/4 barline=final
+EbCl: C5/1
+BbCl: C5/1
+ACl: C5/1
+Hn: C5/1
+Hn2: C5/1
+PiccTpt: C5/1
+BbTpt: C5/1
+CTpt: C5/1
+DTpt: C5/1
+Displayedcfi: F#1/1
+MusicXMLPart: C5/1

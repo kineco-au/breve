@@ -1,0 +1,1353 @@
+% skipped: text, bar 1
+breve 0.1
+
+instrument Oboe name="Oboe" clef=treble
+instrument Bassoon name="Bassoon" clef=bass
+instrument Horn name="English Horn" clef=bass
+instrument Violin name="Violin" clef=treble
+instrument Violin2 name="Violin" clef=treble
+instrument Viola name="Viola" clef=bass
+instrument Cello name="Cello" clef=bass
+
+bar 1 key=Eb meter=2/4
+tempo: @1 tempo=56
+Oboe: R
+Bassoon: r/4 ffff [G3 Bb3]/8 [F3 Ab3]
+Horn: R
+Violin: ffff Bb4/8 Ab4 G4 r
+Violin2: ffff G4/8 F4 Eb4 r
+Viola: r/8 ffff D3 Eb3 r
+Cello: r/4 ffff Eb3/8 Eb2~
+
+bar 2
+Oboe: R
+Bassoon: [Eb3 G3]/8 r [Ab3 C4] [G3 Bb3]
+Horn: R
+Violin: C5/8 Bb4 Ab4 r
+Violin2: G4/8 Fb4 F4 r
+Viola: r/8 G3 F3 r
+Cello: Eb2/8 r F3 F2~
+
+bar 3
+Oboe: R
+Bassoon: [F3 Ab3]/8 r [F3 Ab3] [Eb3 G3]
+Horn: R
+Violin: Ab4/8 G4 F4 r
+Violin2: F4/8 Eb4 D4 r
+Viola: r/8 A3 Bb3 r
+Cello: F2/8 r Bb3 Bb2~
+
+bar 4
+Oboe: R
+Bassoon: [D3 F3]/8 r [G3 Bb3] [F3 Ab3]
+Horn: R
+Violin: Bb4/8 Ab4 G4 r
+Violin2: F4/8 D4 Eb4 r
+Viola: r/8 F3 Eb3 r
+Cello: Bb2/8 r Eb3 Eb2~
+
+bar 5
+Oboe: R
+Bassoon: [Eb3 G3]/8 r [Ab3 C4] [C4 Eb4]
+Horn: R
+Violin: Eb5/8 Eb5 F4 r
+Violin2: G4/8 C5 Eb4 r
+Viola: r/8 Ab3 C4 r
+Cello: Eb2/8 r Ab3 A3
+
+bar 6
+Oboe: R
+Bassoon: [Bb3 D4]/8 r [G3 Eb4]/4
+Horn: R
+Violin: Bb4/8 Ab4 G4 r
+Violin2: D4/8 F4 Eb4 r
+Viola: r/8 Cb4 C4 r
+Cello: Bb3/8 r C4 Bb3
+
+bar 7
+Oboe: R
+Bassoon: [Ab3 Eb4]/8 r [G3 Bb3] [Eb3 G3]
+Horn: R
+Violin: C5/8 C5 Bb4 r
+Violin2: Eb4/8 D4 Eb4 r
+Viola: r/8 Ab3 G3 r
+Cello: Ab3/8 r Bb2 Bb3
+
+bar 8
+Oboe: R
+Bassoon: [F3 Ab3]/8 r [G3 Bb3] [F3 Ab3]
+Horn: R
+Violin: D4/8 Eb4~ Eb4 r
+Violin2: Ab3/8 G3~ G3 r
+Viola: F3/8 Eb3~ Eb3 r
+Cello: Bb2/8 r Eb3 Eb2~
+
+bar 9
+Oboe: R
+Bassoon: [Eb3 G3]/8 F3~ F3 r
+Horn: R
+Violin: Bb4/8 Bbb4 C5 r
+Violin2: G4/8 F4 A4 r
+Viola: r/8 C4/16 Bbb3 F3/8 r
+Cello: Eb2/8 r F3 F#3
+
+bar 10
+Oboe: R
+Bassoon v1: r/8 F4~ F4/4~
+Bassoon v2: r/8 ffff F3~ F3 r
+Horn: R
+Violin: C#5/16 Bb4 Bbb4/8 C5 r
+Violin2: Bb4/16 G4 F4/8 Bbb3 r
+Viola: r/4 F4/8 Bbb3
+Cello: Fb3/8 F3~ F3 r
+
+bar 11
+Oboe: R
+Bassoon v1: F4/4 Eb4/8 Db4
+Bassoon v2: r/8 F3~ F3 r
+Horn: R
+Violin: C#5/8 C5 F5/4
+Violin2: Bb4/8 Bbb4~ Bbb4 r
+Viola: Bb3/8 r Bbb3 Bb3
+Cello: r/8 F3~ F3 r
+
+bar 12
+Oboe: R
+Bassoon: C4/16 Bb3 Bb3/8 [F3 Bbb3] Gb3
+Horn: R
+Violin: Eb5/16 Db5 Db5/8 C5 r
+Violin2: r/4 Bbb4/8 Bb4
+Viola: Eb3/8 F3 F4 Fb4
+Cello: r/4 F3/8 F#3
+
+bar 13
+Oboe: R
+Bassoon: [G3 E4]/8 [F3 F4] r/4
+Horn: R
+Violin: Bb5/8 Bbb5 F5 r
+Violin2: r/4 F4/8 Fb4
+Viola: r/4 Bbb3/8 Bb3
+Cello: r/4 F3/8 F#3
+
+bar 14
+Oboe: R
+Bassoon: [Gb3 Fb4]/8 [F3 F4] r/4
+Horn: R
+Violin: Bb5/8 Bbb5 F5 r
+Violin2: r/4 r/8 C4
+Viola: R
+Cello: r/4 r/8 A3
+
+bar 15
+Oboe: R
+Bassoon: R
+Horn: R
+Violin: r/8 Eb5 C5 r
+Violin2: Bbb3/8 r r/4
+Viola: r/8 C5 Bbb4 r
+Cello: F3/8 r r/4
+
+bar 16
+Oboe v1: r/8 ffff F5~ F5/4~
+Oboe v2: r/8 ffff D5~ D5/4~
+Bassoon: r/8 Bb3~ Bb3/4~
+Horn v1: r/8 ffff F4~ F4/4~
+Horn v2: r/8 ffff Bb3~ Bb3/4~
+Violin: R
+Violin2: r/8 D4/16 [D4 F4] [D4 F4] [D4 F4] [D4 F4] [D4 F4]
+Viola: r/4 Bb3/8 D4
+Cello: r/4 Bb3/8 D4
+
+bar 17
+Oboe v1: F5/2~
+Oboe v2: D5/8 Eb5~ Eb5/4
+Bassoon: Bb3/8 C4~ C4/4
+Horn v1: F4/2~
+Horn v2: Bb3/4 r
+Violin: Bb4/16 [D5 F5] [A5 Bb5] Bbb5 Bbb5 Bbb5 Bbb5 Bbb5
+Violin2: [D4 F4]/16 [D4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4]
+Viola: Bb3/8 r C4 F3
+Cello: Bb3/8 r C4 F3
+
+bar 18
+Oboe v1: F5/2~
+Oboe v2: C5/8 Bb4~ Bb4/4
+Bassoon: Eb4/8 D4~ D4 Bb3~
+Horn v1: F4/2~
+Horn v2: r/8 Bb3~ Bb3/4~
+Violin: C6/16 [F5 Bbb5] [D5 Eb5] D5 D5 D5 D5 D5
+Violin2: [Eb4 F4]/16 [C4 F4] [Bb3 F4] [Bb3 F4] [Bb3 F4] [Bb3 F4] [Bb3 F4] [Bb3 F4]
+Viola: A3/8 r Bb3 D4
+Cello: F2/8 r Bb2 D4
+
+bar 19
+Oboe v1: F5/2~
+Oboe v2: D5/8 Eb5~ Eb5/4
+Bassoon: Bb3/8 C4~ C4/4
+Horn v1: F4/2~
+Horn v2: Bb3/4 r
+Violin: Bb4/16 [D5 F5] [A5 Bb5] Bbb5 Bbb5 Bbb5 Bbb5 Bbb5
+Violin2: [D4 F4]/16 [D4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4]
+Viola: Bb3/8 r C4 F3
+Cello: Bb3/8 r C4 F3
+
+bar 20
+Oboe v1: F5/4 r
+Oboe v2: C5/8 Bb4 r/4
+Bassoon: Eb4/8 D4 D3 Eb3
+Horn: F4/8 [Bb3 F4] r/4
+Violin v1: C6/16 [F5 Bbb5] Eb5 r r/4
+Violin v2: r/8 ffff D5 r/4
+Violin2 v1: [Eb4 F4]/16 [C4 F4] F4 r r/4
+Violin2 v2: r/8 ffff Bb3 r/4
+Viola: A3/8 Bb3 D3 Eb3
+Cello: F2/8 Bb2 D3 Eb3
+
+bar 21
+Oboe: R
+Bassoon: r/4 E3/8 F3
+Horn: R
+Violin: Bb5/16 G5 F5/8 r/4
+Violin2: G4/16 Eb4 D4/8 r/4
+Viola: r/4 E3/8 F3
+Cello: r/4 E3/8 F3
+
+bar 22
+Oboe: R
+Bassoon: r/4 F#3/8 G3
+Horn: R
+Violin: Eb5/16 C5 Bb4/8 r/4
+Violin2: C4/16 Bbb3 Bb3/8 r/4
+Viola: r/4 F#3/8 G3
+Cello: r/4 F#3/8 G3
+
+bar 23
+Oboe: R
+Bassoon: r/4 Fb3/8 F3
+Horn: R
+Violin: Bb5/16 G5 F5/8 r/4
+Violin2: G4/16 Eb4 D4/8 r/4
+Viola: r/4 Fb3/8 F3
+Cello: r/4 Fb3/8 F3
+
+bar 24
+Oboe: R
+Bassoon: r/4 Bbb2/8 Bb2
+Horn: R
+Violin: Eb5/16 C5 Bb4/8 r/4
+Violin2: C4/16 Bbb3 Bb3/8 r/4
+Viola: r/4 A3/8 Bb3
+Cello: r/4 Bbb2/8 Bb2
+
+bar 25
+Oboe: R
+Bassoon: r/4 [G3 Bb3]/8 [F3 Ab3]
+Horn: R
+Violin: Bb4/8 Ab4 G4 r
+Violin2: G4/8 F4 Eb4 r
+Viola: r/8 D3 Eb3 r
+Cello: r/4 Eb3/8 Eb2~
+
+bar 26
+Oboe: R
+Bassoon: [Eb3 G3]/8 r [Ab3 C4] [G3 Bb3]
+Horn: R
+Violin: C5/8 Bb4 Ab4 r
+Violin2: G4/8 Fb4 F4 r
+Viola: r/8 G3 F3 r
+Cello: Eb2/8 r F3 F2~
+
+bar 27
+Oboe: R
+Bassoon: [F3 Ab3]/8 r [F3 Ab3] [Eb3 G3]
+Horn: R
+Violin: Ab4/8 G4 F4 r
+Violin2: F4/8 Eb4 D4 r
+Viola: r/8 A3 Bb3 r
+Cello: F2/8 r Bb3 Bb2~
+
+bar 28
+Oboe: R
+Bassoon: [D3 F3]/8 r [G3 Bb3] [F3 Ab3]
+Horn: R
+Violin: Bb4/8 Ab4 G4 r
+Violin2: F4/8 D4 Eb4 r
+Viola: r/8 F3 Eb3 r
+Cello: Bb2/8 r Eb3 Eb2~
+
+bar 29
+Oboe: R
+Bassoon: [Eb3 G3]/8 r [Ab3 C4] [C4 Eb4]
+Horn: R
+Violin: Eb5/8 Eb5 F4 r
+Violin2: G4/8 C5 Eb4 r
+Viola: r/8 Ab3 C4 r
+Cello: Eb2/8 r Ab3 A3
+
+bar 30
+Oboe: R
+Bassoon: [Bb3 D4]/8 r [G3 Eb4]/4
+Horn: R
+Violin: Bb4/8 Ab4 G4 r
+Violin2: D4/8 F4 Eb4 r
+Viola: r/8 Cb4 C4 r
+Cello: Bb3/8 r C4 Bb3
+
+bar 31
+Oboe: R
+Bassoon: [Ab3 Eb4]/8 r [G3 Bb3] [Eb3 G3]
+Horn: R
+Violin: C5/8 C5 Bb4 r
+Violin2: Eb4/8 D4 Eb4 r
+Viola: r/8 Ab3 G3 r
+Cello: Ab3/8 r Bb2 Bb3
+
+bar 32
+Oboe: R
+Bassoon: [F3 Ab3]/8 r [G3 Bb3] [F3 Ab3]
+Horn: R
+Violin: D4/8 Eb4~ Eb4 r
+Violin2: Ab3/8 G3~ G3 r
+Viola: F3/8 Eb3~ Eb3 r
+Cello: Bb2/8 r Eb3 Eb2~
+
+bar 33
+Oboe: R
+Bassoon: [Eb3 G3]/8 F3~ F3 r
+Horn: R
+Violin: Bb4/8 Bbb4 C5 r
+Violin2: G4/8 F4 A4 r
+Viola: r/8 C4/16 Bbb3 F3/8 r
+Cello: Eb2/8 r F3 F#3
+
+bar 34
+Oboe: R
+Bassoon v1: r/8 F4~ F4/4~
+Bassoon v2: r/8 F3~ F3 r
+Horn: R
+Violin: C#5/16 Bb4 Bbb4/8 C5 r
+Violin2: Bb4/16 G4 F4/8 Bbb3 r
+Viola: r/4 F4/8 Bbb3
+Cello: Fb3/8 F3~ F3 r
+
+bar 35
+Oboe: R
+Bassoon v1: F4/4 Eb4/8 Db4
+Bassoon v2: r/8 F3~ F3 r
+Horn: R
+Violin: C#5/8 C5 F5/4
+Violin2: Bb4/8 Bbb4~ Bbb4 r
+Viola: Bb3/8 r Bbb3 Bb3
+Cello: r/8 F3~ F3 r
+
+bar 36
+Oboe: R
+Bassoon: C4/16 Bb3 Bb3/8 [F3 Bbb3] Gb3
+Horn: R
+Violin: Eb5/16 Db5 Db5/8 C5 r
+Violin2: r/4 Bbb4/8 Bb4
+Viola: Eb3/8 F3 F4 Fb4
+Cello: r/4 F3/8 F#3
+
+bar 37
+Oboe: R
+Bassoon: [G3 E4]/8 [F3 F4] r/4
+Horn: R
+Violin: Bb5/8 Bbb5 F5 r
+Violin2: r/4 F4/8 Fb4
+Viola: r/4 Bbb3/8 Bb3
+Cello: r/4 F3/8 F#3
+
+bar 38
+Oboe: R
+Bassoon: [Gb3 Fb4]/8 [F3 F4] r/4
+Horn: R
+Violin: Bb5/8 Bbb5 F5 r
+Violin2: r/4 r/8 C4
+Viola: R
+Cello: r/4 r/8 A3
+
+bar 39
+Oboe: R
+Bassoon: R
+Horn: R
+Violin: r/8 Eb5 C5 r
+Violin2: Bbb3/8 r r/4
+Viola: r/8 C5 Bbb4 r
+Cello: F3/8 r r/4
+
+bar 40
+Oboe v1: r/8 F5~ F5/4~
+Oboe v2: r/8 D5~ D5/4~
+Bassoon: r/8 Bb3~ Bb3/4~
+Horn v1: r/8 F4~ F4/4~
+Horn v2: r/8 Bb3~ Bb3/4~
+Violin: R
+Violin2: r/8 D4/16 [D4 F4] [D4 F4] [D4 F4] [D4 F4] [D4 F4]
+Viola: r/4 Bb3/8 D4
+Cello: r/4 Bb3/8 D4
+
+bar 41
+Oboe v1: F5/2~
+Oboe v2: D5/8 Eb5~ Eb5/4
+Bassoon: Bb3/8 C4~ C4/4
+Horn v1: F4/2~
+Horn v2: Bb3/4 r
+Violin: Bb4/16 [D5 F5] [A5 Bb5] Bbb5 Bbb5 Bbb5 Bbb5 Bbb5
+Violin2: [D4 F4]/16 [D4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4]
+Viola: Bb3/8 r C4 F3
+Cello: Bb3/8 r C4 F3
+
+bar 42
+Oboe v1: F5/2~
+Oboe v2: C5/8 Bb4~ Bb4/4
+Bassoon: Eb4/8 D4~ D4 Bb3~
+Horn v1: F4/2~
+Horn v2: r/8 Bb3~ Bb3/4~
+Violin: C6/16 [F5 Bbb5] [D5 Eb5] D5 D5 D5 D5 D5
+Violin2: [Eb4 F4]/16 [C4 F4] [Bb3 F4] [Bb3 F4] [Bb3 F4] [Bb3 F4] [Bb3 F4] [Bb3 F4]
+Viola: A3/8 r Bb3 D4
+Cello: F2/8 r Bb2 D4
+
+bar 43
+Oboe v1: F5/2~
+Oboe v2: D5/8 Eb5~ Eb5/4
+Bassoon: Bb3/8 C4~ C4/4
+Horn v1: F4/2~
+Horn v2: Bb3/4 r
+Violin: Bb4/16 [D5 F5] [A5 Bb5] Bbb5 Bbb5 Bbb5 Bbb5 Bbb5
+Violin2: [D4 F4]/16 [D4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4] [Eb4 F4]
+Viola: Bb3/8 r C4 F3
+Cello: Bb3/8 r C4 F3
+
+bar 44
+Oboe v1: F5/4 r
+Oboe v2: C5/8 Bb4 r/4
+Bassoon: Eb4/8 D4 D3 Eb3
+Horn: F4/8 [Bb3 F4] r/4
+Violin v1: C6/16 [F5 Bbb5] Eb5 r r/4
+Violin v2: r/8 D5 r/4
+Violin2 v1: [Eb4 F4]/16 [C4 F4] F4 r r/4
+Violin2 v2: r/8 Bb3 r/4
+Viola: A3/8 Bb3 D3 Eb3
+Cello: F2/8 Bb2 D3 Eb3
+
+bar 45
+Oboe: R
+Bassoon: r/4 E3/8 F3
+Horn: R
+Violin: Bb5/16 G5 F5/8 r/4
+Violin2: G4/16 Eb4 D4/8 r/4
+Viola: r/4 E3/8 F3
+Cello: r/4 E3/8 F3
+
+bar 46
+Oboe: R
+Bassoon: r/4 F#3/8 G3
+Horn: R
+Violin: Eb5/16 C5 Bb4/8 r/4
+Violin2: C4/16 Bbb3 Bb3/8 r/4
+Viola: r/4 F#3/8 G3
+Cello: r/4 F#3/8 G3
+
+bar 47
+Oboe: R
+Bassoon: r/4 Fb3/8 F3
+Horn: R
+Violin: Bb5/16 G5 F5/8 r/4
+Violin2: G4/16 Eb4 D4/8 r/4
+Viola: r/4 Fb3/8 F3
+Cello: r/4 Fb3/8 F3
+
+bar 48
+Oboe: R
+Bassoon: r/4 Bbb2/8 Bb2
+Horn: R
+Violin: Eb5/16 C5 Bb4/8 r/4
+Violin2: C4/16 Bbb3 Bb3/8 r/4
+Viola: r/4 A3/8 Bb3
+Cello: r/4 Bbb2/8 Bb2
+
+bar 49
+Oboe: R
+Bassoon: r/4 E3/8 F3
+Horn: R
+Violin: Bb4/8 C#5 C5 r
+Violin2: Bb3/8 C#4 C4 r
+Viola: r/4 G3/8 Ab3
+Cello: r/4 E3/8 F3
+
+bar 50
+Oboe: R
+Bassoon: r/4 F3/8 Fb3
+Horn: R
+Violin: C#5/8 Cb5 C5 r
+Violin2: C#4/8 Cb4 C4 r
+Viola: r/4 Ab3/8 G3
+Cello: r/4 F3/8 Fb3
+
+bar 51
+Oboe: R
+Bassoon: r/4 C#4/8 Cb4
+Horn: R
+Violin: C5/8 Bb5 Ab5 r
+Violin2: C4/8 Bb4 Ab4 r
+Viola: r/4 F4/8 Ab4
+Cello: r/4 C#4/8 Cb4
+
+bar 52
+Oboe: R
+Bassoon: C4/8 r Ab3 F3~
+Horn: R
+Violin: Fb5/8 G5 F5 r
+Violin2: Fb4/8 G4 F4 r
+Viola: G4/8 r C4 Ab3~
+Cello: C4/8 r Ab3 F3~
+
+bar 53
+Oboe: R
+Bassoon: F3/8 r D3 Eb3
+Horn: R
+Violin: Ab4/8 B4 Bb4 r
+Violin2: Ab3/8 B3 Bb3 r
+Viola: Ab3/8 r F3 F#3
+Cello: F3/8 r D3 Eb3
+
+bar 54
+Oboe: R
+Bassoon: r/4 Eb3/8 D3
+Horn: R
+Violin: B4/8 Bbb4 Bb4 r
+Violin2: B3/8 Bbb3 Bb3 r
+Viola: r/4 Gb3/8 F3
+Cello: r/4 Eb3/8 D3
+
+bar 55
+Oboe: R
+Bassoon: r/4 Eb3/8 G3
+Horn: R
+Violin: Bb4/8 Ab5 G5 r
+Violin2: Bb3/8 Ab4 G4 r
+Viola: r/4 Bb4/8 Eb4
+Cello: r/4 Eb3/8 G3
+
+bar 56
+Oboe: R
+Bassoon: Bb3/8 Eb3~ Eb3 Eb3
+Horn: R
+Violin: D5/8 F5 Eb5 r
+Violin2: D4/8 F4 3{Eb4/8. Eb4/16 F4 G4}
+Viola: F4/8 Ab4 G4 r
+Cello: Bb3/8 Eb3~ Eb3 Eb3
+
+bar 57
+Oboe: R
+Bassoon: D3/8 C3~ C3 C3
+Horn: R
+Violin: Bb4/8 Eb5 Bbb4 r
+Violin2: 3{F4/16 D4 Bb3 Bbb3 C4 Bb3} 3{C4 Eb4 D4 Eb4 G4 F4}
+Viola: r/4 Eb3
+Cello: D3/8 C3~ C3 C3
+
+bar 58
+Oboe: R
+Bassoon: F3/8 Bb2~ Bb2 r
+Horn: R
+Violin: Bbb4/8 Bb4 F4 r
+Violin2: 3{G4/16 F4 Eb4 D4 F4 Eb4} 3{D4 Eb4 C4 Bb3/8.}
+Viola: 3{Eb4/16 D4 C4 Bb3/8.~} Bb3/8 r
+Cello: F3/8 Bb2~ Bb2 r
+
+bar 59
+Oboe: R
+Bassoon: R
+Horn: R
+Violin: F4/8 F#4 F4 r
+Violin2: F4/8 F#4 F4 r
+Viola: F4/8 F#4 F4 r
+Cello: F3/8 F#3 F3 r
+
+bar 60
+Oboe: r/4 [F5 Ab5]/8 [F5 Ab5]
+Bassoon: r/4 [D4 F4]/8 [D4 F4]
+Horn: r/4 [Bb2 Bb3]/8 [Bb2 Bb3]
+Violin: Bbb3/8 C4 Bb3 r
+Violin2: Bbb3/8 C4 Bb3 r
+Viola: Bbb3/8 C4 Bb3 r
+Cello: Bbb2/8 C3 Bb2 r
+
+bar 61
+Oboe: [F5 Ab5]/8 [F5 Ab5]~ [F5 Ab5]/4~
+Bassoon: [D4 F4]/8 [D4 F4]~ [D4 F4]/4~
+Horn: [Bb2 Bb3]/8 [Bb2 Bb3]~ [Bb2 Bb3]/4~
+Violin: r/4 Ab4/16 D5 D5 F5
+Violin2: r/4 F4/16 Ab4 Ab4 D5
+Viola: r/4 D4/16 F4 F4 Ab4
+Cello: r/4 Bb3/8 Bb3
+
+bar 62
+Oboe: [F5 Ab5]/8 [D5 Ab5]~ [D5 Ab5] r
+Bassoon: [D4 F4]/8 [D4 F4]~ [D4 F4] r
+Horn: [Bb2 Bb3]/8 [Bb2 Bb3]~ [Bb2 Bb3] r
+Violin: F5/16 Ab5 Ab5/8~ Ab5/4
+Violin2: D5/16 F5 F5/8~ F5 r
+Viola: Ab4/16 D4 D4/8~ D4 r
+Cello: Bb3/8 Bb2~ Bb2 r
+
+bar 63
+Oboe: R
+Bassoon: R
+Horn: R
+Violin: F5/8 D5 Bb4 G4/16 Ab4
+Violin2: R
+Viola: R
+Cello: R
+
+bar 64
+Oboe: R
+Bassoon: R
+Horn: R
+Violin: F4/16 D4 Cb4/8~ Cb4 Bb3
+Violin2: R
+Viola: R
+Cello: R
+
+bar 65
+Oboe: R
+Bassoon: r/4 [G3 Bb3]/8 [F3 Ab3]
+Horn: R
+Violin: Bb4/8 Ab4 G4 r
+Violin2: G4/8 F4 Eb4 r
+Viola: r/8 D3 Eb3 r
+Cello: r/4 Eb3/8 Eb2~
+
+bar 66
+Oboe: R
+Bassoon: [Eb3 G3]/8 r [Ab3 C4] [G3 Bb3]
+Horn: R
+Violin: C5/8 Bb4 Ab4 r
+Violin2: G4/8 Fb4 F4 r
+Viola: r/8 G3 F3 r
+Cello: Eb2/8 r F3 F2~
+
+bar 67
+Oboe: R
+Bassoon: [F3 Ab3]/8 r [F3 Ab3] [Eb3 G3]
+Horn: R
+Violin: Ab4/8 G4 F4 r
+Violin2: F4/8 Eb4 D4 r
+Viola: r/8 A3 Bb3 r
+Cello: F2/8 r Bb3 Bb2~
+
+bar 68
+Oboe: R
+Bassoon: [D3 F3]/8 r [G3 Bb3] [F3 Ab3]
+Horn: R
+Violin: Bb4/8 Ab4 G4 r
+Violin2: F4/8 D4 Eb4 r
+Viola: r/8 F3 Eb3 r
+Cello: Bb2/8 r Eb3 Eb2~
+
+bar 69
+Oboe: R
+Bassoon: [Eb3 G3]/8 r [Ab3 C4] [C4 Eb4]
+Horn: R
+Violin: Eb5/8 Eb5 F4 r
+Violin2: G4/8 C5 Eb4 r
+Viola: r/8 Ab3 C4 r
+Cello: Eb2/8 r Ab3 A3
+
+bar 70
+Oboe: R
+Bassoon: [Bb3 D4]/8 r [G3 Eb4]/4
+Horn: R
+Violin: Bb4/8 Ab4 G4 r
+Violin2: D4/8 F4 Eb4 r
+Viola: r/8 Cb4 C4 r
+Cello: Bb3/8 r C4 Bb3
+
+bar 71
+Oboe: R
+Bassoon: [Ab3 Eb4]/8 r [G3 Bb3] [Eb3 G3]
+Horn: R
+Violin: C5/8 C5 Bb4 r
+Violin2: Eb4/8 D4 Eb4 r
+Viola: r/8 Ab3 G3 r
+Cello: Ab3/8 r Bb3 Bb2
+
+bar 72
+Oboe: r/4 [G4 Bb4]/8 [G4 Bb4]~
+Bassoon: [F3 Ab3]/8 r Eb3 Eb2~
+Horn: r/4 [Eb3 Eb4]/8 [Eb3 Eb4]~
+Violin: D4/8 Eb4~ Eb4 r
+Violin2: Ab3/8 G3/16 Bb3 Eb4 Bb3 G4 Eb4
+Viola: F3/8 Eb3~ Eb3 r
+Cello: Bb3/8 Eb3~ Eb3 r
+
+bar 73
+Oboe: [G4 Bb4]/8 r [G4 Bb4] [G4 Bb4]~
+Bassoon: Eb2/8 r E3 Fb2~
+Horn: [Eb3 Eb4]/8 r [Bb3 G4] [Bb3 G4]~
+Violin: Bb4/8 C#5 C5 r
+Violin2: Bb3/16 G3 Bb3 E4 G4 Fb4 Bb4 G4
+Viola: [Bb3 G4]/8 [Bb3 G4]~ [Bb3 G4] r
+Cello: Eb3/8 E3~ E3 r
+
+bar 74
+Oboe: [G4 Bb4]/8 r [F4 Bbb4] [Bbb4 C5]~
+Bassoon: Fb2/8 r F3 F2~
+Horn: [Bb3 G4]/8 r F4 F4~
+Violin: Bb4/8 Bbb4 C5 r
+Violin2: Fb4/16 C4 C4 F4 A4 F4 C5 Bbb4
+Viola: [Bb3 G4]/8 [Bbb3 F4]~ [Bbb3 F4] r
+Cello: Fb3/8 F3~ F3 r
+
+bar 75
+Oboe: [Bbb4 C5]/8 r [Bbb4 C5] [Bbb4 C5]~
+Bassoon: F2/8 r F#3 Gb2~
+Horn: F4/8 r r/4
+Violin: C5/8 Eb5 D5 r
+Violin2: F4/16 C4 Bbb3 C4 F#4 D4 A4 Gb4
+Viola: [D4 A4]/8 [D4 Bbb4]~ [D4 Bbb4] r
+Cello: F3/8 F#3~ F#3 r
+
+bar 76
+Oboe: [Bbb4 C5]/8 r [G4 Cb5] [Cb5 D5]~
+Bassoon: Gb2/8 r G3 G2~
+Horn: r/4 [G3 G4]/8 [G3 G4]~
+Violin: C5/8 Cb5 D5 r
+Violin2: D4/16 Bbb3 D4 G4 B4 D5 G4/8~
+Viola: [D4 Bbb4]/8 [Cb4 G4]~ [Cb4 G4] r
+Cello: Gb3/8 G3~ G3 r
+
+bar 77
+Oboe: [Cb5 D5]/8 r [C5 Eb5] [Bb4 Eb5]~
+Bassoon: G2/8 r C3 G2~
+Horn: [G3 G4]/8 r [G3 G4] [Bb3 Eb4]~
+Violin: F5/8 F5 Eb5 r
+Violin2: G4/8 G4~ G4 Bb4~
+Viola: [Cb4 D4]/8 [Cb4 D4] [C4 Eb4] r
+Cello: G3/8 C3~ C3 r
+
+bar 78
+Oboe: [Bb4 Eb5]/8 r [Ab4 C5] [Bb4 D5]~
+Bassoon: G2/8 r Ab3 Ab2~
+Horn: [Bb3 Eb4]/8 r Eb4 [Bb3 F4]~
+Violin: F5/16 Db5 Db5/8 C5 r
+Violin2: Bb4/8 Eb4~ Eb4 F4~
+Viola: [Bb3 Db4]/8 [Bb3 Db4] [Ab3 C4] r
+Cello: G3/8 Ab3~ Ab3 r
+
+bar 79
+Oboe: [Bb4 D5]/8 r [Bb4 Eb5]/4
+Bassoon: Ab2/8 r G3 C3~
+Horn: [Bb3 F4]/8 r [Eb4 G4]/4
+Violin: D5/8 Eb5 G5 r
+Violin2: F4/8 Bb4~ Bb4 G4/16 G4
+Viola v1: [Bb3 D4]/8 Eb4 G4 r
+Viola v2: r/8 ffff Ab3~ Ab3 r
+Cello: Ab3/8 G3 Eb3 r
+
+bar 80
+Oboe: [Bbb4 Eb5]/8 [Bb4 D5]~ [Bb4 D5] r
+Bassoon: C3/8 Bb2 [F3 D4] [Eb3 C4]
+Horn: F4/8 [Bb3 F4]~ [Bb3 F4] r
+Violin: Bbb4/8 Bb4 F4 r
+Violin2: Eb4/16 Eb4 D4/8~ D4 r
+Viola: [F3 Eb4]/8 [F3 D4]~ [F3 D4] r
+Cello: C3/8 Bb2 Bb3 Bb2~
+
+bar 81
+Oboe: R
+Bassoon: [D3 Bb3]/8 Bb2~ Bb2 r
+Horn: R
+Violin: F4/8 F#4 F4 r
+Violin2: D4/8 Eb4 D4 r
+Viola: r/8 Bb3~ Bb3 r
+Cello: Bb2/8 r Bb2 B2
+
+bar 82
+Oboe: R
+Bassoon v1: r/8 Bb3~ Bb3/4~
+Bassoon v2: r/8 Bb2~ Bb2 r
+Horn: R
+Violin: F#4/16 Eb4 D4/8 F4 r
+Violin2: Eb4/16 C4 Bb3/8 D4 r
+Viola: r/4 Bb3/8 D3
+Cello: Bbb2/8 Bb2~ Bb2 r
+
+bar 83
+Oboe: R
+Bassoon v1: Bb3/4 D4/8 Eb4
+Bassoon v2: r/8 Bb2~ Bb2 r
+Horn: R
+Violin: F#4/8 F4 Bb4/4
+Violin2: Eb4/8 D4~ D4 r
+Viola: Eb3/8 Bb3 Ab3 Gb3
+Cello: r/8 Bb2~ Bb2 r
+
+bar 84
+Oboe: R
+Bassoon: F4/16 Eb4 Eb4/8 [Bb3 D4] Bbb3
+Horn: R
+Violin: Ab4/16 Gb4 Gb4/8 F4 r
+Violin2: r/4 F4/8 F#4
+Viola: Ab3/8 Bb3 D4 Eb4
+Cello: r/4 Bb3/8 Bbb3
+
+bar 85
+Oboe: R
+Bassoon: [Bbb3 F#4]/8 [Bb3 F4]~ [Bb3 F4] r
+Horn: R
+Violin: Eb5/8 D5 F5 r
+Violin2: r/4 D4/8 Eb4
+Viola: r/4 Bb3/8 Bbb3
+Cello: r/4 Bb2/8 B2
+
+bar 86
+Oboe: R
+Bassoon: [Cb3 Eb4]/8 [Bb2 D4] r/4
+Horn: R
+Violin: A5/8 Bb5 Bb4 r
+Violin2: R
+Viola: r/4 r/8 F4
+Cello: r/4 r/8 D4
+
+bar 87
+Oboe: R
+Bassoon: R
+Horn: R
+Violin: r/8 Ab5 F5 r
+Violin2: r/8 F5 D5 r
+Viola: D4/8 r r/4
+Cello: Bb3/8 r r/4
+
+bar 88
+Oboe v1: r/8 Bb4~ Bb4/4~
+Oboe v2: r/8 G4~ G4/4~
+Bassoon: r/8 Eb4~ Eb4/4~
+Horn: r/8 [G3 Eb4]~ [G3 Eb4]/4~
+Violin: R
+Violin2: r/8 G3/16 [G3 Bb3] [G3 Bb3] [G3 Bb3] [G3 Bb3] [G3 Bb3]
+Viola: r/4 Eb3/8 G3
+Cello: r/4 Eb3/8 G3
+
+bar 89
+Oboe v1: Bb4/2~
+Oboe v2: G4/8 Ab4~ Ab4/4~
+Bassoon: Eb4/8 F4~ F4/4
+Horn: [G3 Eb4]/8 [Bb3 F4]~ [Bb3 F4]/4~
+Violin: Eb4/16 [G4 Bb4] [D5 Eb5] D5 D5 D5 D5 D5
+Violin2: [G3 Bb3]/16 [G3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3]
+Viola: Eb3/8 r Bb3 F3
+Cello: Eb3/8 r Bb2 D3
+
+bar 90
+Oboe v1: Bb4/2~
+Oboe v2: Ab4/8 G4~ G4/4~
+Bassoon: D4/8 Eb4~ Eb4/4~
+Horn: [Bb3 F4]/8 [G3 Eb4]~ [G3 Eb4]/4~
+Violin: F5/16 [Bb4 D5] [G4 Ab4] G4 G4 G4 G4 G4
+Violin2: [Bb3 D4]/16 [Bb3 F4] [D4 Eb4] [G3 Bb3] [G3 Bb3] [G3 Bb3] [G3 Bb3] [G3 Bb3]
+Viola: F3/8 r Eb3 G3
+Cello: Bb2/8 r Eb3 G3
+
+bar 91
+Oboe v1: Bb4/2~
+Oboe v2: G4/8 Ab4~ Ab4/4~
+Bassoon: Eb4/8 F4~ F4/4
+Horn: [G3 Eb4]/8 [Bb3 F4]~ [Bb3 F4]/4~
+Violin: Eb4/16 [G4 Bb4] [D5 Eb5] D5 D5 D5 D5 D5
+Violin2: [G3 Bb3]/16 [G3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3]
+Viola: Eb3/8 r Bb3 F3
+Cello: Eb3/8 r Bb2 D3
+
+bar 92
+Oboe v1: Bb4/2
+Oboe v2: Ab4/8 G4~ G4 r
+Bassoon: D4/8 Eb4 G2 Ab2
+Horn: [Bb3 F4]/8 [G3 Eb4]~ [G3 Eb4] r
+Violin v1: F5/16 [Bb4 D5] Ab4 r r/4
+Violin v2: r/8 G4~ G4 r
+Violin2 v1: [Bb3 D4]/16 [Bb3 F4] Eb4/8~ Eb4 r
+Violin2 v2: r/8 D4/16 r r/4
+Viola: F3/8 Eb3 G3 Ab3
+Cello: Bb2/8 Eb3 G2 Ab2
+
+bar 93
+Oboe: R
+Bassoon: r/4 A2/8 Bb2
+Horn: R
+Violin: Eb6/16 C6 Bb5/8 r/4
+Violin2: C5/16 Ab4 G4/8 r/4
+Viola: r/4 A3/8 Bb3
+Cello: r/4 A2/8 Bb2
+
+bar 94
+Oboe: R
+Bassoon: r/4 B2/8 C3
+Horn: R
+Violin: Ab5/16 F5 Eb5/8 r/4
+Violin2: F4/16 D4 Eb4/8 r/4
+Viola: r/4 B3/8 C4
+Cello: r/4 B2/8 C3
+
+bar 95
+Oboe: R
+Bassoon: r/4 Bbb2/8 Bb2
+Horn: R
+Violin: Eb5/16 C5 Bb4/8 r/4
+Violin2: C5/16 Ab4 G4/8 r/4
+Viola: r/4 Bbb3/8 Bb3
+Cello: r/4 Bbb2/8 Bb2
+
+bar 96
+Oboe: R
+Bassoon: r/4 D2/8 Eb2
+Horn: R
+Violin: Ab4/16 F4 Eb4/8 r/4
+Violin2: F4/16 D4 Eb4/8 r/4
+Viola: r/4 D3/8 Eb3
+Cello: r/4 D2/8 Eb2
+
+bar 97
+Oboe: R
+Bassoon: r/4 E3/8 F3
+Horn: R
+Violin: Bb4/8 C#5 C5 r
+Violin2: Bb3/8 C#4 C4 r
+Viola: r/4 G3/8 Ab3
+Cello: r/4 E3/8 F3
+
+bar 98
+Oboe: R
+Bassoon: r/4 F3/8 Fb3
+Horn: R
+Violin: C#5/8 Cb5 C5 r
+Violin2: C#4/8 Cb4 C4 r
+Viola: r/4 Ab3/8 G3
+Cello: r/4 F3/8 Fb3
+
+bar 99
+Oboe: R
+Bassoon: r/4 C#4/8 Cb4
+Horn: R
+Violin: C5/8 Bb5 Ab5 r
+Violin2: C4/8 Bb4 Ab4 r
+Viola: r/4 F4/8 Ab4
+Cello: r/4 C#4/8 Cb4
+
+bar 100
+Oboe: R
+Bassoon: C4/8 r Ab3 F3~
+Horn: R
+Violin: Fb5/8 G5 F5 r
+Violin2: Fb4/8 G4 F4 r
+Viola: G4/8 r C4 Ab3~
+Cello: C4/8 r Ab3 F3~
+
+bar 101
+Oboe: R
+Bassoon: F3/8 r D3 Eb3
+Horn: R
+Violin: Ab4/8 B4 Bb4 r
+Violin2: Ab3/8 B3 Bb3 r
+Viola: Ab3/8 r F3 F#3
+Cello: F3/8 r D3 Eb3
+
+bar 102
+Oboe: R
+Bassoon: r/4 Eb3/8 D3
+Horn: R
+Violin: B4/8 Bbb4 Bb4 r
+Violin2: B3/8 Bbb3 Bb3 r
+Viola: r/4 Gb3/8 F3
+Cello: r/4 Eb3/8 D3
+
+bar 103
+Oboe: R
+Bassoon: r/4 Eb3/8 G3
+Horn: R
+Violin: Bb4/8 Ab5 G5 r
+Violin2: Bb3/8 Ab4 G4 r
+Viola: r/4 Bb4/8 Eb4
+Cello: r/4 Eb3/8 G3
+
+bar 104
+Oboe: R
+Bassoon: Bb3/8 Eb3~ Eb3 Eb3
+Horn: R
+Violin: D5/8 F5 Eb5 r
+Violin2: D4/8 F4 3{Eb4/8. Eb4/16 F4 G4}
+Viola: F4/8 Ab4 G4 r
+Cello: Bb3/8 Eb3~ Eb3 Eb3
+
+bar 105
+Oboe: R
+Bassoon: D3/8 C3~ C3 C3
+Horn: R
+Violin: Bb4/8 Eb5 Bbb4 r
+Violin2: 3{F4/16 D4 Bb3 Bbb3 C4 Bb3} 3{C4 Eb4 D4 Eb4 G4 F4}
+Viola: r/4 Eb3
+Cello: D3/8 C3~ C3 C3
+
+bar 106
+Oboe: R
+Bassoon: F3/8 Bb2~ Bb2 r
+Horn: R
+Violin: Bbb4/8 Bb4 F4 r
+Violin2: 3{G4/16 F4 Eb4 D4 F4 Eb4} 3{D4 Eb4 C4 Bb3/8.}
+Viola: 3{Eb4/16 D4 C4 Bb3/8.~} Bb3/8 r
+Cello: F3/8 Bb2~ Bb2 r
+
+bar 107
+Oboe: R
+Bassoon: R
+Horn: R
+Violin: F4/8 F#4 F4 r
+Violin2: F4/8 F#4 F4 r
+Viola: F4/8 F#4 F4 r
+Cello: F3/8 F#3 F3 r
+
+bar 108
+Oboe: r/4 [F5 Ab5]/8 [F5 Ab5]
+Bassoon: r/4 [D4 F4]/8 [D4 F4]
+Horn: r/4 [Bb2 Bb3]/8 [Bb2 Bb3]
+Violin: Bbb3/8 C4 Bb3 r
+Violin2: Bbb3/8 C4 Bb3 r
+Viola: Bbb3/8 C4 Bb3 r
+Cello: Bbb2/8 C3 Bb2 r
+
+bar 109
+Oboe: [F5 Ab5]/8 [F5 Ab5]~ [F5 Ab5]/4~
+Bassoon: [D4 F4]/8 [D4 F4]~ [D4 F4]/4~
+Horn: [Bb2 Bb3]/8 [Bb2 Bb3]~ [Bb2 Bb3]/4~
+Violin: r/4 Ab4/16 D5 D5 F5
+Violin2: r/4 F4/16 Ab4 Ab4 D5
+Viola: r/4 D4/16 F4 F4 Ab4
+Cello: r/4 Bb3/8 Bb3
+
+bar 110
+Oboe: [F5 Ab5]/8 [D5 Ab5]~ [D5 Ab5] r
+Bassoon: [D4 F4]/8 [D4 F4]~ [D4 F4] r
+Horn: [Bb2 Bb3]/8 [Bb2 Bb3]~ [Bb2 Bb3] r
+Violin: F5/16 Ab5 Ab5/8~ Ab5/4
+Violin2: D5/16 F5 F5/8~ F5 r
+Viola: Ab4/16 D4 D4/8~ D4 r
+Cello: Bb3/8 Bb2~ Bb2 r
+
+bar 111
+Oboe: R
+Bassoon: R
+Horn: R
+Violin: F5/8 D5 Bb4 G4/16 Ab4
+Violin2: R
+Viola: R
+Cello: R
+
+bar 112
+Oboe: R
+Bassoon: R
+Horn: R
+Violin: F4/16 D4 Cb4/8~ Cb4 Bb3
+Violin2: R
+Viola: R
+Cello: R
+
+bar 113
+Oboe: R
+Bassoon: r/4 [G3 Bb3]/8 [F3 Ab3]
+Horn: R
+Violin: Bb4/8 Ab4 G4 r
+Violin2: G4/8 F4 Eb4 r
+Viola: r/8 D3 Eb3 r
+Cello: r/4 Eb3/8 Eb2~
+
+bar 114
+Oboe: R
+Bassoon: [Eb3 G3]/8 r [Ab3 C4] [G3 Bb3]
+Horn: R
+Violin: C5/8 Bb4 Ab4 r
+Violin2: G4/8 Fb4 F4 r
+Viola: r/8 G3 F3 r
+Cello: Eb2/8 r F3 F2~
+
+bar 115
+Oboe: R
+Bassoon: [F3 Ab3]/8 r [F3 Ab3] [Eb3 G3]
+Horn: R
+Violin: Ab4/8 G4 F4 r
+Violin2: F4/8 Eb4 D4 r
+Viola: r/8 A3 Bb3 r
+Cello: F2/8 r Bb3 Bb2~
+
+bar 116
+Oboe: R
+Bassoon: [D3 F3]/8 r [G3 Bb3] [F3 Ab3]
+Horn: R
+Violin: Bb4/8 Ab4 G4 r
+Violin2: F4/8 D4 Eb4 r
+Viola: r/8 F3 Eb3 r
+Cello: Bb2/8 r Eb3 Eb2~
+
+bar 117
+Oboe: R
+Bassoon: [Eb3 G3]/8 r [Ab3 C4] [C4 Eb4]
+Horn: R
+Violin: Eb5/8 Eb5 F4 r
+Violin2: G4/8 C5 Eb4 r
+Viola: r/8 Ab3 C4 r
+Cello: Eb2/8 r Ab3 A3
+
+bar 118
+Oboe: R
+Bassoon: [Bb3 D4]/8 r [G3 Eb4]/4
+Horn: R
+Violin: Bb4/8 Ab4 G4 r
+Violin2: D4/8 F4 Eb4 r
+Viola: r/8 Cb4 C4 r
+Cello: Bb3/8 r C4 Bb3
+
+bar 119
+Oboe: R
+Bassoon: [Ab3 Eb4]/8 r [G3 Bb3] [Eb3 G3]
+Horn: R
+Violin: C5/8 C5 Bb4 r
+Violin2: Eb4/8 D4 Eb4 r
+Viola: r/8 Ab3 G3 r
+Cello: Ab3/8 r Bb3 Bb2
+
+bar 120
+Oboe: r/4 [G4 Bb4]/8 [G4 Bb4]~
+Bassoon: [F3 Ab3]/8 r Eb3 Eb2~
+Horn: r/4 [Eb3 Eb4]/8 [Eb3 Eb4]~
+Violin: D4/8 Eb4~ Eb4 r
+Violin2: Ab3/8 G3/16 Bb3 Eb4 Bb3 G4 Eb4
+Viola: F3/8 Eb3~ Eb3 r
+Cello: Bb3/8 Eb3~ Eb3 r
+
+bar 121
+Oboe: [G4 Bb4]/8 r [G4 Bb4] [G4 Bb4]~
+Bassoon: Eb2/8 r E3 Fb2~
+Horn: [Eb3 Eb4]/8 r [Bb3 G4] [Bb3 G4]~
+Violin: Bb4/8 C#5 C5 r
+Violin2: Bb3/16 G3 Bb3 E4 G4 Fb4 Bb4 G4
+Viola: [Bb3 G4]/8 [Bb3 G4]~ [Bb3 G4] r
+Cello: Eb3/8 E3~ E3 r
+
+bar 122
+Oboe: [G4 Bb4]/8 r [F4 Bbb4] [Bbb4 C5]~
+Bassoon: Fb2/8 r F3 F2~
+Horn: [Bb3 G4]/8 r F4 F4~
+Violin: Bb4/8 Bbb4 C5 r
+Violin2: Fb4/16 C4 C4 F4 A4 F4 C5 Bbb4
+Viola: [Bb3 G4]/8 [Bbb3 F4]~ [Bbb3 F4] r
+Cello: Fb3/8 F3~ F3 r
+
+bar 123
+Oboe: [Bbb4 C5]/8 r [Bbb4 C5] [Bbb4 C5]~
+Bassoon: F2/8 r F#3 Gb2~
+Horn: F4/8 r r/4
+Violin: C5/8 Eb5 D5 r
+Violin2: F4/16 C4 Bbb3 C4 F#4 D4 A4 Gb4
+Viola: [D4 A4]/8 [D4 Bbb4]~ [D4 Bbb4] r
+Cello: F3/8 F#3~ F#3 r
+
+bar 124
+Oboe: [Bbb4 C5]/8 r [G4 Cb5] [Cb5 D5]~
+Bassoon: Gb2/8 r G3 G2~
+Horn: r/4 [G3 G4]/8 [G3 G4]~
+Violin: C5/8 Cb5 D5 r
+Violin2: D4/16 Bbb3 D4 G4 B4 D5 G4/8~
+Viola: [D4 Bbb4]/8 [Cb4 G4]~ [Cb4 G4] r
+Cello: Gb3/8 G3~ G3 r
+
+bar 125
+Oboe: [Cb5 D5]/8 r [C5 Eb5] [Bb4 Eb5]~
+Bassoon: G2/8 r C3 G2~
+Horn: [G3 G4]/8 r [G3 G4] [Bb3 Eb4]~
+Violin: F5/8 F5 Eb5 r
+Violin2: G4/8 G4~ G4 Bb4~
+Viola: [Cb4 D4]/8 [Cb4 D4] [C4 Eb4] r
+Cello: G3/8 C3~ C3 r
+
+bar 126
+Oboe: [Bb4 Eb5]/8 r [Ab4 C5] [Bb4 D5]~
+Bassoon: G2/8 r Ab3 Ab2~
+Horn: [Bb3 Eb4]/8 r Eb4 [Bb3 F4]~
+Violin: F5/16 Db5 Db5/8 C5 r
+Violin2: Bb4/8 Eb4~ Eb4 F4~
+Viola: [Bb3 Db4]/8 [Bb3 Db4] [Ab3 C4] r
+Cello: G3/8 Ab3~ Ab3 r
+
+bar 127
+Oboe: [Bb4 D5]/8 r [Bb4 Eb5]/4
+Bassoon: Ab2/8 r G3 C3~
+Horn: [Bb3 F4]/8 r [Eb4 G4]/4
+Violin: D5/8 Eb5 G5 r
+Violin2: F4/8 Bb4~ Bb4 G4/16 G4
+Viola v1: [Bb3 D4]/8 Eb4 G4 r
+Viola v2: r/8 Ab3~ Ab3 r
+Cello: Ab3/8 G3 Eb3 r
+
+bar 128
+Oboe: [Bbb4 Eb5]/8 [Bb4 D5]~ [Bb4 D5] r
+Bassoon: C3/8 Bb2 [F3 D4] [Eb3 C4]
+Horn: F4/8 [Bb3 F4]~ [Bb3 F4] r
+Violin: Bbb4/8 Bb4 F4 r
+Violin2: Eb4/16 Eb4 D4/8~ D4 r
+Viola: [F3 Eb4]/8 [F3 D4]~ [F3 D4] r
+Cello: C3/8 Bb2 Bb3 Bb2~
+
+bar 129
+Oboe: R
+Bassoon: [D3 Bb3]/8 Bb2~ Bb2 r
+Horn: R
+Violin: F4/8 F#4 F4 r
+Violin2: D4/8 Eb4 D4 r
+Viola: r/8 Bb3~ Bb3 r
+Cello: Bb2/8 r Bb2 B2
+
+bar 130
+Oboe: R
+Bassoon v1: r/8 Bb3~ Bb3/4~
+Bassoon v2: r/8 Bb2~ Bb2 r
+Horn: R
+Violin: F#4/16 Eb4 D4/8 F4 r
+Violin2: Eb4/16 C4 Bb3/8 D4 r
+Viola: r/4 Bb3/8 D3
+Cello: Bbb2/8 Bb2~ Bb2 r
+
+bar 131
+Oboe: R
+Bassoon v1: Bb3/4 D4/8 Eb4
+Bassoon v2: r/8 Bb2~ Bb2 r
+Horn: R
+Violin: F#4/8 F4 Bb4/4
+Violin2: Eb4/8 D4~ D4 r
+Viola: Eb3/8 Bb3 Ab3 Gb3
+Cello: r/8 Bb2~ Bb2 r
+
+bar 132
+Oboe: R
+Bassoon: F4/16 Eb4 Eb4/8 [Bb3 D4] Bbb3
+Horn: R
+Violin: Ab4/16 Gb4 Gb4/8 F4 r
+Violin2: r/4 F4/8 F#4
+Viola: Ab3/8 Bb3 D4 Eb4
+Cello: r/4 Bb3/8 Bbb3
+
+bar 133
+Oboe: R
+Bassoon: [Bbb3 F#4]/8 [Bb3 F4]~ [Bb3 F4] r
+Horn: R
+Violin: Eb5/8 D5 F5 r
+Violin2: r/4 D4/8 Eb4
+Viola: r/4 Bb3/8 Bbb3
+Cello: r/4 Bb2/8 B2
+
+bar 134
+Oboe: R
+Bassoon: [Cb3 Eb4]/8 [Bb2 D4] r/4
+Horn: R
+Violin: A5/8 Bb5 Bb4 r
+Violin2: R
+Viola: r/4 r/8 F4
+Cello: r/4 r/8 D4
+
+bar 135
+Oboe: R
+Bassoon: R
+Horn: R
+Violin: r/8 Ab5 F5 r
+Violin2: r/8 F5 D5 r
+Viola: D4/8 r r/4
+Cello: Bb3/8 r r/4
+
+bar 136
+Oboe v1: r/8 Bb4~ Bb4/4~
+Oboe v2: r/8 G4~ G4/4~
+Bassoon: r/8 Eb4~ Eb4/4~
+Horn: r/8 [G3 Eb4]~ [G3 Eb4]/4~
+Violin: R
+Violin2: r/8 G3/16 [G3 Bb3] [G3 Bb3] [G3 Bb3] [G3 Bb3] [G3 Bb3]
+Viola: r/4 Eb3/8 G3
+Cello: r/4 Eb3/8 G3
+
+bar 137
+Oboe v1: Bb4/2~
+Oboe v2: G4/8 Ab4~ Ab4/4~
+Bassoon: Eb4/8 F4~ F4/4
+Horn: [G3 Eb4]/8 [Bb3 F4]~ [Bb3 F4]/4~
+Violin: Eb4/16 [G4 Bb4] [D5 Eb5] D5 D5 D5 D5 D5
+Violin2: [G3 Bb3]/16 [G3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3]
+Viola: Eb3/8 r Bb3 F3
+Cello: Eb3/8 r Bb2 D3
+
+bar 138
+Oboe v1: Bb4/2~
+Oboe v2: Ab4/8 G4~ G4/4~
+Bassoon: D4/8 Eb4~ Eb4/4~
+Horn: [Bb3 F4]/8 [G3 Eb4]~ [G3 Eb4]/4~
+Violin: F5/16 [Bb4 D5] [G4 Ab4] G4 G4 G4 G4 G4
+Violin2: [Bb3 D4]/16 [Bb3 F4] [D4 Eb4] [G3 Bb3] [G3 Bb3] [G3 Bb3] [G3 Bb3] [G3 Bb3]
+Viola: F3/8 r Eb3 G3
+Cello: Bb2/8 r Eb3 G3
+
+bar 139
+Oboe v1: Bb4/2~
+Oboe v2: G4/8 Ab4~ Ab4/4~
+Bassoon: Eb4/8 F4~ F4/4
+Horn: [G3 Eb4]/8 [Bb3 F4]~ [Bb3 F4]/4~
+Violin: Eb4/16 [G4 Bb4] [D5 Eb5] D5 D5 D5 D5 D5
+Violin2: [G3 Bb3]/16 [G3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3] [Ab3 Bb3]
+Viola: Eb3/8 r Bb3 F3
+Cello: Eb3/8 r Bb2 D3
+
+bar 140
+Oboe v1: Bb4/2
+Oboe v2: Ab4/8 G4~ G4 r
+Bassoon: D4/8 Eb4 G2 Ab2
+Horn: [Bb3 F4]/8 [G3 Eb4]~ [G3 Eb4] r
+Violin v1: F5/16 [Bb4 D5] Ab4 r r/4
+Violin v2: r/8 G4~ G4 r
+Violin2 v1: [Bb3 D4]/16 [Bb3 F4] Eb4/8~ Eb4 r
+Violin2 v2: r/8 D4/16 r r/4
+Viola: F3/8 Eb3 G3 Ab3
+Cello: Bb2/8 Eb3 G2 Ab2
+
+bar 141
+Oboe: R
+Bassoon: r/4 A2/8 Bb2
+Horn: R
+Violin: Eb6/16 C6 Bb5/8 r/4
+Violin2: C5/16 Ab4 G4/8 r/4
+Viola: r/4 A3/8 Bb3
+Cello: r/4 A2/8 Bb2
+
+bar 142
+Oboe: R
+Bassoon: r/4 B2/8 C3
+Horn: R
+Violin: Ab5/16 F5 Eb5/8 r/4
+Violin2: F4/16 D4 Eb4/8 r/4
+Viola: r/4 B3/8 C4
+Cello: r/4 B2/8 C3
+
+bar 143
+Oboe: R
+Bassoon: r/4 Bbb2/8 Bb2
+Horn: R
+Violin: Eb5/16 C5 Bb4/8 r/4
+Violin2: C5/16 Ab4 G4/8 r/4
+Viola: r/4 Bbb3/8 Bb3
+Cello: r/4 Bbb2/8 Bb2
+
+bar 144
+Oboe: R
+Bassoon: r/4 D2/8 Eb2
+Horn: R
+Violin: Ab4/16 F4 Eb4/8 r/4
+Violin2: F4/16 D4 Eb4/8 r/4
+Viola: r/4 D3/8 Eb3
+Cello: r/4 D2/8 Eb2

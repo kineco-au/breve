@@ -1,0 +1,127 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=2/4
+MusicXMLPart: C5/4 C5
+
+bar 2
+MusicXMLPart: C#5/4 Cb5
+
+bar 3
+MusicXMLPart: Db5/4 B#4
+
+bar 4
+MusicXMLPart: D5/4 B4
+
+bar 5
+MusicXMLPart: D#5/4 Bb4
+
+bar 6
+MusicXMLPart: Eb5/4 A#4
+
+bar 7
+MusicXMLPart: E5/4 A4
+
+bar 8
+MusicXMLPart: E#5/4 Ab4
+
+bar 9
+MusicXMLPart: Fb5/4 G#4
+
+bar 10
+MusicXMLPart: F5/4 G4
+
+bar 11
+MusicXMLPart: F#5/4 Gb4
+
+bar 12
+MusicXMLPart: Gb5/4 F#4
+
+bar 13
+MusicXMLPart: G5/4 F4
+
+bar 14
+MusicXMLPart: G#5/4 Fb4
+
+bar 15
+MusicXMLPart: Ab5/4 E#4
+
+bar 16
+MusicXMLPart: A5/4 E4
+
+bar 17
+MusicXMLPart: A#5/4 Eb4
+
+bar 18
+MusicXMLPart: Bb5/4 D#4
+
+bar 19
+MusicXMLPart: B5/4 D4
+
+bar 20
+MusicXMLPart: B#5/4 Db4
+
+bar 21
+MusicXMLPart: Cb6/4 C#4
+
+bar 22
+MusicXMLPart: C6/4 C4
+
+bar 23
+MusicXMLPart: C#6/4 Cb4
+
+bar 24
+MusicXMLPart: Db6/4 B#3
+
+bar 25
+MusicXMLPart: D6/4 B3
+
+bar 26
+MusicXMLPart: D#6/4 Bb3
+
+bar 27
+MusicXMLPart: Eb6/4 A#3
+
+bar 28
+MusicXMLPart: E6/4 A3
+
+bar 29
+MusicXMLPart: E#6/4 Ab3
+
+bar 30
+MusicXMLPart: Fb6/4 G#3
+
+bar 31
+MusicXMLPart: F6/4 G3
+
+bar 32
+MusicXMLPart: F#6/4 Gb3
+
+bar 33
+MusicXMLPart: Gb6/4 F#3
+
+bar 34
+MusicXMLPart: G6/4 F3
+
+bar 35
+MusicXMLPart: G#6/4 Fb3
+
+bar 36
+MusicXMLPart: Ab6/4 E#3
+
+bar 37
+MusicXMLPart: A6/4 E3
+
+bar 38
+MusicXMLPart: A#6/4 Eb3
+
+bar 39
+MusicXMLPart: Bb6/4 D#3
+
+bar 40
+MusicXMLPart: B6/4 D3
+
+bar 41
+MusicXMLPart: B#6/4 Db3

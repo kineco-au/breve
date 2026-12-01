@@ -1,0 +1,493 @@
+breve 0.1
+title "Der Lindenbaum, from Winterreise, D. 911"
+composer "Franz Schubert"
+
+instrument Singstimme name="Singstimme" clef=treble
+instrument Pianoforte name="Pianoforte" staves=R,L clef=treble,bass
+ext midi program Singstimme=69 Pianoforte=1
+
+bar 1 key=E meter=3/4
+Singstimme: ^"Mässig" R
+Pianoforte.R: 3{cresc( pp (G#3/16 E4 G#3} 3{F#3 D#4 F#3} 3{G#3 cresc) E4 G#3} 3{B3 dim( G#4 B3} 3{A3 F#4 A3} 3{G#3 E4 G#3) dim)}
+Pianoforte.L: [E2 B2]/2.~
+
+bar 2
+Singstimme: R
+Pianoforte.R: [F#3 B3]/8. C#5/16 B4/2!acc
+Pianoforte.L: [B1 B2]/8 r r/2
+
+bar 3
+Singstimme: R
+Pianoforte.R: 3{cresc( (G#4/16 E5 G#4} 3{F#4 D#5 F#4} 3{G#4 E5 G#4 cresc)} 3{dim( B4 G#5 B4} 3{A4 F#5 A4} 3{G#4 E5 dim) G#4}
+Pianoforte.L: [E3 B3]/2.~
+
+bar 4
+Singstimme: R
+Pianoforte.R: 3{F#4/16 D#5 F#4} 3{E4 C#5 E4} 3{D#4 B4 D#4} 3{C#4 A4 C#4} 3{B3 G#4 B3} 3{A3 F#4 A3}
+Pianoforte.L: [B2 B3]/8 r/16 (C#3 (B2/4.!acc) B#2/8)
+
+bar 5
+Singstimme: R
+Pianoforte.R: 3{G#3/16 E4 G#3} 3{A3 F#4 A3} 3{_"cresc." G#3 E4 G#3} 3{A3 F#4 A3} 3{G#3 E4 G#3} 3{D4 E#4 D4)}
+Pianoforte.L: (C#3/8 B#2!acc C#3 B#2!acc C#3 B2)
+
+bar 6
+Singstimme: R
+Pianoforte.R: 3{(C#4/16 F#4 C#4} 3{[E#4 G#4] C#4 [E#4 G#4])} ([F#4 A4]/8!stacc [C#4 F#4 A4]!stacc [D#4 F#4 A4]!stacc [E4 F#4 A4]!stacc)
+Pianoforte.L: (A2/8 G#2 cresc( F#2 E2 D#2 C#2) cresc)
+
+bar 7
+Singstimme: R
+Pianoforte.R: dim( fp ([F#4 A4]/8. [E4 G#4]/32 [B3 F#4]) [B3 F#4]/2 dim)
+Pianoforte.L: B1/2.
+
+bar 8
+Singstimme: r/4 r r/8 p B4
+Singstimme lyrics: Am
+Pianoforte.R: ppp ([F#4 A4]/8. [E4 G#4]/32 [B3 F#4]) [B3 F#4]/4. p [B3 G#4 B4]/8
+Pianoforte.L: B1/2~ B1/8 [E2 E3]
+
+bar 9
+Singstimme: B4/4. G#4/8 G#4 G#4
+Singstimme lyrics: Brun- nen vor dem
+Pianoforte.R: [B3 G#4 B4]/4. ([B3 E4 G#4]/8!stacc [B3 E4 G#4]!stacc [B3 E4 G#4]!stacc)
+Pianoforte.L: [E2 E3]/4. (E2/8 G#2 B2)
+
+bar 10
+Singstimme: G#4/4 E4 r/8 E4
+Singstimme lyrics: Tho- re da
+Pianoforte.R: (([B3 E4 G#4]/4 [G#3 B3 E4])) r/8 [B3 E4]
+Pianoforte.L: E3/2 r/8 (G#2
+
+bar 11
+Singstimme: F#4/4. G#4/8 3{A4 G#4 F#4}
+Singstimme lyrics: steht ein Lin- _ den-
+Pianoforte.R: [B3 E4 F#4]/2 [B3 D#4 F#4]/4
+Pianoforte.L: B2/2) B2/4
+
+bar 12
+Singstimme: E4/2 r/8 B4
+Singstimme lyrics: baum; ich
+Pianoforte.R: [G#3 B3 E4]/8 ([G#4 B4] [E4 G#4] [G#4 B4] [F#4 A4] [B3 F#4])
+Pianoforte.L: E2/8 ([G#3 B3] [E3 G#3] [G#3 B3] [F#3 A3] [B2 F#3])
+
+bar 13
+Singstimme: B4/4. G#4/8 G#4 G#4
+Singstimme lyrics: träumt’ in sei- nem
+Pianoforte.R: [G#3 E4]/8 [B3 G#4 B4]/4 ([B3 E4 G#4]/8!stacc [B3 E4 G#4]!stacc [B3 E4 G#4]!stacc)
+Pianoforte.L: [E2 G#2 E3]/8 E3/4 (E2/8 G#2 B2)
+
+bar 14
+Singstimme: G#4/4 E4 r/8 E4
+Singstimme lyrics: Schat- ten so
+Pianoforte.R: (([B3 E4 G#4]/4 [G#3 B3 E4])) r/8 [B3 E4]
+Pianoforte.L: E3/2 r/8 (G#2
+
+bar 15
+Singstimme: F#4/4. G#4/8 3{A4 G#4 F#4}
+Singstimme lyrics: man- chen süs- _ sen
+Pianoforte.R: [B3 E4 F#4]/2 [B3 D#4 F#4]/4
+Pianoforte.L: B2/2) B2/4
+
+bar 16
+Singstimme: E4/2 r/8 E4
+Singstimme lyrics: Traum. Ich
+Pianoforte.R: [G#3 B3 E4]/8 ([G#4 B4] [E4 G#4] [G#4 B4] [F#4 A4] [E4 G#4])
+Pianoforte.L: E2/8 ([G#3 B3] [E3 G#3] [G#3 B3] [F#3 A3] [E3 G#3])
+
+bar 17
+Singstimme: F#4/4. F#4/8 F#4 F#4
+Singstimme lyrics: schnitt in sei- ne
+Pianoforte.R: [C#4 E4 F#4]/4. cresc( ([C#4 E4 F#4]/8!stacc [B3 D#4 F#4]!stacc [B3 D#4 F#4]!stacc) cresc)
+Pianoforte.L: [A#2 F#3]/4. ([A#2 F#3]/8!stacc [A2 B2 F#3]!stacc [A2 B2 F#3]!stacc)
+
+bar 18
+Singstimme: G#4/8. A4/16 B4/4. B4/8
+Singstimme lyrics: Rin- _ de so
+Pianoforte.R v1: dim( ([E4 G#4]/8. [F#4 A4]/16 dim) [G#4 B4]/4.) ([G#4 B4]/8
+Pianoforte.R v2: B3/4 B3/4. s/8
+Pianoforte.L v1: [B2 E3]/4 [B2 E3]/4. ([G#3 B3]/8
+Pianoforte.L v2: (G#2/8. F#2/16 E2/4.) s/8
+
+bar 19
+Singstimme: C#5/4. B4/8 G#4 E4
+Singstimme lyrics: man- ches lie- be
+Pianoforte.R: dim( fp [A4 C#5]/4. [G#4 B4]/8 dim) [E4 G#4] [B3 E4])
+Pianoforte.L: [A3 C#4]/4. [G#3 B3]/8 [E3 G#3] [G#2 E3])
+
+bar 20
+Singstimme: F#4/2 r/8 F#4
+Singstimme lyrics: Wort; es
+Pianoforte.R: [B3 D#4 F#4]/8. (B4/32 pp C#5 B4/8.!acc) ([E4 G#4]/16 [D#4 B4]/4!acc)
+Pianoforte.L: [B2 F#3]/8. (B3/32 C#4 B3/8.) (([E3 G#3]/16 [B2 F#3]/4))
+
+bar 21
+Singstimme: F#4/4. F#4/8 F#4 F#4
+Singstimme lyrics: zog in Freud’ und
+Pianoforte.R: [C#4 E4 F#4]/4. ([C#4 E4 F#4]/8!stacc cresc( [B3 D#4 F#4]!stacc [B3 D#4 F#4]!stacc) cresc)
+Pianoforte.L: [A#2 F#3]/4. ([A#2 F#3]/8!stacc [A2 B2 F#3]!stacc [A2 B2 F#3]!stacc)
+
+bar 22
+Singstimme: G#4/8. A4/16 B4/4 r/8 B4
+Singstimme lyrics: Lei- _ de zu
+Pianoforte.R v1: dim( ([E4 G#4]/8. [F#4 A4]/16 dim) [G#4 B4]/4.) [G#4 B4]/8
+Pianoforte.R v2: B3/4 B3/4. s/8
+Pianoforte.L v1: E3/4 [B2 E3]/4. [G#3 B3]/8
+Pianoforte.L v2: (G#2/8. F#2/16 E2/4.) s/8
+
+bar 23
+Singstimme: (E5/4 B4/8) G#4 A4/8. F#4/16
+Singstimme lyrics: ihm _ mich im- mer
+Pianoforte.R: {B4/16} dim( (([G#4 E5]/4 [G#4 B4]/8)) dim) ([E4 G#4] [F#4 A4]/8. [B3 F#4]/16)
+Pianoforte.L: {B3/16} (([G#3 E4]/4 [G#3 B3]/8)) ([E3 G#3] [F#3 A3]/8. [B2 F#3]/16)
+
+bar 24 barline=double
+Singstimme: E4/2 r/4
+Singstimme lyrics: fort.
+Pianoforte.R: [G#3 E4]/8. (G#4/32 C#5 B4/8.) ([F#4 D#5]/16 [E4 E5]/4)
+Pianoforte.L: [E2 G#2 E3]/8. (G#3/32 C#4 B3/8.!acc) ([B2 A3]/16 [E3 G#3]/4)
+
+bar 25 key=G
+Singstimme: R
+Pianoforte.R: 3{cresc( (G3/16 E4 G3} 3{F#3 D#4 F#3} 3{G3 E4 G3 cresc)} 3{dim( B3 G4 B3} 3{A3 F#4 A3} 3{G3 E4 G3) dim)}
+Pianoforte.L: [E2 B2]/2.~
+
+bar 26
+Singstimme: R
+Pianoforte.R: [F#3 B3]/8. (C5/16 B4/2!acc)
+Pianoforte.L: [B1 B2]/8 r r/4 r
+
+bar 27
+Singstimme: R
+Pianoforte.R: 3{cresc( (G4/16 E5 G4} 3{F#4 D#5 F#4} 3{G4 E5 cresc) G4} 3{dim( B4 G5 B4} 3{A4 F#5 A4} 3{G4 E5 G4) dim)}
+Pianoforte.L: [E3 B3]/2.~
+
+bar 28
+Singstimme: r/4 r r/8 B4
+Singstimme lyrics: Ich
+Pianoforte.R: [F#4 D#5]/8 r r/2
+Pianoforte.L: [B2 B3]/8. pp (C2/16 B1/2!acc)
+
+bar 29
+Singstimme: B4/4. G4/8 G4/8. G4/16
+Singstimme lyrics: musst’ auch heu- te
+Pianoforte.R: 3{([G3 B3]/8 E4 F#4)} (G4/8. B3/16) G4/8 r
+Pianoforte.L: 3{([E2 B2]/8 E3 F#3)} (G3/8.!acc B2/16) G3/8 r
+
+bar 30
+Singstimme: G4/4 E4 r/8 E4
+Singstimme lyrics: wan- dern vor-
+Pianoforte.R: 3{([G3 B3]/8 E4 F#4)} (G4/8. B3/16) G4/8 r
+Pianoforte.L: 3{([E2 B2]/8 E3 F#3)} (G3/8.!acc B2/16) G3/8 r
+
+bar 31
+Singstimme: F#4/4. G4/8 3{A4 G4 F#4}
+Singstimme lyrics: bei in tie- _ fer
+Pianoforte.R: 3{(B3/8 E4 F#4} 3{C4 E4 F#4} 3{B3 D#4 F#4)}
+Pianoforte.L: 3{(B2/8 E3 F#3} 3{C3 E3 F#3} 3{B2 D#3 F#3)}
+
+bar 32
+Singstimme: E4/2 r/8 B4
+Singstimme lyrics: Nacht, da
+Pianoforte.R: 3{([G3 B3]/8 E4 G4} B4/8.!acc G4/16 E4/8) r
+Pianoforte.L: 3{([E2 B2]/8 E3 G3} B3/8.!acc G3/16 E3/8) r
+
+bar 33
+Singstimme: B4/4. G4/8 G4 G4
+Singstimme lyrics: hab’ ich noch im
+Pianoforte.R: 3{([G3 B3]/8 E4 F#4)} (G4/8. B3/16) G4/8 r
+Pianoforte.L: 3{([E2 B2]/8 E3 F#3)} (G3/8.!acc B2/16) G3/8 r
+
+bar 34
+Singstimme: G4/4 E4 r/8 E4
+Singstimme lyrics: Dun- kel die
+Pianoforte.R: 3{([G3 B3]/8 E4 F#4)} (G4/8. B3/16) G4/8 r
+Pianoforte.L: 3{([E2 B2]/8 E3 F#3)} (G3/8.!acc B2/16) G3/8 r
+
+bar 35
+Singstimme: F#4/4. G4/8 3{A4 G4 F#4}
+Singstimme lyrics: Au- gen zu- _ ge-
+Pianoforte.R: 3{(B3/8 E4 F#4} 3{C4 E4 F#4} 3{B3 D#4 F#4)}
+Pianoforte.L: 3{(B2/8 E3 F#3} 3{C3 E3 F#3} 3{B2 D#3 F#3)}
+
+bar 36 barline=double
+Singstimme: E4/2 r/8 E4
+Singstimme lyrics: macht. Und
+Pianoforte.R: 3{([G3 B3 E4]/8 G4 B4} E5/8. B4/16 E5/8) r
+Pianoforte.L: 3{([E2 B2 E3]/8 G3 B3} E4/8.!acc B3/16 E4/8) r
+
+bar 37 key=E
+Singstimme: F#4/4. F#4/8 F#4 F#4
+Singstimme lyrics: sei- ne Zwei- ge
+Pianoforte.R: 3{(B3/8 [D#4 F#4] [E4 G#4]} [F#4 A4]/4 [B3 F#4]/8) r
+Pianoforte.L v1: 3{(B2/8 F#3 G#3} [F#3 A3]/4!acc [B2 F#3]/8) r
+Pianoforte.L v2: 3{B2/4 E3/8} s/2
+
+bar 38
+Singstimme: G#4/8. A4/16 B4/4 r/8 B4
+Singstimme lyrics: rausch- _ ten, als
+Pianoforte.R: 3{(B3/8 [E4 G#4] [F#4 A4]} [G#4 B4]/4 [E4 G#4]/8) r
+Pianoforte.L: 3{(B2/8 [E3 G#3] [F#3 A3]} [G#3 B3]/4!acc [E3 G#3]/8) r
+
+bar 39
+Singstimme: C#5/4. B4/8 G#4 E4
+Singstimme lyrics: rie- fen sie mir
+Pianoforte.R: 3{cresc( (B3/8 E4 G#4 cresc)} [A4 C#5] dim( [G#4 B4] [E4 G#4] [B3 E4]) dim)
+Pianoforte.L: 3{(B2/8 E3 G#3} [A3 C#4] [G#3 B3] [E3 G#3] [G#2 E3])
+
+bar 40
+Singstimme: F#4/2 r/8 F#4
+Singstimme lyrics: zu: komm
+Pianoforte.R: [B3 D#4 F#4]/8. (B4/32 C#5 B4/8.) ([E4 G#4]/16 [D#4 B4]/8) r
+Pianoforte.L: [B2 F#3]/8. (B3/32 C#4 B3/8.!acc) ([E3 G#3]/16 [B2 F#3]/8) r
+
+bar 41
+Singstimme: F#4/4. F#4/8 F#4 F#4
+Singstimme lyrics: her zu mir, Ge-
+Pianoforte.R: 3{(B3/8 [D#4 F#4] [E4 G#4]} [F#4 A4]/4 [B3 F#4]/8) r
+Pianoforte.L v1: 3{(B2/8 F#3 G#3} [F#3 A3]/4!acc [B2 F#3]/8) r
+Pianoforte.L v2: 3{B2/4 E3/8} s/2
+
+bar 42
+Singstimme: G#4/8. A4/16 B4/4 r/8 B4
+Singstimme lyrics: sel- _ le, hier
+Pianoforte.R: 3{(B3/8 [E4 G#4] [F#4 A4]} [G#4 B4]/4 [E4 G#4]/8) r
+Pianoforte.L: 3{(B2/8 [E3 G#3] [F#3 A3]} [G#3 B3]/4!acc [E3 G#3]/8) r
+
+bar 43
+Singstimme: (E5/4 B4/8) G#4 A4/8. F#4/16
+Singstimme lyrics: find’st _ du dei- ne
+Pianoforte.R: 3{dim( ([E4 G#4]/8 [G#4 B4] [B4 E5] dim)} [G#4 B4] [E4 G#4] [F#4 A4]/8. [B3 F#4]/16)
+Pianoforte.L: 3{([E3 G#3]/8 [G#3 B3] [B3 E4]} [G#3 B3] [E3 G#3] [F#3 A3]/8. [B2 F#3]/16)
+
+bar 44
+Singstimme: E4/2 r/4
+Singstimme lyrics: Ruh!
+Pianoforte.R: [G#3 E4]/8. (G#4/32 C#5 B4/8.) ([F#4 D#5]/16 [E4 E5]/8) r
+Pianoforte.L: [E2 G#2 E3]/8. (G#3/32 C#4 B3/8.!acc) ([B2 A3]/16 [E3 G#3]/8) r
+
+bar 45
+Singstimme: r/4 r r/8 F#4
+Singstimme lyrics: Die
+Pianoforte.R: 3{fz G3/16 E4 dim( G3} 3{F#3 D#4 F#3} 3{G3 E4 G3} 3{A#3 G4 A#3} 3{B3 F#4 B3} 3{C4 E4 C4 dim)}
+Pianoforte.L: (C2/2.
+
+bar 46
+Singstimme: F#4/4. F#4/8 F#4 A4
+Singstimme lyrics: kal- ten Win- de
+Pianoforte.R: 3{p B3/16 B4 B3} 3{r C5 C4} 3{r B4 B3} 3{r A4 A3} 3{r F#4 F#3} 3{r D#4 D#3}
+Pianoforte.L: B1/8) (C3 B2 F#2 D#2 B1)
+
+bar 47
+Singstimme: G4/4 E4 r/8 E4
+Singstimme lyrics: blie- sen mir
+Pianoforte.R: 3{fz G3/16 E4 dim( G3} 3{F#3 D#4 F#3} 3{G3 E4 G3} 3{A#3 G4 A#3} 3{B3 F#4 B3} 3{C4 E4 C4 dim)}
+Pianoforte.L: (C2/2.
+
+bar 48
+Singstimme: F#4/4. F#4/8 B4/8. A4/16
+Singstimme lyrics: grad’ in’s An- ge-
+Pianoforte.R: 3{p B3/16 B4 B3} 3{r C5 C4} 3{r B4 B3} 3{<clef=bass> r F#4 F#3} 3{r D#4 D#3} 3{r B3 B2}
+Pianoforte.L: B1/8) (C3 B2 F#2 D#2 B1)
+
+bar 49
+Singstimme: G4/2 r/8 B4
+Singstimme lyrics: sicht, der
+Pianoforte.R: 3{<clef=treble> G3/16 E4 G3} 3{F#3 D#4 F#3} 3{_"cresc." G3 E4 G3} 3{F#3 D#4 F#3} 3{G3 E4 G3} 3{F#3 D#4 F#3}
+Pianoforte.L: C2/2.~
+
+bar 50
+Singstimme: C5/4. B4/8 C5 B4
+Singstimme lyrics: Hut flog mir vom
+Pianoforte.R: 3{f G3/16 E4 G3} 3{Ab3 F4 Ab3} 3{G3 E4 G3} 3{Ab3 F4 Ab3} 3{G3 E4 G3} 3{Ab3 F4 Ab3}
+Pianoforte.L: C2/8 (C2!stacc C2!stacc C2!stacc C2!stacc C2!stacc)
+
+bar 51
+Singstimme: C5/4 C4 r/8 C4
+Singstimme lyrics: Kop- fe, ich
+Pianoforte.R: 3{G3/16 E4 G3} 3{G#3 E#4 G#3} 3{An3 F#4 A3} 3{G#3 E#4 G#3} 3{A3 F#4 A3} 3{G#3 E#4 G#3}
+Pianoforte.L: C2/2.~
+
+bar 52
+Singstimme: C4/4. C4/8 C4 C4
+Singstimme lyrics: wen- de- te mich
+Pianoforte.R: 3{_"dim." A3/16 F#4 A3} 3{Bb3 G4 Bb3} 3{A3 F#4 A3} 3{Bb3 G4 Bb3} 3{A3 F#4 A3} 3{A#3 Gn4 A#3}
+Pianoforte.L: C2/8 (C2!stacc C2!stacc C2!stacc C2!stacc C2!stacc)
+
+bar 53
+Singstimme: B3/2 r/4
+Singstimme lyrics: nicht.
+Pianoforte.R: 3{p (B3/16 G#4 cresc( B3} 3{C4 A4 C4} 3{C#4 A#4 C#4} 3{D4 B4 D4} 3{D#4 B4 D#4} 3{E4 C5 E4 cresc)}
+Pianoforte.L: B1/2 B1/4
+
+bar 54
+Singstimme: R
+Pianoforte.R: 3{dim( D#4/16 B4 D#4} 3{E4 C5 E4} 3{D#4 B4 D#4} 3{C#4 A#4 dim) C#4} 3{_"dim." C4 A4 C4} 3{B3 G#4 B3}
+Pianoforte.L: B1/2 B1/4
+
+bar 55
+Singstimme: R
+Pianoforte.R: 3{C4/16 A4 C4} 3{B3 G#4 B3} 3{A3 F#4 A3} 3{G#3 E#4 G#3} 3{A3 F#4 A3} 3{G#3 E#4 G#3}
+Pianoforte.L: B1/2 B1/4
+
+bar 56
+Singstimme: R
+Pianoforte.R: 3{A3/16 F#4 A3} 3{A#3 F#4 A#3} 3{B3 F#4 cresc( B3} 3{C4 F#4 C4} 3{B3 F#4 B3} 3{[E4 G#4] B3 cresc) [E4 G#4])}
+Pianoforte.L: B1/4. (B1/8!stacc B1!stacc B1!stacc)
+
+bar 57
+Singstimme: R
+Pianoforte.R: fp ([F#4 A4]/8. dim( [E4 G#4]/32 [B3 F#4]) [B3 F#4]/2 dim)
+Pianoforte.L: B1/2.
+
+bar 58
+Singstimme: r/4 r r/8!ferm B4
+Singstimme lyrics: Nun
+Pianoforte.R: ppp ([F#4 A4]/8. [E4 G#4]/32 [B3 F#4]) [B3 F#4]/4.!ferm r/8
+Pianoforte.L: B1/2~ B1/8!ferm r
+
+bar 59
+Singstimme: B4/4. G#4/8 G#4 G#4
+Singstimme lyrics: bin ich man- che
+Pianoforte.R: 3{pp (G#4/8!acc B4 E5} B4/8. G#4/16 B4/8) r
+Pianoforte.L v1: 3{(G#3/8 B3 E4} B3/8. G#3/16 B3/8) r
+Pianoforte.L v2: E3/2~ E3/8 B2
+
+bar 60
+Singstimme: G#4/4 E4 r/8 E4
+Singstimme lyrics: Stun- de ent-
+Pianoforte.R: 3{(G#4/8!acc B4 E5} B4/8. G#4/16 B4/8) r
+Pianoforte.L v1: 3{(G#3/8 B3 E4} B3/8. G#3/16 B3/8) r
+Pianoforte.L v2: E3/2~ E3/8 B2
+
+bar 61
+Singstimme: F#4/4. G#4/8 3{A4 G#4 F#4}
+Singstimme lyrics: fernt von je- _ nem
+Pianoforte.R: 3{(A4/8!acc B4 D#5} B4/8. A4/16 B4/8) r
+Pianoforte.L v1: 3{(A3/8 B3 D#4} B3/8. A3/16 B3/8) r
+Pianoforte.L v2: B2/2~ B2/8 B2
+
+bar 62
+Singstimme: E4/2 r/8 B4
+Singstimme lyrics: Ort, und
+Pianoforte.R: 3{(G#4/8!acc B4 E5} B4/8. G#4/16 B4/8) r
+Pianoforte.L v1: 3{(G#3/8 B3 E4} B3/8. G#3/16 B3/8) r
+Pianoforte.L v2: E3/2~ E3/8 B2
+
+bar 63
+Singstimme: B4/4. G#4/8 G#4 G#4
+Singstimme lyrics: im- mer hör’ ich’s
+Pianoforte.R: 3{(G#4/8!acc B4 E5} B4/8. G#4/16 B4/8) r
+Pianoforte.L v1: 3{(G#3/8 B3 E4} B3/8. G#3/16 B3/8) r
+Pianoforte.L v2: E3/2~ E3/8 B2!stacc
+
+bar 64
+Singstimme: G#4/4 E4 r/8 E4
+Singstimme lyrics: rau- schen: du
+Pianoforte.R: 3{(G#4/8!acc B4 E5} B4/8. G#4/16 B4/8) r
+Pianoforte.L v1: 3{(G#3/8 B3 E4} B3/8. G#3/16 B3/8) r
+Pianoforte.L v2: E3/2~ E3/8 G#2!stacc
+
+bar 65
+Singstimme: F#4/4. G#4/8 3{A4 G#4 F#4}
+Singstimme lyrics: fän- dest Ru- _ he
+Pianoforte.R: 3{(A4/8!acc B4 D#5} B4/8. A4/16 B4/8) r
+Pianoforte.L v1: 3{(A3/8 B3 D#4} B3/8. A3/16 B3/8) r
+Pianoforte.L v2: B2/2~ B2/8 B2!stacc
+
+bar 66
+Singstimme: E4/2 r/8 E4
+Singstimme lyrics: dort! Nun
+Pianoforte.R: 3{(G#4/8!acc B4 E5} B4/8. G#4/16 B4/8) r
+Pianoforte.L v1: 3{(G#3/8 B3 E4} B3/8. G#3/16 B3/8) r
+Pianoforte.L v2: E3/2~ E3/8 G#2!stacc
+
+bar 67
+Singstimme: F#4/4. F#4/8 F#4 F#4
+Singstimme lyrics: bin ich man- che
+Pianoforte.R: 3{([B3 B4]/8!acc [D#4 D#5] [F#4 F#5]} [D#4 D#5]/8. [B3 B4]/16 [D#4 D#5]/8) r
+Pianoforte.L: [A2 B2 D#3 F#3]/2 r/8 B2!stacc
+
+bar 68
+Singstimme: G#4/8. A4/16 B4/8 r r B4
+Singstimme lyrics: Stun- _ de ent-
+Pianoforte.R: 3{([B3 B4]/8!acc [E4 E5] [G#4 G#5]} [E4 E5]/8. [B3 B4]/16 [E4 E5]/8) r
+Pianoforte.L: [G#2 B2 E3 G#3]/2 r/8 G#2!stacc
+
+bar 69
+Singstimme: C#5/4. B4/8 G#4 E4
+Singstimme lyrics: fernt von je- nem
+Pianoforte.R: 3{cresc( (B3/8 E4 G#4 cresc)} fp [A4 C#5] dim( [G#4 B4] [E4 G#4] [B3 E4]) dim)
+Pianoforte.L: 3{(B2/8 E3 G#3} [A3 C#4] [G#3 B3] [E3 G#3] [G#2 E3])
+
+bar 70
+Singstimme: F#4/2 r/8 F#4
+Singstimme lyrics: Ort, und
+Pianoforte.R: [B3 D#4 F#4]/8. (B4/32 C#5 B4/8.) ([E4 G#4]/16 [D#4 B4]/8) r
+Pianoforte.L: [B2 F#3]/8. (B3/32 C#4 B3/8.!acc) ([E3 G#3]/16 [B2 F#3]/4)
+
+bar 71
+Singstimme: F#4/4. F#4/8 F#4 F#4
+Singstimme lyrics: im- mer hör’ ich’s
+Pianoforte.R: 3{([B3 B4]/8!acc [D#4 D#5] [F#4 F#5]} [D#4 D#5]/8. [B3 B4]/16 [D#4 D#5]/8) r
+Pianoforte.L: [A2 B2 D#3 F#3]/2 r/8 B2!stacc
+
+bar 72
+Singstimme: G#4/8. A4/16 B4/4 r/8 B4
+Singstimme lyrics: rau- _ schen: du
+Pianoforte.R: 3{([B3 B4]/8!acc [E4 E5] [G#4 G#5]} [E4 E5]/8. [B3 B4]/16 [E4 E5]/8) r
+Pianoforte.L: [G#2 B2 E3 G#3]/2 r/8 G#2!stacc
+
+bar 73
+Singstimme: (E5/4 B4/8) G#4 A4 F#4
+Singstimme lyrics: fän- _ dest Ru- he
+Pianoforte.R: 3{dim( ([E4 G#4]/8 [G#4 B4] [B4 E5])} ([G#4 B4] [E4 G#4] [F#4 A4] [B3 D#4 F#4]) dim)
+Pianoforte.L: 3{([B2 E3 G#3]/8 [G#3 B3] [B3 E4])} ([G#3 B3] [E3 G#3] [F#3 A3] [A2 B2 D#3 F#3])
+
+bar 74
+Singstimme: B4/2 r/8 B4
+Singstimme lyrics: dort, du
+Pianoforte.R: fp [B3 E4 G#4 B4]/4~ 3{cresc( [B3 E4 G#4 B4]/8 (B4 E5 cresc)} 3{dim( G#5 E5 B4) dim)}
+Pianoforte.L: [G#2 B2 E3 G#3]/4~ 3{([G#2 B2 E3 G#3]/8 B3 E4} 3{G#4 E4 B3)}
+
+bar 75
+Singstimme: (E5/4 B4/8) G#4 3{B4 A4 F#4}
+Singstimme lyrics: fän- _ dest Ru- _ he
+Pianoforte.R: 3{cresc( ([E4 G#4]/8 [G#4 B4] [B4 E5] cresc)} dim( [G#4 B4] [E4 G#4] [F#4 A4]/8. dim) [B3 F#4]/16)
+Pianoforte.L: 3{([E3 G#3]/8 [G#3 B3] [B3 E4]} [G#3 B3] [E3 G#3] [F#3 A3]/8. [B2 F#3]/16)
+
+bar 76
+Singstimme: E4/2 r/8 r
+Singstimme lyrics: dort!
+Pianoforte.R: E4/8. (G#4/32 C#5 B4/8.) ([F#4 D#5]/16 [E4 E5]/8) r
+Pianoforte.L: [E2 G#2 E3]/8. (G#3/32 C#4 B3/8.!acc) ([B2 A3]/16 [E3 G#3]/8) r
+
+bar 77
+Singstimme: R
+Pianoforte.R: 3{pp (G#3/16 cresc( E4 G#3} 3{F#3 D#4 F#3} 3{G#3 E4 G#3 cresc)} 3{dim( B3 G#4 B3} 3{A3 F#4 A3} 3{G#3 E4 G#3) dim)}
+Pianoforte.L: [E2 B2]/2.~
+
+bar 78
+Singstimme: R
+Pianoforte.R: [F#3 B3]/8. (C#5/16 B4/2!acc)
+Pianoforte.L: [B1 B2]/8 r r/4 r
+
+bar 79
+Singstimme: R
+Pianoforte.R: 3{cresc( (G#4/16 E5 G#4} 3{F#4 D#5 F#4} 3{G#4 E5 G#4 cresc)} 3{dim( B4 G#5 B4} 3{A4 F#5 A4} 3{G#4 E5 G#4) dim)}
+Pianoforte.L: [E3 B3]/2.~
+
+bar 80
+Singstimme: R
+Pianoforte.R: 3{(F#4/16 D#5 F#4} 3{E4 C#5 E4} 3{D#4 B4 D#4} 3{_"dim" C#4 A4 C#4} 3{B3 G#4 B3} 3{A3 F#4 A3)}
+Pianoforte.L: [B2 B3]/8. (C#3/16 (B2/4.!acc) B#2/8!acc)
+
+bar 81
+Singstimme: R
+Pianoforte.R: 3{(G#3/16 E4 G#3} 3{A3 F#4 A3} 3{_"dim." G#3 E4 G#3} 3{[D#4 F#4] B3 [D#4 F#4]} 3{[E4 G#4] B3 [E4 G#4]} 3{[D#4 F#4] A3 [D#4 F#4])}
+Pianoforte.L: (C#3/8 B#2!acc C#3 B2 G#2 B2)
+
+bar 82 barline=final
+Singstimme: R
+Pianoforte.R: ([A3 D#4 F#4]/4 [G#3 B3 E4]/2!ferm)
+Pianoforte.L: (B2/4 E3/2!ferm)

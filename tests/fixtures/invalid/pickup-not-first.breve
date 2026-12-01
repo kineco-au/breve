@@ -1,0 +1,6 @@
+% expect 5:1: bar 0: only the first bar of a movement may be bar 0
+bar 1  key=C  meter=4/4
+Vn: C5/1
+
+bar 0
+Vn: D5/1

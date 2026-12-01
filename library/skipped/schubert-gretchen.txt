@@ -1,0 +1,11 @@
+skipped work-number
+skipped creator (arranger)
+skipped creator (lyricist)
+skipped rights
+skipped cautionary accidental, bar 47, SingstimmeVo
+skipped cautionary accidental, bar 26, Pianoforte
+skipped cautionary accidental, bar 97, Pianoforte
+skipped tie or glissando to no matching note, bar 71
+skipped tie or glissando to no matching note, bar 91
+layout stem × 2367
+layout beam × 2994

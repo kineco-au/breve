@@ -1,0 +1,17 @@
+<svg viewBox="0 0 2100 2970" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="v1">
+   <desc>Engraved by Verovio 6.4.1</desc>
+   <style type="text/css">#v1 g.ending, #v1 g.fing, #v1 g.reh, #v1 g.tempo {font-weight:bold;}#v1 g.dir, #v1 g.dynam, #v1 g.mNum {font-style:italic;}#v1 g.label {font-weight:normal;}#v1 ellipse, #v1 path, #v1 polygon, #v1 polyline, #v1 rect {stroke:currentColor}#v1 g.cursor {fill:dodgerblue; color:dodgerblue;}#v1 g.cursor.chord {fill:limegreen; color:limegreen;}#v1 g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, serif" viewBox="0 0 21000 29700">
+      <g class="page-margin" transform="translate(500, 500)">
+         <g id="mdiv" class="mdiv pageMilestone" />
+         <g id="score" class="score pageMilestone" />
+         <g id="v2" class="system">
+            <g id="section" class="section placeholder systemMilestone" />
+            <g id="v3" class="systemMilestoneEnd section" />
+         </g>
+         <g id="v4" class="pageMilestoneEnd score" />
+         <g id="v5" class="pageMilestoneEnd mdiv" />
+         <g id="v6" class="pgHead" />
+      </g>
+   </svg>
+</svg>

@@ -1,0 +1,16 @@
+% report: 1 × none barline (bar 2 on MusicXMLPart); 1 × C clef (bar 3 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: R
+
+bar 2 len=1/2
+MusicXMLPart: C5/4 C5
+
+bar 3 len=1/2
+MusicXMLPart: C5/4 C5
+
+bar 4 barline=final
+MusicXMLPart: C5/4 C5 C5 C5

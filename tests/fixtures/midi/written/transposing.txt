@@ -1,0 +1,49 @@
+Parallel Metrical(u15(480))
+track 0
+  0 time 4/4
+  0 key -1 false
+  0 tempo 120.0
+  1920 key 7 false
+  1920 end
+track 1
+  0 name Flute
+  0 program 0 74
+  0 on 0 77 80
+  480 off 0 77
+  480 on 0 81 80
+  960 off 0 81
+  960 on 0 84 80
+  1440 off 0 84
+  1440 on 0 81 80
+  1920 off 0 81
+  1920 on 0 85 80
+  2880 off 0 85
+  2880 on 0 77 80
+  3840 off 0 77
+  3840 end
+track 2
+  0 name Clarinet in Bb
+  0 program 1 72
+  0 on 1 69 80
+  480 off 1 69
+  480 on 1 72 80
+  960 off 1 72
+  960 on 1 77 80
+  1440 off 1 77
+  1440 on 1 72 80
+  1920 off 1 72
+  1920 on 1 65 80
+  2880 off 1 65
+  2880 on 1 68 80
+  3840 off 1 68
+  3840 end
+track 3
+  0 name Horn in F
+  0 program 2 61
+  0 on 2 65 80
+  960 off 2 65
+  960 on 2 60 80
+  1920 off 2 60
+  1920 on 2 61 80
+  3840 off 2 61
+  3840 end

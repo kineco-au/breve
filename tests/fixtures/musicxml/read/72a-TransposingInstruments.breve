@@ -1,0 +1,16 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument BbTpt name="Trumpet in Bb" abbr="Bb Tpt." clef=treble sounds=-M2
+instrument Hn name="Horn in Eb" abbr="Hn." clef=treble sounds=-M6
+instrument Piano name="Piano" clef=treble
+
+bar 1 key=C meter=4/4
+BbTpt: C4/4 D4 E4 F4
+Hn: C4/4 D4 E4 F4
+Piano: C4/4 D4 E4 F4
+
+bar 2 barline=final
+BbTpt: G4/4 A4 B4 C5
+Hn: G4/4 A4 B4 C5
+Piano: G4/4 A4 B4 C5

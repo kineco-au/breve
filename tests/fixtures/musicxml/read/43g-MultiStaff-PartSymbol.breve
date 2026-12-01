@@ -1,0 +1,16 @@
+% report: 1 layout element not kept
+breve 0.1
+
+instrument Test name="Test" staves=S1,S2,S3,S4 clef=treble,treble,bass,bass
+
+bar 1 key=C meter=4/4
+Test.S1: R
+Test.S2: R
+Test.S3: R
+Test.S4: R
+
+bar 2 barline=final
+Test.S1: R
+Test.S2: R
+Test.S3: R
+Test.S4: R

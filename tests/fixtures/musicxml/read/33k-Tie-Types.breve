@@ -1,0 +1,17 @@
+% report: 4 × tie or glissando to no matching note (bars 1, 2); 15 layout elements not kept
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+
+bar 1 key=C meter=4/4
+P1 v1: G4/4 A4 B4 A#4
+P1 v2: s/4 G4/8 F#4 G4/4 C#4/8 r
+
+bar 2
+P1: Bb4/4 r r/8 E4 G4 C5~
+
+bar 3
+P1: [E4 G4 C5]/2 r
+
+bar 4 barline=final
+P1: r/4 G5/8 r r/2

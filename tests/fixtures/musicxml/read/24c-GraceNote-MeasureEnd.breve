@@ -1,0 +1,7 @@
+% report: 1 × grace notes at the end of a measure (bar 1 on MusicXMLPart); 4 layout elements not kept
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: E5/2 E5

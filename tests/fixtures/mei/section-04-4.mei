@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title/>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv xml:id="mdiv">
+        <score xml:id="score">
+          <scoreDef xml:id="scoredef">
+            <pgHead func="first"/>
+            <pgHead func="all">
+              <rend halign="right" valign="top">
+                <num label="page">#</num>
+              </rend>
+            </pgHead>
+            <staffGrp xml:id="staffgrp">
+              <staffDef xml:id="staffdef-1" n="1" lines="5" clef.shape="G" clef.line="2">
+                <label xml:id="label-1">Violin</label>
+              </staffDef>
+              <staffGrp xml:id="staffgrp-2" symbol="brace" bar.thru="true">
+                <label xml:id="label-grp-2">Piano</label>
+                <staffDef xml:id="staffdef-2" n="2" lines="5" clef.shape="G" clef.line="2"/>
+                <staffDef xml:id="staffdef-3" n="3" lines="5" clef.shape="F" clef.line="4"/>
+              </staffGrp>
+            </staffGrp>
+          </scoreDef>
+          <section xml:id="section"/>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

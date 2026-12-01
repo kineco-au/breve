@@ -1,0 +1,6 @@
+bar 9  key=D  meter=4/4
+tempo:   @1 tempo=72 "Andante"
+chords:  @1 D  @3 G/B
+Vn:      mp "dolce" A4/2!tr B4/4!turn C#5
+Pf.R:    [D4 F#4 A4]/2 [D4 G4 B4]
+Pf.L:    D3/2 B2

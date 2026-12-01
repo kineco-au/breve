@@ -1,0 +1,38 @@
+//! Parser, model and converters for the Breve music notation.
+
+mod beam;
+pub mod edit;
+pub mod export;
+pub mod import;
+pub mod layout;
+pub mod mei;
+pub mod midi;
+pub mod model;
+pub mod musicxml;
+pub mod parse;
+mod part;
+pub mod print;
+pub mod spell;
+pub mod validate;
+mod xml;
+
+pub use parse::{ErrorKind, ParseError, parse};
+pub use part::{PartError, part};
+pub use print::{PrintError, print, print_bars, print_range, print_staves};
+pub use spell::{BarContext, SpellError, SpellKind, spell};
+pub use validate::{Problem, ProblemKind, validate};
+
+/// The version of the Breve language this library implements.
+pub fn language_version() -> &'static str {
+    "0.1"
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn implements_spec_version() {
+        assert_eq!(language_version(), "0.1");
+    }
+}

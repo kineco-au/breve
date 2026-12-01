@@ -1,0 +1,3 @@
+% expect 3:5: bar 1: the first event on a line needs a duration
+bar 1  key=C  meter=4/4
+Vn: C5 D5 E5 F5

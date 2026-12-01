@@ -1,0 +1,8 @@
+bar 10  key=D  meter=4/4
+tempo:  @3 rit( to=56
+
+bar 11
+tempo:  @4 !ferm
+
+bar 12
+tempo:  @1 rit) a-tempo

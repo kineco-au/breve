@@ -1,0 +1,18 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+
+bar 1 key=C meter=15/8
+P1: A5/4. A5 [D5 F5 A5] A5 A5
+P1 lyrics: A B C D E
+
+bar 2 meter=9/8
+P1: A5/4. A5 A5
+P1 lyrics: F G H
+
+bar 3 meter=12/8
+P1: A5/4. A5 A5 A5
+P1 lyrics: I1 J1 K1 L1
+P1 lyrics 2: I2 J2 K2 L2
+P1 lyrics 3: I3 J3 K3 L3

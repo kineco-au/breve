@@ -1,0 +1,43 @@
+% report: 1 × dotted barline (bar 3 on MusicXMLPart); 1 × heavy barline (bar 5 on MusicXMLPart); 1 × heavy-light barline (bar 8 on MusicXMLPart); 1 × heavy-heavy barline (bar 9 on MusicXMLPart); 1 × tick barline (bar 10 on MusicXMLPart); 1 × short barline (bar 11 on MusicXMLPart); 1 × none barline (bar 12 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: R
+
+bar 2
+MusicXMLPart: R
+
+bar 3
+MusicXMLPart: R
+
+bar 4 barline=dashed
+MusicXMLPart: R
+
+bar 5
+MusicXMLPart: R
+
+bar 6 barline=double
+MusicXMLPart: R
+
+bar 7 barline=final
+MusicXMLPart: R
+
+bar 8
+MusicXMLPart: R
+
+bar 9
+MusicXMLPart: R
+
+bar 10
+MusicXMLPart: R
+
+bar 11
+MusicXMLPart: R
+
+bar 12
+MusicXMLPart: R
+
+bar 13
+MusicXMLPart: R

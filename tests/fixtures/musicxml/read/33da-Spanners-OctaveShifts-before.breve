@@ -1,0 +1,10 @@
+% report: 4 × octave shift other than 8 (bar 1 on MusicXMLPart); 11 layout elements not kept
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: A4/8 C5 A6 C3 B2 8va( A5 A5 8va) 8vb( B3/16 C4 8vb)
+
+bar 2 barline=final
+MusicXMLPart: C5/1

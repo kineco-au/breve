@@ -1,0 +1,39 @@
+breve 0.1
+
+instrument Vn name="Violin" clef=treble
+
+bar 1 key=C meter=4/4 rehearsal=A
+Vn: C5/2 E5
+
+bar 2 barline=double
+Vn: G5/1
+
+bar 3 label=segno repeat=start
+Vn: A5/4 G5 F5 E5
+
+bar 4 repeat=end
+Vn: D5/2 G5
+
+bar 5 rehearsal=B repeat=start
+Vn: E5/4 F5 G5 A5
+
+bar 6 repeat=end passes=1
+Vn: B5/2 G5
+
+bar 7 passes=2
+Vn: A5/2 F5
+
+bar 8 exit=coda
+Vn: E5/4 D5 C5/2
+
+bar 9 goto=segno then=coda barline=double
+Vn: D5/1
+
+bar 10 label=coda repeat=start
+Vn: C6/2 G5
+
+bar 11 repeats=3
+Vn: E5/2 C5
+
+bar 12 barline=final
+Vn: C5/1

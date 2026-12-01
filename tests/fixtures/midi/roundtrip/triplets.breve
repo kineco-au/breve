@@ -1,0 +1,13 @@
+breve 0.1
+
+instrument Flute name="Flute" clef=treble
+
+bar 1 key=F meter=2/4
+tempo: @1 tempo=100
+Flute: mf 3{F5/8 G5 A5} Bb5/4
+
+bar 2
+Flute: A5/8 G5/8 3{F5/8 E5 D5}
+
+bar 3
+Flute: C5/2

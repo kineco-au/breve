@@ -1,0 +1,11 @@
+breve 0.1
+
+instrument Fl name="Flute" clef=treble
+instrument Ob name="Oboe" clef=treble
+instrument Vn1 name="Violin I" clef=treble
+instrument Vn2 name="Violin II" clef=treble
+instrument Va name="Viola" clef=alto
+instrument Vc name="Cello" clef=bass
+group Fl Ob
+group Vn1 Vn2 Va Vc
+subgroup Vn1 Vn2

@@ -1,0 +1,10 @@
+% report: 1 × composite time signature (bar 3 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=3/8
+MusicXMLPart: B4/4.
+
+bar 3 meter=1/8 len=5/8 barline=final
+MusicXMLPart: B4/8 B4/2

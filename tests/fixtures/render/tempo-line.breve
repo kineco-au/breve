@@ -1,0 +1,7 @@
+bar 1 key=C meter=4/4
+tempo: @1 tempo=96 "Allegro" @3 rit( to=72
+Vn: C5/1
+
+bar 2
+tempo: @1 rit) a-tempo @4 !ferm
+Vn: D5/1

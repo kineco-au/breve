@@ -1,0 +1,3 @@
+% expect 3:5: bar 1: R shares its line with another event
+bar 1  key=C  meter=4/4
+Vn: R C5/1

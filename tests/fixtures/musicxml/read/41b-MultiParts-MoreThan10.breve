@@ -1,0 +1,45 @@
+% report: 1 layout element not kept
+breve 0.1
+
+instrument P0 name="P0" clef=treble
+instrument P1 name="P1" clef=treble
+instrument P2 name="P2" clef=treble
+instrument P3 name="P3" clef=treble
+instrument P4 name="P4" clef=treble
+instrument P5 name="P5" clef=treble
+instrument P6 name="P6" clef=treble
+instrument P7 name="P7" clef=treble
+instrument P8 name="P8" clef=treble
+instrument P9 name="P9" clef=treble
+instrument P10 name="P10" clef=treble
+instrument P11 name="P11" clef=treble
+instrument P12 name="P12" clef=treble
+instrument P13 name="P13" clef=treble
+instrument P14 name="P14" clef=treble
+instrument P15 name="P15" clef=treble
+instrument P16 name="P16" clef=treble
+instrument P17 name="P17" clef=treble
+instrument P18 name="P18" clef=treble
+instrument P19 name="P19" clef=treble
+
+bar 1 key=C meter=4/4
+P0: R
+P1: R
+P2: R
+P3: R
+P4: R
+P5: R
+P6: R
+P7: R
+P8: R
+P9: R
+P10: R
+P11: R
+P12: R
+P13: R
+P14: R
+P15: R
+P16: R
+P17: R
+P18: R
+P19: R

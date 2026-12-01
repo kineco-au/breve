@@ -1,0 +1,10 @@
+% report: 2 × key without fifths (bars 1, 2 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=2/4
+MusicXMLPart: C4/2
+
+bar 2 barline=final
+MusicXMLPart: C4/2

@@ -1,0 +1,20 @@
+% report: 4 × note overlapping the one before in its voice (bars 3, 5 on MusicXMLPart); 4 × gap Breve cannot spell (bars 3, 5); 2 × a voice's bar Breve cannot spell, read as a whole-bar rest (bars 3, 5 on MusicXMLPart); 61 layout elements not kept
+% break: system before bar 4
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: 3{C5/8 C5 C5} 3{C5/4. C5 C5}
+
+bar 2
+MusicXMLPart: 3{C5/8 C5 C5} 3{C5/4. C5 C5}
+
+bar 3
+MusicXMLPart: R
+
+bar 4
+MusicXMLPart: 3{C5/8 C5 C5} 3{C5/4. C5 C5}
+
+bar 5 barline=final
+MusicXMLPart: R

@@ -1,0 +1,55 @@
+% report: 3 × a voice's bar Breve cannot spell, read as a whole-bar rest (bars 10, 14, 16 on MusicXMLPart); 8 layout elements not kept
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part"
+
+bar 1 key=C meter=1/8
+MusicXMLPart: C5/8
+
+bar 2
+MusicXMLPart: R
+
+bar 3 meter=2/8
+MusicXMLPart: C5/4
+
+bar 4
+MusicXMLPart: R
+
+bar 5 meter=3/4
+MusicXMLPart: C5/2.
+
+bar 6
+MusicXMLPart: R
+
+bar 7 meter=4/4
+MusicXMLPart: C5/1
+
+bar 8
+MusicXMLPart: R
+
+bar 9 meter=5/16
+MusicXMLPart: C5/4 C5/16
+
+bar 10
+MusicXMLPart: R
+
+bar 11 meter=7/8
+MusicXMLPart: C5/2..
+
+bar 12
+MusicXMLPart: R
+
+bar 13 meter=9/8
+MusicXMLPart: C5/1 C5/8
+
+bar 14
+MusicXMLPart: R
+
+bar 15 meter=31/8 len=1/16
+MusicXMLPart: C5/16
+
+bar 16
+MusicXMLPart: R
+
+bar 17 meter=2/2
+MusicXMLPart: C5/1

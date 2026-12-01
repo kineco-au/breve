@@ -1,0 +1,8 @@
+% report: 2 × rights
+breve 0.1
+composer "Joe User"
+
+instrument MusicXMLPart name="MusicXML Part"
+
+bar 1 key=C meter=4/4 barline=final
+MusicXMLPart: R

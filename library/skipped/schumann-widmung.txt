@@ -1,0 +1,20 @@
+skipped movement-number
+skipped work-number
+skipped creator (arranger)
+skipped creator (lyricist)
+skipped rights
+skipped notehead none, bar 20, Voice
+skipped notehead none, bar 20, Voice
+skipped notehead none, bar 20, Voice
+skipped notehead none, bar 20, Voice
+skipped notehead none, bar 20, Voice
+skipped inverted-mordent, bar 4, Piano
+skipped cautionary accidental, bar 29, Piano
+skipped inverted-mordent, bar 32, Piano
+skipped slur across voices or on grace notes, bar 5, Piano.L
+skipped words "ritard." between notes, bar 13, Piano.R
+skipped words "♯" between notes, bar 20, Voice
+skipped slur across voices or on grace notes, bar 26, Piano.R
+skipped slur across voices or on grace notes, bar 33, Piano.L
+layout stem × 1196
+layout beam × 481

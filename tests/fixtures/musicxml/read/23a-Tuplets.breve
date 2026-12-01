@@ -1,0 +1,7 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=14/4 barline=final
+MusicXMLPart: 3{C4/4 D4 E4} 3{F4 G4 A4} 3{B4 C5 D5} 4:2{E5 F5 G5 A5} 4:1{B5 C6 C6 B5} 7:3{A5 G5 F5 E5 D5 C5 B4} 6:2{A4 G4 F4 E4 D4 C4}

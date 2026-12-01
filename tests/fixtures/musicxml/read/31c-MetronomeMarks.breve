@@ -1,0 +1,15 @@
+% report: 2 × metronome (bars 1, 2 on P1)
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+
+bar 1 key=C meter=4/4
+tempo: @1 tempo=150
+P1: C5/4 C5 C5 C5
+
+bar 2
+P1: C5/4 C5 C5 C5
+
+bar 3 barline=final
+tempo: @2 tempo=116
+P1: C5/4 C5 C5 C5

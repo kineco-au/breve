@@ -1,0 +1,16 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: A4/4 A4 A4 A4
+MusicXMLPart lyrics: Tra- la- li Ja!
+
+bar 2
+MusicXMLPart: A4/4 A4 A4 A4
+MusicXMLPart lyrics: _ Tra- _ ra!
+
+bar 3 barline=final
+MusicXMLPart: A4/4 A4 A4/2
+MusicXMLPart lyrics: _ Bah! _

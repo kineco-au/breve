@@ -1,0 +1,1668 @@
+% skipped: aftertouch, bar 158
+% skipped: aftertouch, bar 164
+% skipped: aftertouch, bar 198
+% skipped: aftertouch, bar 210
+% skipped: aftertouch, bar 279
+% skipped: aftertouch, bar 315
+% skipped: aftertouch, bar 316
+% skipped: aftertouch, bar 318
+breve 0.1
+title "sforzando VST_x64"
+
+instrument Piano name="Acoustic Grand Piano" staves=R,L clef=treble,bass
+
+bar 1 key=Cm meter=4/4
+Piano.R: R
+Piano.L: r/2 r/4 ped( p G3~ ped)
+
+bar 2
+Piano.R v1: 3{r/4 p D4/8~} D4/4~ D4/2~
+Piano.R v2: r/4 r/16 mp G4~ G4/8 D5 Eb5/16 r D5/8 Eb5/16 r
+Piano.L v1: G3/8 r r/4 r/2
+Piano.L v2: pp B3/4 r r/2
+
+bar 3
+Piano.R v1: D4/1
+Piano.R v2: p D5/16 C5~ C5/8 D5/8. C5/16~ C5/4 Bb4~
+Piano.L: R
+
+bar 4
+Piano.R v1: 3{r/16 Ab4/4~ Ab4/16} 3{r/4 r/16 G4~} G4/8. r/16 3{r Eb4/4~ Eb4/16~}
+Piano.R v2: 3{Bb4/16 r/4 r/16} r/4 r r
+Piano.L: r/2 r/4 r/16 C3~ C3/8~
+
+bar 5
+Piano.R: Eb4/8 r 3{r/4 r/16 pp G4~} G4/8. r/16 Ab4/8 r
+Piano.L v1: C3/4 ped( G3/8. r/16 r/2
+Piano.L v2: r/16 pppp Eb3~ Eb3/8 r/4 r/2
+
+bar 6
+Piano.R v1: p G4/16 r G4/8~ G4/4 D4/2~
+Piano.R v2: r/2 r/8 mp D5 Eb5/16 r D5/8
+Piano.L v1: r/8 r/16 pp G3~ G3/4 r/2
+Piano.L v2: r/4 r/8 pp B3~ B3 r r/4
+
+bar 7
+Piano.R v1: D4/2~ D4/8. Ab5/16 r G5~ G5/8~
+Piano.R v2: Eb5/16 D5~ D5 F5~ F5 G5~ G5 Ab5 r G5~ G5 r r/4
+Piano.L: r/2 r/4 r/16 pppp F3~ ped) F3/8~
+
+bar 8
+Piano.R: G5/8 r ped( mp C4 F4~ F4/16 r r/8 r/4
+Piano.L v1: F3/4 r r/2
+Piano.L v2: p Ab3/4~ Ab3/16 r r/8 r/2
+
+bar 9
+Piano.R: r/8 p F4/16 ped) r r/4 Eb4/2
+Piano.L v1: r/2 p Eb3/4~ 3{Eb3/4.}
+Piano.L v2: r/2 r/4 3{r/8 pp Ab3/4~}
+
+bar 10
+Piano.R v1: pp C4/1~
+Piano.R v2: r/4 p Ab4 r/2
+Piano.L v1: R
+Piano.L v2: Ab3/8 r r/4 r/2
+
+bar 11
+Piano.R v1: C4/2 3{r/16 p F4/4~ F4/16~} F4/4
+Piano.R v2: r/8 mp Ab4 r/4 r r
+Piano.L v1: r/2 ped( F3 ped)
+Piano.L v2: r/2 r/4 pppp Ab3~
+
+bar 12
+Piano.R v1: ppp C4/1~
+Piano.R v2: r/4 p Ab4/8 r r/4 r/8 r/16 F5
+Piano.L v1: R
+Piano.L v2: Ab3/16 r r/8 r/4 r/2
+
+bar 13
+Piano.R: C4/4. p Eb4/8~ Eb4/4 r/8 C4~
+Piano.L v1: r/4 r/8 ped( Eb3~ ped) Eb3/4~ Eb3/16 r r/8
+Piano.L v2: r/2 r/8 r/16 p Ab3~ Ab3/4
+
+bar 14
+Piano.R v1: C4/1~
+Piano.R v2: r/8 Eb4~ Eb4/4~ Eb4/4. Eb5/8~
+Piano.R v3: r/2 r/4 r/8 ppp Eb4~
+Piano.L: R
+
+bar 15
+Piano.R v1: C4/1
+Piano.R v2: Eb5/16 r r/8 r/4 r/2
+Piano.R v3: Eb4/8 r r/4 r/2
+Piano.L: R
+
+bar 16
+Piano.R v1: r/4 3{r mp D4/8~} D4/4~ 3{D4/8 D5/16 r D5 r}
+Piano.R v2: r/4 r r/16 mp G4~ G4 B4~ 3{B4/8 r/4}
+Piano.L v1: r/16 ped( G3~ ped) G3/8~ G3 r r/4 r/8 r/16 G3~
+Piano.L v2: r/4 pp B3 r/2
+
+bar 17
+Piano.R v1: r/4 p D4~ D4~ 3{D4/4.~}
+Piano.R v2: r/4 r/8 D5 Eb5 D5/16 Eb5~ 3{Eb5 D5/8 C5 r/16}
+Piano.L v1: G3/4 r r/2
+Piano.L v2: r/8 p B3~ B3/16 r r/8 r/2
+
+bar 18
+Piano.R v1: D4/4~ 3{D4~ D4/16 G4~} G4/8 Ab4~ 3{Ab4 Bb4/4~}
+Piano.R v2: r/8 r/16 p Bb4 3{Ab4/4~ Ab4/16 r} r/4 r
+Piano.L: r/2 r/4 r/8 r/16 ped( C3~ ped)
+
+bar 19
+Piano.R v1: 3{Bb4/4.} r/4 3{r/16 mp G4/4~ G4/16} F4 r r/8
+Piano.R v2: 3{r/4 mp Ab4/8~} Ab4 r r/4 r
+Piano.L v1: C3/4~ 3{C3/8 ped( G3/4~} G3/2~
+Piano.L v2: r/8 Eb3~ 3{Eb3/4 r/8} r/2
+
+bar 20
+Piano.R: r/16 p F4~ F4/8~ F4 r G4 r r/16 Ab4 r/8
+Piano.L: G3/2. r/4
+
+bar 21
+Piano.R v1: r/8 G4~ G4/4~ G4/16 D4 r G4~ G4/8 r/16 D5
+Piano.R v2: r/2 r/4 p B4/8. r/16
+Piano.L v1: 3{r/4 G3/8~ ped)} G3/4 r/2
+Piano.L v2: r/4 r/8 ppp B3~ B3 r r/4
+
+bar 22
+Piano.R v1: G4/8 B4 D5/4 r/16 D6 G4/8~ G4/16 B4~ B4 D5~
+Piano.R v2: r/4 r/8 G5~ G5/16 r r/8 r/4
+Piano.L: R
+
+bar 23
+Piano.R v1: D5/2~ D5/8. pp Bb5/16 Ab5/8 G5
+Piano.R v2: mp D6/8 Eb6/16 D6 Eb6 [D6 Eb6] Eb6 r C6/8 r r/4
+Piano.R v3: r/4 r/8 p D6 r/2
+Piano.L: R
+
+bar 24
+Piano.R v1: p Ab5/16 r G5/8~ G5/16 r r C4~ 3{C4/8 F4/4~} 3{F4/16 C5/8 F4/8.~}
+Piano.R v2: r/2 3{r/4 Ab4/8~} 3{Ab4/16 r/4 r/16}
+Piano.L v1: r/8 ped( pppp F3~ ped) F3/4 r/2
+Piano.L v2: r/4 pp Ab3 r/2
+
+bar 25
+Piano.R v1: F4/16 r D5 r F5/4 C6/8 F5 3{Ab5/4 C6/8~}
+Piano.R v2: p Ab4/8 C5~ C5/4~ C5~ 3{C5/4.}
+Piano.R v3: r/4 r/8 Ab5 r/4 r
+Piano.L: R
+
+bar 26
+Piano.R v1: 3{C6/8 Ab5/4} C6/8. Ab5/16~ 3{Ab5 r C6/8. r/16} r F4~ F4/8~
+Piano.R v2: r/4 r r r/8 pppp B5~
+Piano.L: R
+
+bar 27
+Piano.R v1: F4/4 3{r/8 F5/4~} F5/8 D6~ D6/16 B5~ B5 D6~
+Piano.R v2: B5/8. p D5/16~ 3{D5/4.~} D5/2~
+Piano.R v3: r/16 B4~ B4/8~ 3{B4 r/4} B5/8 r r/4
+Piano.L: R
+
+bar 28
+Piano.R v1: D6/8 B5~ 3{B5/16 D6/4 B5/16~} B5/8 D6 r/16 B5~ B5 D6~
+Piano.R v2: D5/4~ 3{D5/4.~} D5/4~ D5/16 r r/8
+Piano.L: R
+
+bar 29
+Piano.R v1: D6/8 ppp B5/16 r r D6 r/8 3{r Eb6/4~} Eb6~
+Piano.R v2: r/2 3{r/4 r/16 mp F4~} F4/4~
+Piano.R v3: r/2 r/4 r/8 r/16 C5~
+Piano.L: R
+
+bar 30
+Piano.R v1: 3{Eb6/16 p Eb5/4~ Eb5/16~} Eb5/4~ 3{Eb5/4.~} Eb5/4~
+Piano.R v2: 3{F4/16 r/4 p F5/16~} F5/8 C6~ 3{C6/16 Eb6/8 r/8.} D6/8 C6~
+Piano.R v3: 3{C5/4 r/8} r/4 r r
+Piano.L: R
+
+bar 31
+Piano.R v1: 3{Eb5/4.} 3{r/16 G5/8. Ab5/8~} 3{Ab5/16 G5/8. r/8} r/4
+Piano.R v2: 3{C6/16 Bb5/8. Ab5/8~} 3{Ab5/16 r/4 r/16} r/4 r
+Piano.L v1: r/2 r/8 ped( p C3~ ped) C3/8. ped( G3/16~
+Piano.L v2: r/2 r/4 p Eb3/8. r/16
+
+bar 32
+Piano.R: 3{r/4 Ab5/8} r/16 G5~ G5 F5 r Eb5~ Eb5 D5~ 3{D5 C5/8 r/16 Bb4/8}
+Piano.L: G3/1~
+
+bar 33
+Piano.R: 3{r/16 G4/8. Bb4/8~} Bb4 C5 D5 Eb5~ 3{Eb5/16 D5/4~ D5/16~}
+Piano.L: G3/2. 3{r/8 G3/4~ ped)}
+
+bar 34
+Piano.R: D5/16 r r D4~ 3{D4/8 G4/8. r/16} G4/4 r/8 D4~
+Piano.L v1: 3{G3/4.} r/4 r/8 ped( G3 B3/8. ped) r/16
+Piano.L v2: 3{r/16 B3/4~ B3/16~} B3 r r/8 r/2
+
+bar 35
+Piano.R v1: D4/4.~ D4/16 mp D5~ D5/4 3{ped( D4/4.~}
+Piano.R v2: r/16 G4~ G4 D5~ D5 Eb5~ Eb5 r r/4 3{r/8 D5/8. Eb5/16~}
+Piano.L v1: r/2 G3/4 r
+Piano.L v2: r/2 r/8 B3~ B3/16 r r/8
+
+bar 36
+Piano.R v1: D4/4. p Ab5/16 r G5 Ab5~ ped) Ab5/8~ Ab5/4
+Piano.R v2: Eb5/16 mp D5~ D5 F5 G5/8 r r/2
+Piano.L v1: r/2 r/8 C3~ 3{C3/4.}
+Piano.L v2: r/2 r/4 3{Eb3/4.}
+Piano.L v3: r/2 r/4 3{r p G3/8~}
+
+bar 37
+Piano.R: r/8 G5 3{r G5/8. G5/16~} G5 r r/8 r/4
+Piano.L v1: R
+Piano.L v3: G3/4~ G3/16 r r/8 r/2
+
+bar 38
+Piano.R: r/4 r/16 G4~ G4/8 r/4 D4/8 G4
+Piano.L: r/2 ped( G3/8. B3/16~ B3 r r/8
+
+bar 39
+Piano.R v1: mf D5/16 r r/8 r/16 D4~ D4/8~ D4/4. Eb5/16 D5
+Piano.R v2: r/4 r/8 G4 D5/16 G4 D5 r D5/8 r
+Piano.L: 3{r/8 mp G3/8. B3/16~ ped)} B3 r r/8 r/2
+
+bar 40
+Piano.R: r/16 mp Eb5 G4/8 B4/16 D5~ D5 G5~ G5 B5 r G5~ G5 B5 r D6
+Piano.L: R
+
+bar 41
+Piano.R: Eb6/16 r D6 C6 r/8 Bb5/16 Ab5~ 3{Ab5 G5/8 r/16 Bb5 Ab5} r Bb5 r Ab5
+Piano.L: R
+
+bar 42
+Piano.R v1: p [Ab5 Bb5]/16 Bb5 ped( Ab5 r r C4~ C4 F4~ 3{F4 Ab4/8 r/16 F4/8~} F4 C5~
+Piano.R v2: r/2 r/4 r/16 p Ab4 r/8
+Piano.L v1: r/16 F3~ F3/8~ F3/16 r r/8 r/2
+Piano.L v2: r/8 r/16 Ab3~ Ab3/8 r r/2
+
+bar 43
+Piano.R v1: C5/2 C6/16 Ab5 F4/8 Ab4 C5/16 r
+Piano.R v2: mp F5/8 Ab5 C6/16 r Ab5 r r/2
+Piano.L: R
+
+bar 44
+Piano.R: Eb6/16 D6~ D6 C6 3{r/8 Bb5/16 r Ab5/8} G5 Ab5/16 G5 Ab5 ped) G5 Ab5 r
+Piano.L v1: r/2 r/4 3{r/8 p C3/4~}
+Piano.L v2: r/2 r/4 3{r Eb3/8~}
+
+bar 45
+Piano.R v1: r/8 r/16 C4~ C4/8 G4 C4/16 Eb4~ Eb4 G4~ G4 [Eb4 C5] Eb4 Eb5
+Piano.R v2: r/4 p Eb4/8 r r/2
+Piano.L v1: C3/16 ped( pp G3~ G3 r r/4 r/2
+Piano.L v2: Eb3/8 r r/4 r/2
+
+bar 46
+Piano.R: 3{mp G5/8 r/16 Eb5/8 C4/16~} C4/8 r 3{r G5/16 r/8.} r/4
+Piano.L v1: r/4 3{r/8 mp G3/8. C3/16~} C3 r r C3~ ped) 3{C3/4 r/8}
+Piano.L v2: r/4 r r 3{r/8 G3/4}
+
+bar 47
+Piano.R v1: r/4 r/8 p G4~ G4/4 ped( D4~ ped)
+Piano.R v2: r/2 r/4 r/16 mp G4~ G4 D5~
+Piano.L v1: r/2 pp G3/4 r
+Piano.L v2: r/2 r/8 B3~ B3/16 r r/8
+
+bar 48
+Piano.R v1: D4/4~ D4/16 D5 Eb5 r r D4~ D4/8~ D4/4~
+Piano.R v2: D5/16 p Eb5~ Eb5 D5 Eb5 r D5/8~ D5/16 r C5/8 Bb4/8. Ab4/16~
+Piano.L: r/4 3{r/8. ped( p G3/8 B3/16~} B3/8 r r/4
+
+bar 49
+Piano.R v1: 3{D4/4.} 3{Ab4/16 r F4/4~} 3{F4~ F4/16 C4~} C4/4~
+Piano.R v2: 3{Ab4/16 mp G4/8 Ab4 r/16} r/4 r r/8 F4~
+Piano.L v1: r/4 r/8 mp F3~ ped) F3/4 r
+Piano.L v2: r/2 Ab3/4 r
+
+bar 50
+Piano.R v1: C4/2 r/4 pp D5~
+Piano.R v2: F4/16 r r/8 r/4 r/2
+Piano.L: r/2 r/4 r/8 r/16 ped( p F3~
+
+bar 51
+Piano.R v1: D5/4 3{r/16 mp D4/4~ D4/16~} 3{D4/4.~} D4/4~
+Piano.R v2: r/4 3{r F4/8~} 3{F4/4 r/8} r/4
+Piano.R v3: r/4 r 3{r/8 B4/4~} B4~
+Piano.L v1: F3/4 r r/2
+Piano.L v2: r/8 B3~ B3 r r/2
+
+bar 52
+Piano.R v1: D4/4~ 3{D4/4.} r/4 r/16 p Eb5~ Eb5/8
+Piano.R v2: r/4 3{r r/16 B4~} B4 r r/8 r/4
+Piano.R v3: B4/16 r r/8 r/4 r/2
+Piano.L: r/2 r/4 3{r/8 mp F3/4~}
+
+bar 53
+Piano.R v1: C4/8. Eb4/16~ 3{Eb4/4.~} Eb4/2~
+Piano.R v2: r/4 3{r/8 p Eb5/8. r/16} D5 r r C5 r/8 D5/16 r
+Piano.L: F3/8 r r/4 r/2
+
+bar 54
+Piano.R v1: 3{Eb4/4.~} Eb4/16 Ab4~ Ab4/8~ 3{Ab4/16 G4/4~ G4/16~} G4/8. D4/16~
+Piano.R v2: 3{r/16 mp [C5 D5] D5 C5 r/8} Bb4/16 r r/8 r/4 r
+Piano.L v1: r/2 r/8 p G3~ ped) G3/8. r/16
+Piano.L v2: r/2 r/4 r/16 B3~ B3/8
+
+bar 55
+Piano.R v1: D4/16 mp G4 r G4~ 3{G4/8 r/8. D4/16} G4/8 D5/16 D5 G4/8. D5/16~
+Piano.R v2: r/4 r r r/16 p B4~ B4 r
+Piano.L: r/4 ped( mp G3/8 B3 r/2
+
+bar 56
+Piano.R v1: D5/16 G5~ G5/8 D6/16 Eb6 r D6 Eb6 D6 Eb6 r [D6 Eb6] D6~ D6 G4~
+Piano.R v2: r/8 mp D5 r/4 r/2
+Piano.L: R
+
+bar 57
+Piano.R v1: G4/2.~ G4/8. D6/16
+Piano.R v2: p G6/16 r r G6~ G6 Ab6~ Ab6 G6~ G6 F6~ F6 Eb6 r D6 C6 r
+Piano.R v3: mp F6/8. r/16 r/4 r/2
+Piano.L: R
+
+bar 58
+Piano.R: 3{p C6/16 D6 C6 D6 C6 D6} C6 r r/8 C4/16 r C4 Eb4~ Eb4 G4 C5 Eb5~
+Piano.L v1: 3{r/4 r/16 p C3~ ped)} C3/8. r/16 r/2
+Piano.L v2: r/4 r/16 mp Eb3 G3/8 r/2
+
+bar 59
+Piano.R v1: Eb5/16 mp G5 r/8 G5/16 r r/8 3{r/4 G4/16 B4~} B4 r [F4 G4] B4~
+Piano.R v2: r/2 r/4 mp D5/16 r r/8
+Piano.L: r/8 r/16 ped( mp G3~ G3 r D3 G2~ 3{G2 D3/8 r/8.} r/4
+
+bar 60
+Piano.R: 3{B4/8 D5 G5} B5/16 D6~ D6 G5 D6/8 r/16 D6 Eb6 D6 Eb6 D6
+Piano.L: R
+
+bar 61
+Piano.R: Eb6/16 D6 [F6 G6] G6 r Ab6 G6 Ab6 G6 [F6 G6] F6 Eb6~ 3{Eb6 D6/8 C6 r/16}
+Piano.L: R
+
+bar 62
+Piano.R: p Bb5/8 Ab5/16 G5~ G5 Ab5 r G5 r Ab5 G5 r r/8 r/16 C4
+Piano.L: r/2 C3/8 ped) ped( C2 G2 C3/16 r
+
+bar 63
+Piano.R: mp Eb4/16 G4 C4/8 Eb4/16 G4 C5/8 Eb5/16 C4 r/8 r/16 G5~ G5 Eb5
+Piano.L: r/2 r/8 G3 C3/16 r r/8
+
+bar 64
+Piano.R: r/16 C5 Eb5/8 3{G5 C6 Eb6~} 3{Eb6/16 G6/8 Eb6/16 r C6} 3{r D6 D6 C6 D6 C6}
+Piano.L: R
+
+bar 65
+Piano.R: D6/16 Bb5 r C6 D6 Eb6~ Eb6 D6~ D6/8 F6/16 r G6 r Ab6/8
+Piano.L: R
+
+bar 66
+Piano.R: 3{r/8 pp Bb6 r} r/4 Ab6/8. r/16 r/4
+Piano.L: R
+
+bar 67
+Piano.R: r/4 mp G6/8. r/16 r/4 3{r/8 G4 B4/16 D5}
+Piano.L v1: r/4 3{r/16 p G2/4~ G2/16~} 3{G2/4.} G3/16 r r/8
+Piano.L v2: r/4 r 3{r/16 p D3/4~ D3/16} r/4
+
+bar 68
+Piano.R v1: r/16 G4 B4/8 D5/16 G5~ G5 G4~ 3{G4 B4/8 G5/8.} D6/8 Eb6/16 D6
+Piano.R v2: r/2 3{r/8. D5~} D5/8 r
+Piano.L: R
+
+bar 69
+Piano.R: Eb6/16 D6 [D6 Eb6] Eb6 [C6 D6] r r Ab5 G5 r Ab5 Bb5 Ab5 Bb5 r/8
+Piano.L: r/2 r/4 mp F3/16 ped) r ped( F2/8
+
+bar 70
+Piano.R: r/8 F4/16 Ab4 3{r F4/8 Ab4 C5/16~} 3{C5 F5/8 Ab5/16 r F5} Ab5 F5 Ab5 [Ab5 Bb5]
+Piano.L: C3/16 F3 r/8 r/4 r/2
+
+bar 71
+Piano.R v1: [Ab5 Bb5]/16 G5 Ab5 Bb5 r B5 C5 D6~ 3{D6/8 Eb6/16 r/8.} C4/16 r C4/8
+Piano.R v2: p C5/4~ C5/16 r r C6 r/4 r
+Piano.L: r/2 r/16 mf C3~ C3 C2 r/4
+
+bar 72
+Piano.R v1: p Eb4/16 G4 C5/8~ 3{C5/16 G5 C5/8. Eb5/16~} Eb5 G5~ G5/8~ G5/4
+Piano.R v2: r/8 r/16 mp Eb5~ 3{Eb5 r/4 r/16} r/8 C6/16 Eb6 r C6 D6 C6
+Piano.L: R
+
+bar 73
+Piano.R v1: mp [C6 D6]/16 G5~ G5/8~ G5 G6/16 r 3{Ab6/8 G6 Ab6/16 G6} r/8 r/16 G4
+Piano.R v2: r/8 [D6 Eb6]/16 r D6 F6 r/8 r/4 r
+Piano.L: r/2 r/8 mp G3 3{D3/16 G2/8 D3/16 r/8}
+
+bar 74
+Piano.R: r/8 G4/16 B4 D5/8 G5/16 G4 3{G5/8. B4/16 D6/8} r/16 Eb6 D6 Eb6
+Piano.L: R
+
+bar 75
+Piano.R: [D6 Eb6]/16 D6 [D6 Eb6] Eb6 r D6 F6 G6 r Ab6 G6 Ab6 G6 Ab6 r/8
+Piano.L: r/2 r/4 F3/16 r F2 C3
+
+bar 76
+Piano.R v1: [F4 G4]/16 r r F4 Ab4 C5 F5/8 Ab5 F5 3{r/16 C5/4~ C5/16~}
+Piano.R v2: r/2 r/8 C5/16 r 3{r/8. F5/8 r/16}
+Piano.L: mf F3/16 ped) r r/8 r/4 r/2
+
+bar 77
+Piano.R v1: 3{C5/8 Ab5/16 r/8.} Ab5/4 ped( C5/2~
+Piano.R v2: 3{F5/8 r/4} Eb4~ Eb4/16 Eb5~ Eb5/8 Ab5 r
+Piano.R v3: r/4 r/8 Ab4~ Ab4 r r/4
+Piano.L: R
+
+bar 78
+Piano.R v1: C5/2~ 3{C5/4~ C5/16 pp Ab5~} Ab5 r r/8
+Piano.R v2: pppp Ab4/16 r r/8 r/4 r r
+Piano.L: R
+
+bar 79
+Piano.R v1: 3{r/8 p Ab5 r} 3{r/4 Ab5/8~} Ab5 Ab4~ Ab4 r/16 F5~
+Piano.R v2: r/4 3{r p F4/8~} F4/4~ F4/16 r r/8
+Piano.R v3: r/4 r r p C5~
+Piano.L: R
+
+bar 80
+Piano.R v1: F5/4~ F5/16 r r/8 r/2
+Piano.R v3: C5/1~
+Piano.L: R
+
+bar 81
+Piano.R v1: 3{r/4 r/16 Ab5 ped)} r/4 r/8 ped( Ab5~ Ab5/16 Ab4~ Ab4/8~
+Piano.R v2: r/4 r r/8 Eb4~ Eb4/4~
+Piano.R v3: 3{C5/4.~} C5/4~ C5/8 r r/4
+Piano.L: R
+
+bar 82
+Piano.R v1: 3{Ab4/8. r} Eb5/8 r r/2
+Piano.R v2: 3{Eb4/16 C5/4~ C5/16~} C5/8 r r/2
+Piano.L: R
+
+bar 83
+Piano.R v1: r/4 mp Ab5/8. r/16 3{r/4 [F4 Ab5]/8~ ped)} [F4 Ab5]/4
+Piano.R v2: r/2 r/4 r/8 Ab4
+Piano.L: R
+
+bar 84
+Piano.R v1: ped( C5/8. F5/16~ F5 r r/8 G5/16 r Ab5 r r Bb5 r C6~
+Piano.R v2: mp B4/8 r r/4 r/2
+Piano.L: R
+
+bar 85
+Piano.R: 3{C6/8 D6/4} Eb6/8 ped) r/16 Eb6 r/4 r/8 G4/16 B4
+Piano.L v1: r/2 ped( mp G2/4 G3/16 r r/8
+Piano.L v2: r/2 r/8 D3 r/4
+
+bar 86
+Piano.R: D5/16 G4~ G4 B4 D5 r G5 B5~ B5 D6 G5 r 3{r/4 r/16 G4~}
+Piano.L: r/2 r/8 r/16 mf G3 r G2 G3 r
+
+bar 87
+Piano.R: G4/16 E5 G4/8 r D5/16 Eb5 D5 Eb5 D5 Eb5 C5 D5 C5 Bb4
+Piano.L v1: r/4 p Bb3/16 r r/8 r/4 G3/8 ped) r
+Piano.L v2: r/4 mf G3/8 r r/2
+
+bar 88
+Piano.R v1: Ab4/16 G4~ G4 Ab4 G4 r G4/8~ 3{G4 r/8. F4/16~} F4/8 [B4 C5]/16 r
+Piano.R v2: r/2 r/4 r/16 p Ab4 F4/8
+Piano.L: r/4 r/8 r/16 mp F2~ F2/8 ped( F3/16 r r/4
+
+bar 89
+Piano.R: p Ab4/8 C5/16 F5~ F5 Ab5 r C5 F5/8 r/16 C5 Ab5 F5~ F5 C5
+Piano.L: R
+
+bar 90
+Piano.R v1: mp D6/16 r C5/8~ C5/4~ C5/8 D6 F6/16 G6~ G6 F6
+Piano.R v2: r/8 r/16 mp Eb6 r [D6 Eb6] D6 Eb6 D6 Eb6 C5 r r/4
+Piano.L: r/2 r/4 3{r r/16 C3~ ped)}
+
+bar 91
+Piano.R: G6/16 F6 r/8 C4/16 r C4/8 Eb4/16 G4 C5 Eb5 G5 C5 Eb5 r
+Piano.L: 3{C3/16 r ped( f C2/8 C3/16 r} r/4 r/2
+
+bar 92
+Piano.R: G5/16 C6 Eb6/8 G6/16 r r/8 C4/16 r C4/8 Eb4/16 G4 C5 Eb5
+Piano.L: r/4 r/16 mf C3 C2 r r/2
+
+bar 93
+Piano.R: G5/16 C5 Eb5 G5 C6 Eb6 G6/8~ 3{G6/16 C4/8 r/16 G6 r} r/4
+Piano.L: r/2 3{r/16 p B3 r/4} 3{r/16 C3/4~ C3/16~}
+
+bar 94
+Piano.R: p G6/8 r r/4 r 3{r/8 G4/4~}
+Piano.L: C3/8 r r/4 r r/8 r/16 pppp G3~
+
+bar 95
+Piano.R: G4/16 r r/8 3{r/16 G4/4~ G4/16} r/8 D4~ D4/16 r G4/8~
+Piano.L v1: G3/4 3{r/8 p G3/4~} G3/16 r r/8 r/4
+Piano.L v2: r/4 r ppp B3 r
+
+bar 96
+Piano.R: G4/8 r r/4 r r/8 r/16 G4
+Piano.L: R
+
+bar 97
+Piano.R: r/4 r/8 mp D4/16 r G4 r G4 r G4/8. D4/16~
+Piano.L v1: 3{r/16 G3/4~ G3/16~} G3 r r/8 r r/16 G3~ G3 B3~ ped) B3/8
+Piano.L v2: r/4 p B3/8. r/16 r/2
+
+bar 98
+Piano.R v1: D4/2. mf Ab4/16 r G4 Ab4~
+Piano.R v2: D5/16 r D5/8 Eb5/16 r D5 Eb5 D5 C5 r Bb4 r/4
+Piano.L: r/2 r/4 r/8 r/16 mp F3~
+
+bar 99
+Piano.R v1: Ab4/8 r/16 p C4 F4/8. F4/16~ 3{F4/8. C5~} C5/4~
+Piano.R v2: r/4 r/16 Ab4 C5 r 3{r Ab4/8 r F5/16~} F5/8 C6
+Piano.R v3: r/2 r/4 r/16 Ab5 r/8
+Piano.L: F3/16 ped( p Ab3~ ped) Ab3 r r/4 r/2
+
+bar 100
+Piano.R v1: C5/1
+Piano.R v2: G5/16 Ab5~ Ab5 Bb5~ Bb5 C6~ C6 D6 r Eb6 D6 Eb6 r D6 F6 r
+Piano.L: R
+
+bar 101
+Piano.R v1: mp G6/16 Ab6 G6/8 Ab6/16 G6 r/8 3{r/16 D4/8 G4 B4/16~} B4 r G4 B4~
+Piano.R v2: r/2 r/4 D5/16 r r/8
+Piano.L: r/4 ped( G3/8. B3/16~ B3 r r/8 r/4
+
+bar 102
+Piano.R v1: B4/16 D5 G5 B5~ 3{B5 D6 G5 r/8 G6/16~} G6 r r D7~ D7 A6 r/8
+Piano.R v2: r/4 r p B6/8. r/16 r G6~ G6/8
+Piano.R v3: r/4 r r r/16 G4~ G4 r
+Piano.L: r/2 r/4 3{r r/16 mf G3}
+
+bar 103
+Piano.R: 3{r/16 D7/8. B6/8} G6/16 r r/8 r/16 D5 B4 G4 3{D5/8. G4/16 B4/8}
+Piano.L: r/4 r/16 mp G3 r G2 r/4 r/16 G2 r/8
+
+bar 104
+Piano.R v1: 3{r/16 G4/8 B4/16 D5 r} 3{r/4 C4/8~} 3{C4/16 G4 C4/8. Eb4/16~} Eb4 G4 C5 Eb5
+Piano.R v2: r/4 3{r r/16 Eb4~} 3{Eb4 r/4 r/16} r/4
+Piano.L: r/8 C3 Eb3/16 G3 r/8 r/2
+
+bar 105
+Piano.R: r/16 C5 [G4 D5] r D5 r [D5 Eb5] r [G4 D5] F5 G5 r 3{Ab5 G5 Ab5 r G5 r}
+Piano.L: r/2 r/4 r/16 G3 r F2~
+
+bar 106
+Piano.R: r/16 p F4 r/8 F4/16 Ab4 C5 F5 Ab5 C6 F5 Ab5~ 3{Ab5/8 F6/16 Ab6/8 F6/16}
+Piano.L: F2/16 r r/8 r/4 r/2
+
+bar 107
+Piano.R: mp [B5 C6]/16 Ab5 r C5 Ab4/8 F4/16 Ab4 F4 Ab4 F4 Ab4 F4 r r/8
+Piano.L v1: r/2 r/4 3{r/16 G1/8. G2/16 r}
+Piano.L v2: r/2 r/4 3{r/8 mp D2 r}
+
+bar 108
+Piano.R: 3{r/8 D4/16 r/8.} r/8 B4/16 G4 G4/8 D4/16 r D6 [G5 B5] r G5
+Piano.L: G3/16 B3 G3 r [G2 D3] r r/8 3{r/4 G3/16 r} r/4
+
+bar 109
+Piano.R: D5/16 G4 D5 G5 D7 B6 r G6 D7/8 B6/16 G6 D7/8 B6
+Piano.L: R
+
+bar 110
+Piano.R: G6/16 D7 B6 G6 r/4 3{G6/16 Eb6/8 C6/16 r C4} r/8 r/16 [C4 D4]
+Piano.L: r/4 C2/16 G2~ G2 C3 r/4 r/16 C3 G3 r
+
+bar 111
+Piano.R v1: 3{G5/16 r C4/8 Eb4/16 G4} 3{C5 Eb5 G5 C5 Eb5/8} 3{G5 C6 Eb6} G6 [C6 Eb6]/16 r
+Piano.R v2: 3{mp Eb5/8 r/4} r r r
+Piano.L: r/2 r/4 3{r/8. p G2/8 D2/16}
+
+bar 112
+Piano.R: r/4 r/16 D7 B6 G6 r/8 r/16 D5 B4 G4 G4 D4
+Piano.L: mp G1/8 D2 G2/16 r r G3 D3 G2 D3 G3 r/4
+
+bar 113
+Piano.R: r/16 p [D4 G4] D6 [G5 B5] D6 G5 D5 G4 D5 G5 r [G6 B6] D7 G6 B6 [G6 D7]
+Piano.L: G3/16 r r/8 r/4 r/2
+
+bar 114
+Piano.R: 3{B6/8 [G6 D7]/16 B6/8.} [G6 D7]/16 r r/8 r D4/16 G4~ G4/8 D5/16 r
+Piano.L: r/4 r/8 p G3 B3 r r G3
+
+bar 115
+Piano.R v1: 3{r/16 mf Eb5 r D5/8 Eb5/16} D5 [D4 Eb5] [D5 Eb5] D5 [D4 Eb5] D5 [D4 F5] G5~ G5 r r Ab5
+Piano.R v2: 3{r/16 p D4/8 r/8.} r/4 r/2
+Piano.L: B3/16 r r G3 B3 r G3 B3 r [G3 B3] r/8 r F3/16 ped) F3~
+
+bar 116
+Piano.R v1: r/8 mp C4~ C4/4~ C4/16 r r/8 r/4
+Piano.R v2: r/4 mp Ab5/8 r/16 G5~ G5 r r/8 r/4
+Piano.L v1: F3/8. r/16 r/4 r/8 ped( F3~ F3/4
+Piano.L v2: Ab3/8 r r/4 r r/16 Ab3~ Ab3/8~
+
+bar 117
+Piano.R v1: r/16 p C4~ C4/8 r G5/16 r r/4 D4
+Piano.R v2: r/2 r/4 r/16 [G4 A4] D5/8
+Piano.L v1: r/2 ppp G3/4 r
+Piano.L v2: Ab3/8 r r/4 r/8 p B3~ B3/16 r r/8
+
+bar 118
+Piano.R: mf Eb5/16 r Eb5 D5 [D5 Eb5] Eb5 D5 D4 F5 G5 G5/8 Ab5/16 G5~ G5/8
+Piano.L: r/16 p G3~ G3 B3 r G3 B3 ped) r r/4 F3
+
+bar 119
+Piano.R v1: 3{r/8 mp C4/4~} 3{C4/8. r/8 G5/16~} G5/8 r r/16 Eb5 r D5
+Piano.R v2: 3{r/4 r/16 Ab5~} 3{Ab5 r G5/8 r} r/2
+Piano.L: ped( mp Ab3/8. r/16 r/4 C3/8 Eb3/16 G3~ ped) G3/4~
+
+bar 120
+Piano.R: C5/8 Ab4/16 r 3{G4/8 r Ab4/16 G4~} G4/4. D4/16 G4~
+Piano.L: G3/4 r r/8 p A3/16 G3~ 3{G3 ped( B3/8. ped) r/8}
+
+bar 121
+Piano.R v1: 3{G4/8 B4 D5/16 G4~} G4/8 B4/16 D5 G5/4 3{G6/16 r B4/8. D5/16~}
+Piano.R v2: r/4 r r/8 G4~ 3{G4/8. r}
+Piano.L: R
+
+bar 122
+Piano.R v1: D5/4. [C6 D6]/16 C6 3{D6 D6/4 C6/16} r/8 C4
+Piano.R v2: r/8 Eb6/16 D6 C6 D6 r/8 3{C6/8. r} r/4
+Piano.L: r/2 r/8 ped( mp F3 Ab3/8. r/16
+
+bar 123
+Piano.R v1: p F4/8. C5/16 F4/8 Ab4/16 C5~ 3{C5 F5/4 r/16} 3{C6 r F4/8 Ab4~}
+Piano.R v2: r/16 Ab4~ Ab4 r r/4 3{r/8. Ab5} r/4
+Piano.L: R
+
+bar 124
+Piano.R v1: Ab4/16 mp Eb6 D6 Eb6 [C5 D6 Eb6] [D6 Eb6] D6 [C5 Eb6] 3{D6/4 F6/8} 3{G6 F6/16 G6/8 Ab6/16~}
+Piano.R v2: D6/16 r r/8 r/4 3{r/16 C5/8. r/8} r/4
+Piano.R v3: C5/8. r/16 r/4 r r
+Piano.L: R
+
+bar 125
+Piano.R: Ab6/8. r/16 3{r/4 p C4/16 r} C4/8 Eb4 G4/16 C5 Eb5/8~
+Piano.L v1: 3{r/16 C3/4~ ped) C3/16~} 3{C3 ped( G3/8 r/8.} r/2
+Piano.L v2: 3{r/4 Eb3/8~} 3{Eb3/16 r/4 r/16} r/2
+
+bar 126
+Piano.R: 3{Eb5/16 mp G5 r/8 Eb5/16 r} r/8 C4/16 r C4/8 Eb4/16 r G4 C5 Eb5/8
+Piano.L: r/8 mf C3 C2/16 r r/8 r/2
+
+bar 127
+Piano.R: G5/16 r r/8 C4/16 r r C4 Eb4/8 G4/16 C5 Eb5/8 G5/16 r
+Piano.L: r/16 mp C3 C2/8 C3/16 r r/8 r/4 r/8 r/16 C3
+
+bar 128
+Piano.R: 3{r/4 r/16 C4} Eb4 r C4 Eb4 G4 C5 Eb5 G5 C5 r C5 Eb6
+Piano.L: r/16 C2 C3 r r/4 r/2
+
+bar 129
+Piano.R: r/16 C6 Eb6 D6 [C6 D6] D6 C6 Bb5 Ab5 r G5 r 3{G5/8 Ab5/16 r G5/8}
+Piano.L: r/2 r/4 3{r G3/8}
+
+bar 130
+Piano.R v1: r/4 3{r/16 G4 r/8 G4~} G4/16 r D5 G5~ G5 G4 D6 r
+Piano.R v2: r/4 3{r F4/16 r} B4/8 r r/4
+Piano.L: G2/8. D3/16 r/4 r/2
+
+bar 131
+Piano.R: 3{Eb6/8 D6 Eb6/16 D6} Eb6 D6 [G4 Eb6] [B4 D6] [D5 F6 G6] G6 Ab6 G6 3{Ab6 r Bb6 r Ab6 Bb6~}
+Piano.L: R
+
+bar 132
+Piano.R: Bb6/16 G6 C7 r D7 Eb7 r D7 Eb7/8 D7/16 Eb7 [D7 Eb7] D7 Eb7 r
+Piano.L: r/2 r/4 r/16 C3 G2 [C2 G2]
+
+bar 133
+Piano.R: r/16 C4 r C4 Eb4 G4 r [C5 Eb5] 3{G5 r C5/8 Eb5} [F5 G5]/16 C6 Eb6/8
+Piano.L: mf C3/16 r r/8 r/4 r/2
+
+bar 134
+Piano.R v1: G6/16 Eb6 C6 r r/8 C4/16 r 3{r C4 Eb4/8 G4/16 r} C5 Eb5 G5 D5
+Piano.R v2: r/2 r/4 r/8 r/16 C5~
+Piano.L: r/8 r/16 f C3~ 3{C3 C2 r/4} r/2
+
+bar 135
+Piano.R v1: 3{r/16 p C4 r G6/8.} C5/16 Eb5 G5 G6 r C6 Eb6 Eb7 C7 G6 Eb6 r
+Piano.R v2: 3{C5/16 r/4 r/16} r/4 r/2
+Piano.L: R
+
+bar 136
+Piano.R v1: 3{r/16 G5 Eb5/8 C5/16 G4~} G4 Eb4 [C4 G4] Eb4 C4 r r/8 r/4
+Piano.R v2: r/4 p F4/16 r r/8 r/2
+Piano.L v1: r/2 r/8 p [Eb3 G3]/16 C3 3{r G3 Eb3 r C3/8~}
+Piano.L v2: r/2 r/4 3{r r/16 Eb2~}
+
+bar 137
+Piano.R: r/4 3{r r/16 mp D4~} 3{D4 r/8. D4/8} r D4/16 [G4 D5]
+Piano.L v1: C3/16 r mp C3/8~ 3{C3/16 D2 G1/4} G2/16 G3 B3 r G3 B3 r/8
+Piano.L v2: Eb2/16 r r mp Eb3 3{G3 r/8. D2/8~} D2/16 r r/8 r/4
+Piano.L v3: mp G2/8 r/16 G2~ 3{G2/8 r/4} r/2
+
+bar 138
+Piano.R v1: p B4/16 r D5/8 r/16 [G4 B4] D5 G4 B4 [D5 G5] B5 D6 [F4 G4 G5] [D4 B5] D6/8~
+Piano.R v2: r/2 r/4 r/8 r/16 mp D4
+Piano.L: 3{r/16 G3 r Fb3 A2 r} r/4 r r/8 G3/16 r
+
+bar 139
+Piano.R v1: 3{D6/16 G5 B5 D6 G5 B5~} B5 G6 B6 [G6 D7] [D6 B6] B5~ B5 G5 [D5 B5] B4 [G4 G5] B5
+Piano.R v2: 3{G4/16 r/4 r/16} D6 r r/8 r/4 r/8 r/16 D5~
+Piano.L: R
+
+bar 140
+Piano.R v1: r/16 G4 [B4 D5] G4 [B4 D5] r r D4~ D4 r D4 r 3{r D4/8. r/8}
+Piano.R v2: D5/16 r r/8 r/4 r r
+Piano.L v1: r/4 G3/16 D3 G2/8 B3/16 G3 [F2 G2 B3] D2 G1 D2 G2 B3~
+Piano.L v2: r/2 r/4 r/8 r/16 p G3
+
+bar 141
+Piano.R v1: mp D4/16 r C4 [D4 G4] D5/8 G4/16 r D5/8 [G4 B4]/16 D5 G4 B4 [D5 G5] B5
+Piano.R v2: r/4 p B4/16 r r/8 r/2
+Piano.L: B3/16 p G3 B3 r 3{r/8. G3/8 D3/16} 3{G2 D3 G3 r/8.} r/4
+
+bar 142
+Piano.R v1: D6/16 G5 [A5 B5] D6 3{B6/8 [G6 D7]/16 r D6 B5~} B5 G5 D5 B4 3{r [G4 D5]/8 B4/16 D5 r}
+Piano.R v2: r/4 3{mp G6/16 r/4 r/16} r/4 r
+Piano.L: r/2 r/4 r/8 mp [G3 A3]/16 [G2 D3]
+
+bar 143
+Piano.R: [G4 B4]/16 D5 G4 r r/8 [C4 Eb4]/16 G4 C4 Eb4 G4 [C5 Eb5] [C5 G5] Eb5 G5 [C6 Eb6]
+Piano.L: r/8 C3/16 ped) [C2 G2] ped( G2 C3 r/8 r/2
+
+bar 144
+Piano.R: p G6/16 C6 [D6 Eb6] [C7 Eb7] G6 Eb6 G6 Eb6 G5 Eb5 C5 [G4 Eb5] Eb4 [C4 C5 G5] Eb5 [C5 G5]
+Piano.L: R
+
+bar 145
+Piano.R: r/8 r/16 [Eb4 G4] C4 Eb4 [C4 G4] r r/2
+Piano.L v1: 3{r/16 [Eb3 G3] r C3 r/8} 3{r/8. C2/8 Eb2/16} 3{r C3 [C2 Eb3] r G2 C3~ ped)} C3 r ped( [C2 G2] G2
+Piano.L v2: r/4 r r [Eb3 F3 G3]/16 r r/8
+
+bar 146
+Piano.R: r/16 mp [C4 Eb4] G4 C4 Eb4 G4 [C5 Eb5] [C5 G5] Eb5 G5 [C6 Eb6] [C6 G6] Eb6 C7 Eb7 G6
+Piano.L: mf C3/16 r r/8 r/4 r/2
+
+bar 147
+Piano.R v1: Eb6/8 C6/16 [Eb5 G5] 3{C5 [G4 A4] [Eb5 G5] r C4 [Eb4 G4]} [G4 A4] Eb4 C4 r G4 [C4 Eb4] [Eb4 G4] C4
+Piano.R v2: r/4 3{r/8 p Eb4 r} r/2
+Piano.L: r/2 r/8 r/16 mp [Eb3 G3] C3 r r G2 ped)
+
+bar 148
+Piano.R: G4/16 r r/8 D4/16 r D4 [G4 B4] r D5 [G4 B4] D5~ 3{D5/8. G4/16 B4 D5}
+Piano.L: p [G1 D2]/16 ped( D2 G2 G3 3{B3 G3 B3/8 r} r G3/16 D3 [G2 D3] G3 r/8
+
+bar 149
+Piano.R: G4/16 D4 D6 D4 [F4 G4] G5 [B5 D6] G4 C5 D5 r G4 [D4 D5] [G4 B4] D5 G4
+Piano.L: r/8 mf G3 r/4 r G3/16 r r/8
+
+bar 150
+Piano.R: B4/16 [G5 B5] D6 G5 D5 G4 D5 [G5 G6 B6] 3{r [G5 A5]/8 r/16 [D6 E6] B5} D6 B5 [D5 G5] B4
+Piano.L: R
+
+bar 151
+Piano.R: 3{G4/16 D5 B4 G4 D4 r} r D4 r/8 D4/16 r D4/8~ D4/16 r D4 r
+Piano.L: 3{r/4 r/16 mp B3} G3 r B3 G3 [G2 A2 B3] [D2 G3] G1 D2 G2 [G3 B3] G2 B2
+
+bar 152
+Piano.R: 3{r/4 D4/16 r} 3{r D4 r/8 D4/16 r} 3{r/8 [G4 B4]/16 D5 r G4~} G4 G5 G4 G5
+Piano.L: mf D3/16 [G3 B3] G2 [D2 G3] G1 [D2 G2] [G3 B3] r G3 [G2 D3] D3 G3 3{r G2 D3 G3 r/8}
+
+bar 153
+Piano.R: r/16 G4 B4 D5 [B4 G5] [B5 C6 D6] G5 [G4 B5 D6] D4 r D4 [G4 G5] 3{G6 r G5 r D5 G4~}
+Piano.L: r/2 3{r/8 G3 ped) r} r/4
+
+bar 154
+Piano.R v1: G4/16 G5 [G6 B6] [G5 G6 D7] 3{B6 B5 [D6 G6]/8 r} G5/16 [B5 G6] [D6 G6] r B5 G6 G5 [B5 G6]
+Piano.R v2: mp D5/16 r r/8 3{r E6/16 r/8.} r/2
+Piano.L: R
+
+bar 155
+Piano.R: G5/16 [F6 G6] G6 F6 Eb6 C6 D6 C6 3{r Bb5 Ab5 r G5 F5} r [F5 G5] [F5 G5] r
+Piano.L: R
+
+bar 156
+Piano.R: 3{Eb5/16 C5 D5/8 C5/16 D5} C5 D5 [C5 D5] ped( C5 D5 ped) C5 D5 r 3{r/8 G4/16 r/8.}
+Piano.L: r/2 3{r/8. ped( mp G2/8 D3/16} G3 r r G3
+
+bar 157
+Piano.R: 3{r/8. D4/8 G4/16~} G4 r G4/8 r/16 D5 [D4 Eb5] r D5 Eb5 [D5 Eb5] D5
+Piano.L: p B3/8 r 3{r/4 r/16 G3~} G3 B3 r/8 r/4
+
+bar 158
+Piano.R: Eb5/16 [D5 Eb5] r [C5 D5] r [D4 Bb4] Ab4 r 3{G4 r G4 r G4/8~} G4/16 r C4 F4
+Piano.L v1: 3{r/4 mp G3/8} 3{B3 r G3/16 r} 3{r/4 F3/8~ ped)} F3/16 r r/8
+Piano.L v2: r/4 r r Ab3/8 r
+
+bar 159
+Piano.R v1: p Ab4/16 C5 F4/8 3{Ab4/8. C5/8 F5/16~} F5 C6 r/8 F5/16 Ab5~ Ab5 C6
+Piano.R v2: r/4 r p Ab5/16 r r/8 r/4
+Piano.L: R
+
+bar 160
+Piano.R v1: 3{mp F6/4 r/16 C7} r/4 3{r C4/16 r} 3{r/4 C4/16 r}
+Piano.R v2: 3{r/8 Ab6/8. r/16} r/4 r r
+Piano.L v1: r/4 ped( p F2/8 Ab2/16 C3 3{r F3/8. r/8} F3/16 Ab3~ Ab3 r
+Piano.L v2: r/2 3{r/8 mp Ab3 r} r/4
+
+bar 161
+Piano.R v1: 3{F4/8. C5/16 F4/8} C4 r r/2
+Piano.R v2: 3{r/16 mp Ab4/8 r/8.} r/4 r/2
+Piano.L: r/4 r/8 f F3/16 r r/2
+
+bar 162
+Piano.R: r/4 p Eb5/8 r r/4 D5~
+Piano.L: R
+
+bar 163
+Piano.R v1: D5/8. pp C5/16~ C5/4~ 3{C5/4.} r/4
+Piano.R v2: r/2 3{r/4 mf Bb4/8} r/4
+Piano.L: R
+
+bar 164
+Piano.R: mf G4/4~ 3{G4~ G4/16 D4~} D4 G4~ G4/8~ G4/16 D5 Eb5 r
+Piano.L v1: 3{r/16 mp G3/4~ G3/16~} G3/8 r 3{r/4 G3/8~} G3/4
+Piano.L v2: r/4 p B3~ 3{B3/16 r/4 r/16} r/8 B3
+
+bar 165
+Piano.R: [D4 D5]/16 Eb5 [D5 Eb5] D5 [D5 Eb5] Eb5 D5 D4 3{r F5/8 G5/16 r Ab5} 3{r G5 r Ab5/8 r/16}
+Piano.L: r/4 3{r/8 G3 B3/16 ped) r} r/4 r/8 F3~
+
+bar 166
+Piano.R: r/8 mp C4 F5/8. r/16 F5 r r/8 3{r/16 C4/4 r/16}
+Piano.L v1: F3/8 r 3{r/4 ped( ppp F3/8~} F3/8. r/16 r/4
+Piano.L v2: mp Ab3/8. r/16 r/4 r/16 Ab3~ Ab3/8~ Ab3/16 r r/8
+
+bar 167
+Piano.R v1: F5/4 3{r C4/8~} C4 r/16 F5 F5 r r/8
+Piano.R v2: r/4 r r/16 mp F5 r/8 r/4
+Piano.L: r/8 p F3 Ab3/4 r G3/8 B3~
+
+bar 168
+Piano.R: mf D4/16 G4 G4 r G4 D4 Eb5 [D5 E5] [D5 Eb5] Eb5 [D5 Eb5] [D4 D5] [F5 G5] G5 r Ab5
+Piano.L: B3/16 r G3/8 B3 r B3/16 G3 B3/8 ped) r/4
+
+bar 169
+Piano.R: 3{p Ab5/16 r Ab5/8 r/16 C4~} 3{C4/4~ C4/16 G5~} G5 r r/8 r C4
+Piano.L v1: 3{mp F3/4~ F3/16 r} r/4 r/16 ped( F3~ F3/8~ F3 r
+Piano.L v2: 3{r/8 p Ab3/4~} Ab3/16 r r/8 r/4 Ab3/8. r/16
+
+bar 170
+Piano.R: mp F5/8. r/16 r/4 r/8 r/16 F5 r/4
+Piano.L: r/2 r/4 3{r/16 p G3/4~ G3/16~}
+
+bar 171
+Piano.R: r/8 mf D4/16 G4 D5 G4 D5 G4 D5 G4 D4 D5 Eb5 D5 [D4 D5 Eb5] Eb5
+Piano.L v1: G3/16 r r/8 G3/16 A3 r/8 3{G3 B3/16 r/8.} [G3 B3]/16 B3 r G3
+Piano.L v2: ppp B3/8 r r/4 r r
+
+bar 172
+Piano.R v1: mp [D4 D5]/16 F5 G5 r G5 Ab5 Ab5/8~ 3{Ab5/16 C4/4~ C4/16~} C4/4~
+Piano.R v2: r/2 3{r/4 G5/8~} G5/16 r r/8
+Piano.L v1: mp B3/16 r r/8 F3/16 ped) F3~ F3/8~ F3/16 r r/8 r/4
+Piano.L v2: r/4 r/8 r/16 mp Ab3~ Ab3/8 r r/4
+
+bar 173
+Piano.R v1: C4/4~ C4/16 r r/8 r/4 r/16 F5 r/8
+Piano.R v2: p F5/8. r/16 r/4 r/2
+Piano.L: r/2 r/4 r/8 r/16 ped( pp C3~
+
+bar 174
+Piano.R: r/4 r/16 C4 Eb4 G4 C4 Eb4 G4 C5~ C5 [G4 C6 D6] r G4
+Piano.L v1: C3/4 p G3/16 ped) r r/8 r/2
+Piano.L v2: r/8 p Eb3 r/4 r/2
+
+bar 175
+Piano.R: 3{r/16 [D5 D6] G4 r [Eb5 Eb6] r} G4 [F5 F6] G4 [G5 G6] G4 [Ab5 Ab6] G4 r r [Bb5 Bb6] G4 r
+Piano.L: R
+
+bar 176
+Piano.R: r/8 G4/16 [D6 D7] r [G4 A4] r [G5 G6] G4 r [Ab5 Ab6] r G4 [F5 F6] r/8
+Piano.L: R
+
+bar 177
+Piano.R: p [Eb5 Eb6]/16 r r/8 [D5 D6]/16 r [D5 D6] r r/8 [G4 G5]~ [G4 G5]/16 r r D4~
+Piano.L v1: r/2 r/8 G3~ 3{G3/8. r}
+Piano.L v2: r/2 r/4 3{r/16 B3/4~ B3/16}
+
+bar 178
+Piano.R v1: D4/16 mp [B4 B5] r D4 Eb5 r [D4 D5] Eb5 D5 Eb5 D5 Eb5 D5 F5 G5 r
+Piano.R v2: r/2 r/8 r/16 D4~ D4/4
+Piano.L: r/2 r/16 ped( G3 B3 r r/4
+
+bar 179
+Piano.R: mf Ab5/16 G5 Ab5 r G5 G6 r/8 [D4 Ab5 Ab6]/16 r r [F5 F6] r D4 [Eb5 Eb6] D4
+Piano.L: r/4 r/16 G3~ G3 B3 r/8 G3 r/4
+
+bar 180
+Piano.R: mp [C5 D5 C6 D6]/16 r [C5 C6] r r C4 r C4 3{Eb4 G4 C5 r C5/8} 3{Eb5/16 G5 D6 r Eb6 D6}
+Piano.L: r/8 r/16 mp C3 Eb3 G3 r/8 r/2
+
+bar 181
+Piano.R: mf G5/16 [D6 Eb6] [G5 Eb6] [D6 Eb6] [G5 D6] D7 C5 Eb5 [G5 Eb6 Eb7] r [D6 D7] G5 3{[C6 C7] G5 [Bb5 Bb6] r G5 [Ab5 Ab6]}
+Piano.L: R
+
+bar 182
+Piano.R: r/16 mp [G5 G6] r [G5 G6] r/8 [D4 G4]/16 r G4 B4 [D5 G5] B5 [G5 D6] B5 [D6 G6] B6
+Piano.L: 3{r/4 r/16 G3~} G3 B3 r/8 r/2
+
+bar 183
+Piano.R: [G6 D7]/16 B6 D6 B5 G5 r [B4 D5] G4 3{B4 D5 G4 B4 D5/8} G4/16 B4 G4 [B4 D5]
+Piano.L: r/2 r/16 G3 r [G2 D3] G3 r r/8
+
+bar 184
+Piano.R: [G4 B4]/16 D5 [G5 B5] D6 G5 [G4 B5] D6 B5 G5 B5 [G5 D6] B5 [G5 D6] B5 [G5 D6] B5
+Piano.L: R
+
+bar 185
+Piano.R v1: r/8 F4/16 r 3{r F4/4~ F4/16} 3{C5 F5/8. C6/16 F5~} 3{F5 Ab5 C6 F6 Ab6/8}
+Piano.R v2: r/4 3{r/8. mp Ab4} 3{r/8 Ab5 r} r/4
+Piano.L: 3{r/16 p F2 r/4} r r/2
+
+bar 186
+Piano.R: C7/16 Ab6 C7 Ab6 F6 C6~ C6 Ab5 3{C6 r Ab4 r C6 Ab5} 3{r [G4 C6] Ab4 G4 Ab4 G4~}
+Piano.L: R
+
+bar 187
+Piano.R v1: G4/16 r Eb4 D4 Eb4 C4 r C4~ C4 r C4 r r/8 C4/16 Eb4
+Piano.R v2: pp Ab4/16 r r/8 r/4 r/2
+Piano.R v3: mp F4/8 r r/4 r/2
+Piano.L: r/4 3{r/8. mp C3/16 ped) r C2~} C2 ped( C3 r C3 Eb3 G3 r/8
+
+bar 188
+Piano.R v1: G4/16 C4 Eb4/8 G4/16 C5 Eb5 G5 3{r Eb5/8 G5 C6/16~} C6 G6 C6 Eb6
+Piano.R v2: r/4 r/8 r/16 p C5~ 3{C5 r/4 r/16} Eb6 r r/8
+Piano.L: R
+
+bar 189
+Piano.R: r/8 r/16 C4 G4 C4 Eb4/8 3{G4/16 C5 Eb5 G5 r C5} 3{Eb5/8 G5/16 r C6 r}
+Piano.L: C3/16 C2 C3 r r/4 r/2
+
+bar 190
+Piano.R v1: 3{r/16 G6/8 C6/16 G6 C6} r/8 r/16 C4 3{r/8. C4/16 Eb4 G4} C5/8 G5/16 Eb5~
+Piano.R v2: r/4 r r r/8 r/16 C5
+Piano.L: r/4 3{r/16 C3/8 C2/16 C3 r} r/2
+
+bar 191
+Piano.R: 3{Eb5/16 G5/8 C6/16 [G6 A6] r} 3{C6 G6 r C6 G6 [C6 D6]} r/8 r/16 G4 r G4 B4 [D5 G5]
+Piano.L: r/2 3{f G3/16 r G2 G3 r/8} r/4
+
+bar 192
+Piano.R: [B5 D6]/16 G5 B5 [D6 G6] [B6 D7] [D6 G6] B5 G5 r [B4 D5] G4/8 D5/16 G4 [B4 D5] G4
+Piano.L: r/2 r/8 r/16 mp G3 3{D3 G2 r/8. C3/16}
+
+bar 193
+Piano.R v1: r/8 C4/16 r 3{C4 Eb4 G4 C5 Eb5 G5} Eb5 G5 [C6 Eb6] [C6 G6] Eb6 C7 [G6 Eb7] r
+Piano.R v2: r/4 3{r r/16 C5~} C5 r r/8 r/4
+Piano.L: r/16 f C2 C3 r r/4 r/2
+
+bar 194
+Piano.R: p G6/16 r Eb6 G5 Eb5 C5 [Eb5 G5] C5~ C5 Eb5~ Eb5 C5~ C5/8 Eb5~
+Piano.L: R
+
+bar 195
+Piano.R: Eb5/1
+Piano.L: r/2 r/4 3{r/8 p G2/8. r/16}
+
+bar 196
+Piano.R: r/2 r/4 3{r/16 G4/4~ G4/16~}
+Piano.L: r/4 3{r/16 G3/4~ G3/16~} G3/2~
+
+bar 197
+Piano.R v1: G4/4 3{r r/16 mp G4~} G4/8 r r/16 D4~ D4/8~
+Piano.R v2: r/4 r r r/8 mp G4
+Piano.L: G3/4 r 3{r/16 G3/4 B3/16~} B3/8 r
+
+bar 198
+Piano.R v1: D4/4 mf [D5 Eb5]/16 Eb5 D5 Eb5 [D4 D5] F5 G5 Ab5 3{r G5/4~ G5/16~}
+Piano.R v2: mf D5/16 r Eb5 D5 r/4 r r
+Piano.L v1: r/4 r/8 G3/16 B3 ped) r/4 r/16 F3~ F3/8
+Piano.L v2: r/2 r/4 r/8 Ab3~
+
+bar 199
+Piano.R v1: G5/16 r r p G5~ G5 r r F5~ F5 r r/8 r/4
+Piano.R v2: p C4/2~ C4/16 r r/8 r/4
+Piano.L v1: R
+Piano.L v2: Ab3/8 r r/4 r/2
+
+bar 200
+Piano.R: r/8 mp F5/16 r r/4 3{r/16 G4 r/4} 3{r/16 D4/8 G4 D5/16}
+Piano.L: r/2 3{r/8 ped( mp G3/8. B3/16~} B3 r r/8
+
+bar 201
+Piano.R v1: Eb5/16 r D5 [D4 Eb5] [D5 Eb5] D5 Eb5 [D5 Eb5] 3{D5 r/8 C4/8.~} 3{C4/4.~}
+Piano.R v2: r/2 3{r/4 r/16 f F5~} 3{F5 G5 Ab5 r/8 G5/16}
+Piano.L: r/16 G3 B3 r r/4 F3/16 Ab3 r/8 r/4
+
+bar 202
+Piano.R: C4/16 F5 r/8 r/16 F5~ F5/8 3{r F5/4~} F5/8 r
+Piano.L v1: r/2 r/8 ppp C3~ C3/4
+Piano.L v2: r/2 r/4 r/16 Eb3~ Eb3 G3~
+
+bar 203
+Piano.R: r/16 p Bb5 r/8 F5/8. Eb5/16~ Eb5/8 D5 3{r Eb5 r/16 C5~}
+Piano.L v1: R
+Piano.L v2: G3/2~ G3/16 r r/8 r/4
+
+bar 204
+Piano.R v1: C5/2 mp Eb5/16 r G5 r C5/8 Eb5
+Piano.R v2: p C4/8. Eb4/16~ Eb4/8 G4/16 r r/2
+Piano.L: R
+
+bar 205
+Piano.R: G5/8. G6/16 r G5 r G6~ G6 Eb6~ Eb6/8 G6/16 r Eb6 r
+Piano.L: R
+
+bar 206
+Piano.R: G6/8 Eb6 C6/16 r G6/8 3{D6/4 B5/8~} B5/16 D6~ D6/8
+Piano.L: R
+
+bar 207
+Piano.R: p B5/8 D6~ D6 B5~ B5/16 D6~ D6/8~ D6/8. B5/16
+Piano.L: R
+
+bar 208
+Piano.R v1: r/4 3{r/8 mf D4 G4~} 3{G4 D5 r} 3{G4/8. D5/16 r/8}
+Piano.R v2: r/4 r r 3{r/16 D4/8 r/8.}
+Piano.L: r/16 p G3~ G3/8 B3 r G3/8. B3/16~ B3 r r G3
+
+bar 209
+Piano.R v1: r/16 D4 D5 [D5 Eb5] Eb5 [D5 Eb5] r C4~ 3{C4/4.~} C4/16 G5 r G5
+Piano.R v2: r/2 3{r/16 mf F5/8 G5 Ab5/16} r/4
+Piano.L: B3/16 ped) r r/8 r/16 ped( F3 Ab3/8 ped) r/2
+
+bar 210
+Piano.R: G5/8. r/16 3{r/8 F5/8. r/16} Eb5 r C5 r 3{C5 r C5/4}
+Piano.L v1: mp C3/8 ped( Eb3 [G3 A3]/16 r G3/8~ ped) G3/16 r r/8 r G3
+Piano.L v2: r/4 r/8 pppp Eb3/16 r r/2
+
+bar 211
+Piano.R v1: 3{r/8 mp D4/8. ped( G4/16~} G4 r D5 G4 B4/8 D5/16 G5 D6 r [G5 D6] G5
+Piano.R v2: r/4 mp B4/8 r r/2
+Piano.L: ped( p B3/8. ped) r/16 r/4 r/2
+
+bar 212
+Piano.R v1: 3{G4/16 B4 D5 D6 Eb6 D6} 3{Eb6 D6 Eb6 D6 Eb6 ped) r} [D6 Eb6] r ped( Ab4 C5~ C5/4~
+Piano.R v2: r/4 r mf F4/8 r F6 G6/16 Ab6
+Piano.L: R
+
+bar 213
+Piano.R v1: C5/2 r/16 p D6~ D6 Eb6~ 3{Eb6 r/8 C6/8.~ ped)}
+Piano.R v2: r/16 p G6~ G6 r F6 r Eb6/8~ Eb6/16 r r/8 3{r/4 C4/8~}
+Piano.L: R
+
+bar 214
+Piano.R v1: 3{C6/4.~} C6/8 mp C6~ C6/8. r/16 r/4
+Piano.R v2: 3{C4/4.~} C4/8 r r/2
+Piano.R v3: 3{r/8 pp Eb4/4~} Eb4/8 r r/2
+Piano.R v4: r/4 p G4/8 r r/2
+Piano.L: R
+
+bar 215
+Piano.R: 3{r/4 C6/8~} C6 r r/4 D4/16 r G4 D5
+Piano.L v1: r/4 r/8 ped( G3~ ped) G3/4 r
+Piano.L v2: r/2 r/8 pp B3~ B3/16 r r/8
+
+bar 216
+Piano.R: r/16 G4~ G4 B4 3{D5 G5/8. G6/16 r} 3{r G5/8 B5 D6/16~} D6 G6~ G6 Bb6
+Piano.L: R
+
+bar 217
+Piano.R: r/16 D6~ D6/8 [Ab6 Bb6]/16 [Ab6 Bb6] [D6 G6]/8 F6/16 D6 Eb6 r D6 Eb6~ Eb6 D6
+Piano.L: R
+
+bar 218
+Piano.R: p C4/16 r r/8 r/16 C4 C5 Eb5 G5 r C5/8 3{r/16 G5 C6/8 Eb6}
+Piano.L v1: 3{r/8 ped( mp C3/4} r r/2
+Piano.L v2: 3{r/4 p G3/8~} G3/16 r r/8 r/2
+
+bar 219
+Piano.R v1: 3{r/16 mp C6/8 Eb6/8.} 3{G6/16 C7/8 D7/16 Eb7 D7} [G6 Eb7] [C7 D7] G6 r Bb6 r G6 r
+Piano.R v2: r/4 r r ppp Ab6/8 r
+Piano.L: R
+
+bar 220
+Piano.R: p G6/16 r Eb6/8~ Eb6/4~ 3{Eb6/8 D6/4~} D6~
+Piano.L: R
+
+bar 221
+Piano.R: D6/8 C6~ 3{C6/16 D6/4~ D6/16} G5/8 D6~ D6/16 F5 r Eb6
+Piano.L: R
+
+bar 222
+Piano.R: 3{D6/8. r/16 Eb5/8} D6/4 r/8 D6/16 r D6 r r/8
+Piano.L: r/2 r/4 r/16 p G2~ G2 D3~
+
+bar 223
+Piano.R v1: 3{r/4 mp G4/8} 3{D5/16 r/8 [G4 A4] C5/16~} C5 D5 G5 C6 3{G5/8 C6/16 r G5 C6~}
+Piano.R v2: r/4 3{r r/16 p B4} r/4 r
+Piano.L: D3/16 mp G3 r/8 r/4 r/2
+
+bar 224
+Piano.R: 3{C6/16 G5/8 r/16 Eb6 r} [D6 Eb6] r [D6 Eb6] Eb6 D6 F6 r [F6 G6] [F6 G6] G6 [F6 G6] r
+Piano.L: r/2 r/4 3{r/8. p F3/16 C3 F2~}
+
+bar 225
+Piano.R v1: r/16 F4 r F4~ F4 Ab4 C5 D5 Ab4 Eb5 r D5 C5 r r/8
+Piano.R v2: r/8 r/16 mp Fb4 r/4 r/2
+Piano.L v1: F2/16 mf F3 r/8 r/4 r/2
+Piano.L v2: mp C3/16 r r/8 r/4 r/2
+
+bar 226
+Piano.R: Bb4/16 Ab4~ Ab4/8 G4 Ab4/16 G4 r/8 r/16 C4 Eb4 G4 C4 Eb4
+Piano.L v1: r/4 3{r p C2/8~ ped)} C2/16 r ped( C3 ped) r r/4
+Piano.L v2: r/4 r p G2/8 r r/4
+
+bar 227
+Piano.R: G4/8 C5/16 G4 Eb5 r [G4 G5] r G5 G4 G5 G4 3{r [F5 G5] G4 G5 r G4}
+Piano.L: R
+
+bar 228
+Piano.R: G5/16 G4 r [G4 Ab5 Bb5] [Ab5 Bb5] G5 r Ab5 [Ab5 Bb5] Bb5 r/8 C6/16 D6 Eb6 r
+Piano.L: R
+
+bar 229
+Piano.R v1: p D6/16 Eb6 D6/8~ D6/16 Eb5 G5/8 C6/16 Eb6 G6 r C6 r r/8
+Piano.R v2: r/8 r/16 p C5~ C5 r r/8 r/2
+Piano.L: R
+
+bar 230
+Piano.R: mp C7/2. C7/16 r r/8
+Piano.L: r/2 r/4 r/8 ped( G3~
+
+bar 231
+Piano.R v1: r/4 3{D4/8 G4/4~} G4/16 r r D4 D5 [Eb5 F#5] D5 Eb5
+Piano.R v2: r/4 r f D5/16 r r/8 r/4
+Piano.L v1: G3/4 r/8 r/16 mf G3~ G3/8 B3 ped) r/4
+Piano.L v2: r/8 pp B3~ B3/16 r r/8 r/2
+
+bar 232
+Piano.R v1: [D5 Eb5]/16 D5 Eb5 r C4/4~ C4/2~
+Piano.R v2: r/4 r/8 mp G5/16 Ab5 r G5 F5 r Eb5 r [F5 G5] r
+Piano.L v1: ped( p F3/4 ped) r r/2
+Piano.L v2: r/8 p Ab3~ Ab3/16 r r/8 r/2
+
+bar 233
+Piano.R v1: C4/2~ 3{C4/4~ C4/16 G5~} G5 r r G5~
+Piano.R v2: r/8 Ab5/16 r Bb5/8. Ab5/16~ 3{Ab5/8. r} r/8 r/16 C4~
+Piano.L: R
+
+bar 234
+Piano.R v1: 3{G5/8 ped( p Eb4/4~} 3{Eb4/8. C5/8 Eb5/16} G5 r C5/8 Eb5/16 [G5 A5] C6 D6
+Piano.R v2: 3{C4/4.} 3{r/16 p G4/8 r/8.} r/2
+Piano.L: R
+
+bar 235
+Piano.R v1: mp C6/16 [C6 D6] [C5 Eb6] Eb5 D6 Eb6 D6/8 3{[F6 G6]/16 r [G6 A6] r Ab6 r} Bb6 [C5 Ab6] Eb5/8~
+Piano.R v2: r/4 G5~ 3{G5/4.} r/4
+Piano.R v3: r/2 3{r/8 pppp Eb5 r} r/4
+Piano.L: R
+
+bar 236
+Piano.R v1: Eb5/4 3{r/16 Eb6 r C6 r/8} C6/16 ped) C6 r/8 [D4 G4]/16 r r G4
+Piano.R v2: mf G6/16 r Eb6 [G5 D6]~ 3{[G5 D6] r/4 r/16} r/2
+Piano.L v1: r/2 r/16 ped( mp G3~ G3/8 r/4
+Piano.L v2: r/2 r/8 mp B3 r/4
+
+bar 237
+Piano.R: B4/16 D5 G5 r G5 G4 D6 B4~ B4 [D5 D6] Eb6 D6 Eb6 [D5 D6 Eb6] D6 [D6 Eb6]
+Piano.L: R
+
+bar 238
+Piano.R: mf Eb6/16 [D6 Eb6] [G4 C6 D6] [B4 Eb6] [D5 C6 D6] Eb6 r Eb6 D6 [D5 Eb6] D6 Eb6 [G4 D6] B4 [D5 F6] [F6 G6]
+Piano.L: R
+
+bar 239
+Piano.R v1: 3{mp G6/16 r G6 Ab6 G6 Ab6} G6 Ab6 G6 Ab6 3{Ab4 C5 F5 r/8.} r/4
+Piano.R v2: r/4 r/8 p F4~ 3{F4/16 r/4 r/16} r/4
+Piano.L: R
+
+bar 240
+Piano.R: r/2 r/16 mf F5 r/8 r/16 D4 G4 G4~
+Piano.L: r/2 r/8 G3 B3/16 r r/8
+
+bar 241
+Piano.R v1: 3{G4/16 mp B4 D5/8 B4/16 r} D5 Eb5 D5 Eb5 3{D5 Eb5 D5 Eb5/8 D5/16} Eb5 [D4 D5] r F5
+Piano.R v2: r/4 r 3{r/8. D4/16 r/8} r/4
+Piano.L: r/2 p G3/16 B3 r/8 G3/16 r r/8
+
+bar 242
+Piano.R v1: [F5 G5]/16 G5 Ab5 Ab5~ Ab5 r C4/8~ C4/2~
+Piano.R v2: r/8 r/16 mf G5 r/4 Ab5/8 r/16 F5~ F5/8 r
+Piano.L: 3{r/4 r/16 mf F3~ ped)} 3{F3 ped( Ab3/8 r/8.} r/2
+
+bar 243
+Piano.R: C4/2~ 3{C4/4 F5/16 r} 3{r/8 F5 r}
+Piano.L: R
+
+bar 244
+Piano.R: 3{r/16 F5/8 r/8.} r/4 C4/16 Eb4 r/8 C4/16 Eb4 G4 r
+Piano.L v1: 3{r/4 mp C2/8~} 3{C2/8. r/16 C3/8} r/16 C2 G2 C3 r C3 Eb3 G3
+Piano.L v2: r/4 3{r/16 p G2/8. r/8} r/2
+
+bar 245
+Piano.R: 3{r/16 p G4/8 r G4/16} 3{r [C4 Eb4] G4 C4 Eb4 G4} r G5~ G5 [C5 Eb5] G5 r C4 [C5 Eb5]
+Piano.L: r/16 C3 G2 C2 r/4 r/8 B3/16 r C3 G3 r/8
+
+bar 246
+Piano.R v1: mp G5/16 C5 Eb5 G5 [Eb6 G6] [C6 Eb6] G6 C5 3{G4 [C4 G6] G4 C5 C6 [Eb6 G6]} 3{C5 Eb5 G5 C7/8.}
+Piano.R v2: r/2 r/4 3{r mp Eb7/16 C6}
+Piano.L: R
+
+bar 247
+Piano.R: p Eb6/16 G6 Eb6 [Eb6 G6] C6 [Eb5 G5] C5 G5 3{[G4 C5] Eb4 C4 r [G4 A4] C4} r/4
+Piano.L: r/2 r/4 3{r/16 [Eb3 G3] C3 r G3 r}
+
+bar 248
+Piano.R: r/4 r/8 C4/16 G4 Eb4 C4 G4/8 C4/16 [Eb4 G4] r C4
+Piano.L: [G2 C3]/16 C2 [Eb2 G2] [C3 Eb3] [C3 G3] Eb3 G3 C3 r C3 G2 C2 [G2 C3] r [C3 D3 Eb3] G3
+
+bar 249
+Piano.R v1: mp [Eb4 G4]/16 C4 r/8 C4/16 [C5 Eb5] [C4 D4 G5] [G4 C5] 3{Eb5 G5 C5 r G5/8} [C4 C5]/16 [Eb5 G5] [C4 Eb4] [G4 C5 Eb5]
+Piano.R v2: r/2 3{r/8 mf C4 r} r/4
+Piano.L: 3{r/8 G3 C3/16 G3} r/4 r/8 G3/16 C3 G3 r r/8
+
+bar 250
+Piano.R: G5/16 C5 G4 [C4 D4 G4 Eb6] C6 [C5 Eb6 G6] Eb5 [G5 C6] C7 [C5 Eb5] [G5 Eb6 Eb7] Eb5 [G5 D6 D7] r [G5 C6 C7] [Eb5 D6 D7]
+Piano.L: R
+
+bar 251
+Piano.R: r/16 [G5 Eb6 Eb7] [C5 D6] D7 [G5 Eb6 Eb7] [Eb5 D6] [G5 D7] [Eb5 C6 C7] G5 [Bb5 Bb6] Eb5 [Eb5 G5 Ab5 Ab6] 3{r [G5 G6] [Eb5 Fb5] r [F5 F6] r}
+Piano.L: R
+
+bar 252
+Piano.R: r/16 p [Eb5 Eb6] r D5 D6 r r [C5 C6] r/4 r/8 C4/16 r
+Piano.L: R
+
+bar 253
+Piano.R v1: r/4 3{r r/16 pppp C5~} C5/4 r
+Piano.R v2: r/4 3{r r/16 ppp [C4 Eb4]~} [C4 Eb4]/8. r/16 r/4
+Piano.L v1: r/4 r/8 r/16 pp C3~ C3/2~
+Piano.L v2: r/4 r/8 r/16 [C2 G2]~ [C2 G2]/2~
+
+bar 254
+Piano.R v1: r/4 C6/8. r/16 r/2
+Piano.R v2: r/4 pp Eb5/16 r r/8 r/2
+Piano.R v3: r/4 pp C5/8 r r/2
+Piano.L v1: C3/1~
+Piano.L v2: [C2 G2]/1~
+
+bar 255
+Piano.R: r/4 r/8 p [C6 Eb6 C7]/16 r r/2
+Piano.L v1: C3/1~
+Piano.L v2: [C2 G2]/1~
+
+bar 256
+Piano.R v1: r/4 3{r r/16 C7~} C7/4~ C7/16 r r/8
+Piano.R v2: r/4 3{r r/16 [C6 Eb6]~} [C6 Eb6]/4 r
+Piano.L v1: C3/1~
+Piano.L v2: [C2 G2]/1~
+
+bar 257
+Piano.R v1: r/4 r/16 pp C7~ C7/8~ C7/4 r
+Piano.R v2: r/4 r/16 Eb6~ Eb6/8~ Eb6 r r/4
+Piano.R v3: r/4 r/8 pppp C6~ C6 r r/4
+Piano.L v1: C3/1~
+Piano.L v2: [C2 G2]/1~
+
+bar 258
+Piano.R: 3{r/4 p [G6 B6 C7]/8~} [G6 B6 C7]/4~ [G6 B6 C7] 3{r [G6 B6 C7]/8~}
+Piano.L v1: C3/1~
+Piano.L v2: [C2 G2]/1~
+
+bar 259
+Piano.R: [G6 B6 C7]/4~ [G6 B6 C7]/16 r r/8 r [G6 B6 C7]~ [G6 B6 C7]/4
+Piano.L v1: C3/1~
+Piano.L v2: [C2 G2]/1~
+
+bar 260
+Piano.R v1: r/4 3{r/16 mp C7/4~ C7/16~} C7/8 r 3{r/4 r/16 [F6 Ab6]~}
+Piano.R v2: r/4 3{r/16 p [F6 Ab6]/4~ [F6 Ab6]/16~} [F6 Ab6]/4 r
+Piano.L v1: C3/1~
+Piano.L v2: [C2 G2]/1~
+
+bar 261
+Piano.R v1: [F6 Ab6]/4 r r/8 p Ab6 r/4
+Piano.R v2: mp C7/8 r r/4 r/8 F6~ F6/16 r r/8
+Piano.L v1: C3/2 r
+Piano.L v2: [C2 G2]/4 r r/2
+
+bar 262
+Piano.R: r/4 3{r/8 mp [C6 Eb6 C7]/4~} [C6 Eb6 C7]/8 r r/4
+Piano.L v1: r/4 3{r/8 p C3/4~ ped)} C3/2~
+Piano.L v2: r/4 3{r/8 C2/4~} C2/2~
+
+bar 263
+Piano.R v1: 3{r/16 mf C7/4~ C7/16} r/4 3{r [C6 Eb6 C7]/16 r} r/4
+Piano.R v2: 3{r/16 pp [C6 Eb6]/4 r/16} r/4 r r
+Piano.L v1: C3/1~
+Piano.L v2: C2/1
+
+bar 264
+Piano.R: r/4 r/16 f [G5 B5 D6]~ [G5 B5 D6]/8~ [G5 B5 D6]/4 r
+Piano.L: C3/4 3{r/8 mf [C2 C3]/4~} [C2 C3]/2
+
+bar 265
+Piano.R v1: [G5 G6]/16 r r/8 r/4 r D6/16 r r/8
+Piano.R v2: r/2 r/4 p [G5 B5]/8 r
+Piano.L: ped( [C2 C3]/16 r r/8 r/4 r/2
+
+bar 266
+Piano.R: r/4 r/8 r/16 p D6~ D6 r r/8 r/4
+Piano.L: R
+
+bar 267
+Piano.R v1: 3{r/8 f D6/4~} D6/8. r/16 r/4 [F5 F6]/16 r r/8
+Piano.R v2: 3{r/8 F5/4~} F5/8 r r/2
+Piano.L: 3{r/8 [F2 F3]/4~} [F2 F3] r [F2 F3]/16 r r/8
+
+bar 268
+Piano.R: r/4 3{r mp [F5 Ab5]/8} r/4 3{r r/16 G5~}
+Piano.L: r/4 r/8 r/16 p [F2 F3] r/2
+
+bar 269
+Piano.R v1: G5/8 r r/4 r/8 F5~ F5/8. r/16
+Piano.R v2: mp Ab5/8. r/16 r/4 r/2
+Piano.L: [F2 F3]/8 r r/4 r/8 [F2 F3]~ [F2 F3]/4~
+
+bar 270
+Piano.R: r/4 Eb5~ Eb5 r/8 C5/16 r
+Piano.L: [F2 F3]/2 r
+
+bar 271
+Piano.R: r/2 r/4 3{r D4/16 G4~}
+Piano.L: r/2 r/8 G3~ 3{G3/16 B3/4 r/16}
+
+bar 272
+Piano.R: G4/8 mf D5/16 r G4 D5 r/8 3{r/16 [D4 D5] r Eb5 D5 Eb5} 3{D5 Eb5 r/8. C4/16~}
+Piano.L: r/8 mp G3/16 r r/8 G3/16 B3 ped) r/4 r/16 ped( [Fb3 Gbb3] Ab3/8
+
+bar 273
+Piano.R v1: C4/4~ 3{C4/4.~} C4/8 p Ab5/16 G5 r Ab5 r/8
+Piano.R v2: r/16 mf F5 G5 Ab5 3{r G5 Ab5 G5 Ab5 G5} Ab5 [G5 Ab5] r F5~ F5 F5~ F5 r
+Piano.L v1: r/2 r/4 3{r/8 pp C3/4~ ped)}
+Piano.L v2: r/2 r/4 3{r r/16 Eb3~}
+
+bar 274
+Piano.R: 3{r/4 mp C4/16 r} C4 Eb4~ Eb4 G4 C5 r C5 C5 r C5~ C5 r
+Piano.L v1: C3/16 ped( mp G3 ped) r/8 r/4 r r/8 ped( G3
+Piano.L v2: Eb3/8 r r/4 r/2
+
+bar 275
+Piano.R: r/8 mf D4/16 G4 D5 r G4 D5 G4 r r D4 D5 [D5 Eb5 Fb5] Eb5 D5
+Piano.L: B3/8. r/16 r/4 r/16 G3 B3 r r/4
+
+bar 276
+Piano.R: f [D5 Eb5 F#5]/16 [D5 Eb5 Gb5] r/8 ped( C4/16 F5 G5 r 3{Ab5 r G5/8 F5/16 r} 3{F5 r F5/8 ped) r}
+Piano.L v1: 3{r/8 F3/4 ped)} r r r/8 ped( C3/16 Eb3
+Piano.L v2: 3{r/8 mp E3/16 r Ab3/8} r/4 r/2
+
+bar 277
+Piano.R: 3{r/8 mp C4/16 r/8.} C4/16 Eb4~ Eb4 G4 C5 Eb5 G5 C5 Eb5 r G5 C6
+Piano.L: mf G3/16 r r/8 r/4 r/2
+
+bar 278
+Piano.R: mf G6/16 r Eb6 C5 r D4 G6 G6 3{r C4 r/8 G6/16 r} 3{r G6 r/4}
+Piano.L: r/2 3{r/8 C3/16 r/8.} 3{r C3/16 C2 r}
+
+bar 279
+Piano.R: 3{r/16 C4 r C4/8 Eb4/16~} Eb4 G4 C5/8 Eb5/16 C5 r C5 r/8 G4/16 r
+Piano.L: r/2 r/8 r/16 f G3 G2 G3 ped) r/8
+
+bar 280
+Piano.R v1: G4/8 B4/16 G5~ G5 D6 G5 D6 3{r G5 G4/8 B4} [D5 D6]/16 Eb6 D6 D6
+Piano.R v2: mp F4/16 r r D5 r/4 r r
+Piano.L: R
+
+bar 281
+Piano.R v1: mp Eb6/16 [D6 Eb6] [F4 D6] Ab4 C5/4~ C5/2
+Piano.R v2: r/4 r/8 f F6/16 G6 r Ab6 G6 F6 r Eb6 D6 r
+Piano.L: R
+
+bar 282
+Piano.R v1: D6/16 D6 r Eb4 G4/8 C5/16 r C5 Eb5 r G5 C6 Eb6 G6 r
+Piano.R v2: r/16 mp C4~ C4 r r/4 r/2
+Piano.L: R
+
+bar 283
+Piano.R: C6/16 Eb6 Eb6 G6 C7 Eb7 r C7 3{r C7 r C7 r/8} r D4
+Piano.L: r/2 3{r/4 r/16 ped( p G3~} G3/8. r/16
+
+bar 284
+Piano.R v1: mf G5/8 B5/16 D6 3{G5/8 B5 D6/16 G6~} 3{G6 [C7 D7] r/8 G6/16 r} 3{D7 r G6 r D7 r}
+Piano.R v2: G4/16 r r/8 r/4 r r
+Piano.L: R
+
+bar 285
+Piano.R: 3{G6/16 r D7 r G6/8} D7/16 r G6 D7~ D7 G6 D7/8 3{G6/16 r D7/8 G6}
+Piano.L: R
+
+bar 286
+Piano.R v1: 3{r/16 mp D7 G6 D7 [D5 G6] Eb5} D7 [D5 Eb5 G6 D7] [D5 G6] D7 G6 D7 [F5 G6] r D7 G5 D7 Ab5
+Piano.R v2: r/4 r r G6/8. r/16
+Piano.L: R
+
+bar 287
+Piano.R: mf G6/16 G5 r G6 F5 G6 r D7 Eb5 r D7 C5 r D7 D7 C4
+Piano.L: R
+
+bar 288
+Piano.R: r/8 mp C5/16 r C5 Eb5 r [G5 G6] Eb6 r G5 Eb5 3{r G4 Eb4 r C4/8~}
+Piano.L: 3{r/16 f C3 r/4} r r/2
+
+bar 289
+Piano.R v1: C4/8 G4/16 r C4/8 r 3{C4/8. C4/8 Eb4/16~} Eb4 G4 [D5 Eb5] D5
+Piano.R v2: r/2 3{r/16 Eb4 G4 r/8.} r/4
+Piano.L: mp C3/16 C2~ C2 C3 r C2 C3/8 r/2
+
+bar 290
+Piano.R v1: [C5 D5 Eb5]/16 G4 D5 [C5 D5] 3{Eb5 r [C4 D5]/8 Eb5/16 r} 3{D5/8 F5 G5} 3{r/16 Ab5 r Ab5 Bb5 Ab5}
+Piano.R v2: r/4 3{r p Eb4/8} 3{G4/4.~} 3{G4/4~ G4/16 r}
+Piano.L: R
+
+bar 291
+Piano.R: [C4 Eb4 Ab5 Bb5]/16 G4 G5 Ab5 G5 Ab5 Bb5 [Ab5 Bb5] Ab5 r C4 F4 F4/8 Ab4/16 C5
+Piano.L: r/2 F3/16 Ab3 r/8 r/4
+
+bar 292
+Piano.R v1: F5/16 C5~ C5/8~ C5/4~ C5/8 r r/4
+Piano.R v2: r/8 mp F5~ F5/16 r r/8 r/2
+Piano.L: R
+
+bar 293
+Piano.R: r/4 G4/16 r r [C4 Eb4 G4] C4 [Eb4 G4] [C5 Eb5] G5 C5 Eb5 G5 D6
+Piano.L v1: r/8 p C3~ 3{C3 G3/16 r/8.} r/2
+Piano.L v2: r/4 3{Eb3/8 r/4} r/2
+
+bar 294
+Piano.R v1: r/16 [Eb5 D6 Eb6] [D6 Eb6] [C5 C6 D6] 3{Eb6 D6 Eb6/4} 3{[G5 D6]/16 [C5 Eb6] Eb5 D6/8.} 3{F6/16 G6 F6 [F6 G6] C5 [Eb5 G6]}
+Piano.R v2: r/4 3{r/8 p C6/16 [C5 D6] Eb5 r} 3{r/4 G5/8} r/4
+Piano.L: R
+
+bar 295
+Piano.R v1: 3{Ab6/16 G5 G6 Ab6 Bb6 Ab6} Bb6 [Ab6 Bb6] Ab6 [Ab6 Bb6] [Ab6 Bb6] r C4 F4 3{r F4/4 r/16}
+Piano.R v2: r/4 r r 3{r/8. Ab4}
+Piano.L: r/2 3{r/16 F3 Ab3/8 r} r/4
+
+bar 296
+Piano.R v1: 3{p C5/8 F5/4} 3{r/16 F5/8 Ab5/8.} C6/4~ C6/16 C7~ C7/8
+Piano.R v2: 3{r/8. Ab5/8 C6/16~} 3{C6 r/4 r/16} r/8 F6~ F6/16 r r/8
+Piano.R v3: r/4 r r/8 r/16 p Ab6~ Ab6 r r/8
+Piano.L: R
+
+bar 297
+Piano.R: Ab6/16 r C7 Ab6~ Ab6 C7~ C7 Ab6~ 3{Ab6 C7/8. Ab6/8~} Ab6/16 C7~ C7 Ab6~
+Piano.L: R
+
+bar 298
+Piano.R: Ab6/8 mp C7~ 3{C7/16 Ab6 r/4} r/8 r/16 C4 D4 C4 [D4 Eb4] [C4 D4]
+Piano.L: r/4 r/8 C3~ C3/16 Eb3 G3/8 r r/16 C3
+
+bar 299
+Piano.R: Eb4/16 [C4 Eb4] D4 [D4 Eb4] C4 Eb4 [G4 C5] D5 [C4 Eb5] [D5 Eb5] [C5 D5] [C4 Eb5] 3{Eb4 G4 r/8 [C4 Bb4]/16 Eb4}
+Piano.L: mp Eb3/16 G3 r/8 r/4 r/2
+
+bar 300
+Piano.R: G4/16 C5 [D5 Eb5] [C4 Eb4] [G4 D5 Eb5] C4 [Eb4 G4 D5 E5] [C4 F5] [Eb4 F5 G5] G4 [C4 Ab5] Bb5 [Ab5 Bb5] [C4 Eb4 Ab5 Bb5] [G4 Ab5] [G5 Bb5]
+Piano.L: R
+
+bar 301
+Piano.R v1: [Ab5 Bb5]/16 G5 Ab5 [G5 Bb5] [Ab5 Bb5] [G5 Bb5] D4 G4 3{r G4 B4/8 D5} G5/16 r A5 r
+Piano.R v2: r/2 r/4 r/8 mp G5
+Piano.L: r/4 r/16 G3 B3 r r/2
+
+bar 302
+Piano.R: 3{r/16 G5/4 C6/16~} C6/8 D6 Eb6/8. D6/16~ D6/8 C6~
+Piano.L: R
+
+bar 303
+Piano.R: C6/2~ 3{C6/16 pppp Bb5/4~ Bb5/16~} Bb5/4~
+Piano.L: R
+
+bar 304
+Piano.R: Bb5/4 r/8 pp Ab5~ Ab5/4 r
+Piano.L: R
+
+bar 305
+Piano.R v1: r/4 r/8 p F5 C4/8. F4/16 F5/8. r/16
+Piano.R v2: r/2 r/4 r/16 Ab5 [F4 C6]/8
+Piano.L: r/4 r/8 F3~ F3/16 r r/8 r/4
+
+bar 306
+Piano.R: mp Ab4/8 C5/16 F6 Ab6 C7 Ab6 C6 Ab5 F5 [Ab5 C6] F5 [Ab4 C5] F4 C5 [F4 Ab4]
+Piano.L: R
+
+bar 307
+Piano.R: mf C4/16 C5 [F4 Ab4] C5 [F4 Ab4] [Ab4 C5] F4 r C4 r [C4 Eb4] G4 [C5 Eb5 G5] C5 Eb5 [G5 C6]
+Piano.L: mf Ab3/16 F3 r/8 r/16 C3~ ped) C3 ped( [C2 Eb2] C3 r r/8 r/4
+
+bar 308
+Piano.R v1: mp [Eb6 G6]/16 C6 Eb6 C7 3{r [G6 A6] r/8. G5/16} C5 [F4 G4] Eb4 [C4 G4 A4] Eb4 r G4 [C4 Eb4]
+Piano.R v2: r/4 3{r r/16 Eb5~} Eb5 r r/8 C4 r
+Piano.L: r/2 r/4 r/8 mp [C3 Eb3]/16 r
+
+bar 309
+Piano.R: [Eb4 G4]/16 C4 [Eb4 G4] r r/8 D4/16 r 3{r/8 D5 r} G4/16 [B4 D5] G4 [B4 D5]
+Piano.L: 3{r/8 G2 D2/16 G1} [D2 G2] G3 B3 G3 D3 G2 D3 G3 r/4
+
+bar 310
+Piano.R: [G4 B4 D5]/16 [D4 F4 G4] r D4 G4 [G5 B5] [G5 D6] D5 G4 D5 G5 [G6 B6] D7 [G6 B6] [G6 D7] B6
+Piano.L: 3{r/4 G3/16 r} r/4 r/2
+
+bar 311
+Piano.R v1: D7/16 [G6 B6] [G6 D7] B6 [G6 D7] r r/8 G4 Eb4/16 C4 [Eb4 G4] [C4 Eb4] [C4 G4] r
+Piano.R v2: r/2 [C4 Eb4]/16 r r/8 r/4
+Piano.L: r/4 G2/16 C2 G2 C3 r C2 [G2 C3] r 3{r/8. B3/16 r G3}
+
+bar 312
+Piano.R v1: G5/8. Eb5/16 G5 Eb5 C4 r [C4 B5 C6] r r C5 3{G4 C4 G4/8 C5/16 G6}
+Piano.R v2: r/16 p Eb5 [C4 C5] r r C5~ C5/8 r/4 r
+Piano.L: C3/16 G3 r/8 C3/16 G3 r C3 r/2
+
+bar 313
+Piano.R: mf G6/16 C4 [G4 G6] C5 G6 [C4 G6] r [C6 Eb6] [C6 Eb6] G4 [C6 Eb6] r D4 D6 G4 [G5 B5]
+Piano.L: r/2 r/8 r/16 f G3~ G3 r r/8
+
+bar 314
+Piano.R: f D4/16 [G5 B5] [D4 G4] [G5 B5] [C4 F4] r [F5 Ab5] r r [C5 Eb5] r/8 3{r [C4 Eb4]/16 r/8.}
+Piano.L: G3/16 r G3 r r/8 F3 ped) r/2
+
+bar 315
+Piano.R: r/8 [F4 Ab4]/16 r r/4 r 3{r r/16 G4~}
+Piano.L: R
+
+bar 316
+Piano.R v1: G4/4. mp D4/8~ D4/4 3{D5/16 r D5 r/8.}
+Piano.R v2: r/2 mp D5/16 r G4/8 r/4
+Piano.L v1: p G3/4 ped( B3 r 3{r/8 G3/4~}
+Piano.L v2: r/2 r/4 3{r r/16 p B3~}
+
+bar 317
+Piano.R v1: r/8 D4 3{r/16 G4/8. D5/16 r} 3{A4 r D5 r/8.} D5/16 [D4 Eb5] [D5 Eb5] D5
+Piano.R v2: r/4 r 3{mf G4/8 D4/8. r/16} r/4
+Piano.L v1: G3/16 r r/8 r r/16 mp G3~ G3/8 r/16 B3~ 3{B3/8 r B3/16 ped) r}
+Piano.L v2: B3/4 r r r
+
+bar 318
+Piano.R v1: mf [D5 Eb5]/16 Eb5 r/8 C4/4~ C4/8 F5~ F5 C4/16 r
+Piano.R v2: r/4 r/16 F5~ F5 G5 Ab5 G5 r/8 r/4
+Piano.L v1: 3{r/8 ped( mf F3/4 ped)} r r/8 r/16 ped( F3~ 3{F3/8. r}
+Piano.L v2: 3{r/4 Ab3/16 A3} r/4 r 3{r/16 Ab3/8. r/8}
+
+bar 319
+Piano.R: mp Eb5/16 r C5/8 r r/16 C4 3{r C4/8 Eb4 G4/16} C5/8 Eb5/16 r
+Piano.L v1: 3{r/4 mp C3/8~ ped)} C3 ped( G3/16 ped) r r/2
+Piano.L v2: 3{r/4 B2/16 r} r Eb3 r/8 r/2
+
+bar 320
+Piano.R v1: mf C5/16 Eb5 C5 r [C5 Eb5] G4~ G4 B4~ 3{B4 D5 G5/4} 3{D6/8 G4/4}
+Piano.R v2: r/2 r/4 3{r mp G5/16 B4~}
+Piano.L: R
+
+bar 321
+Piano.R v1: 3{r/16 mp D6 r G5 D6 r} B4 [D5 D6] Eb6 D6 [D6 Eb6] [G4 B4 Eb6] E6 G6 [G6 A6] r Ab6 F4~
+Piano.R v2: 3{B4/16 D5/8 r/16 G4/8~} G4/16 r r/8 r D5~ D5/16 r G6/8~
+Piano.L: R
+
+bar 322
+Piano.R v1: F4/8 C5~ 3{C5/4.~} 3{C5} 3{r/16 C6/4~ C6/16}
+Piano.R v2: G6/8 r/16 Ab6~ 3{Ab6/8 G6/16 r F6 r} 3{Eb6 r D6 r/8 C6/16} 3{r/8 F4 Ab4}
+Piano.R v3: Ab4/8 r r/4 r r
+Piano.L: R
+
+bar 323
+Piano.R: C5/16 C6 C4 Eb4~ Eb4/8 G4/16 C5 G4/8 Eb4/16 r r/8 Bb4/16 r
+Piano.L: R
+
+bar 324
+Piano.R: Ab4/16 r r G4~ G4/8 r 3{r/4 G4/8~} G4/16 r r/8
+Piano.L: r/2 r/4 ped( p G2/8 D3
+
+bar 325
+Piano.R: r/8 r/16 D4 r/8 D4/16 [G4 D5] r [D4 G4] B4 D5 G4 r r [G4 B4]
+Piano.L: mp G3/16 r [G3 B3] r G3 B3 r/8 [G3 B3]/16 r r/8 [D3 G3]/16 G2 [D3 G3] r
+
+bar 326
+Piano.R: D5/16 G4 D4 r D4 [G4 G5] [B5 D6] G5 [B5 D6] [G4 B4 G5 B5] D6 [G5 B5] 3{[G4 G5 D6] B5 D6 [D4 G5] [G4 B5] D6}
+Piano.L: r/8 r/16 G3 r/4 r 3{r/8 G3/16 r/8.}
+
+bar 327
+Piano.R: 3{G5/16 B5 D6 G5 [G4 B5 D6] B4} 3{G5 B5 D6 [G4 G5] r B5} [D4 G5 D6] [G4 B5] D6 [G5 B5] [G5 D6] [Eb5 G5 D6] r G4
+Piano.L: r/2 G3/16 r r/8 r/4
+
+bar 328
+Piano.R: [D5 D7]/16 [G5 G6 B6] D7 [G6 B6] D7 [D6 G6 B6] B5 G5 D6 [B5 C6] [A5 B5 D6] r [G5 B5 D6] G5 [D4 G4 D6] B5
+Piano.L: r/2 r/4 3{r r/16 G3}
+
+bar 329
+Piano.R: [G4 D6]/16 [G5 B5] [G4 A4 D6] [B4 C5 Fb5] [B5 D6] G5 [D4 G4] r 3{D5 B4 G4 r D5 r} G4 [B4 D5] G4 B4
+Piano.L: r/4 r/8 r/16 G3 r/8 A3/16 r G2 G3 r G3
+
+bar 330
+Piano.R: D5/16 [D4 G4 B4] [B4 D5] G4 [B4 D5] G4 r [C4 D4] r/8 D4/16 r D4 r D4 r
+Piano.L: B3/16 r r G3 D3 G2 [D3 G3] r B3 [F2 G2 G3] [D2 B3] [G1 G3] [D2 G2 B3] G3 [G1 D2 B3] D2
+
+bar 331
+Piano.R: r/4 r/16 D4 r/8 r D4/16 r r/4
+Piano.L: G2/16 [G2 B2] [G2 D3] B2 [D3 G3] B3 G2 D2 [G1 G2] G3 B3 G3 D3 G2 [D3 G3] r
+
+bar 332
+Piano.R v1: A4/16 r r/8 r/16 [G4 B4] D5 D5~ 3{D5 r D4 G4 B4 [G4 D5]} r D4 [D4 D6] G4
+Piano.R v2: r/4 r/8 r/16 [G4 B4] r/4 r
+Piano.L: r/16 [D3 G3] G2 D3 G3 r r/8 3{G3/16 B3 r/4} 3{r/8 G3 r}
+
+bar 333
+Piano.R v1: [G5 B5]/16 [G4 D6] [B4 G5] D5 3{[B5 D6] G5 D6/8 [D4 G5]/16 D4} G4 G5 [F4 B5 D6] [A4 G5] [C5 D5 B5 D6] G5 [G5 B5 D6] D5
+Piano.R v2: r/4 3{r/8 [G4 B5]/16 r/8.} r/2
+Piano.L: r/4 r/8 r/16 mf G3 r/2
+
+bar 334
+Piano.R: G4/16 [D5 D7] [G5 G6] [G5 B6 D7] 3{[B5 G6] B6 D7 G6 [B6 D7] D6} [B5 G6] [G5 B6 D7] B5 [D6 G6] [B5 B6 D7] [D6 G6] [B5 B6 D7] [D6 G6]
+Piano.L: R
+
+bar 335
+Piano.R: B6/16 D7 [D6 G6 B6] B5 [D6 D7] [B5 B6] [D6 G6] D7~ D7 B6 G6/8 D7 B6
+Piano.L: R
+
+bar 336
+Piano.R: G6/8 D7 B6 G6/16 r Bb6 Ab6 Ab6 [Ab6 Bb6] 3{G6 F6/8 r/16 Eb6/8}
+Piano.L: R
+
+bar 337
+Piano.R: mf D6/16 C6 r Bb5 3{Ab5 r G5 r G5 F5} G5 F5 Eb5 C5 D5 [C5 D5] r Bb4
+Piano.L: R
+
+bar 338
+Piano.R: mp Ab4/16 G4 F4 [F4 G4] F4 G4 [F4 G4] r r/8 F4/16 r 3{F4/8 Ab4 C5}
+Piano.L: r/4 3{r/8 mp F3/16 ped) r/8 ped( F2/16~} F2 F3 r/8 r/4
+
+bar 339
+Piano.R: F5/16 Ab5~ Ab5 C6 3{r F4/8 Ab4/16 r Ab5~} Ab5 C6~ C6 Ab5~ Ab5 C6 r/8
+Piano.L: r/2 r/4 r/8 r/16 F2
+
+bar 340
+Piano.R: r/4 r/16 C4 [F4 Ab4] C5 F4/8 C4/16 r C6 r Ab5 F5
+Piano.L v1: 3{r/16 mf F3 r/8 F3~} F3/16 r r/8 3{r/4 F3/16 r} r/4
+Piano.L v2: r/4 Ab3/16 r r/8 r/4 r
+
+bar 341
+Piano.R: mf Ab5/16 C6 F6 r Ab6 F6 r G6 [F6 G6] F6 Eb6 r D6 C6 [C6 D6] D6
+Piano.L: R
+
+bar 342
+Piano.R: mp [C6 D6]/16 C6 [C6 D6] r r C4 r C4 Eb4/8 G4/16 C5 Eb5 G5 C5/8
+Piano.L: r/8 r/16 mp C3 Eb3 G3 ped) r/8 r/2
+
+bar 343
+Piano.R v1: 3{p Eb5/8 G5 C6~} C6/16 r C6/8 Eb6 C6~ C6/8. r/16
+Piano.R v2: r/4 p Eb6/8 r r/4 Eb6
+Piano.L: R
+
+bar 344
+Piano.R: C7/16 r r/8 r/4 r/2
+Piano.L: R
+
+bar 345
+Piano.R: R
+Piano.L: R
+
+bar 346
+Piano.R: R
+Piano.L: R
+
+bar 347
+Piano.R: R
+Piano.L: R

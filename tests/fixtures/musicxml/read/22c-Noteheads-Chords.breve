@@ -1,0 +1,32 @@
+% report: 1 × notehead triangle (bar 1 on MusicXMLPart); 1 × notehead slash (bar 1 on MusicXMLPart); 1 × notehead cross (bar 3 on MusicXMLPart); 1 × notehead square (bar 3 on MusicXMLPart); 1 × notehead diamond (bar 3 on MusicXMLPart); 1 × notehead inverted triangle (bar 5 on MusicXMLPart); 1 × notehead circle-x (bar 5 on MusicXMLPart); 1 × notehead x (bar 5 on MusicXMLPart); 1 × notehead slashed (bar 7 on MusicXMLPart); 1 × notehead arrow up (bar 7 on MusicXMLPart); 1 × notehead arrow down (bar 7 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: [A4 C5 E5]/4 r r r
+MusicXMLPart lyrics: normal
+
+bar 2
+MusicXMLPart: R
+
+bar 3
+MusicXMLPart: [A4 C5 E5]/4 r r r
+MusicXMLPart lyrics: cross
+
+bar 4
+MusicXMLPart: R
+
+bar 5
+MusicXMLPart: [A4 C5 E5]/4 r r r
+MusicXMLPart lyrics: "inverted triangle"
+
+bar 6
+MusicXMLPart: R
+
+bar 7
+MusicXMLPart: [A4 C5 E5]/4 r r r
+MusicXMLPart lyrics: slashed
+
+bar 8 barline=final
+MusicXMLPart: R

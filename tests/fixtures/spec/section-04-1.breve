@@ -1,0 +1,8 @@
+breve 0.1
+title "Sonatina"
+composer "A. Composer"
+
+instrument Fl name="Flute"   clef=treble
+instrument Vn name="Violin"  clef=treble
+instrument Pf name="Piano"   staves=R,L clef=treble,bass
+instrument Vc name="Cello"   clef=bass

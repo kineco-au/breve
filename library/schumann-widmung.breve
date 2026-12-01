@@ -1,0 +1,315 @@
+breve 0.1
+title "Widmung, from Myrthen, Op. 25"
+composer "Robert Schumann"
+
+instrument Voice name="Voice" clef=treble
+instrument Piano name="Piano" staves=R,L clef=treble,bass
+ext midi program Voice=69 Piano=1
+
+bar 1 key=Ab meter=3/2
+Voice: ^"Innig, lebhaft" R
+Piano.R: cresc( mf (C4/8 Eb4 Ab4/8. C5/16) (C5/8 Ab4 cresc) Eb4 C4) (C4 Eb4 Bb3 Eb4)
+Piano.L v1: ped( (Eb3/8 Ab3 C4/8. Eb4/16) (Eb4/8 C4 Ab3 ped) Eb3) ped( (Eb3 Ab3 Eb3 ped) G3)
+Piano.L v2: Ab2/1 Ab2/2
+
+bar 2
+Voice: C5/4 C5/8 C5 Eb5/4. Ab4/8 Ab4/4 Bb4
+Voice lyrics: Du mei- ne See- le, du mein
+Piano.R: cresc( (C4/8 Eb4 Ab4/8. C5/16) (C5/8 Ab4 cresc) Eb4 C4) (C4 Eb4 Bb3 Eb4)
+Piano.L v1: ped( (Eb3/8 Ab3 C4/8. Eb4/16) (Eb4/8 C4 Ab3 ped) Eb3) ped( (Eb3 Ab3 Eb3 ped) G3)
+Piano.L v2: Ab2/1 Ab2/2
+
+bar 3
+Voice: C5/2 r Ab4/4 Ab4/8 Ab4
+Voice lyrics: Herz, du mei- ne
+Piano.R: cresc( (C4/8 Eb4 Ab4/8. C5/16) (C5/8 Ab4 cresc) Eb4 C4) (C4 Eb4 C4 Ab4)
+Piano.L v1: ped( (Eb3/8 Ab3 C4/8. Eb4/16) (Eb4/8 C4 Ab3 Eb3) (Eb3 ped) Ab3 Eb3 C4)
+Piano.L v2: Ab2/1 Ab2/2
+
+bar 4
+Voice: F5/2~ F5/4 Eb5 dim( Db5 C5 dim)
+Voice lyrics: Wonn’, o du mein
+Piano.R v1: (F4/8 Ab4 Db5/8. F5/16) F5/8 F4 Eb5 F4 Db5 F4 C5 F4
+Piano.R v2: s/2 s/4 Eb5 Db5 C5
+Piano.L v1: ped( (Ab3/8 cresc( Db4 <staff=Piano.R> F4/8. Ab4/16) Ab4/8 Ab3 G4 Ab3 cresc) dim( F4 ped) Ab3 Eb4 Ab3 dim)
+Piano.L v2: Db3/1 r/2
+
+bar 5
+Voice: Bb4/2 r Bb4/4!acc G4/8 Eb4
+Voice lyrics: Schmerz, du mei- ne
+Piano.R: Bb4/2 r (Bb4/4 G4/8 Eb4)
+Piano.L v1: Ab3/8 Db4 <staff=Piano.R> Fb4/8. Ab4/16 (Ab4/8 Fb4 <staff=Piano.L> Db4 Ab3) G3 Bb3 s/4
+Piano.L v2: Db3/1 [Db3 Eb3]/2
+
+bar 6
+Voice: Ab4/2~ Ab4/4 Ab4 Db5/4. Db5/8
+Voice lyrics: Welt, in der ich
+Piano.R: Ab4/1 Db5/2
+Piano.L v1: Ab3/8 C4 <staff=Piano.R> Eb4/8. Ab4/16 (Ab4/8 Eb4 <staff=Piano.L> C4 Ab3) <staff=Piano.R> ped( (G4 Eb4 <staff=Piano.L> Db4 G3) ped)
+Piano.L v2: [C3 Eb3]/1 Bb2/2
+
+bar 7
+Voice: Db5/2 C5/4 C5 Eb5/4.!acc Ab4/8
+Voice lyrics: le- be, mein Him- mel
+Piano.R v1: Db5/2 C5/4 r (Eb5!acc C5/8 Ab4)
+Piano.R v2: s/1 C5/8 Ab4 s/4
+Piano.L v1: <staff=Piano.R> ped( (G4/8 Eb4 <staff=Piano.L> Db4 G3) <staff=Piano.R> (Ab4 Eb4 ped) <staff=Piano.L> C4 Ab3) C4/4 Eb4/8 C4
+Piano.L v2: Ab2/4 s Ab3 s [Gb3 Ab3]/2
+
+bar 8
+Voice: Db5/2~ Db5/4 Db5 Gb5/4. Gb5/8
+Voice lyrics: du, da- rein ich
+Piano.R: Db5/2~ cresc( Db5/4 Db5 cresc) Gb5 Gb5
+Piano.L v1: (Db4/8 F4 <staff=Piano.R> Ab4/8. Db5/16) (Db5/8 Ab4 <staff=Piano.L> F4 Db4) <staff=Piano.R> ped( (C5 Ab4 <staff=Piano.L> Gb4 C4) ped)
+Piano.L v2: [F3 Ab3]/1 Eb3/2
+
+bar 9
+Voice: Gb5/2 F5/4 dim( Eb5 Db5 C5 dim)
+Voice lyrics: schwe- be, o du mein
+Piano.R v1: Gb5/2 [Ab4 Db5 F5]/4 dim( (Eb5 Db5 C5) dim)
+Piano.R v2: s/2 s/4 Eb5/8 Gb4 Db5 F4 C5 Eb4
+Piano.L v1: <staff=Piano.R> ped( (C5/8 Ab4 <staff=Piano.L> Gb4 C4) [Db4 F4]/4 ped) (A3 Bb3 C4)
+Piano.L v2: Db3/4 s s Db3/2 Db3/4
+
+bar 10
+Voice: Bb4/2 r/4 Bb4 C5 Db5
+Voice lyrics: Grab, in das hin-
+Piano.R: Bb4/2~ Bb4/4 (Bb4 C5 Db5)
+Piano.L v1: (Bb3/8 Db4 <staff=Piano.R> Fb4/8. Gn4/16) (G4/8 Fb4 <staff=Piano.L> Db4 Bb3) (G3 Bb3 <staff=Piano.R> Fb4 G4)
+Piano.L v2: Db3/1 Db3/2
+
+bar 11
+Voice: Eb5/4 Ab4 Ab4/2~ Ab4/4 Db5
+Voice lyrics: ab ich e- wig
+Piano.R v1: Eb5/2 Ab4~ Ab4/4 Db5
+Piano.R v2: s/1 Ab4/8 F4 Db5 Fb4
+Piano.L v1: ped( (Ab3/8 Eb4 <staff=Piano.R> Gb4/8. Ab4/16) (Ab4/8 Gb4 <staff=Piano.L> Eb4 Ab3) ped) Db3 Ab3 Bb2 Db4
+Piano.L v2: C3/1 Db3/4 Bb2
+
+bar 12
+Voice: C5/4 C5 {/C5/8} Bb4/2~ Bb4/4 C5
+Voice lyrics: mei- nen Kum- mer
+Piano.R: C5/2 Bb4~ Bb4/4 C5
+Piano.L v1: (Ab3/8 C4 <staff=Piano.R> Eb4 Ab4) <staff=Piano.L> (Ab3 Bb3 <staff=Piano.R> Db4/8. Eb4/16) (Eb4/8 Db4 <staff=Piano.L> G3 Eb3)
+Piano.L v2: Eb3/2 Eb3/1
+
+bar 13 barline=double
+Voice: Ab4/2 r/1
+Voice lyrics: gab!
+Piano.R v1: dim( Ab4/1. dim)
+Piano.R v2: s/1 s/2
+Piano.L v1: (Eb3/8 Ab3 <staff=Piano.R> C4/8. Eb4/16) (Eb4/8 C4 <staff=Piano.L> Ab3 Eb3) (Eb3 Ab3 <staff=Piano.R> C4 Eb4)
+Piano.L v2: Ab2/1 Ab2/2
+
+bar 14 key=E
+Voice: p G#4/1 F#4/4 G#4
+Voice lyrics: Du bist die
+Piano.R: 3{p [B3 E4 G#4]/4 [B3 E4 G#4] [B3 E4 G#4]} 3{[B3 E4 G#4] [B3 E4 G#4] [B3 E4 G#4]} 3{[B3 E4 G#4] [B3 E4 G#4] [B3 E4 G#4]}
+Piano.L v1: E3/1 D3/2
+Piano.L v2: E2/1.
+
+bar 15
+Voice: A4/1 G#4/2
+Voice lyrics: Ruh, du
+Piano.R: 3{[A3 E4 A4]/4 [A3 E4 A4] [A3 E4 A4]} 3{[A3 E4 A4] [A3 E4 A4] [A3 E4 A4]} 3{[B3 E4 G#4] [B3 E4 G#4] [B3 E4 G#4]}
+Piano.L v1: C#3/1 B2/2
+Piano.L v2: E2/1.
+
+bar 16
+Voice: F#4/1~ F#4/4 G#4
+Voice lyrics: bist der
+Piano.R: 3{[C#4 E4 F#4]/4 [C#4 E4 F#4] [C#4 E4 F#4]} 3{[C#4 E4 F#4] [C#4 E4 F#4] [C#4 E4 F#4]} 3{[A3 B3 D#4 G#4] [A3 B3 D#4 G#4] [A3 B3 D#4 G#4]}
+Piano.L v1: A2/1 B2/2
+Piano.L v2: E2/1.
+
+bar 17
+Voice: E4/2 B3 r
+Voice lyrics: Frie- den,
+Piano.R: 3{[G#3 B3 E4]/4 [G#3 B3 E4] [G#3 B3 E4]} 3{[G#3 B3] [G#3 B3] [G#3 B3]} 3{[G#3 B3] [G#3 B3] [G#3 B3]}
+Piano.L: [E2 E3]/2 r [B1 B2]
+
+bar 18
+Voice: cresc( G#4/1 cresc) F#4/4 G#4
+Voice lyrics: du bist vom
+Piano.R: 3{cresc( [B3 E4 G#4]/4 [B3 E4 G#4] [B3 E4 G#4]} 3{[B3 F#4 G#4] [B3 F#4 G#4] [B3 F#4 G#4]} 3{[B3 E#4 G#4] [B3 E#4 G#4] cresc) [B3 E#4 G#4]}
+Piano.L: [E2 E3]/2 [D2 D3] [C#2 C#3]
+
+bar 19
+Voice: A4/1 G#4/2
+Voice lyrics: Him- mel
+Piano.R: 3{cresc( [A3 G#4 A4]/4 [A3 G#4 A4] [A3 G#4 A4]} 3{[A3 F#4 A4] [A3 F#4 A4] [A3 F#4 A4] cresc)} 3{[B3 E4 G#4] [B3 E4 G#4] [B3 E4 G#4]}
+Piano.L v1: (F#3/4 C#3 Cx3 D#3) E3/2
+Piano.L v2: F#2/1 G#2/2
+
+bar 20
+Voice v1: (F#4/1 G#4/4.) E4/8
+Voice v1 lyrics: mir _ be-
+Voice v2: F#4/2. G#4/16!turn F#4 E#4 F#4 s/2
+Piano.R: 3{[C#4 E4 F#4]/4 [C#4 E4 F#4] [C#4 E4 F#4]} 3{[C#4 E4 F#4] [C#4 E4 F#4] [C#4 E4 F#4]} 3{[C#4 E4 G#4] [C#4 E4 G#4] [C#4 E4]}
+Piano.L v1: E3/2~ E3/4 E3 (C#3/4. E3/8)
+Piano.L v2: A2/1 A#2/2
+
+bar 21
+Voice: G#4/2 F#4/4 r F#4 D#4/8 B3
+Voice lyrics: schie- den. Dass du mich
+Piano.R v1: G#4/2 F#4 s
+Piano.R v2: 3{[B3 E4]/4 [B3 E4] [B3 E4]} 3{[B3 D#4] [B3 D#4] [B3 D#4]} 3{[B3 D#4 F#4] [B3 D#4 F#4] [B3 D#4 F#4]}
+Piano.L v1: ([E3 G#3]/2 [D#3 F#3]) 3{[An2 F#3]/4 [A2 F#3] [A2 F#3]}
+Piano.L v2: B2/2 B2 s
+
+bar 22
+Voice: E4/2 r/4 E4 A4/4. A4/8
+Voice lyrics: liebst, macht mich mir
+Piano.R: 3{cresc( [B3 E4]/4 [B3 E4] [B3 E4]} 3{[B3 E4] [B3 E4] [B3 E4]} 3{[A3 B3 D#4 A4] [A3 B3 D#4 A4] [A3 B3 D#4 A4] cresc)}
+Piano.L: 3{[G#2 E3]/4 [G#2 E3] [G#2 E3]} 3{[G#2 E3] [G#2 E3] [G#2 E3]} 3{[F#2 B2] [F#2 B2] [F#2 B2]}
+
+bar 23
+Voice: (A4/2 G#4/4) cresc( G#4 B4/4. E4/8 cresc)
+Voice lyrics: wert, _ dein Blick hat
+Piano.R: 3{[A3 B3 E4 A4]/4 [A3 B3 E4 A4] [A3 B3 E4 A4]} 3{[B3 E4 G#4] [B3 E4 G#4] [B3 E4 G#4]} 3{[E4 G#4] [E4 G#4] [E4 G#4]}
+Piano.L: 3{[E2 B2]/4 [E2 B2] [E2 B2]} 3{[E2 B2] [E2 B2] [E2 B2]} 3{[D3 E3 B3] [D3 E3 B3] [D3 E3 B3]}
+
+bar 24
+Voice: cresc( A4/2~ A4/4 A4 D5/4. D5/8 cresc)
+Voice lyrics: mich vor mir ver-
+Piano.R: 3{cresc( [E4 A4]/4 [E4 A4] [E4 A4]} 3{[E4 A4] [E4 A4] [E4 A4]} 3{[D4 E4 G#4 D5] [D4 E4 G#4 D5] [D4 E4 G#4 D5] cresc)}
+Piano.L: 3{[C#3 E3 A3]/4 [C#3 E3 A3] [C#3 E3 A3]} 3{[C#3 E3 A3] [C#3 E3 A3] [C#3 E3 A3]} 3{[B2 E3] [B2 E3] [B2 E3]}
+
+bar 25 barline=double
+Voice: (D5/2 C#5/4) C#5 dim( "ritard." C#5 C#5 dim)
+Voice lyrics: klärt, _ du hebst mich
+Piano.R: 3{[D4 E4 A4 D5]/4 [D4 E4 A4 D5] [D4 E4 A4 D5]} 3{[E4 A4 C#5] [E4 A4 C#5] [E4 A4 C#5]} 3{dim( "ritard." [E4 G#4 C#5] [E4 G#4 C#5] [E4 G#4 C#5] dim)}
+Piano.L: 3{[A2 E3]/4 [A2 E3] [A2 E3]} 3{[A2 E3] [A2 E3] [A2 E3]} 3{A3 A3 A3}
+
+bar 26 key=Ab
+Voice: Db5/2~ Db5/4 Db5 Eb5/4. Bb4/8
+Voice lyrics: lie- bend ü- ber
+Piano.R: p Db5/2~ Db5/4 (Db5 Eb5/4. Bb4/8)
+Piano.L v1: ped( Bb3/8 Db4 <staff=Piano.R> Eb4/8. G4/16 (G4/8 Eb4 <staff=Piano.L> Db4 Bb3) (Bb3 Db4 <staff=Piano.R> Eb4 Bb4) ped)
+Piano.L v2: Eb3/1 Eb3/2
+
+bar 27
+Voice: C5/2 r C5
+Voice lyrics: mich, mein
+Piano.R: {/Bb4/8} [Bb4 C5]/1 s/2
+Piano.L v1: ped( (Bb3/8 C4 <staff=Piano.R> Eb4/8. Bb4/16) (Bb4/8 Eb4 <staff=Piano.L> C4 Bb3) (Ab3 C4 <staff=Piano.R> Eb4 Ab4) ped)
+Piano.L v2: [Eb3 Bb3]/1 Eb3/2
+
+bar 28
+Voice: C5/4. F4/8 "ritard." F4/4 F4 G4 Ab4
+Voice lyrics: gu- ter Geist, mein bess- res
+Piano.R: (C5/4.. F4/16) F4/4 "ritard." (F4 G4 Ab4)
+Piano.L v1: ped( (Ab3/8 Bb3 <staff=Piano.R> D4/8. F4/16) (F4/8 D4 <staff=Piano.L> Bb3 Ab3) (Ab3 Bb3 <staff=Piano.R> Ab4 D4) ped)
+Piano.L v2: Eb3/1 Eb3/2
+
+bar 29
+Voice: Bb4/2 r/1
+Voice lyrics: Ich!
+Piano.R: Bb4/1.
+Piano.L v1: cresc( ped( ([Eb3 G3]/8 Bb3 <staff=Piano.R> Db4/8. Eb4/16) cresc) (Eb4/8 Db4 <staff=Piano.L> Bb3 Eb3) dim( (Eb3 Bb3 <staff=Piano.R> Db4 Eb4) dim) ped)
+Piano.L v2: Eb3/1 Ab2/2!arp
+
+bar 30
+Voice: f C5/4 C5/8 C5 Eb5/4. Ab4/8 Ab4/4 Bb4
+Voice lyrics: Du mei- ne See- le, du mein
+Piano.R: f (C4/8 Eb4 Ab4/8. C5/16) (C5/8 Ab4 Eb4 C4) (C4 Eb4 Bb3 Eb4)
+Piano.L v1: ped( (Eb3/8 Ab3 C4/8. Eb4/16) (Eb4/8 C4 Ab3 ped) Eb3) ped( (Eb3 Ab3 Eb3 ped) G3)
+Piano.L v2: Ab2/1 Ab2/2
+
+bar 31
+Voice: C5/2 r Ab4/4 Ab4/8 Ab4
+Voice lyrics: Herz, du mei- ne
+Piano.R: (C4/8 Eb4 Ab4/8. C5/16) (C5/8 Ab4 Eb4 C4) (C4 Eb4 C4 Ab4)
+Piano.L v1: ped( (Eb3/8 Ab3 C4/8. Eb4/16) (Eb4/8 C4 Ab3 Eb3) ped) ped( (Eb3 Ab3 Eb3 C4) ped)
+Piano.L v2: Ab2/1 Ab2/2
+
+bar 32
+Voice: F5/2~ F5/4 dim( Eb5 Db5 C5 dim)
+Voice lyrics: Wonn’, o du mein
+Piano.R v1: (F4/8 Ab4 Db5/8. F5/16) F5/8 F4 (Eb5 F4 Db5 F4 C5 F4)
+Piano.R v2: s/2 s/4 Eb5 Db5 C5
+Piano.L v1: ped( (Ab3/8 Db4 <staff=Piano.R> F4/8. Ab4/16) Ab4/8 Ab3 dim( (G4 Ab3 F4 ped) Ab3 Eb4 Ab3) dim)
+Piano.L v2: Db3/1 r/2
+
+bar 33
+Voice: Bb4/2 r Bb4/4!acc G4/8 Eb4
+Voice lyrics: Schmerz, du mei- ne
+Piano.R: Bb4/1 (Bb4/4!acc G4/8 Eb4)
+Piano.L v1: Ab3/8 Db4 <staff=Piano.R> Fb4/8. Ab4/16 (Ab4/8 Fb4 <staff=Piano.L> Db4 Ab3) G3 Bb3 s/4
+Piano.L v2: Db3/1 [Db3 Eb3]/2
+
+bar 34
+Voice: Ab4/2~ Ab4/4 Ab4 Db5/4. Db5/8
+Voice lyrics: Welt, in der ich
+Piano.R: Ab4/2. Ab4/4 Db5 Db5
+Piano.L v1: Ab3/8 C4 <staff=Piano.R> Eb4/8. Ab4/16 (Ab4/8 Eb4 <staff=Piano.L> C4 Ab3) <staff=Piano.R> ped( (G4 Eb4 <staff=Piano.L> Db4 G3) ped)
+Piano.L v2: [C3 Eb3]/1 Bb2/2
+
+bar 35
+Voice: ^"steigend und eilend" Db5/2 C5/4 C5 C5/4.!acc F4/8
+Voice lyrics: le- be, mein Him- mel
+Piano.R v1: ^"steigend und eilend" Db5/2 C5/4 r (C5!acc A4/8 F4)
+Piano.R v2: s/1 A4/8 F4 s/4
+Piano.L v1: <staff=Piano.R> ped( (G4/8 Eb4 <staff=Piano.L> Db4 G3) <staff=Piano.R> (Ab4 Eb4 ped) <staff=Piano.L> C4 Ab3) A3 C4 s/4
+Piano.L v2: Ab2/4 s Ab3 s [Eb3 F3]/2
+
+bar 36
+Voice: Bb4/2~ Bb4/4 Bb4 Eb5 Eb5
+Voice lyrics: du, da- rein ich
+Piano.R: Bb4/2. Bb4/4 Eb5 Eb5
+Piano.L v1: (Bb3/8 Db4 <staff=Piano.R> F4/8. Bb4/16) (Bb4/8 F4 <staff=Piano.L> Db4 Bb3) <staff=Piano.R> ped( (A4 F4 <staff=Piano.L> Eb4 A3) ped)
+Piano.L v2: [Db3 F3]/1 C3/2
+
+bar 37
+tempo: @2.5 rit(
+Voice: Eb5/2 Db5/4 F5 Db5 Bb4
+Voice lyrics: schwe- be, mein gu- ter
+Piano.R: Eb5/2 [F4 Bb4 Db5]/4 dim( ^"ritard." ([F4 C5 F5]!stacc [F4 Bb4 Db5]!stacc [Fb4 Bb4]!stacc) dim)
+Piano.L v1: <staff=Piano.R> ped( (A4/8 F4 <staff=Piano.L> Eb4 A3) [Bb3 Db4]/4 ped) ([A2 C4]!stacc [Bb2 Db4]!stacc [Db3 Fb3 Bb3]!stacc)
+Piano.L v2: Bb2/4 s s/1
+
+bar 38
+tempo: @2 rit)
+Voice: Ab4/4 Ab4 F5/2~ F5/4 Eb5
+Voice lyrics: Geist, mein bess’- res
+Piano.R v1: cresc( ([Eb4 Ab4]/4!stacc [D4 F4 Ab4]!stacc) cresc) dim( (Ab4/2. G4/4 dim)
+Piano.R v2: s/2 [Db4 Eb4]/1
+Piano.L: ([Eb3 Ab3 C4]/4!stacc [Eb3 Cb4]!stacc) [Eb3 Bb3]/2~ [Eb2 Eb3]
+
+bar 39
+Voice: Ab4/2 r/1
+Voice lyrics: Ich!
+Piano.R: p Ab4/1.)
+Piano.L v1: (Eb3/8 Ab3 <staff=Piano.R> C4/8. Eb4/16) (Eb4/8 C4 <staff=Piano.L> Ab3 Eb3) (Eb3 Ab3 <staff=Piano.R> C4 Eb4)
+Piano.L v2: Ab2/1 G2/2
+
+bar 40
+Voice: R
+Piano.R: Ab4/2 cresc( "ritard." (G4/4 Ab4 cresc) dim( Cn5/4. Bb4/8) dim)
+Piano.L v1: (D3/8 Ab3 <staff=Piano.R> Cb4 D4) <staff=Piano.L> (Db3 Ab3 <staff=Piano.R> Bb3 Db4) <staff=Piano.L> (Db3 G3 <staff=Piano.R> Db4 Eb4)
+Piano.L v2: F2/2 Fb2 Eb2
+
+bar 41
+Voice: R
+Piano.R: Ab4/1.
+Piano.L v1: (C3/8 Ab3 <staff=Piano.R> C4/8. Eb4/16) (Eb4/8 C4 <staff=Piano.L> Ab3 C3) (C3 Ab3 <staff=Piano.R> C4 Eb4)
+Piano.L v2: Ab2/1 G2/2
+Piano.L v3: s/1 C3/2
+
+bar 42
+Voice: R
+Piano.R: Ab4/2 cresc( "ritard." (G4/4 Ab4 cresc) dim( Cn5/4. Bb4/8) dim)
+Piano.L v1: (Cb3/8 Ab3 <staff=Piano.R> Cb4 D4) <staff=Piano.L> (Bb2 Ab3 <staff=Piano.R> Bb3 Db4) <staff=Piano.L> (G2 G3 <staff=Piano.R> Db4 Eb4)
+Piano.L v2: F2/2 Fb2 Eb2
+Piano.L v3: Cb3/2 Bb2/4. Ab2/8 (G2/4. Eb3/8)
+
+bar 43
+Voice: R
+Piano.R: Ab4/1.
+Piano.L v1: (Eb3/8 Ab3 <staff=Piano.R> C4/8. dim( Eb4/16) (Eb4/8 C4 <staff=Piano.L> Ab3 Eb3) <staff=Piano.R> (Ab4 C4 <staff=Piano.L> Ab3 Eb3) dim)
+Piano.L v2: Ab2/1.
+
+bar 44 barline=final
+Voice: R
+Piano.R: r/2 [C4 Ab4]/4 r r/2
+Piano.L: Ab2/4 r [Eb3 Ab3 Eb4] r r/2

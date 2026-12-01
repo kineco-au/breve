@@ -1,0 +1,74 @@
+breve 0.1
+title "Sonatina"
+composer "A. Composer"
+
+instrument Vn name="Violin" abbr="Vln." clef=treble
+instrument Vc name="Cello" abbr="Vc." clef=bass
+
+movement 1 "Allegro"
+
+bar 1 key=D meter=4/4
+Vn: D5/4 E5 F#5 A5
+Vc: D3/2 A2
+
+bar 2
+Vn: D5/4 E5 F#5 A5
+Vc: D3/2 A2
+
+bar 3
+Vn: D5/4 E5 F#5 A5
+Vc: D3/2 A2
+
+bar 4
+Vn: D5/4 E5 F#5 A5
+Vc: D3/2 A2
+
+bar 5
+Vn: D5/4 E5 F#5 A5
+Vc: D3/2 A2
+
+bar 6
+Vn: D5/4 E5 F#5 A5
+Vc: D3/2 A2
+
+bar 7
+Vn: D5/4 E5 F#5 A5
+Vc: D3/2 A2
+
+bar 8
+Vn: D5/4 E5 F#5 A5
+Vc: D3/2 A2
+
+movement 2 "Andante"
+
+bar 1 key=G meter=3/4
+Vn: G4/2 B4/4
+Vc: G2/2.
+
+bar 2
+Vn: G4/2 B4/4
+Vc: G2/2.
+
+bar 3
+Vn: G4/2 B4/4
+Vc: G2/2.
+
+bar 4
+Vn: G4/2 B4/4
+Vc: G2/2.
+
+bar 5
+Vn: G4/2 B4/4
+Vc: G2/2.
+
+bar 6
+Vn: G4/2 B4/4
+Vc: G2/2.
+
+bar 7
+Vn: G4/2 B4/4
+Vc: G2/2.
+
+bar 8
+Vn: G4/2 B4/4
+Vc: G2/2.

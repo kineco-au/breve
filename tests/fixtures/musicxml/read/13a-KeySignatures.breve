@@ -1,0 +1,142 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=Cb meter=2/4
+MusicXMLPart: C4/2
+
+bar 2 key=Abm
+MusicXMLPart: C4/2
+
+bar 3 key=Cb
+MusicXMLPart: C4/2
+
+bar 4 key=Abm
+MusicXMLPart: C4/2
+
+bar 5 key=Cb
+MusicXMLPart: C4/2
+
+bar 6 key=Abm
+MusicXMLPart: C4/2
+
+bar 7 key=Cb
+MusicXMLPart: C4/2
+
+bar 8 key=Abm
+MusicXMLPart: C4/2
+
+bar 9 key=Cb
+MusicXMLPart: C4/2
+
+bar 10 key=Abm
+MusicXMLPart: C4/2
+
+bar 11 key=Gb
+MusicXMLPart: C4/2
+
+bar 12 key=Ebm
+MusicXMLPart: C4/2
+
+bar 13 key=Db
+MusicXMLPart: C4/2
+
+bar 14 key=Bbm
+MusicXMLPart: C4/2
+
+bar 15 key=Ab
+MusicXMLPart: C4/2
+
+bar 16 key=Fm
+MusicXMLPart: C4/2
+
+bar 17 key=Eb
+MusicXMLPart: C4/2
+
+bar 18 key=Cm
+MusicXMLPart: C4/2
+
+bar 19 key=Bb
+MusicXMLPart: C4/2
+
+bar 20 key=Gm
+MusicXMLPart: C4/2
+
+bar 21 key=F
+MusicXMLPart: C4/2
+
+bar 22 key=Dm
+MusicXMLPart: C4/2
+
+bar 23 key=C
+MusicXMLPart: C4/2
+
+bar 24 key=Am
+MusicXMLPart: C4/2
+
+bar 25 key=G
+MusicXMLPart: C4/2
+
+bar 26 key=Em
+MusicXMLPart: C4/2
+
+bar 27 key=D
+MusicXMLPart: C4/2
+
+bar 28 key=Bm
+MusicXMLPart: C4/2
+
+bar 29 key=A
+MusicXMLPart: C4/2
+
+bar 30 key=F#m
+MusicXMLPart: C4/2
+
+bar 31 key=E
+MusicXMLPart: C4/2
+
+bar 32 key=C#m
+MusicXMLPart: C4/2
+
+bar 33 key=B
+MusicXMLPart: C4/2
+
+bar 34 key=G#m
+MusicXMLPart: C4/2
+
+bar 35 key=F#
+MusicXMLPart: C4/2
+
+bar 36 key=D#m
+MusicXMLPart: C4/2
+
+bar 37 key=C#
+MusicXMLPart: C4/2
+
+bar 38 key=A#m
+MusicXMLPart: C4/2
+
+bar 39 key=C#
+MusicXMLPart: C4/2
+
+bar 40 key=A#m
+MusicXMLPart: C4/2
+
+bar 41 key=C#
+MusicXMLPart: C4/2
+
+bar 42 key=A#m
+MusicXMLPart: C4/2
+
+bar 43 key=C#
+MusicXMLPart: C4/2
+
+bar 44 key=A#m
+MusicXMLPart: C4/2
+
+bar 45 key=C#
+MusicXMLPart: C4/2
+
+bar 46 key=A#m barline=final
+MusicXMLPart: C4/2

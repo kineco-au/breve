@@ -1,0 +1,46 @@
+Parallel Metrical(u15(480))
+track 0
+  0 time 4/4
+  0 key 0 false
+  0 tempo 120.0
+  0 end
+track 1
+  0 name Piano R
+  0 program 0 1
+  0 on 0 72 80
+  432 off 0 72
+  480 on 0 76 80
+  912 off 0 76
+  960 on 0 55 80
+  1392 off 0 55
+  1440 on 0 60 80
+  1872 off 0 60
+  1920 on 0 72 80
+  4128 off 0 72
+  4128 end
+track 2
+  0 name Piano L
+  0 program 0 1
+  0 on 0 48 80
+  1728 off 0 48
+  1920 on 0 48 80
+  4128 off 0 48
+  4128 end
+track 3
+  0 name Cello
+  0 program 1 43
+  0 program 1 46
+  0 on 1 48 80
+  432 off 1 48
+  480 on 1 52 80
+  912 off 1 52
+  960 on 1 55 80
+  1320 off 1 55
+  1440 program 1 43
+  1440 on 1 60 80
+  1920 off 1 60
+  1920 on 1 48 80
+  2880 off 1 48
+  3360 on 1 55 80
+  4320 off 1 55
+  4320 end

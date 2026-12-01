@@ -1,0 +1,141 @@
+% report: 5 × notehead slash (bars 1, 15 on MusicXMLPart); 5 × notehead triangle (bars 2, 15 on MusicXMLPart); 5 × notehead diamond (bars 3, 16 on MusicXMLPart); 5 × notehead square (bars 4, 16 on MusicXMLPart); 5 × notehead cross (bars 5, 17 on MusicXMLPart); 5 × notehead x (bars 6, 17 on MusicXMLPart); 5 × notehead circle-x (bars 7, 18 on MusicXMLPart); 5 × notehead inverted triangle (bars 8, 18 on MusicXMLPart); 3 × notehead arrow down (bars 9, 19 on MusicXMLPart); 3 × notehead arrow up (bars 9, 19 on MusicXMLPart); 5 × notehead slashed (bars 10, 20 on MusicXMLPart); 5 × notehead back slashed (bars 11, 20 on MusicXMLPart); 5 × notehead cluster (bars 13, 21 on MusicXMLPart); 4 × notehead none (bar 14 on MusicXMLPart); 8 × notehead do (bars 22, 29, 30, 31, 32 on MusicXMLPart); 6 × notehead re (bars 23, 29, 31 on MusicXMLPart); 6 × notehead mi (bars 24, 29, 31 on MusicXMLPart); 6 × notehead fa (bars 25, 29, 31 on MusicXMLPart); 6 × notehead so (bars 26, 30, 32 on MusicXMLPart); 6 × notehead la (bars 27, 30, 32 on MusicXMLPart); 6 × notehead ti (bars 28, 30, 32 on MusicXMLPart)
+% break: system before bar 15
+% break: system before bar 22
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: slash _ _ _
+
+bar 2
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: triangle _ _ _
+
+bar 3
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: diamond _ _ _
+
+bar 4
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: square _ _ _
+
+bar 5
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: cross _ _ _
+
+bar 6
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: x _ _ _
+
+bar 7
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: "circle-" _ _ _
+MusicXMLPart lyrics 2: x _ _ _
+
+bar 8
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: inverted _ _ _
+MusicXMLPart lyrics 2: triangle _ _ _
+
+bar 9
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: arrow _ _ _
+MusicXMLPart lyrics 2: up/down _ _ _
+
+bar 10
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: slashed _ _ _
+
+bar 11
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: back _ _ _
+MusicXMLPart lyrics 2: slashed _ _ _
+
+bar 12
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: normal _ _ _
+
+bar 13
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: cluster _ _ _
+
+bar 14 barline=double
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: none _ _ _
+
+bar 15
+MusicXMLPart: A4/2 A4
+MusicXMLPart lyrics: slash triangle
+
+bar 16
+MusicXMLPart: A4/2 A4
+MusicXMLPart lyrics: diamond square
+
+bar 17
+MusicXMLPart: A4/2 A4
+MusicXMLPart lyrics: cross x
+
+bar 18
+MusicXMLPart: A4/2 A4
+MusicXMLPart lyrics: "circle-" inverted
+MusicXMLPart lyrics 2: x triangle
+
+bar 19
+MusicXMLPart: A4/2 C5
+MusicXMLPart lyrics: arrow arrow
+MusicXMLPart lyrics 2: down up
+
+bar 20
+MusicXMLPart: A4/2 A4
+MusicXMLPart lyrics: slashed back
+MusicXMLPart lyrics 2: _ slashed
+
+bar 21 barline=double
+MusicXMLPart: A4/2 A4
+MusicXMLPart lyrics: normal cluster
+
+bar 22
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: do _ _ _
+
+bar 23
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: re _ _ _
+
+bar 24
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: mi _ _ _
+
+bar 25
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: fa _ _ _
+
+bar 26
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: so _ _ _
+
+bar 27
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: la _ _ _
+
+bar 28
+MusicXMLPart: A4/4 C5 A4 C5
+MusicXMLPart lyrics: ti _ _ _
+
+bar 29 key=A
+MusicXMLPart: A3/4 B3 C#4 D4
+MusicXMLPart lyrics: do re mi fa
+
+bar 30
+MusicXMLPart: E4/4 F#4 G#4 A4
+MusicXMLPart lyrics: so la ti do
+
+bar 31 key=C
+MusicXMLPart: C5/4 D5 E5 F5
+MusicXMLPart lyrics: do re mi fa
+
+bar 32 barline=final
+MusicXMLPart: G5/4 A5 B5 C6
+MusicXMLPart lyrics: so la ti do

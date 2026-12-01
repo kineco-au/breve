@@ -1,0 +1,10 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+
+bar 1 key=C meter=4/4
+P1: s/4 C4 s C4/16 s s/8
+
+bar 2 len=1/4
+P1: C4/4

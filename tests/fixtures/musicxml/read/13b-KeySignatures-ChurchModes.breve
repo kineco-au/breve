@@ -1,0 +1,16 @@
+% report: 7 × key change inside a measure (bars 1, 2, 3 on MusicXMLPart); 1 × phrygian mode; 1 × locrian mode
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=D meter=4/4
+MusicXMLPart: G4/4 G4 G4 G4
+MusicXMLPart lyrics: major minor ionian dorian
+
+bar 2
+MusicXMLPart: G4/4 G4 G4 G4
+MusicXMLPart lyrics: phrygian lydian mixolydian aeolian
+
+bar 3 len=1/2
+MusicXMLPart: G4/4 G4
+MusicXMLPart lyrics: locrian none

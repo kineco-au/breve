@@ -1,0 +1,2 @@
+% expect 2:8: expected key=, meter=, len=, repeat=, repeats=, passes=, barline=, label=, exit=, goto=, then=, retake= or rehearsal=, found "key"
+bar 1  key = C  meter=4/4

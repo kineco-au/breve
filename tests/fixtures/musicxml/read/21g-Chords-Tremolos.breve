@@ -1,0 +1,7 @@
+% report: 2 layout elements not kept
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+
+bar 1 key=C meter=4/4
+P1: [F3 C4 G4 D5]/4!trem [A3 D4 G4 C5]/8!trem32 [B3 D4 F4 A4]!trem16 [F5 A5 B5 C6]!trem [G4 D5 A5]/4!trem r/8

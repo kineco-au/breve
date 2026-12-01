@@ -1,0 +1,4 @@
+% expect 3:9: bar 1: the same item twice at one beat
+bar 1  key=C  meter=4/4
+tempo:  @1 !ferm !ferm
+Vn: C5/1

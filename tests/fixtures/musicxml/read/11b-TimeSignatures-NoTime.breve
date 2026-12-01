@@ -1,0 +1,16 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument P1 name="P1" staves=R,L clef=treble,bass
+
+bar 1 key=C meter=4/4
+P1.R: F4/1
+P1.L: B2/1
+
+bar 2 meter=2/2
+P1.R: F4/1
+P1.L: B2/1
+
+bar 3 meter=4/4
+P1.R: F4/1
+P1.L: B2/1

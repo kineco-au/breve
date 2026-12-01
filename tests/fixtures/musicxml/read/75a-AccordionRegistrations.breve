@@ -1,0 +1,20 @@
+% report: 16 × accordion-registration (bars 1, 2, 3, 4 on P1)
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+
+bar 1 key=C meter=4/4
+P1: C4/4 C4 C4 C4
+P1 lyrics: 0/0/1 0/1/0 0/1/1 0/2/0
+
+bar 2
+P1: C4/4 C4 C4 C4
+P1 lyrics: 0/2/1 0/3/0 0/3/1 1/0/1
+
+bar 3
+P1: C4/4 C4 C4 C4
+P1 lyrics: 1/0/0 1/1/0 1/1/1 1/2/0
+
+bar 4 barline=final
+P1: C4/4 C4 C4 C4
+P1 lyrics: 1/2/1 1/3/0 1/3/1 empty

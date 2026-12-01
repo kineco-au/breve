@@ -1,0 +1,21 @@
+Parallel Metrical(u15(480))
+track 0
+  0 name Sonatina
+  0 time 4/4
+  0 key 2 false
+  0 tempo 120.0
+  0 marker Allegro
+  1920 time 3/4
+  1920 key 1 false
+  1920 marker Andante
+  1920 end
+track 1
+  0 name Violin
+  0 program 0 41
+  0 on 0 74 80
+  960 off 0 74
+  960 on 0 78 80
+  1920 off 0 78
+  1920 on 0 67 80
+  3360 off 0 67
+  3360 end

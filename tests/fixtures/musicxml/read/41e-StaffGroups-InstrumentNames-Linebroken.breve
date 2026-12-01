@@ -1,0 +1,75 @@
+% report: nothing was dropped
+% break: system before bar 6
+% break: system before bar 15
+breve 0.1
+
+instrument StNm name="Long Staff Name" abbr="St. Nm." clef=treble
+
+bar 1 key=C meter=4/4
+StNm: B4/1
+
+bar 2
+StNm: B4/1
+
+bar 3
+StNm: B4/1
+
+bar 4
+StNm: B4/1
+
+bar 5
+StNm: B4/1
+
+bar 6
+StNm: B4/1
+
+bar 7
+StNm: B4/1
+
+bar 8
+StNm: B4/1
+
+bar 9
+StNm: B4/1
+
+bar 10
+StNm: B4/1
+
+bar 11
+StNm: B4/1
+
+bar 12
+StNm: B4/1
+
+bar 13
+StNm: B4/1
+
+bar 14
+StNm: B4/1
+
+bar 15
+StNm: B4/1
+
+bar 16
+StNm: B4/1
+
+bar 17
+StNm: B4/1
+
+bar 18
+StNm: B4/1
+
+bar 19
+StNm: B4/1
+
+bar 20
+StNm: B4/1
+
+bar 21
+StNm: B4/1
+
+bar 22
+StNm: B4/1
+
+bar 23 barline=final
+StNm: R

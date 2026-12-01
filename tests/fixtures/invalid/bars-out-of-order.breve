@@ -1,0 +1,6 @@
+% expect 5:1: bar 2: bar 2 follows bar 3; bar numbers must increase
+bar 3  key=C  meter=4/4
+Vn: C5/1
+
+bar 2
+Vn: D5/1

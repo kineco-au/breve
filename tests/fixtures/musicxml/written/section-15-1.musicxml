@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <identification>
+    <encoding>
+      <software>Breve</software>
+    </encoding>
+  </identification>
+  <part-list>
+    <score-part id="P1">
+      <part-name/>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="10">
+      <attributes>
+        <divisions>1</divisions>
+        <key>
+          <fifths>2</fifths>
+          <mode>major</mode>
+        </key>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <forward>
+        <duration>2</duration>
+      </forward>
+      <direction placement="above">
+        <direction-type>
+          <words>rit.</words>
+        </direction-type>
+        <direction-type>
+          <dashes type="start" number="1"/>
+        </direction-type>
+        <staff>1</staff>
+      </direction>
+      <forward>
+        <duration>2</duration>
+      </forward>
+    </measure>
+    <measure number="11">
+      <forward>
+        <duration>3</duration>
+      </forward>
+      <direction placement="above" id="tempo-1">
+        <direction-type>
+          <symbol>fermataAbove</symbol>
+        </direction-type>
+        <staff>1</staff>
+      </direction>
+      <forward>
+        <duration>1</duration>
+      </forward>
+    </measure>
+    <measure number="12">
+      <direction placement="above">
+        <direction-type>
+          <dashes type="stop" number="1"/>
+        </direction-type>
+        <staff>1</staff>
+        <sound tempo="56"/>
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words>a tempo</words>
+        </direction-type>
+        <staff>1</staff>
+      </direction>
+      <forward>
+        <duration>4</duration>
+      </forward>
+    </measure>
+  </part>
+</score-partwise>

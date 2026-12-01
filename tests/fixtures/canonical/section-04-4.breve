@@ -1,0 +1,5 @@
+breve 0.1
+
+instrument Vn name="Violin" clef=treble
+instrument Pf name="Piano" staves=R,L clef=treble,bass
+ext midi program Vn=41 Pf=1

@@ -1,0 +1,3 @@
+% expect 3:40: 1 clef for 2 staves: give one clef per staff
+breve 0.1
+instrument Pf name="Piano"  staves=R,L clef=treble

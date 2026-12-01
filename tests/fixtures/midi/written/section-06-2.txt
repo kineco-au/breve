@@ -1,0 +1,33 @@
+Parallel Metrical(u15(480))
+track 0
+  0 time 4/4
+  0 key 0 false
+  0 tempo 120.0
+  0 end
+track 1
+  0 name Sop
+  0 program 0 1
+  0 lyric Twin-
+  0 on 0 72 80
+  432 off 0 72
+  480 lyric kle,
+  480 on 0 72 80
+  912 off 0 72
+  960 lyric twin-
+  960 on 0 79 80
+  1392 off 0 79
+  1440 lyric kle,
+  1440 on 0 79 80
+  1872 off 0 79
+  1920 lyric lit-
+  1920 on 0 81 80
+  2352 off 0 81
+  2400 lyric tle
+  2400 on 0 81 80
+  2832 off 0 81
+  2880 lyric star,
+  2880 on 0 79 80
+  3312 off 0 79
+  3360 on 0 77 80
+  3792 off 0 77
+  3792 end

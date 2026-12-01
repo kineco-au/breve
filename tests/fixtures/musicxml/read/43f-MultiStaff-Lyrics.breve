@@ -1,0 +1,20 @@
+% report: 12 layout elements not kept
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" staves=R,L clef=treble,treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart.R: E5/2 D5/4 B4
+MusicXMLPart.R lyrics: This is the
+MusicXMLPart.L: C5/2 B4/4 G4
+MusicXMLPart.L lyrics: This is the
+
+bar 2
+MusicXMLPart.R: r/4 D5 (B3/4. C5/8)
+MusicXMLPart.R lyrics: lyrics of Voice1
+MusicXMLPart.L: r/4 B4 (G3/4. A4/8)
+MusicXMLPart.L lyrics: lyrics of Voice2
+
+bar 3 barline=final
+MusicXMLPart.R: R
+MusicXMLPart.L: R

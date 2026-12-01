@@ -1,0 +1,10 @@
+% report: 12 layout elements not kept
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=7/8
+MusicXMLPart: trem16{A4/2 C5} trem{[F4 A4]/4. [C5 E5]}
+
+bar 2
+MusicXMLPart: 3:1{A4/4 C5 G4 D5 F4 E5} [F4 A4]/8 trem16{[E4 G4] [D5 F5]} [E5 G5]

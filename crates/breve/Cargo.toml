@@ -1,0 +1,16 @@
+[package]
+name = "breve"
+description = "Parser, model and converters for the Breve music notation"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+quick-xml.workspace = true
+roxmltree.workspace = true
+midly.workspace = true
+zip.workspace = true
+
+[dev-dependencies]
+midly.workspace = true
+proptest.workspace = true

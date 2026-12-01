@@ -1,0 +1,20 @@
+% report: 4 × figured-bass (bars 1, 2, 3, 4 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+chords: @1 C
+MusicXMLPart: F4/1
+
+bar 2 repeat=end passes=1
+chords: @1 C
+MusicXMLPart: F4/1
+
+bar 3 passes=2
+chords: @1 C
+MusicXMLPart: F4/1
+
+bar 4 barline=final
+chords: @1 C
+MusicXMLPart: F4/1

@@ -1,0 +1,106 @@
+% report: 4 layout elements not kept
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: R
+
+bar 2
+MusicXMLPart: R
+
+bar 3
+MusicXMLPart: R
+
+bar 4
+MusicXMLPart: R
+
+bar 5
+MusicXMLPart: R
+
+bar 6
+MusicXMLPart: R
+
+bar 7
+MusicXMLPart: R
+
+bar 8
+MusicXMLPart: R
+
+bar 9
+MusicXMLPart: R
+
+bar 10
+MusicXMLPart: R
+
+bar 11
+MusicXMLPart: R
+
+bar 12
+MusicXMLPart: R
+
+bar 13
+MusicXMLPart: R
+
+bar 14
+MusicXMLPart: R
+
+bar 15
+MusicXMLPart: R
+
+bar 16
+MusicXMLPart: R
+
+bar 17
+MusicXMLPart: R
+
+bar 18
+MusicXMLPart: R
+
+bar 19
+MusicXMLPart: R
+
+bar 20
+MusicXMLPart: R
+
+bar 21
+MusicXMLPart: R
+
+bar 22
+MusicXMLPart: R
+
+bar 23
+MusicXMLPart: R
+
+bar 24
+MusicXMLPart: R
+
+bar 25
+MusicXMLPart: R
+
+bar 26
+MusicXMLPart: R
+
+bar 27
+MusicXMLPart: R
+
+bar 28
+MusicXMLPart: R
+
+bar 29
+MusicXMLPart: R
+
+bar 30
+MusicXMLPart: R
+
+bar 31
+MusicXMLPart: R
+
+bar 32
+MusicXMLPart: R
+
+bar 33
+MusicXMLPart: R
+
+bar 34 barline=final
+MusicXMLPart: R

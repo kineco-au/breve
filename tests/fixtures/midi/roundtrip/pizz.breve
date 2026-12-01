@@ -1,0 +1,7 @@
+breve 0.1
+
+instrument Viola name="Viola" clef=treble
+
+bar 1 key=C meter=4/4
+tempo: @1 tempo=120
+Viola: f C4/4 <pizz> D4/4 E4/4 <arco> F4/4

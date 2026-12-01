@@ -1,0 +1,31 @@
+% report: 4 layout elements not kept
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+instrument P2 name="P2" clef=treble
+instrument P3 name="P3" clef=treble
+instrument P4 name="P4" clef=treble
+instrument P5 name="P5" clef=treble
+group P2 P3 P4
+subgroup P3 P4
+
+bar 1 key=C meter=4/4
+P1: B4/1
+P2: A4/1
+P3: A4/1
+P4: F4/1
+P5: D5/1
+
+bar 2
+P1: A4/1
+P2: A4/1
+P3: A4/1
+P4: B4/1
+P5: F4/1
+
+bar 3 barline=final
+P1: R
+P2: R
+P3: R
+P4: R
+P5: R

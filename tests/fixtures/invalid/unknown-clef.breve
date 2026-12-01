@@ -1,0 +1,3 @@
+% expect 3:34: unknown clef "altoo", did you mean "alto"? Valid: treble, bass, alto, tenor
+breve 0.1
+instrument Va name="Viola"  clef=altoo

@@ -1,0 +1,7 @@
+% report: 1 layout element not kept
+breve 0.1
+
+instrument Music name="Music" clef=treble
+
+bar 1 key=C meter=4/4
+Music: C4/1

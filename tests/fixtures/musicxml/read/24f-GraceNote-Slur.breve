@@ -1,0 +1,7 @@
+% report: 1 × slur across voices or on grace notes (bar 25 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 25 key=C meter=4/4
+MusicXMLPart: E5/2 {G5/16} E5

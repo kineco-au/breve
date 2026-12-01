@@ -1,0 +1,13 @@
+% report: 50 layout elements not kept
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=2/4
+MusicXMLPart: 3{B4/8 B4 5{B4/16 B4 B4 B4 B4} B4/8 B4}
+
+bar 2
+MusicXMLPart: 3{5{B4/16 B4 B4 B4 B4} B4/8 B4 5{B4/16 B4 B4 B4 B4}}
+
+bar 3 barline=final
+MusicXMLPart: 3{B4/4 C4 3{G3/8 G3 G3}}

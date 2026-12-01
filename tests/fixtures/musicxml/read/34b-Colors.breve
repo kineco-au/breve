@@ -1,0 +1,50 @@
+% report: 10 × technical (bars 1, 2, 5 on P1); 2 × unpitched note, read as a rest (bars 2, 11 on P1); 1 × key without fifths (bar 10 on P1); 1 × key change inside a measure (bar 10 on P1); 1 × percussion clef (bar 11 on P1); 2 × staff-details (bars 11, 12 on P1); 2 × a voice's bar Breve cannot spell, read as a whole-bar rest (bars 3, 4 on P1); 1 × pedal change (bar 6 on P1); 2 × bracket (bar 7 on P1); 27 layout elements not kept
+% break: system before bar 5
+% break: system before bar 7
+% break: system before bar 9
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+
+bar 1 key=C meter=15/8
+P1: G#4/4.!acc!trem32 Gb4!acc!trem32 F#4!acc!trem32 Fb4!acc!trem32 E#4!acc!trem32
+
+bar 2
+P1: G#4/4.!acc!trem32 Gb4!acc!trem32 F#4!acc!trem32 r r
+
+bar 3
+P1: R
+
+bar 4
+P1: R
+
+bar 5 rehearsal=A
+P1: ff F4/4. F4 4{^"Adagio" F4/8 F4 F4 F4} [F4 C5 F5]/4.!arp F4
+P1 lyrics: _ _ _ _ _ _ _ lyrics
+
+bar 6
+P1: F4/8 r F4 F4 F4 F4 (F4 F4 F4) ped( F4 F4 ped) F4 8va( F5 F5 F5 8va)
+
+bar 7
+P1: F4/4.!tr F4!tr F4/8 F4 F4 B4/4~gliss F4/8 cresc( F4/4 F4/8 cresc)
+
+bar 8
+P1: [F4 A4]/4~ [F4 A4]/8 ^"cresc." F4/4. F4 ^"dim." F4 F4
+
+bar 9 meter=6/8
+P1: trem16{F4/2. F5 <breath>}
+
+bar 10
+P1: F4/4. F4
+
+bar 11
+P1: <clef=bass> F3/4. r
+
+bar 12 repeat=start
+P1: <clef=treble> F4/2.
+
+bar 13 repeat=end passes=1
+P1: F4/2.
+
+bar 14 passes=2 barline=final
+P1: F4/2.

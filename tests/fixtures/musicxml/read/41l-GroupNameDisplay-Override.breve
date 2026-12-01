@@ -1,0 +1,22 @@
+% report: 2 × group-name; 2 × group-abbreviation; 6 layout elements not kept
+% break: system before bar 2
+breve 0.1
+
+instrument P1 name="P1"
+instrument P2 name="P2"
+instrument P3 name="P3"
+instrument P4 name="P4"
+group P1 P2
+group P3 P4
+
+bar 1 key=C meter=4/4
+P1: C4/1
+P2: C4/1
+P3: C4/1
+P4: C4/1
+
+bar 2
+P1: C4/1
+P2: C4/1
+P3: C4/1
+P4: C4/1

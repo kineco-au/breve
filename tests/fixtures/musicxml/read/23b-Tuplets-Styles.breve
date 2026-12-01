@@ -1,0 +1,19 @@
+% report: nothing was dropped
+% break: system before bar 2
+% break: system before bar 3
+% break: system before bar 4
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=5/4
+MusicXMLPart: 3{C5/8 C5 C5} 3{C5 C5 C5} 3{C5 C5 C5} 3{C5 C5 C5} 3{C5 C5 C5}
+
+bar 2
+MusicXMLPart: 3{C5/8 C5 C5} 3{C5 C5 C5} 3{C5 C5 C5} 3{C5 C5 C5} 3{C5 C5 C5}
+
+bar 3
+MusicXMLPart: 3{C5/8 C5 C5} 3{C5 C5 C5} 3{C5 C5 C5} 3{C5 C5 C5} 3{C5 C5 C5}
+
+bar 4 len=1 barline=final
+MusicXMLPart: 4{C5/8 C5 C5 C5} 17:3{C5 C5 C5 C5 C5 C5 C5 C5 C5 C5 C5 C5 C5 C5 C5 C5 C5} C5 C5

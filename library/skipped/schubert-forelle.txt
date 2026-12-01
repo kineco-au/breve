@@ -1,0 +1,12 @@
+skipped work-number
+skipped creator (arranger)
+skipped creator (lyricist)
+skipped rights
+skipped cautionary accidental, bar 15, Pianoforte
+skipped cautionary accidental, bar 19, Pianoforte
+skipped cautionary accidental, bar 34, Pianoforte
+skipped cautionary accidental, bar 37, Pianoforte
+skipped cautionary accidental, bar 42, Pianoforte
+skipped cautionary accidental, bar 46, Pianoforte
+layout stem × 975
+layout beam × 928

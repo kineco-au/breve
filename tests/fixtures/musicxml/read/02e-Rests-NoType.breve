@@ -1,0 +1,12 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" staves=R,L clef=treble,bass
+
+bar 0 key=C meter=4/4 len=1/4
+MusicXMLPart.R: C5/4
+MusicXMLPart.L: R
+
+bar 1 barline=final
+MusicXMLPart.R: A4/1
+MusicXMLPart.L: <staff=MusicXMLPart.R> E3/1

@@ -1,0 +1,85 @@
+% report: 2 × cautionary accidental (bar 27 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: G2/4 A2 B2 C3
+
+bar 2
+MusicXMLPart: D3/4 E3 F3 G3
+
+bar 3
+MusicXMLPart: A3/4 B3 C4 D4
+
+bar 4
+MusicXMLPart: E4/4 F4 G4 A4
+
+bar 5
+MusicXMLPart: B4/4 C5 D5 E5
+
+bar 6
+MusicXMLPart: F5/4 G5 A5 B5
+
+bar 7
+MusicXMLPart: C6/4 D6 E6 F6
+
+bar 8
+MusicXMLPart: G6/4 A6 B6 C7
+
+bar 9
+MusicXMLPart: G#2/4 A#2 B#2 C#3
+
+bar 10
+MusicXMLPart: D#3/4 E#3 F#3 G#3
+
+bar 11
+MusicXMLPart: A#3/4 B#3 C#4 D#4
+
+bar 12
+MusicXMLPart: E#4/4 F#4 G#4 A#4
+
+bar 13
+MusicXMLPart: B#4/4 C#5 D#5 E#5
+
+bar 14
+MusicXMLPart: F#5/4 G#5 A#5 B#5
+
+bar 15
+MusicXMLPart: C#6/4 D#6 E#6 F#6
+
+bar 16
+MusicXMLPart: G#6/4 A#6 B#6 C#7
+
+bar 17
+MusicXMLPart: Gb2/4 Ab2 Bb2 Cb3
+
+bar 18
+MusicXMLPart: Db3/4 Eb3 Fb3 Gb3
+
+bar 19
+MusicXMLPart: Ab3/4 Bb3 Cb4 Db4
+
+bar 20
+MusicXMLPart: Eb4/4 Fb4 Gb4 Ab4
+
+bar 21
+MusicXMLPart: Bb4/4 Cb5 Db5 Eb5
+
+bar 22
+MusicXMLPart: Fb5/4 Gb5 Ab5 Bb5
+
+bar 23
+MusicXMLPart: Cb6/4 Db6 Eb6 Fb6
+
+bar 24
+MusicXMLPart: Gb6/4 Ab6 Bb6 Cb7
+
+bar 25
+MusicXMLPart: E4/4 F4 G4 A4
+
+bar 26
+MusicXMLPart: B4/4 C5 D5 E5
+
+bar 27 barline=final
+MusicXMLPart: Cx5/4 Cbb5 C#5 C#5

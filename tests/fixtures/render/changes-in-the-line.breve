@@ -1,0 +1,13 @@
+breve 0.1
+instrument Pf name="Piano" staves=R,L clef=treble,bass
+instrument Vc name="Cello" clef=bass
+
+bar 1 key=C meter=4/4
+Pf.R: C5/4 E5 <staff=Pf.L> G3 C4
+Pf.L: C3/1
+Vc: <mute=on> <pizz> C3/4 E3 G3 <breath> <arco> C4
+
+bar 2
+Pf.R: C5/1
+Pf.L: C3/1
+Vc: <mute=off> C3/2 <caesura> G3

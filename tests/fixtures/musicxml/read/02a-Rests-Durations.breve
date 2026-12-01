@@ -1,0 +1,23 @@
+% report: 8 × note type longer than a whole note (bars 4, 5 on MusicXMLPart); 8 × note length Breve cannot write (bars 4, 5 on MusicXMLPart); 7 × gap Breve cannot spell (bars 4, 5); 1 × a voice's bar Breve cannot spell, read as a whole-bar rest (bar 5 on MusicXMLPart); 1 layout element not kept
+% break: system before bar 5
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=2/2
+MusicXMLPart: R
+
+bar 2
+MusicXMLPart: R
+
+bar 3
+MusicXMLPart: R
+
+bar 4
+MusicXMLPart: r/2 r/4 r/8 r/16 r/32 r/64 r/128 s
+
+bar 5 meter=3/2
+MusicXMLPart: R
+
+bar 6 barline=final
+MusicXMLPart: R

@@ -1,0 +1,19 @@
+bar 1 key=C meter=4/4
+Vn: (C5/4 D5 E5 F5)
+Vc: ped( C3/1
+
+bar 2
+Vn: cresc( G5/2 A5 cresc)
+Vc: D3/1 ped)
+
+bar 3
+Vn: dim( B5/2 tr( C6 dim)
+Vc: 8vb( C2/1
+
+bar 4
+Vn: C6/1 tr)
+Vc: D2/1 8vb)
+
+bar 5
+Vn: 8va( C6/2 D6 8va)
+Vc: R

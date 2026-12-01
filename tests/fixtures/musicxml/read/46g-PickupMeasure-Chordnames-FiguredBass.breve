@@ -1,0 +1,12 @@
+% report: 2 × figured-bass (bars 0, 1 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part"
+
+bar 0 key=C meter=4/4 len=1/4
+chords: @1 C
+MusicXMLPart: C5/8 C5
+
+bar 1
+chords: @1 C
+MusicXMLPart: C4/4 C4 C4 C4

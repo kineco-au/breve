@@ -1,0 +1,55 @@
+% report: 1 × percussion clef (bar 5 on MusicXMLPart); 4 × clef-octave-change (bars 6, 7, 13, 14 on MusicXMLPart); 1 × F clef (bar 8 on MusicXMLPart); 1 × G clef (bar 9 on MusicXMLPart); 3 × C clef (bars 10, 11, 12 on MusicXMLPart); 1 × TAB clef (bar 15 on MusicXMLPart); 1 × none clef (bar 16 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: C4/1
+
+bar 2
+MusicXMLPart: <clef=alto> C4/1
+
+bar 3
+MusicXMLPart: <clef=tenor> C4/1
+
+bar 4
+MusicXMLPart: <clef=bass> C4/1
+
+bar 5
+MusicXMLPart: C4/1
+
+bar 6
+MusicXMLPart: <clef=treble> C4/1
+
+bar 7
+MusicXMLPart: <clef=bass> C4/1
+
+bar 8
+MusicXMLPart: C4/1
+
+bar 9
+MusicXMLPart: C4/1
+
+bar 10
+MusicXMLPart: C4/1
+
+bar 11
+MusicXMLPart: C4/1
+
+bar 12
+MusicXMLPart: C4/1
+
+bar 13
+MusicXMLPart: <clef=treble> C4/1
+
+bar 14
+MusicXMLPart: <clef=bass> C4/1
+
+bar 15
+MusicXMLPart: C4/1
+
+bar 16
+MusicXMLPart: C4/1
+
+bar 17 barline=final
+MusicXMLPart: <clef=treble> C4/1

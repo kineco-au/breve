@@ -1,0 +1,14 @@
+% report: 1 × span that is never closed (MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: (G4/4 (C5) (A4) G4)
+
+bar 2
+MusicXMLPart: (G4/4 (C5 A4) G4)
+
+bar 3 barline=final
+MusicXMLPart v1: r/2 A4/4 G4
+MusicXMLPart v2: G4/4 C5 r/2

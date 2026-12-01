@@ -1,0 +1,14 @@
+breve 0.1
+title "Sonatina"
+
+instrument Vn name="Violin" clef=treble
+
+movement 1 "Allegro"
+
+bar 1 key=D meter=4/4
+Vn: D5/2 F#5
+
+movement 2 "Andante"
+
+bar 1 key=G meter=3/4
+Vn: G4/2.

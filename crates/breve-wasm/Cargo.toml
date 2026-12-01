@@ -1,0 +1,16 @@
+[package]
+name = "breve-wasm"
+description = "WebAssembly bindings for the Breve library"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+breve.workspace = true
+wasm-bindgen.workspace = true
+
+[dev-dependencies]
+wasm-bindgen-test.workspace = true

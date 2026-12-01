@@ -1,0 +1,247 @@
+breve 0.1
+title "Title Block"
+composer "A. Composer"
+
+instrument Vn name="Violin" abbr="Vln." clef=treble
+instrument Pf name="Piano" abbr="Pno." staves=R,L clef=treble,bass
+instrument Vc name="Cello" clef=bass
+
+bar 1 key=G meter=4/4
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 2
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 3
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 4
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 5
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 6
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 7
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 8
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 9
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 10
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 11
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 12
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 13
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 14
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 15
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 16
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 17
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 18
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 19
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 20
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 21
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 22
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 23
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 24
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 25
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 26
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 27
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 28
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 29
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 30
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 31
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 32
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 33
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 34
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 35
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 36
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 37
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 38
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 39
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3
+
+bar 40
+Vn: G5/4 A5 B5 D6
+Pf.R: [G4 B4 D5]/2 [A4 C5 E5]
+Pf.L: G2/1
+Vc: G3/2 D3

@@ -1,0 +1,13 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument Part1 name="Part 1" clef=treble
+instrument Part2 name="Part 2" clef=treble
+instrument Part3 name="Part 3" clef=treble
+instrument Part4 name="Part 4" clef=treble
+
+bar 1 key=G meter=4/4
+Part1: C4/4 r r/2
+Part2: E4/4 r r/2
+Part3: G4/4 r r/2
+Part4: B4/4 r r/2

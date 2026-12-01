@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <work>
+    <work-title>Sonatina</work-title>
+  </work>
+  <identification>
+    <creator type="composer">A. Composer</creator>
+    <encoding>
+      <software>Breve</software>
+    </encoding>
+    <miscellaneous>
+      <miscellaneous-field name="breve-staves">Pf=R,L</miscellaneous-field>
+    </miscellaneous>
+  </identification>
+  <part-list>
+    <score-part id="Fl">
+      <part-name>Flute</part-name>
+      <part-abbreviation>Fl</part-abbreviation>
+    </score-part>
+    <score-part id="Vn">
+      <part-name>Violin</part-name>
+      <part-abbreviation>Vn</part-abbreviation>
+    </score-part>
+    <score-part id="Pf">
+      <part-name>Piano</part-name>
+      <part-abbreviation>Pf</part-abbreviation>
+    </score-part>
+    <score-part id="Vc">
+      <part-name>Cello</part-name>
+      <part-abbreviation>Vc</part-abbreviation>
+    </score-part>
+  </part-list>
+  <part id="Fl">
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+    </measure>
+  </part>
+  <part id="Vn">
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+    </measure>
+  </part>
+  <part id="Pf">
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <staves>2</staves>
+        <clef number="1">
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+        <clef number="2">
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
+    </measure>
+  </part>
+  <part id="Vc">
+    <measure number="1">
+      <attributes>
+        <divisions>1</divisions>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
+    </measure>
+  </part>
+</score-partwise>

@@ -1,0 +1,19 @@
+Parallel Metrical(u15(480))
+track 0
+  0 time 1/4
+  0 key 1 false
+  0 tempo 120.0
+  480 time 3/4
+  480 end
+track 1
+  0 name Vn
+  0 program 0 41
+  0 on 0 74 80
+  480 off 0 74
+  480 on 0 79 80
+  960 off 0 79
+  960 on 0 81 80
+  1440 off 0 81
+  1440 on 0 83 80
+  1920 off 0 83
+  1920 end

@@ -1,0 +1,7 @@
+% report: 9 layout elements not kept
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part"
+
+bar 1 key=C meter=4/4 barline=final
+MusicXMLPart: R

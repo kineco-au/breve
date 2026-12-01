@@ -1,0 +1,125 @@
+# Breve
+
+A plain-text music notation for people and AI agents, written and read a bar at
+a time, with a library and command line that check it, convert it to and from
+other formats, render it and write it as MIDI.
+
+```
+bar 9 key=D meter=4/4
+tempo: @1 tempo=72 "Andante"
+Vn: mp "dolce" A4/2!tr B4/4!turn C#5
+Pf.R: [D4 F#4 A4]/2 [D4 G4 B4]
+Pf.L: D3/2 B2
+```
+
+## What is here
+
+| Part | What it is | State |
+|---|---|---|
+| [The language](spec/README.md) | The Breve specification, versioned and licensed on its own, independent of any program | Draft 0.1 |
+| The library, `crates/breve` | Parses and validates Breve, prints it in canonical form, spells lengths as written values, and converts scores | Parser, validation, printer, spelling, MEI output, MusicXML both ways ([`docs/musicxml.md`](docs/musicxml.md)) and MIDI both ways ([`docs/midi.md`](docs/midi.md)) built; other converters planned |
+| The command line, `crates/breve-cli` | `breve check`, `convert` and `render` ([`docs/cli.md`](docs/cli.md)) | Built (`render` runs `breve-render`) |
+| Rendering, `crates/breve-render` | Breve and MEI as SVG and PDF through Verovio ([`docs/rendering.md`](docs/rendering.md)) | Built |
+| WebAssembly, `crates/breve-wasm` | The library for browsers and Node | Skeleton |
+
+The specification depends on nothing here: other programs can implement Breve
+from `spec/` alone. The library never depends on what is built on it.
+
+- Planned and finished work: [`docs/stories/`](docs/stories/README.md)
+- Open design questions: [`docs/proposals/`](docs/proposals/README.md)
+- How the library works: [`docs/`](docs) — the model, parser, validation, printer
+  and spelling
+- Rules for agents and contributors: [`AGENTS.md`](AGENTS.md)
+
+## Layout
+
+| Path | Holds |
+|---|---|
+| `spec/` | The language: `SPEC.md`, its changelog and its licence |
+| `crates/breve` | The library: `parse`, `validate`, `print` and `print_bars`, `spell`, `mei::write`, the score model (`model`), the converters, and `import::read` for any format it reads |
+| `crates/breve-render` | Rendering through Verovio, linked dynamically, and the `breve-render` command |
+| `crates/breve-cli` | The `breve` command line |
+| `crates/breve-wasm` | WebAssembly bindings, built with `wasm-pack` |
+| `library` | Real scores, the test set for real music: string quartets, songs, piano and orchestral pieces, all out of copyright, with their sources and licences ([`library/README.md`](library/README.md)) |
+| `tests/fixtures` | Fixtures shared by every crate's tests, including the spec's conformance fixtures |
+| `tests/schemas` | Schemas output is validated against, such as MEI 5.1's |
+| `docs/` | How the code works, the language demos, and the stories and proposals |
+| `docker/dev.Dockerfile`, `compose.yaml` | The development container every command runs in |
+
+## Setup
+
+Docker is the only requirement. Nothing is built or run on the host.
+
+```sh
+docker compose build dev
+```
+
+Rebuild the image whenever `rust-toolchain.toml` or `docker/dev.Dockerfile`
+changes.
+
+## The command line
+
+`breve` (`crates/breve-cli`) checks and converts scores and needs only the library.
+`breve-render` (`crates/breve-render`) renders to SVG and PDF and needs
+Verovio's `libverovio.so` and its resources, as the dev image has; `breve
+render` runs it from the `PATH`. Both build with `cargo run-script build`, and
+run inside the dev container:
+
+```sh
+docker compose run --rm dev cargo run -p breve-cli -- check score.breve
+docker compose run --rm dev cargo run -p breve-render --bin breve-render -- score.breve score.pdf
+```
+
+Commands, options and exit codes are in [`docs/cli.md`](docs/cli.md).
+
+## Scripts
+
+Every command is a script in `[workspace.metadata.scripts]` in `Cargo.toml`, run
+in the container:
+
+```sh
+docker compose run --rm dev cargo run-script <name>
+```
+
+| Script | Does |
+|---|---|
+| `fmt` | Formats every crate in place |
+| `fmt-check` | Fails if anything is not formatted |
+| `lint` | Clippy on every crate, warnings as errors, natively and for WebAssembly |
+| `check` | `fmt-check`, then `lint` |
+| `test` | The tests of every crate, then `test-wasm` |
+| `test-lib` | The library's tests alone (`crates/breve`): the language, its formats and MIDI, without Verovio |
+| `coverage` | The workspace's tests with line coverage (`cargo-llvm-cov`): an HTML report in `out/coverage/`, and a summary per file |
+| `test-wasm` | The WebAssembly tests, run in Node |
+| `wasm` | Builds the WebAssembly package into `crates/breve-wasm/pkg` |
+| `build` | Builds every crate, then `wasm` |
+| `mei-fixtures` | Rewrites the golden MEI files in `tests/fixtures/mei/` from the writer; review the diff |
+| `musicxml-fixtures` | Rewrites the golden MusicXML files in `tests/fixtures/musicxml/written/` from the writer; review the diff |
+| `library` | Converts each source in `library/sources/` to `library/{name}.breve` (`.mxl` and MIDI read by `breve convert`), with a header file's title and composer where there is one, and what was skipped to `library/skipped/`; review the diff |
+| `midi-audio` | Renders each file in `tests/fixtures/midi/written/` (or `IN`) to `out/midi-audio/` (or `OUT`) as a WAV (FluidSynth, the MuseScore General SoundFont, or `SOUNDFONT`) and a spectrogram PNG (SoX), to listen to with `afplay` and inspect |
+| `midi-fixtures` | Rewrites the golden MIDI dumps in `tests/fixtures/midi/written/` from the writer, with a `.mid` of each to listen to; review the diff |
+| `midi-read-fixtures` | Rewrites `tests/fixtures/midi/read/`, what each real MIDI file there reads as; review the diff |
+| `musicxml-read-fixtures` | Rewrites `tests/fixtures/musicxml/read/`, what each file of the MusicXML test suite and `exports/` reads as; review the diff |
+| `roundtrip-sweep` | Round-trips `CASES` generated scores (5000) through MusicXML without stopping at a failure, and prints each kind of failure with its count and smallest example |
+| `pdf-fixtures` | Writes a PDF of every render fixture and spec example to `out/pdf/`, with a PNG of each first page (pdftoppm), for review |
+| `render-review` | Converts the SVG snapshots in `tests/fixtures/svg/` to PNG in `out/render/` (rsvg-convert), to review renders as images |
+| `svg-fixtures` | Rewrites the SVG snapshots in `tests/fixtures/svg/` from Verovio; review them by opening the files |
+| `spec-fixtures` | Regenerates `tests/fixtures/spec/` from the examples in `spec/SPEC.md` |
+
+## Continuous integration
+
+`.github/workflows/ci.yaml` runs on every push: it builds the dev image (its
+layers cached in GitHub's Actions cache, so Verovio is rebuilt only when the
+Dockerfile changes), then the `check` and `test` scripts in it, as they run
+locally. `docker/compose.ci.yaml` puts the cargo registry and build output in
+`.ci/`, which the workflow caches between runs.
+
+## Licence
+
+The code is MIT licensed; see [`LICENSE`](LICENSE). The language specification
+in `spec/` is licensed under CC BY 4.0; see [`spec/LICENSE`](spec/LICENSE).
+
+Rendering uses [Verovio](https://www.verovio.org), which is LGPL-3.0. It is not
+part of this repository: it is built from its own source in the dev image and
+linked dynamically, so it can be replaced; see
+[`crates/breve-render/README.md`](crates/breve-render/README.md).

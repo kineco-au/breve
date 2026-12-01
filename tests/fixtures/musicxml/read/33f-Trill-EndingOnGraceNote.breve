@@ -1,0 +1,7 @@
+% report: 1 × grace notes at the end of a measure (bar 25 on MusicXMLPart.R); 1 × trill line across voices or on grace notes (bar 25 on MusicXMLPart.R); 8 layout elements not kept
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" staves=R,L clef=treble,bass
+
+bar 25 key=C meter=6/8
+MusicXMLPart.R: (E5/4 F#5/16 G5) {B5/16} A5/4.

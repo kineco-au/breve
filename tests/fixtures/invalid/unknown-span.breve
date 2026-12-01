@@ -1,0 +1,3 @@
+% expect 3:5: bar 1: unknown dynamic or span "crescendo", did you mean "cresc("? Valid: r, s, cresc(, dim(, tr(, 8va(, 8vb(, ped(, trem{, pppp, ppp, pp, p, mp, mf, f, ff, fff, ffff, fp, sf, sfz, fz, rfz
+bar 1  key=C  meter=4/4
+Vn: crescendo( C5/1 crescendo)

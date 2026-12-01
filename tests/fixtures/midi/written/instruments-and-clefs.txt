@@ -1,0 +1,37 @@
+Parallel Metrical(u15(480))
+track 0
+  0 name Clefs
+  0 time 4/4
+  0 key 0 false
+  0 tempo 120.0
+  0 end
+track 1
+  0 name Flute
+  0 program 0 74
+  0 on 0 72 80
+  1920 off 0 72
+  1920 end
+track 2
+  0 name Viola
+  0 program 1 42
+  0 on 1 60 80
+  1920 off 1 60
+  1920 end
+track 3
+  0 name Cello
+  0 program 2 43
+  0 on 2 60 80
+  1920 off 2 60
+  1920 end
+track 4
+  0 name Piano R
+  0 program 3 1
+  0 on 3 76 80
+  1728 off 3 76
+  1728 end
+track 5
+  0 name Piano L
+  0 program 3 1
+  0 on 3 48 80
+  1728 off 3 48
+  1728 end

@@ -1,0 +1,18 @@
+% report: 2 × time without beats (bars 1, 3 on MusicXMLPart); 21 layout elements not kept
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4 len=3/8
+MusicXMLPart: B4/8 B4 B4
+
+bar 2 len=3/4
+MusicXMLPart: R
+
+bar 3 len=1/2
+MusicXMLPart v1: B4/8 B4 B4 B4
+MusicXMLPart v2: G4/8 G4 G4 G4
+
+bar 4 len=5/8 barline=final
+MusicXMLPart v1: B4/8 B4 B4 B4 B4
+MusicXMLPart v2: G4/8 G4 G4 G4 G4

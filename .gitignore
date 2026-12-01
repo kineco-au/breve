@@ -1,0 +1,32 @@
+# Cargo build output
+/target/
+**/*.rs.bk
+*.pdb
+
+# wasm-pack output
+/pkg/
+**/pkg/
+
+# Coverage and profiling
+*.profraw
+*.profdata
+/coverage/
+lcov.info
+
+# Local environment
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+
+# Review output of the scripts: audio (`midi-audio`), images (`render-review`,
+# `pdf-fixtures`), the coverage report (`coverage`)
+/out/
+
+# CI caches (docker/compose.ci.yaml)
+/.ci/

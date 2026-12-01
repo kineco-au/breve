@@ -1,0 +1,3989 @@
+breve 0.1
+title "Symphony No. 7 in A major, Op. 92: II. Allegretto"
+composer "Ludwig van Beethoven"
+
+instrument Flute name="Flute" clef=treble
+instrument Oboe name="Oboe" clef=treble
+instrument Clarinet name="Clarinet" clef=treble
+instrument Bassoon name="Bassoon" clef=bass
+instrument Horn name="English Horn" clef=treble
+instrument Horn2 name="English Horn" clef=treble
+instrument Timpani name="Timpani" clef=bass
+instrument Violin name="Violin" clef=treble
+instrument Violin2 name="Violin" clef=treble
+instrument Viola name="Viola" clef=bass
+instrument Cello name="Cello" clef=bass
+instrument Contrabass name="Contrabass" clef=bass
+
+bar 1 key=Am meter=2/4
+tempo: @1 tempo=76
+Flute: R
+Oboe: ffff [C5 E5]/2~
+Clarinet: ffff [E5 A5]/2~
+Bassoon: ffff [A3 C4]/2~
+Horn: ffff [E4 E5]/2~
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 2
+Flute: R
+Oboe: [C5 E5]/2~
+Clarinet: [E5 A5]/2~
+Bassoon: [A3 C4]/2~
+Horn: [E4 E5]/2~
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 3
+Flute: R
+Oboe: [C5 E5]/4 r
+Clarinet: [E5 A5]/4 r
+Bassoon: [A3 C4]/4 r
+Horn: [E4 E5]/4 r
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: ffff E3/4 E3/8 E3
+Cello: ffff C3/4 C3/8 C3
+Contrabass: ffff A2/4 A2/8 A2
+
+bar 4
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: E3/4 E3
+Cello: B2/4 B2
+Contrabass: G#2/4 G#2
+
+bar 5
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: E3/4 E3/8 E3
+Cello: B2/4 B2/8 B2
+Contrabass: E2/4 E2/8 E2
+
+bar 6
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: E3/4 E3
+Cello: C3/4 C3
+Contrabass: A2/4 A2
+
+bar 7
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: E3/4 E3/8 [D3 F#3]
+Cello: C3/4 C3/8 C3
+Contrabass: A2/4 A2/8 A2
+
+bar 8
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: [E3 G3]/4 [E3 G3]
+Cello: C3/4 C3
+Contrabass: A2/4 A2
+
+bar 9
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: [D3 G3]/4 [C3 G3]/8 [D3 G3]
+Cello: B2/4 A2/8 B2
+Contrabass: G2/4 G2/8 G2
+
+bar 10
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: [E3 G3]/4 r
+Cello: C3/4 r
+Contrabass: C3/4 r
+
+bar 11
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: G3/4 G3/8 A3
+Cello: E3/4 E3/8 E3
+Contrabass: C3/4 C3/8 C3
+
+bar 12
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: B3/4 B3
+Cello: Eb3/4 Eb3
+Contrabass: B2/4 B2
+
+bar 13
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: F#3/4 F#3/8 G#3
+Cello: D3/4 D3/8 D3
+Contrabass: B2/4 B2/8 B2
+
+bar 14
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: A3/4 A3
+Cello: Db3/4 C3
+Contrabass: A2/4 A2
+
+bar 15
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: E3/4 E3/8 E3
+Cello: C3/4 C3/8 C3
+Contrabass: A2/4 A2/8 A2
+
+bar 16
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: E3/4 E3
+Cello: B2/4 C3
+Contrabass: G#2/4 A2
+
+bar 17
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: E3/4 [E3 F#3]/8 [E3 G#3]
+Cello: B2/4 B2/8 B2
+Contrabass: E2/4 E2/8 E2
+
+bar 18
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: [E3 A3]/4 r
+Cello: C3/4 r
+Contrabass: A2/4 r
+
+bar 19
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: G3/4 G3/8 A3
+Cello: E3/4 E3/8 E3
+Contrabass: C3/4 C3/8 C3
+
+bar 20
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: B3/4 B3
+Cello: Eb3/4 Eb3
+Contrabass: B2/4 B2
+
+bar 21
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: F#3/4 F#3/8 G#3
+Cello: D3/4 D3/8 D3
+Contrabass: B2/4 B2/8 B2
+
+bar 22
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: A3/4 A3
+Cello: Db3/4 C3
+Contrabass: A2/4 A2
+
+bar 23
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: E3/4 E3/8 E3
+Cello: C3/4 C3/8 C3
+Contrabass: A2/4 A2/8 A2
+
+bar 24
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: E3/4 E3
+Cello: B2/4 C3
+Contrabass: G#2/4 A2
+
+bar 25
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: E3/4 [E3 F#3]/8 [E3 G#3]
+Cello: B2/4 B2/8 B2
+Contrabass: E2/4 E2/8 E2
+
+bar 26
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: [E3 A3]/4 r
+Cello: C3/4 r
+Contrabass: A2/4 r
+
+bar 27
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: ffff E4/4 E4/8 E4
+Viola: C4/2
+Cello: C4/2
+Contrabass: r/4 A2/8 A2
+
+bar 28
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: E4/4 E4
+Viola: B3/2
+Cello: B3/2
+Contrabass: G#2/8 r G#3 r
+
+bar 29
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: E4/4 E4/8 E4
+Viola v1: D4/4. C4/16 B3
+Viola v2: ffff C4/16 r r/8 r/4
+Cello v1: D4/4. C4/16 B3
+Cello v2: ffff C4/16 r r/8 r/4
+Contrabass: r/4 E2/8 E2
+
+bar 30
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: E4/4 E4
+Viola: B3/8 C4 C4/4
+Cello: B3/8 C4 C4/4
+Contrabass: A2/8 r A3 r
+
+bar 31
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: E4/4 E4/8 F#4
+Viola: C4/4. C4/16 D4
+Cello: C4/4. C4/16 D4
+Contrabass: r/4 A2/8 A2
+
+bar 32
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: G4/4 G4
+Viola v1: D#4/8 E4 3{E4/8. E4~}
+Viola v2: r/4 3{r r/16 D4}
+Cello v1: D#4/8 E4 3{E4/8. E4~}
+Cello v2: r/4 3{r r/16 D4}
+Contrabass: G2/8 r G3 r
+
+bar 33
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: G4/4 G4/8 G4
+Viola v1: E4/16 r r/8 r E4/16 D4
+Viola v2: F4/4. r/8
+Cello v1: E4/16 r r/8 r E4/16 D4
+Cello v2: F4/4. r/8
+Contrabass: r/4 G3/8 G3
+
+bar 34
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: G4/4 r
+Viola: D4/8 E4 E4/4
+Cello: D4/8 E4 E4/4
+Contrabass: C3/8 r C4 r
+
+bar 35
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: G4/4 G4/8 A4
+Viola: E4/2
+Cello: E4/2
+Contrabass: r/4 C3/8 C3
+
+bar 36
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: B4/4 B4
+Viola: Eb4/2
+Cello: Eb4/2
+Contrabass: B2/8 r B3 r
+
+bar 37
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: F#4/4 F#4/8 G#4
+Viola: D4/8 B3/16 C#4 D4/8 E4/16 D4
+Cello: D4/8 B3/16 C#4 D4/8 E4/16 D4
+Contrabass: r/4 E3/8 E3
+
+bar 38
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: A4/4 A4
+Viola: D4/8 Db4 C4/4
+Cello: D4/8 Db4 C4/4
+Contrabass: A2/8 r A3 r
+
+bar 39
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: E4/4 E4/8 E4
+Viola: C4/2
+Cello: C4/2
+Contrabass: r/4 A2/8 A2
+
+bar 40
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: E4/4 E4
+Viola v1: B3/4 3{C4/4.~}
+Viola v2: r/4 3{r r/16 B3}
+Cello v1: B3/4 3{C4/4.~}
+Cello v2: r/4 3{r r/16 B3}
+Contrabass: G#2/8 r A2 r
+
+bar 41
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: E4/4 F#4/8 G#4
+Viola v1: C4/16 r r/8 r C4/16 B3
+Viola v2: D4/4. r/8
+Cello v1: C4/16 r r/8 r C4/16 B3
+Cello v2: D4/4. r/8
+Contrabass: r/4 E2/8 E2
+
+bar 42
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: A4/4 r
+Viola: A3/8 A3/16 B3 C4/8 C4/16 D4
+Cello: A3/8 A3/16 B3 C4/8 C4/16 D4
+Contrabass: A2/8 r A3 r
+
+bar 43
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: G4/4 G4/8 A4
+Viola: E4/2
+Cello: E4/2
+Contrabass: r/4 C3/8 C3
+
+bar 44
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: B4/4 B4
+Viola: Eb4/2
+Cello: Eb4/2
+Contrabass: B2/8 r B3 r
+
+bar 45
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: F#4/4 F#4/8 G#4
+Viola: D4/8 B3/16 C#4 D4/8 E4/16 D4
+Cello: D4/8 B3/16 C#4 D4/8 E4/16 D4
+Contrabass: r/4 E3/8 E3
+
+bar 46
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: A4/4 A4
+Viola: D4/8 Db4 C4/4
+Cello: D4/8 Db4 C4/4
+Contrabass: A2/8 r A3 r
+
+bar 47
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: E4/4 E4/8 E4
+Viola: C4/2
+Cello: C4/2
+Contrabass: r/4 A2/8 A2
+
+bar 48
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: E4/4 E4
+Viola v1: B3/4 3{C4/4.~}
+Viola v2: r/4 3{r r/16 B3}
+Cello v1: B3/4 3{C4/4.~}
+Cello v2: r/4 3{r r/16 B3}
+Contrabass: G#2/8 r A2 r
+
+bar 49
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: E4/4 F#4/8 G#4
+Viola v1: C4/16 r r/8 r C4/16 B3
+Viola v2: D4/4. r/8
+Cello v1: C4/16 r r/8 r C4/16 B3
+Cello v2: D4/4. r/8
+Contrabass: r/4 E2/8 E2
+
+bar 50
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: A4/4 r
+Viola: A3/4 r
+Cello: A3/4 r
+Contrabass: A2/8 r A3 r
+
+bar 51
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: ffff E5/4 E5/8 E5
+Violin2: C5/2
+Viola: r/8 A3 C4 E3
+Cello: r/8 A3 C4 E3
+Contrabass: A2/4 r/8 A3
+
+bar 52
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E5/4 E5
+Violin2: B4/2
+Viola: r/8 G#3 B3 E3
+Cello: r/8 G#3 B3 E3
+Contrabass: G#2/4 r/8 G#3
+
+bar 53
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E5/4 E5/8 E5
+Violin2 v1: D5/4. C5/16 B4
+Violin2 v2: ffff C5/16 r r/8 r/4
+Viola: r/8 G#3 B3 E3
+Cello: r/8 G#3 B3 E3
+Contrabass: E2/4 r/8 E3
+
+bar 54
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E5/4 E5
+Violin2: B4/8 C5 C5/4
+Viola: r/8 A3 C4 E3
+Cello: r/8 A3 C4 E3
+Contrabass: A2/4 r/8 A3
+
+bar 55
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E5/4 E5/8 F#5
+Violin2: C5/4. C5/16 D5
+Viola: r/8 A3 C4 C3
+Cello: r/8 A3 C4 C3
+Contrabass: A2/4 r/8 A3
+
+bar 56
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: G5/4 G5
+Violin2 v1: D#5/8 E5 3{E5/8. E5~}
+Violin2 v2: r/4 3{r r/16 D5}
+Viola: r/8 G3 C4 C3
+Cello: r/8 G3 C4 C3
+Contrabass: G2/4 r/8 G3
+
+bar 57
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: G5/4 G5/8 G5
+Violin2 v1: E5/16 r r/8 r E5/16 D5
+Violin2 v2: F5/4. r/8
+Viola: r/8 B3 D4 G3
+Cello: r/8 B3 D4 G3
+Contrabass: G2/4 r/8 G3
+
+bar 58
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: G5/4 r
+Violin2: D5/8 E5 E5/4
+Viola: r/8 G3 C4 C3
+Cello: r/8 G3 C4 C3
+Contrabass: C3/4 r/8 C4
+
+bar 59
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: G5/4 G5/8 A5
+Violin2: E5/2
+Viola: r/8 C4 E4 E3
+Cello: r/8 C4 E4 E3
+Contrabass: C3/4 r/8 C4
+
+bar 60
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: B5/4 B5
+Violin2: Eb5/2
+Viola: r/8 F#4 B4 B3
+Cello: r/8 F#3 B3 B2
+Contrabass: B2/4 r/8 B3
+
+bar 61
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: F#5/4 F#5/8 G#5
+Violin2: D5/8 B4/16 C#5 D5/8 E5/16 D5
+Viola: r/8 B3 D4 D3
+Cello: r/8 B3 D4 D3
+Contrabass: B2/4 r/8 B3
+
+bar 62
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: A5/4 A5
+Violin2: D5/8 Db5 C5/4
+Viola: r/8 E4 A4 A3
+Cello: r/8 E3 A3 A2
+Contrabass: A2/4 r/8 A3
+
+bar 63
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E5/4 E5/8 E5
+Violin2: C5/2
+Viola: r/8 A3 E4 E3
+Cello: r/8 A3 E4 E3
+Contrabass: A2/4 r/8 A3
+
+bar 64
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E5/4 E5
+Violin2 v1: B4/4 3{C5/4.~}
+Violin2 v2: r/4 3{r r/16 B4}
+Viola: r/8 B3 E4 E3
+Cello: r/8 B3 E4 E3
+Contrabass: G#2/4 r/8 G#3
+
+bar 65
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E5/4 F#5/8 G#5
+Violin2 v1: C5/16 r r/8 r C5/16 B4
+Violin2 v2: D5/4. r/8
+Viola: r/8 B3 E4 E3
+Cello: r/8 B3 E4 E3
+Contrabass: E2/4 r/8 E3
+
+bar 66
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: A5/4 r
+Violin2: A4/8 A4/16 B4 C5/8 C5/16 D5
+Viola: r/8 C4 E4 A3
+Cello: r/8 C4 E4 A3
+Contrabass: A2/4 r/8 A3
+
+bar 67
+Flute: R
+Oboe: r/4 [E5 G5]
+Clarinet: R
+Bassoon: r/4 [C4 E4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: G5/4 G5/8 A5
+Violin2: E5/2
+Viola: r/8 C4 E4 E3
+Cello: r/8 C4 E4 E3
+Contrabass: C3/4 r/8 C4
+
+bar 68
+Flute: R
+Oboe: r/4 [Eb5 B5]
+Clarinet: R
+Bassoon: r/4 [B3 F#4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: B5/4 B5
+Violin2: Eb5/2
+Viola: r/8 F#4 B4 B3
+Cello: r/8 F#3 B3 B2
+Contrabass: B2/4 r/8 B3
+
+bar 69
+Flute: R
+Oboe: r/4 [D5 F#5]
+Clarinet: R
+Bassoon: r/4 [B3 D4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: F#5/4 F#5/8 G#5
+Violin2: D5/8 B4/16 C#5 D5/8 E5/16 D5
+Viola: r/8 B3 D4 D3
+Cello: r/8 B3 D4 D3
+Contrabass: B2/4 r/8 B3
+
+bar 70
+Flute: R
+Oboe: r/4 [C5 A5]
+Clarinet: R
+Bassoon: r/4 [A3 E4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: A5/4 A5
+Violin2: D5/8 Db5 C5/4
+Viola: r/8 E4 A4 A3
+Cello: r/8 E3 A3 A2
+Contrabass: A2/4 r/8 A3
+
+bar 71
+Flute: R
+Oboe: r/4 [C5 E5]
+Clarinet: R
+Bassoon: r/4 [A3 E4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E5/4 E5/8 E5
+Violin2: C5/2
+Viola: r/8 A3 E4 E3
+Cello: r/8 A3 E4 E3
+Contrabass: A2/4 r/8 A3
+
+bar 72
+Flute: R
+Oboe: r/4 [C5 E5]
+Clarinet: R
+Bassoon: r/4 [A3 E4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E5/4 E5
+Violin2 v1: B4/4 3{C5/4.~}
+Violin2 v2: r/4 3{r r/16 B4}
+Viola: r/8 B3 E4 E3
+Cello: r/8 B3 E4 E3
+Contrabass: G#2/4 r/8 G#3
+
+bar 73
+Flute: r/4 ffff G#5
+Oboe: r/4 [B4 E5]
+Clarinet: R
+Bassoon: r/4 [B3 D4]
+Horn: r/4 [E4 E5]
+Horn2: R
+Timpani: R
+Violin: E5/4 F#5/8 G#5
+Violin2 v1: C5/16 r r/8 r C5/16 B4
+Violin2 v2: D5/4. r/8
+Viola: r/8 B3 E4 E3
+Cello: r/8 B3 E4 E3
+Contrabass: E2/4 r/8 E3
+
+bar 74
+Flute: r/4 A5
+Oboe: r/4 [C5 E5]
+Clarinet: R
+Bassoon: r/4 [A3 C4]
+Horn: r/4 A5
+Horn2: R
+Timpani: R
+Violin: A5/4 r
+Violin2: A4/4 r
+Viola: r/8 C4 E4 A3
+Cello: r/8 C4 E4 A3
+Contrabass: A2/4 r/8 A3
+
+bar 75
+Flute: [E5 E6]/4 [E5 E6]/8 [E5 E6]
+Oboe: E5/4 E5/8 E5
+Clarinet: [E6 E7]/4 [E6 E7]/8 [E6 E7]
+Bassoon: [E3 E4]/4 [E3 E4]/8 [E3 E4]
+Horn: [E4 E5]/4 [E4 E5]/8 [E4 E5]
+Horn2: ffff [E4 E5]/4 r
+Timpani: ffff A2/4 r
+Violin: C6/2
+Violin2: r/8 A4 C5 E4
+Viola: 3{r/8 A3 C4} E3/4
+Cello: 3{A2/8 A3 C4} A2/4
+Contrabass: A2/4 3{r/8 A2 A3}
+
+bar 76
+Flute: [E5 E6]/4 [E5 E6]
+Oboe: E5/4 E5
+Clarinet: [E6 E7]/4 [E6 E7]
+Bassoon: [E3 E4]/4 [E3 E4]
+Horn: [E4 E5]/4 [E4 E5]
+Horn2: B5/4 r
+Timpani: E3/4 r
+Violin: B5/2
+Violin2: r/8 B4 D5 E4
+Viola: 3{r/8 G#3 B3} E3/4
+Cello: 3{G#2/8 G#3 B3} G#2/4
+Contrabass: G#2/4 3{r/8 G#2 G#3}
+
+bar 77
+Flute: [E5 E6]/4 [E5 E6]/8 [E5 E6]
+Oboe: E5/4 E5/8 E5
+Clarinet: [E6 E7]/4 [E6 E7]/8 [E6 E7]
+Bassoon: [E3 E4]/4 [E3 E4]/8 [E3 E4]
+Horn: [E4 E5]/4 [E4 E5]/8 [E4 E5]
+Horn2: B5/4 r
+Timpani: E3/4 r
+Violin v1: D6/4. C6/16 B5
+Violin v2: ffff C6/16 r r/8 r/4
+Violin2: r/8 B4 D5 G#4
+Viola: 3{r/8 G#3 B3} E3/4
+Cello: 3{E2/8 G#3 B3} E2/4
+Contrabass: E2/4 3{r/8 E2 E3}
+
+bar 78
+Flute: [E5 E6]/4 [E5 E6]
+Oboe: E5/4 E5
+Clarinet: [E6 E7]/4 [E6 E7]
+Bassoon: [E3 E4]/4 [E3 E4]
+Horn: [E4 E5]/4 [E4 E5]
+Horn2: [E4 E5]/4 r
+Timpani: A2/4 r
+Violin: B5/8 C6 C6/4
+Violin2: r/8 C5 E5 A4
+Viola: 3{r/8 A3 C4} E3/4
+Cello: 3{A2/8 A3 C4} A2/4
+Contrabass: A2/4 3{r/8 A2 A3}
+
+bar 79
+Flute: [E5 E6]/4 [E5 E6]/8 [F#5 F#6]
+Oboe: E5/4 E5/8 F#5
+Clarinet: [E6 E7]/4 [E6 E7]/8 [F#6 F#7]
+Bassoon: [E3 E4]/4 [E3 E4]/8 [F#3 F#4]
+Horn: [E4 E5]/4 E5/8 F#5
+Horn2: [E4 E5]/4 r
+Timpani: A2/4 r
+Violin: C6/4. C5/16 D5
+Violin2: r/8 A4 C5 C4
+Viola: 3{r/8 A3 C4} C3/4
+Cello: 3{A2/8 A3 C4} A2/4
+Contrabass: A2/4 3{r/8 A2 A3}
+
+bar 80
+Flute: [G5 G6]/4 [G5 G6]
+Oboe: G5/4 G5
+Clarinet: [G6 G7]/4 [G6 G7]
+Bassoon: [G3 G4]/4 [G3 G4]
+Horn: G5/4 G5
+Horn2: r/4 B5
+Timpani: r/4 E3
+Violin v1: D#5/8 E5 3{E5/8. E5~}
+Violin v2: r/4 3{r r/16 D5}
+Violin2: r/8 C5 E5 E4
+Viola: 3{r/8 G3 C4} [C3 G3]/4
+Cello: 3{G2/8 G3 C4} G2/4
+Contrabass: G2/4 3{r/8 G2 G3}
+
+bar 81
+Flute: [G5 G6]/4 [G5 G6]/8 [G5 G6]
+Oboe: G5/4 G5/8 G5
+Clarinet: [G6 G7]/4 [G6 G7]/8 [G6 G7]
+Bassoon: [G3 G4]/4 [G3 G4]/8 [G3 G4]
+Horn: G5/4 G5/8 G5
+Horn2: R
+Timpani: R
+Violin v1: E5/16 r r/8 r E5/16 D5
+Violin v2: F5/4. r/8
+Violin2: r/8 B4 D5 G4
+Viola: 3{r/8 B3 D4} G3/4
+Cello: 3{G2/8 B3 D4} G2/4
+Contrabass: G2/4 3{r/8 G2 G3}
+
+bar 82
+Flute: [G5 G6]/4 r
+Oboe: G5/4 r
+Clarinet: [G6 G7]/4 r
+Bassoon: [G3 G4]/4 r
+Horn: G5/4 r
+Horn2: B5/4 r
+Timpani: E3/4 r
+Violin: D5/8 E5 E5/4
+Violin2: r/8 C5 E5 G4
+Viola: 3{r/8 G3 C4} C3/4
+Cello: 3{C2/8 G3 C4} C2/4
+Contrabass: C3/4 3{r/8 C3 C4}
+
+bar 83
+Flute: G5/4 G5/8 A5
+Oboe: [G4 G5]/4 [G4 G5]/8 [A4 A5]
+Clarinet: [G5 G6]/4 [G5 G6]/8 [A5 A6]
+Bassoon: G3/4 G3/8 A3
+Horn: G5/4 G5/8 A5
+Horn2: B5/4 r
+Timpani: E3/4 r
+Violin: E5/4 E6
+Violin2: r/8 C5 E5 E4
+Viola: 3{r/8 G3 C4} C3/4
+Cello: 3{C2/8 G3 C4} A2/4
+Contrabass: C3/4 3{r/8 C3 C4}
+
+bar 84
+Flute: B5/4 B5
+Oboe: [B4 B5]/4 [B4 B5]
+Clarinet: [B5 B6]/4 [B5 B6]
+Bassoon: B3/4 B3
+Horn: B5/4 B5
+Horn2: R
+Timpani: R
+Violin: Eb6/2
+Violin2: r/8 D#5 B5 B4
+Viola: 3{r/8 B3 B4} B3/4
+Cello: 3{B2/8 B2 B3} B2/4
+Contrabass: B2/4 3{r/8 B2 B3}
+
+bar 85
+Flute: [F#5 F#6]/4 [F#5 F#6]/8 [G#5 G#6]
+Oboe: [F#4 F#5]/4 [F#4 F#5]/8 [G#4 G#5]
+Clarinet: [F#5 F#6]/4 [F#5 F#6]/8 [G#5 G#6]
+Bassoon: F#3/4 F#3/8 G#3
+Horn: F#5/4 F#5/8 G#5
+Horn2: B5/4 r
+Timpani: E3/4 r
+Violin: D6/8 B5/16 C#6 D6/8 E6/16 D6
+Violin2: r/8 B4 D5 D4
+Viola: 3{r/8 B3 D4} D3/4
+Cello: 3{B2/8 B3 D4} B2/4
+Contrabass: B2/4 3{r/8 B2 B3}
+
+bar 86
+Flute: [A5 A6]/4 [A5 A6]
+Oboe: [A4 A5]/4 [A4 A5]
+Clarinet: [A5 A6]/4 [A5 A6]
+Bassoon: A3/4 A3
+Horn: A5/4 A5
+Horn2: [E4 E5]/4 r
+Timpani: A2/4 r
+Violin: D6/8 Db6 C6/4
+Violin2: r/8 C#5 A5 A4
+Viola: 3{r/8 A3 A4} A3/4
+Cello: 3{A2/8 A2 A3} A2/4
+Contrabass: A2/4 3{r/8 A2 A3}
+
+bar 87
+Flute: [E5 E6]/4 [E5 E6]/8 [E5 E6]
+Oboe: E5/4 E5/8 E5
+Clarinet: [E5 E6]/4 [E5 E6]/8 [E5 E6]
+Bassoon: [E3 E4]/4 [E3 E4]/8 [E3 E4]
+Horn: [E4 E5]/4 [E4 E5]/8 [E4 E5]
+Horn2: [E4 E5]/4 r
+Timpani: A2/4 r
+Violin: C6/2
+Violin2: r/8 C5 E5 E4
+Viola: 3{r/8 A3 C4} E3/4
+Cello: 3{A2/8 A3 C4} A2/4
+Contrabass: A2/4 3{r/8 A2 A3}
+
+bar 88
+Flute: [E5 E6]/4 [E5 E6]
+Oboe: E5/4 E5
+Clarinet: [E5 E6]/4 [E5 E6]
+Bassoon: [E3 E4]/4 [E3 E4]
+Horn: [E4 E5]/4 [E4 E5]
+Horn2: B5/4 [E4 E5]
+Timpani: E3/4 A2
+Violin v1: B5/4 3{C6/4.~}
+Violin v2: r/4 3{r r/16 B5}
+Violin2: r/8 B4 E5 E4
+Viola: 3{r/8 G#3 B3} [E3 A3]/4
+Cello: 3{G#2/8 G#3 B3} G#2/4
+Contrabass: G#2/4 3{r/8 A2 A3}
+
+bar 89
+Flute: [E5 E6]/4 [F#5 F#6]/8 [G#5 G#6]
+Oboe: E5/4 F#5/8 G#5
+Clarinet: [E5 E6]/4 [F#5 F#6]/8 [G#5 G#6]
+Bassoon: [E3 E4]/4 F#3/8 G#3
+Horn: [E4 E5]/4 F#5/8 G#5
+Horn2: B5/4 B5/8 B5
+Timpani: E3/4 E3/8 E3
+Violin v1: C6/16 r r/8 r C6/16 B5
+Violin v2: D6/4. r/8
+Violin2: r/8 B4 E5 E4
+Viola: 3{r/8 G#3 B3} E3/4
+Cello: 3{E2/8 G#3 B3} E2/4
+Contrabass: E2/4 3{r/8 E2 E3}
+
+bar 90
+Flute: [A5 A6]/4 r
+Oboe: A5/4 r
+Clarinet: [A5 A6]/4 r
+Bassoon: A3/4 r
+Horn: A5/4 r
+Horn2: [E4 E5]/4 r
+Timpani: A2/4 r
+Violin: A5/8 A4/16 B4 C5/8 C5/16 D5
+Violin2: r/8 C5 E5 E4
+Viola: 3{r/8 A3 A4} 3{A3 A3 B3}
+Cello: 3{A2/8 A2 A3} 3{A2 A2 B2}
+Contrabass: A2/4 3{r/8 A2 B2}
+
+bar 91
+Flute: R
+Oboe: G5/4 G5/8 A5
+Clarinet: [G5 G6]/4 [G5 G6]/8 [A5 A6]
+Bassoon: G3/4 G3/8 A3
+Horn: G5/4 G5/8 A5
+Horn2: B5/4 r
+Timpani: E3/4 r
+Violin: E5/4 E6
+Violin2: r/8 C5 E5 E4
+Viola: 3{C4/8 G3 C4} C3/4
+Cello: 3{C3/8 G3 C4} C2/4
+Contrabass: C3/4 3{r/8 C3 C4}
+
+bar 92
+Flute: R
+Oboe: B5/4 B5
+Clarinet: [B5 B6]/4 [B5 B6]
+Bassoon: B3/4 B3
+Horn: B5/4 B5
+Horn2: R
+Timpani: R
+Violin: Eb6/2
+Violin2: r/8 D#5 B5 B4
+Viola: 3{r/8 B3 B4} B3/4
+Cello: 3{B2/8 B2 B3} B2/4
+Contrabass: B2/4 3{r/8 B2 B3}
+
+bar 93
+Flute: [F#5 F#6]/4 [F#5 F#6]/8 [G#5 G#6]
+Oboe: F#5/4 F#5/8 G#5
+Clarinet: [F#5 F#6]/4 [F#5 F#6]/8 [G#5 G#6]
+Bassoon: F#3/4 F#3/8 G#3
+Horn: F#5/4 F#5/8 G#5
+Horn2: B5/4 r
+Timpani: E3/4 r
+Violin: D6/8 B5/16 C#6 D6/8 E6/16 D6
+Violin2: r/8 B4 D5 D4
+Viola: 3{r/8 B3 D4} D3/4
+Cello: 3{B2/8 B3 D4} B2/4
+Contrabass: B2/4 3{r/8 B2 B3}
+
+bar 94
+Flute: [A5 A6]/4 [A5 A6]
+Oboe: A5/4 A5
+Clarinet: [A5 A6]/4 [A5 A6]
+Bassoon: A3/4 A3
+Horn: A5/4 A5
+Horn2: [E4 E5]/4 r
+Timpani: A2/4 r
+Violin: D6/8 Db6 C6/4
+Violin2: r/8 C#5 A5 A4
+Viola: 3{r/8 A3 A4} A3/4
+Cello: 3{A2/8 A2 A3} A2/4
+Contrabass: A2/4 3{r/8 A2 A3}
+
+bar 95
+Flute: [E5 E6]/4 [E5 E6]/8 [E5 E6]
+Oboe: E5/4 E5/8 E5
+Clarinet: [E5 E6]/4 [E5 E6]/8 [E5 E6]
+Bassoon: [E3 E4]/4 [E3 E4]/8 [E3 E4]
+Horn: [E4 E5]/4 [E4 E5]/8 [E4 E5]
+Horn2: [E4 E5]/4 r
+Timpani: A2/4 r
+Violin: C6/2
+Violin2: r/8 C5 E5 E4
+Viola: 3{r/8 A3 C4} E3/4
+Cello: 3{A2/8 A3 C4} A2/4
+Contrabass: A2/4 3{r/8 A2 A3}
+
+bar 96
+Flute: [E5 E6]/4 [E5 E6]
+Oboe: E5/4 E5
+Clarinet: [E5 E6]/4 [E5 E6]
+Bassoon: [E3 E4]/4 [E3 E4]
+Horn: [E4 E5]/4 [E4 E5]
+Horn2: B5/4 [E4 E5]
+Timpani: E3/4 A2
+Violin v1: B5/4 3{C6/4.~}
+Violin v2: r/4 3{r r/16 B5}
+Violin2: r/8 B4 E5 E4
+Viola: 3{r/8 G#3 B3} [E3 A3]/4
+Cello: 3{G#2/8 G#3 B3} G#2/4
+Contrabass: G#2/4 3{r/8 A2 A3}
+
+bar 97
+Flute: [E5 E6]/4 [F#5 F#6]/8 [G#5 G#6]
+Oboe: E5/4 F#5/8 G#5
+Clarinet: [E5 E6]/4 [F#5 F#6]/8 [G#5 G#6]
+Bassoon: E3/4 F#3/8 G#3
+Horn: [E4 E5]/4 F#5/8 G#5
+Horn2: B5/4 B5/8 B5
+Timpani: E3/4 E3/8 E3
+Violin v1: C6/16 r r/8 r C6/16 B5
+Violin v2: D6/4. r/8
+Violin2: r/8 B4 E5 [E4 D5]
+Viola: 3{r/8 G#3 E4} 3{E3 E3 E4}
+Cello: 3{E2/8 G#3 E4} 3{E3 E3 E3}
+Contrabass: E2/4 3{r/8 E2 E3}
+
+bar 98
+Flute: [A5 A6]/4 r
+Oboe: A5/4 r
+Clarinet: [A5 A6]/4 r
+Bassoon: A3/4 r
+Horn: A5/4 r
+Horn2: [E4 E5]/4 r
+Timpani: A2/4 r
+Violin: A5/4 3{r r/16 B4}
+Violin2: [E4 C5]/4 r
+Viola: B3/4 r
+Cello: A2/4 r
+Contrabass: A2/4 r
+
+bar 99
+Flute: R
+Oboe: E5/4 [E5 F#5]/8 [E5 G#5]
+Clarinet: [B5 D6]/4 [B5 D6]/8 [B5 D6]
+Bassoon: [B3 D4]/4 [B3 D4]/8 [B3 D4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin v1: D5/4. C5/16 B4
+Violin v2: C5/16 r r/8 r/4
+Violin2: R
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 100
+Flute: R
+Oboe: [E5 A5]/4 r
+Clarinet: [A5 C6]/4 r
+Bassoon: [A3 C4]/4 r
+Horn: R
+Horn2: R
+Timpani: R
+Violin: A4/4 r
+Violin2: r/4 3{r r/16 B3}
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 101
+Flute: R
+Oboe: R
+Clarinet: r/4 E6~
+Bassoon: r/4 E4~
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 3{E5/8 D5 B4}
+Violin2 v1: D4/4. Db4/16 B3
+Violin2 v2: Db4/16 r r/8 r/4
+Viola: R
+Cello: E2/4 F#2/8 G#2
+Contrabass: E2/4 F#2/8 G#2
+
+bar 102 key=A
+Flute: R
+Oboe: R
+Clarinet: E6/4 C#6
+Bassoon: E4/4 C#4
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{E5/8 C#5 A4} 3{C#5 A4 E4}
+Violin2: A3/2~
+Viola: [C#3 E3]/2~
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 103
+Flute: R
+Oboe: R
+Clarinet: A5/4 C#6
+Bassoon: A3/4 C#4
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{A4/8 E4 C#4} 3{C#5 A4 E4}
+Violin2: A3/2
+Viola: [C#3 E3]/2
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 104
+Flute: R
+Oboe: R
+Clarinet: C#6/4 [D5 B5]~
+Bassoon: C#4/4 [D3 B3]~
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{C#5/8 F#4 D4} 3{B4 F#4 D4}
+Violin2: B3/2~
+Viola: [D3 F#3]/2~
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 105
+Flute: R
+Oboe: R
+Clarinet: [D5 B5]/4 [C#5 A5]
+Bassoon: [D3 B3]/4 [C#3 A3]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{B4/8 F#4 D4} 3{A4 C#4 A4}
+Violin2: B3/4 A3
+Viola: [D3 F#3]/4 [C#3 E3]/8 C#4
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 106
+Flute: R
+Oboe: R
+Clarinet: [B4 G#5]/4 [C#5 A5]
+Bassoon: [B2 G#3]/4 [C#3 A3]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{B3/8 D4 G#4} 3{A4 C#4 A4}
+Violin2: G#3/4 A3
+Viola: [B3 D4]/4 [A3 C#4]/8 [C#3 E3]
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 107
+Flute: R
+Oboe: R
+Clarinet: [D5 B5]/4 [E5 C#6]
+Bassoon: [D3 B3]/4 [E3 C#4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{D4/8 F#4 B4} 3{C#5 E4 C#5}
+Violin2: A3/4 G3
+Viola: [D3 F#3]/4 E3
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 108
+Flute: R
+Oboe: R
+Clarinet: [F#5 D6]/4 [G#5 E6]
+Bassoon: [F#3 D4]/4 [G#3 E4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{F#4/8 A4 D5} 3{E5 G#4 E5}
+Violin2: A3/4 B3
+Viola: F#3/4 G#3
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 109
+Flute: R
+Oboe: R
+Clarinet: [B5 D6]/4 [A5 C#6]/8 [C#6 A6]
+Bassoon: [B3 D4]/4 [A3 C#4]/8 [C#4 E4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{D5/8 G#4 B4} 3{A4 C#5 A5}
+Violin2: B3/4 A3/8 [G3 Fx4]
+Viola: G#3/4 E3/8 E3
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 110
+Flute: r/4 [E6 G6]~
+Oboe: r/4 [E5 G5]~
+Clarinet: [C#6 A6]/4 [C#6 E6]
+Bassoon: [C#4 E4]/2
+Horn: R
+Horn2: r/4 [E4 E5]~
+Timpani: R
+Violin: 3{A5/8 C#5 A4} 3{E5 C#5 G4}
+Violin2: [G3 G4]/4 [G3 G4]~
+Viola: E3/4 C#3~
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 111
+Flute: [E6 G6]/2~
+Oboe: [E5 G5]/2~
+Clarinet: [A5 C#6]/4 [C#6 E6]
+Bassoon: [A3 C#4]/4 [C#4 E4]
+Horn: R
+Horn2: [E4 E5]/2~
+Timpani: R
+Violin: 3{C#5/8 G4 E4} 3{E5 C#5 G4}
+Violin2: [G3 G4]/2~
+Viola: C#3/2~
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 112
+Flute: [E6 G6]/4 [D6 F#6]~
+Oboe: [E5 G5]/4 [D5 F#5]/8 r
+Clarinet: [C#6 E6]/4 [D6 F#6]~
+Bassoon: [A3 C#4]/4 [B3 D4]~
+Horn: R
+Horn2: [E4 E5]/2~
+Timpani: R
+Violin: 3{E5/8 C#5 G4} 3{F#4 D5 E5}
+Violin2: [G3 G4]/8 [A3 G4] [A3 F#4]/4~
+Viola: C#3/4 D3~
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 113
+Flute: [D6 F#6]/4 [C#6 E6]
+Oboe: R
+Clarinet: [D6 F#6]/4 [C#6 E6]
+Bassoon: [B3 D4]/4 [A3 C#4]
+Horn: R
+Horn2: [E4 E5]/2~
+Timpani: R
+Violin: 3{F#5/8 D5 F#4} 3{E4 C#5 E5}
+Violin2: [A3 F#4]/4 A3
+Viola: D3/4 E3
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 114
+Flute: [B5 D6]/4 [A5 C#6]
+Oboe: r/4 [A5 C#6]
+Clarinet: [B5 D6]/4 [A5 C#6]
+Bassoon: [B3 D4]/4 [A3 C#4]
+Horn: R
+Horn2: [E4 E5]/2
+Timpani: R
+Violin: 3{D5/8 B4 E4} 3{E4 A4 C#5}
+Violin2: A3/8 B3 C#4 C#4
+Viola: F#3/8 G#3 A3 E3
+Cello: F#2/8 G#2 A2 A2
+Contrabass: F#2/8 G#2 A2 A2
+
+bar 115
+Flute: [G#5 B5]/4 [F#5 D#6]
+Oboe: [G#5 B5]/4 [F#5 A5]
+Clarinet: [G#5 B5]/4 [F#5 D#6]
+Bassoon: [G#3 B3]/4 [F#3 D#4]
+Horn: [B4 B5]/2
+Horn2: R
+Timpani: R
+Violin: 3{B4/8 G#4 E4} 3{F#4 A4 D#5}
+Violin2: G#3/8 B3 B3 A3
+Viola: E3/8 G#3 A3 F#3
+Cello: B2/4 B3/8 B3
+Contrabass: B2/4 B3/8 B3
+
+bar 116
+Flute: [E5 E6]/4 r
+Oboe: [E5 G#5]/4 r
+Clarinet: [G#5 E6]/2
+Bassoon: [G#3 E4]/4 [E3 G#3]
+Horn: [E4 E5]/2~
+Horn2: R
+Timpani: R
+Violin: 3{E5/8 B4 G#4} 3{E5 B4 G#4}
+Violin2: G#3/4 [B3 G#4]
+Viola: E3/4 E4
+Cello: E3/4 E4/8 E4
+Contrabass: E3/4 E4/8 E4
+
+bar 117
+Flute: R
+Oboe: R
+Clarinet: A6/4. A6/8
+Bassoon: [F#3 A3]/2
+Horn: [E4 E5]/2~
+Horn2: R
+Timpani: R
+Violin: 3{F#5/8 B4 A4} 3{F#5 B4 A4}
+Violin2: [B3 A4]/2
+Viola: F#4/2
+Cello: E3/4 E4/8 E4
+Contrabass: E3/4 E4/8 E4
+
+bar 118
+Flute: R
+Oboe: R
+Clarinet: 3{A6/8 G#6 F#6} 3{E6 Eb6 C#6}
+Bassoon: [E3 G#3]/2
+Horn: [E4 E5]/2
+Horn2: R
+Timpani: R
+Violin: 3{E5/8 B4 G#4} 3{E5 B4 G#4}
+Violin2: [B3 G#4]/2~
+Viola: E4/2
+Cello: E3/4 E4/8 E4
+Contrabass: E3/4 E4/8 E4
+
+bar 119
+Flute: R
+Oboe: R
+Clarinet: B5/4 C#6/8 D#6
+Bassoon: [F#3 A3]/2
+Horn: A5/4. A5/8
+Horn2: R
+Timpani: R
+Violin: 3{D#5/8 A4 F#4} 3{B4 A4 F#4}
+Violin2: [B3 G#4]/2
+Viola: F#4/2
+Cello: E3/4 E4/8 E4
+Contrabass: E3/4 E4/8 E4
+
+bar 120
+Flute: R
+Oboe: R
+Clarinet: E6/4~ 3{E6/8 F#6 G#6}
+Bassoon: [E3 G#3]/2
+Horn: 3{A5/8 G#5 F#5} 3{E5 Eb5 C#5}
+Horn2: R
+Timpani: R
+Violin: 3{E4/8 G#4 B4} 3{G#4 B4 E5}
+Violin2: [B3 G#4]/2~
+Viola: E4/2
+Cello: E3/4 E4/8 E4
+Contrabass: E3/4 E4/8 E4
+
+bar 121
+Flute: R
+Oboe: R
+Clarinet: A6/4. A6/8
+Bassoon: [F#3 A3]/2
+Horn: B4/4 C#5/8 D#5
+Horn2: R
+Timpani: R
+Violin: 3{F#5/8 B4 A4} 3{F#5 B4 A4}
+Violin2: [B3 G#4]/2
+Viola: F#4/2
+Cello: E3/4 E4/8 E4
+Contrabass: E3/4 E4/8 E4
+
+bar 122
+Flute: R
+Oboe: R
+Clarinet: 3{A6/8 G#6 F#6} 3{E6 Eb6 E6}
+Bassoon: [E3 G#3]/4 B3
+Horn: E5/4~ 3{E5/8 Eb5 E5}
+Horn2: R
+Timpani: R
+Violin: 3{E5/8 B4 G#4} 3{E5 B4 G#4}
+Violin2: [B3 G#4]/4 G#3
+Viola: E4/4 E3
+Cello: E3/4 E4/8 E4
+Contrabass: E3/4 E4/8 E4
+
+bar 123
+Flute: R
+Oboe v1: E5/2~
+Oboe v2: ffff A#4/2
+Clarinet v1: E6/2~
+Clarinet v2: ffff A#5/2
+Bassoon: Bb3/2
+Horn: E5/2~
+Horn2: R
+Timpani: R
+Violin: 3{E5/8 Bb4 G4} 3{E4 Fx4 A#4}
+Violin2: G3/2
+Viola: E3/2~
+Cello: C#3/4 C#4/8 C#4
+Contrabass: C#3/4 C#4/8 C#4
+
+bar 124
+Flute: R
+Oboe v1: E5/4 F#5/8 E5
+Oboe v2: B4/2
+Clarinet v1: E6/4 F#6/8 E6
+Clarinet v2: B5/2
+Bassoon: B3/2
+Horn: E5/4 F#5/8 E5
+Horn2: R
+Timpani: R
+Violin: 3{E4/8 G#4 B4} 3{E5 B4 G#4}
+Violin2: G#3/2
+Viola: E3/2~
+Cello: D3/4 D4/8 D4
+Contrabass: D3/4 D4/8 D4
+
+bar 125
+Flute: R
+Oboe v1: E5/2~
+Oboe v2: Bb4/2
+Clarinet v1: E6/2~
+Clarinet v2: Bb5/2
+Bassoon: Bb3/2
+Horn: E5/2~
+Horn2: R
+Timpani: R
+Violin: 3{E5/8 Bb4 G4} 3{E4 Fx4 A#4}
+Violin2: G3/2
+Viola: E3/2~
+Cello: C#3/4 C#4/8 C#4
+Contrabass: C#3/4 C#4/8 C#4
+
+bar 126
+Flute: R
+Oboe v1: E5/4 3{G#5/8 F#5 E5}
+Oboe v2: B4/4~ 3{B4/4.}
+Clarinet v1: E6/4 3{G#6/8 F#6 E6}
+Clarinet v2: B5/4~ 3{B5/4.}
+Bassoon: B3/2
+Horn: E5/4 3{G#5/8 F#5 E5}
+Horn2: R
+Timpani: R
+Violin: 3{E4/8 G#4 B4} 3{E5 B4 G#4}
+Violin2: G#3/2
+Viola: E3/2
+Cello: D3/4 D4/8 D4
+Contrabass: D3/4 D4/8 D4
+
+bar 127
+Flute: R
+Oboe: R
+Clarinet v1: E6/2~
+Clarinet v2: Bb5/4. G5/8
+Bassoon v1: Bb3/4 E4~
+Bassoon v2: r/4 ffff C#3
+Horn: E5/2
+Horn2: R
+Timpani: R
+Violin: 3{E5/8 Bb4 G4} 3{E4 Fx4 A#4}
+Violin2: G3/4 Fx4
+Viola: E3/4 Fx3
+Cello: C#3/4 C#4/8 C#4
+Contrabass: C#3/4 C#4/8 C#4
+
+bar 128
+Flute: R
+Oboe: R
+Clarinet v1: 3{E6/8 D6 C#6} 3{E6 [F#5 D6] [D5 F#5]}
+Clarinet v2: 3{F#5/4.} r/4
+Bassoon v1: 3{E4/8 D4 C#4} 3{E4 D4 F#3}
+Bassoon v2: 3{D3/4.~} 3{D3}
+Horn: F#5/2
+Horn2: R
+Timpani: R
+Violin: 3{F#4/8 B4 F#4} 3{F#4 B4 D5}
+Violin2: F#4/8 F#4 D4 F#4
+Viola: F#3/8 F#3 D3 F#3
+Cello: D3/4 D4/8 D4
+Contrabass: D3/4 D4/8 D4
+
+bar 129
+Flute: R
+Oboe: R
+Clarinet: [C#5 A5]/4 [G#5 B5]
+Bassoon: [C#3 A3]/4 [E3 B3]
+Horn: E5/4 [E4 E5]
+Horn2: R
+Timpani: R
+Violin: 3{C#5/8 A4 E4} 3{D4 G#4 B4}
+Violin2: C#4/8 E4 E4 D4
+Viola: C#3/8 E3 E3 D3
+Cello: E3/4 E4/8 E4
+Contrabass: E3/4 E4/8 E4
+
+bar 130
+Flute: R
+Oboe: R
+Clarinet: [A5 C#6]/4 3{[B5 D6]/8 [C6 D#6] [C#6 E6]}
+Bassoon: [A3 C#4]/4 3{[B3 D4]/8 [C4 D#4] [C4 E4]}
+Horn: [E4 E5]/2
+Horn2: R
+Timpani: R
+Violin: 3{E4/8 A4 C#5} 3{D5 D#5 E5}
+Violin2: C#4/8 C#4 3{D4 D#4 E4}
+Viola: C#3/8 A3 3{B3 B#3 C#4}
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 131
+Flute: R
+Oboe v1: E5/2~
+Oboe v2: Bb4/2
+Clarinet v1: E6/2~
+Clarinet v2: A#5/2
+Bassoon: Bb3/2
+Horn: E5/2~
+Horn2: R
+Timpani: R
+Violin: 3{E5/8 Bb4 G4} 3{E4 Fx4 A#4}
+Violin2: G3/2
+Viola: E3/2~
+Cello: C#3/4 C#4/8 C#4
+Contrabass: C#3/4 C#4/8 C#4
+
+bar 132
+Flute: R
+Oboe v1: E5/4 F#5/8 E5
+Oboe v2: B4/2
+Clarinet v1: E6/4 F#6/8 E6
+Clarinet v2: B5/2
+Bassoon: B3/2
+Horn: E5/4 F#5/8 E5
+Horn2: R
+Timpani: R
+Violin: 3{E4/8 G#4 B4} 3{E5 B4 G#4}
+Violin2: G#3/2
+Viola: E3/2~
+Cello: D3/4 D4/8 D4
+Contrabass: D3/4 D4/8 D4
+
+bar 133
+Flute: R
+Oboe v1: E5/2~
+Oboe v2: Bb4/2
+Clarinet v1: E6/2~
+Clarinet v2: Bb5/2
+Bassoon: Bb3/2
+Horn: E5/2~
+Horn2: R
+Timpani: R
+Violin: 3{E5/8 Bb4 G4} 3{E4 Fx4 A#4}
+Violin2: G3/2
+Viola: E3/2~
+Cello: C#3/4 C#4/8 C#4
+Contrabass: C#3/4 C#4/8 C#4
+
+bar 134
+Flute: R
+Oboe v1: E5/4 3{G#5/8 F#5 E5}
+Oboe v2: B4/4~ 3{B4/4.}
+Clarinet v1: E6/4 3{G#6/8 F#6 E6}
+Clarinet v2: B5/4~ 3{B5/4.}
+Bassoon: B3/2
+Horn: E5/4 3{G#5/8 F#5 E5}
+Horn2: R
+Timpani: R
+Violin: 3{E4/8 G#4 B4} 3{E5 B4 G#4}
+Violin2: G#3/2
+Viola: E3/2
+Cello: D3/4 D4/8 D4
+Contrabass: D3/4 D4/8 D4
+
+bar 135
+Flute: E6/2~
+Oboe: E5/2~
+Clarinet: R
+Bassoon: Bb3/4 [Bb3 E4]
+Horn v1: E5/2
+Horn v2: r/4 ffff E4
+Horn2: R
+Timpani: R
+Violin: 3{E5/8 Bb4 G4} 3{E4 Fx4 A#4}
+Violin2: G3/4 Fx4
+Viola: E3/4 Fx3
+Cello: C#3/4 C3/8 C3
+Contrabass: C#3/4 C3/8 C3
+
+bar 136
+Flute: 3{E6/8 E#6 E6} 3{Fx6 F6 A5}
+Oboe: 3{E5/8 E#5 E5} 3{Fx5 F5 A4}
+Clarinet: R
+Bassoon: [A3 E#4]/4 [F3 A3]
+Horn: A5/2
+Horn2: R
+Timpani: R
+Violin: 3{A4/8 E#5 A4} 3{A4 D5 E#5}
+Violin2: A4/8 A3 E#4 A4
+Viola: A3/8 A3 F3 A3
+Cello: F2/4 E#3/8 F3
+Contrabass: F2/4 E#3/8 F3
+
+bar 137
+Flute: B#5/4 E6/8 D6
+Oboe: B#4/4 E5/8 D5
+Clarinet: R
+Bassoon: [E3 G3]/4 [F3 B3]
+Horn: G5/4 G5
+Horn2: R
+Timpani: R
+Violin: 3{E5/8 C5 G4} 3{F4 B4 D5}
+Violin2: E4/8 Fx4 G4 B3
+Viola: E3/8 Fx3 G3 F3
+Cello: G2/4 Fx3/8 G3
+Contrabass: G2/4 Fx3/8 G3
+
+bar 138
+Flute: C6/4 r
+Oboe: C5/4 r
+Clarinet: R
+Bassoon: [E3 B#3]/4 r
+Horn: G5/2~
+Horn2: R
+Timpani: R
+Violin: 3{E4/8 B#4 E5} 3{C5 E5 Fx5}
+Violin2 v1: B#3/4 E4
+Violin2 v2: r/4 G3~
+Viola: E3/4 B#3
+Cello: C3/4 B#3/8 C4
+Contrabass: C3/4 B#3/8 C4
+
+bar 139 key=Am
+Flute: F6/4. F6/8
+Oboe: F5/4. F5/8
+Clarinet: R
+Bassoon: R
+Horn: G5/2~
+Horn2: R
+Timpani: R
+Violin: 3{B4/8 D5 G5} 3{B4 D5 G5}
+Violin2 v1: F4/2
+Violin2 v2: G3/2~
+Viola: D4/2
+Cello: C3/4 C4/8 C4
+Contrabass: C3/4 C4/8 C4
+
+bar 140
+Flute: 3{F6/8 E6 D6} 3{C6 B5 A5}
+Oboe: 3{F5/8 E5 D5} 3{C5 B4 A4}
+Clarinet: R
+Bassoon: R
+Horn v1: G5/2~
+Horn v2: E5/4 r
+Horn2: D6/4 r
+Timpani: E3/4 r
+Violin: 3{C5/8 E5 G5} 3{C5 E5 G5}
+Violin2 v1: E4/2
+Violin2 v2: G3/2
+Viola: C4/2
+Cello: C3/4 C4/8 C4
+Contrabass: C3/4 C4/8 C4
+
+bar 141
+Flute: G5/4 A5/8 B5
+Oboe: G4/4 A4/8 B4
+Clarinet: R
+Bassoon: F4/4. F4/8
+Horn: G5/2~
+Horn2: R
+Timpani: R
+Violin: 3{B4/8 D5 G5} 3{B4 D5 G5}
+Violin2 v1: F4/2
+Violin2 v2: G3/2~
+Viola: D4/2
+Cello: C3/4 C4/8 C4
+Contrabass: C3/4 C4/8 C4
+
+bar 142
+Flute: C6/4~ 3{C6/8 D6 E6}
+Oboe: C5/4~ 3{C5/8 D5 E5}
+Clarinet: R
+Bassoon: 3{F4/8 E4 D4} 3{C4 B3 A3}
+Horn v1: G5/2
+Horn v2: E5/4 r
+Horn2: D6/4 r
+Timpani: E3/4 r
+Violin: 3{C5/8 E5 G5} 3{C5 E5 G5}
+Violin2 v1: E4/2
+Violin2 v2: G3/2~
+Viola: C4/2
+Cello: C3/4 C4/8 C4
+Contrabass: C3/4 C4/8 C4
+
+bar 143
+Flute: F6/4. F6/8
+Oboe: F5/4. F5/8
+Clarinet: R
+Bassoon: G3/4 B3/8 D4
+Horn: G5/4. G5/8
+Horn2: R
+Timpani: R
+Violin: 3{B4/8 D5 G5} 3{B4 D5 G5}
+Violin2 v1: F4/2
+Violin2 v2: G3/2
+Viola: D4/2
+Cello: C3/4 C4/8 C4
+Contrabass: C3/4 C4/8 C4
+
+bar 144
+Flute: 3{F6/8 E6 D6} 3{C6 B5 A5}
+Oboe: 3{F5/8 E5 D5} 3{C5 B4 A4}
+Clarinet: R
+Bassoon: 3{F4/8 E4 D4} 3{C4 B3 A3}
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 3{r A5/8}
+Violin2: r/4 3{r A4/8}
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 145
+Flute: G5/8 r r/4
+Oboe: G4/8 r r/4
+Clarinet: R
+Bassoon: G3/8 r r/4
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{G5/8 F5 E5} 3{D5 C5 B4}
+Violin2: 3{G4/8 F4 E4} 3{D4 C4 B3}
+Viola: r/4 3{r B3/8}
+Cello: R
+Contrabass: R
+
+bar 146
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{A4/8 G4 F4} 3{E4 D4 C4}
+Violin2: 3{A3/8 G4 F4} 3{E4 D4 C4}
+Viola: 3{A3/8 G3 F3} 3{E3 D3 C4}
+Cello: r/4 3{r C4/8}
+Contrabass: r/4 3{r C4/8}
+
+bar 147
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: B3/16 r r/8 r/4
+Violin2: B3/16 r r/8 r/4
+Viola: 3{B3/8 A3 G3} 3{F3 E3 D3}
+Cello: 3{B3/8 A3 G3} 3{F3 E3 D3}
+Contrabass: 3{B3/8 A3 G3} 3{F3 E3 D3}
+
+bar 148
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 E4/8 E4
+Violin2: r/4 B3/8 B3
+Viola: C3/8 r E3 E3
+Cello: 3{C3/8 B2 A2} G#2 G#2
+Contrabass: 3{C3/8 B2 A2} G#2 G#2
+
+bar 149
+Flute: r/4 [E5 E6]/8 [E5 E6]
+Oboe: r/4 E5/8 E5
+Clarinet: r/4 [E5 E6]/8 [E5 E6]
+Bassoon: r/4 E4/8 E4
+Horn: [B3 B4]/8 [B3 B4] r/4
+Horn2: B5/8 B5 r/4
+Timpani: E3/8 E3 r/4
+Violin: R
+Violin2: R
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 150
+Flute: C6/2
+Oboe: C5/2
+Clarinet: R
+Bassoon: C4/2
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/16 C5 A4 C5 E5 C5 A4 C5
+Violin2: A3/4 A3/8 A3
+Viola: R
+Cello: E2/4 E2/8 E2
+Contrabass: E2/4 E2/8 E2
+
+bar 151
+Flute: B5/2
+Oboe: B4/2
+Clarinet: R
+Bassoon: B3/2
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E4/8 r r/4
+Violin2: G#3/4 G#3
+Viola: r/16 B3 G#3 B3 E4 B3 G#3 B3
+Cello: E2/4 E2
+Contrabass: E2/4 E2
+
+bar 152
+Flute v1: D6/4~ 3{D6/8 C6 B5}
+Flute v2: ffff C6/16 r r/8 r/4
+Oboe v1: D5/4~ 3{D5/8 C5 B4}
+Oboe v2: C5/16 r r/8 r/4
+Clarinet: R
+Bassoon v1: D4/4~ 3{D4/8 C4 B3}
+Bassoon v2: C4/16 r r/8 r/4
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/16 B4 G#4 B4 E5 B4 G#4 B4
+Violin2: [B3 G#4]/4 [B3 G#4]/8 [B3 G#4]
+Viola: E3/8 r r/4
+Cello: E2/4 E2/8 E2
+Contrabass: E2/4 E2/8 E2
+
+bar 153
+Flute: B5/8 C6 C6/4
+Oboe: B4/8 C5 C5/4
+Clarinet: R
+Bassoon: B3/8 C4 C4/4
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E4/8 r r/4
+Violin2: [C4 A4]/4 [C4 A4]
+Viola: r/16 C4 A3 C4 E4 C4 A3 C4
+Cello: E2/4 E2
+Contrabass: E2/4 E2
+
+bar 154
+Flute: C6/4. D6/8
+Oboe: C5/4. D5/8
+Clarinet: R
+Bassoon: C4/4. D4/8
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/16 C5 G4 C5 E5 C5 A4 C5
+Violin2: G3/4 G3/8 [A3 A4]
+Viola: E3/8 r r/4
+Cello: E2/4 E2/8 F#2
+Contrabass: E2/4 E2/8 F#2
+
+bar 155
+Flute v1: D#6/8 E6 3{E6/8. E6~}
+Flute v2: r/4 3{r r/16 D6}
+Oboe v1: D#5/8 E5 3{E5/8. E5~}
+Oboe v2: r/4 3{r r/16 D5}
+Clarinet: R
+Bassoon v1: D#4/8 E4 3{E4/8. E4~}
+Bassoon v2: r/4 3{r r/16 D4}
+Horn: R
+Horn2: R
+Timpani: R
+Violin: G3/8 r r/4
+Violin2: [C4 E4]/4 [C4 E4]
+Viola: r/16 E4 C4 E4 G4 E4 C4 E4
+Cello: G2/4 G2
+Contrabass: G2/4 G2
+
+bar 156
+Flute v1: E6/16 r r/8 3{r E6 D6}
+Flute v2: F6/4~ 3{F6/8 r/4}
+Oboe v1: E5/16 r r/8 3{r E5 D5}
+Oboe v2: F5/4~ 3{F5/8 r/4}
+Clarinet: R
+Bassoon v1: E4/16 r r/8 3{r E4 D4}
+Bassoon v2: F4/4~ 3{F4/8 r/4}
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/16 D5 B4 D5 G5 D5 B4 D5
+Violin2: [B3 D4]/4 [B3 D4]/8 [B3 D4]
+Viola: G3/8 r r/4
+Cello: G2/4 G2/8 G2
+Contrabass: G2/4 G2/8 G2
+
+bar 157
+Flute: D6/8 E6 E6/4
+Oboe: D5/8 E5 E5/4
+Clarinet: R
+Bassoon: D4/8 E4 E4/4
+Horn: R
+Horn2: R
+Timpani: R
+Violin: G4/8 r r/4
+Violin2: [C4 E4]/4 r
+Viola: r/16 E4 C4 E4 G4 E4 C4 E4
+Cello: G2/4 r
+Contrabass: G2/4 r
+
+bar 158
+Flute: E6/4. F#6/8
+Oboe: E5/4. F#5/8
+Clarinet: R
+Bassoon: E4/4. F#4/8
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/16 G4 E4 G4 C5 E4 C4 F#4
+Violin2: [C4 E4]/4 [C4 E4]/8 [C4 F#4]
+Viola: G3/8 r r/4
+Cello: G2/4 G2/8 A2
+Contrabass: G2/4 G2/8 A2
+
+bar 159
+Flute: E6/4 Eb6/8 r
+Oboe: E5/4 Eb5/8 r
+Clarinet: R
+Bassoon: E4/4 Eb4/8 r
+Horn: R
+Horn2: R
+Timpani: R
+Violin: F#4/8 r r/4
+Violin2: [B3 F#4]/4 [B3 F#4 B4]
+Viola: r/16 F#4 Eb4 F#4 B4 F#4 Eb4 F#4
+Cello: B2/4 B2
+Contrabass: B2/4 B2
+
+bar 160
+Flute: D6/4. E6/8
+Oboe: D5/4. E5/8
+Clarinet: R
+Bassoon: D4/4. E4/8
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/16 A4 F#4 A4 D5 A4 E4 B4
+Violin2: [A3 D4]/4 [A3 D4]/8 [B3 E4]
+Viola: A3/8 r r/4
+Cello: F#2/4 F#2/8 G#2
+Contrabass: F#2/4 F#2/8 G#2
+
+bar 161
+Flute: D6/8 Db6 C6 r
+Oboe: D5/8 Db5 C5 r
+Clarinet: R
+Bassoon: D4/8 Db4 C4 r
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E4/8 r r/4
+Violin2: [A3 E4]/4 [A3 E4 A4]
+Viola: r/16 C#4 A3 C#4 E4 C4 A3 C4
+Cello: A2/4 A2
+Contrabass: A2/4 A2
+
+bar 162
+Flute: C6/2
+Oboe: C5/2
+Clarinet: R
+Bassoon: C4/2
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/16 C5 A4 C5 E5 C5 A4 C5
+Violin2: [C4 A4]/4 [C4 A4]/8 A3
+Viola: E3/8 r r/4
+Cello: E2/4 E2/8 E2
+Contrabass: E2/4 E2/8 E2
+
+bar 163
+Flute v1: B5/4 3{C6/4.~}
+Flute v2: r/4 3{r r/16 B5}
+Oboe v1: B4/4 3{C5/4.~}
+Oboe v2: r/4 3{r r/16 B4}
+Clarinet: R
+Bassoon v1: B3/4 3{C4/4.~}
+Bassoon v2: r/4 3{r r/16 B3}
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E4/8 r r/4
+Violin2: G#3/8 r [C4 A4] A3
+Viola: r/16 B3 G#3 B3 E4 C4 A3 C4
+Cello: E2/4 E2
+Contrabass: E2/4 E2
+
+bar 164
+Flute v1: C6/16 r r/8 3{r C6 B5}
+Flute v2: D6/4~ 3{D6/8 r/4}
+Oboe v1: C5/16 r r/8 3{r C5 B4}
+Oboe v2: D5/4~ 3{D5/8 r/4}
+Clarinet: R
+Bassoon v1: C4/16 r r/8 3{r C4 B3}
+Bassoon v2: D4/4~ 3{D4/8 r/4}
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/16 B4 E4 B4 E5 B4 E4 D5
+Violin2: [B3 G#4]/4 A4/8 B4
+Viola: E3/8 r r/4
+Cello: E2/4 F#2/8 G#2
+Contrabass: E2/4 F#2/8 G#2
+
+bar 165
+Flute: 3{A5/8 A5 B5} 3{C6 C6 D6}
+Oboe: 3{A4/8 A4 B4} 3{C5 C5 D5}
+Clarinet: R
+Bassoon: 3{A3/8 A3 B3} 3{C4 C4 D4}
+Horn: R
+Horn2: R
+Timpani: R
+Violin: [E4 C5]/8 r r/4
+Violin2: [C4 E4]/8 r r/4
+Viola: r/16 C4 A3 C4 E4 C4 A3 C4
+Cello: A2/4 r
+Contrabass: A2/4 r
+
+bar 166
+Flute: E6/4. F#6/8
+Oboe: E5/4. F#5/8
+Clarinet: R
+Bassoon: E4/4. F#4/8
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/16 E4 B3 E4 B4 E4 C4 F#4
+Violin2: [C4 E4]/4 [C4 E4]/8 [C4 F#4]
+Viola: E3/8 r r/4
+Cello: G2/4 G2/8 A2
+Contrabass: G2/4 G2/8 A2
+
+bar 167
+Flute: E6/4 Eb6/8 r
+Oboe: E5/4 Eb5/8 r
+Clarinet: R
+Bassoon: E4/4 Eb4/8 r
+Horn: R
+Horn2: R
+Timpani: R
+Violin: F#4/8 r r/4
+Violin2: [B3 F#4]/4 [B3 F#4 B4]
+Viola: r/16 F#4 Eb4 F#4 B4 F#4 Eb4 F#4
+Cello: B2/4 B2
+Contrabass: B2/4 B2
+
+bar 168
+Flute: 3{D6/8 B5 C#6} 3{D6 E6 D6}
+Oboe: 3{D5/8 B4 C#5} 3{D5 E5 D5}
+Clarinet: R
+Bassoon: 3{D4/8 B3 C#4} 3{D4 E4 D4}
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/16 F#4 D4 F#4 A4 D4 B3 E4
+Violin2: [A3 D4]/4 [A3 D4]/8 [B3 E4]
+Viola: A3/8 r r/4
+Cello: F#2/4 F#2/8 G#2
+Contrabass: F#2/4 F#2/8 G#2
+
+bar 169
+Flute: D6/8 Db6 C6 r
+Oboe: D5/8 Db5 C5 r
+Clarinet: R
+Bassoon: D4/8 Db4 C4 r
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E4/8 r r/4
+Violin2: [A3 E4]/4 [A3 E4 A4]
+Viola: r/16 C#4 A3 C#4 E4 C4 A3 C4
+Cello: A2/4 A2
+Contrabass: A2/4 A2
+
+bar 170
+Flute: C6/2
+Oboe: C5/2
+Clarinet: R
+Bassoon: C4/2
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/16 C5 A4 C5 E5 C5 A4 C5
+Violin2: [C4 A4]/4 [C4 A4]/8 A3
+Viola: E3/8 r r/4
+Cello: E2/4 E2/8 E2
+Contrabass: E2/4 E2/8 E2
+
+bar 171
+Flute v1: B5/4 3{C6/4.~}
+Flute v2: r/4 3{r r/16 B5}
+Oboe v1: B4/4 3{C5/4.~}
+Oboe v2: r/4 3{r r/16 B4}
+Clarinet: R
+Bassoon v1: B3/4 3{C4/4.~}
+Bassoon v2: r/4 3{r r/16 B3}
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E4/8 r r/4
+Violin2: G#3/8 r [C4 A4] A3
+Viola: r/16 B3 G#3 B3 E4 C4 A3 C4
+Cello: E2/4 E2
+Contrabass: E2/4 E2
+
+bar 172
+Flute v1: C6/16 r r/8 3{r C6 B5}
+Flute v2: D6/4~ 3{D6/8 r/4}
+Oboe v1: C5/16 r r/8 3{r C5 B4}
+Oboe v2: D5/4~ 3{D5/8 r/4}
+Clarinet: R
+Bassoon v1: C4/16 r r/8 3{r C4 B3}
+Bassoon v2: D4/4~ 3{D4/8 r/4}
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/16 B4 E4 B4 E5 B4 E4 D5
+Violin2: [B3 G#4]/4 A4/8 B4
+Viola: E3/8 r r/4
+Cello: E2/4 F#2/8 G#2
+Contrabass: E2/4 F#2/8 G#2
+
+bar 173
+Flute: A5/4 r
+Oboe: A4/4 r
+Clarinet: R
+Bassoon: A3/4 r
+Horn: R
+Horn2: R
+Timpani: R
+Violin: [E4 Db5]/8 r r/4
+Violin2: [Db4 E4]/8 r r/4
+Viola: r/16 E4 Db4 E4 G4 E4 Db4 E4
+Cello: A2/4 r
+Contrabass: A2/4 r
+
+bar 174
+Flute: A5/4~ 3{A5/8 B5 C#6}
+Oboe: A4/4~ 3{A4/8 B4 C#5}
+Clarinet: R
+Bassoon: A3/4~ 3{A3/8 B3 C#4}
+Horn: R
+Horn2: [E4 E5]/4 r
+Timpani: A2/4 r
+Violin: r/16 Db5 G4 C#5 E5 Db5 G4 E5
+Violin2: [Db4 E4]/4 [Db4 E4]/8 [Db4 E4]
+Viola: G3/8 r r/4
+Cello: A2/4 A2/8 A2
+Contrabass: A2/4 A2/8 A2
+
+bar 175
+Flute: Db6/8 D6 D6/4
+Oboe: Db5/8 D5 D5/4
+Clarinet: R
+Bassoon: Db4/8 D4 D4/4
+Horn: R
+Horn2: r/4 [E4 E5]/8 [E4 E5]
+Timpani: r/4 A2/8 A2
+Violin: F5/8 r r/4
+Violin2: [D4 F4]/4 r
+Viola: r/16 F3 D3 F3 A3 F3 D3 D4
+Cello: A2/4 r
+Contrabass: A2/4 r
+
+bar 176
+Flute: D6/4~ 3{D6/8 E6 F6}
+Oboe: D5/4~ 3{D5/8 E5 F5}
+Clarinet: R
+Bassoon: D4/4~ 3{D4/8 E4 F4}
+Horn: R
+Horn2: [E4 E5]/4 r
+Timpani: A2/4 r
+Violin: r/16 F4 D4 F4 B4 F4 D4 D5
+Violin2: [D4 F4]/4 [D4 F4]/8 [D4 F4]
+Viola: G#3/8 r r/4
+Cello: A2/4 A2/8 A2
+Contrabass: A2/4 A2/8 A2
+
+bar 177
+Flute: F6/8 E6 E6/4
+Oboe: F5/8 E5 E5/4
+Clarinet: R
+Bassoon: F4/8 E4 E4/4
+Horn: R
+Horn2: r/4 [E4 E5]/8 [E4 E5]
+Timpani: r/4 A2/8 A2
+Violin: [E4 Db5]/8 r r/4
+Violin2: [Db4 E4]/4 r
+Viola: r/16 E4 Db4 E4 G4 E4 Db4 E4
+Cello: A2/4 r
+Contrabass: A2/4 r
+
+bar 178
+Flute: 3{A5/8 A5 A5} 3{A5 B5 C#6}
+Oboe: 3{A4/8 A4 A4} 3{A4 B4 C#5}
+Clarinet: R
+Bassoon: 3{A3/8 A3 A3} 3{A3 B3 C#4}
+Horn: R
+Horn2: [E4 E5]/8 r [E4 E5] [E4 E5]
+Timpani: A2/8 r A2 A2
+Violin: r/16 Db5 G4 C#5 E5 Db5 G4 E5
+Violin2: [Db4 E4]/8 [Db4 E4] [Db4 E4] r
+Viola: G3/8 r r/4
+Cello: A2/8 A2 A2 r
+Contrabass: A2/8 A2 A2 r
+
+bar 179
+Flute: 3{Db6/8 D6 D6} D6/4
+Oboe: 3{Db5/8 D5 D5} D5/4
+Clarinet: R
+Bassoon: 3{Db4/8 D4 D4} D4/4
+Horn: R
+Horn2: [E4 E5]/8 r [E4 E5] [E4 E5]
+Timpani: A2/8 r A2 A2
+Violin: F5/8 r r/4
+Violin2: [D4 F4]/8 [D4 F4] [D4 F4] r
+Viola: r/16 F3 D3 F3 A3 F3 D3 D4
+Cello: A2/8 A2 A2 r
+Contrabass: A2/8 A2 A2 r
+
+bar 180
+Flute: 3{D6/8 D6 D6} 3{D6 E6 F6}
+Oboe: 3{D5/8 D5 D5} 3{D5 E5 F5}
+Clarinet: R
+Bassoon: 3{D4/8 D4 D4} 3{D4 E4 F4}
+Horn: R
+Horn2: [E4 E5]/8 r [E4 E5] [E4 E5]
+Timpani: A2/8 r A2 A2
+Violin: r/16 F4 D4 F4 B4 F4 D4 D5
+Violin2: [D4 F4]/8 [D4 F4] [D4 F4] r
+Viola: G#3/8 r r/4
+Cello: A2/8 A2 A2 r
+Contrabass: A2/8 A2 A2 r
+
+bar 181
+Flute: 3{F6/8 E6 E6} r/4
+Oboe: 3{F5/8 E5 E5} r/4
+Clarinet: R
+Bassoon: 3{F4/8 E4 E4} r/4
+Horn: R
+Horn2: [E4 E5]/8 [E4 E5] r/4
+Timpani: A2/8 A2 r/4
+Violin: Db5/8 r r/4
+Violin2: r/4 [Db4 E4]/8 [Db4 E4]
+Viola: r/16 E4 Db4 E4 G4 E4 Db4 G3
+Cello: r/4 A2/8 A2
+Contrabass: r/4 A2/8 A2
+
+bar 182
+Flute: 3{E6/8 F6 F6} r/4
+Oboe: 3{E5/8 F5 F5} r/4
+Clarinet: R
+Bassoon: 3{E4/8 F4 F4} r/4
+Horn: R
+Horn2: [E4 E5]/8 [E4 E5] r/4
+Timpani: A2/8 A2 r/4
+Violin: r/16 F4 D4 F4 B4 F4 D4 G#4
+Violin2: r/4 [D4 F4]/8 D5
+Viola: G#3/8 r r/4
+Cello: r/4 A2/8 A2
+Contrabass: r/4 A2/8 A2
+
+bar 183
+Flute: 3{F6/8 E6 E6} r/4
+Oboe: 3{F5/8 E5 E5} r/4
+Clarinet: R
+Bassoon: 3{F4/8 E4 E4} r/4
+Horn: R
+Horn2: [E4 E5]/8 [E4 E5] r/4
+Timpani: A2/8 A2 r/4
+Violin: A4/4 A4/8 B4
+Violin2: C5/16 D5 E5 D5 C5 D5 C5 B4
+Viola: R
+Cello: r/4 A2/8 A2
+Contrabass: r/4 A2/8 A2
+
+bar 184
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: C5/4 C5
+Violin2: A4/16 B4 C5 D5 E5 F#5 G#5 A5
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 185
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: B4/4 B4/8 C#5
+Violin2: G#5/16 E5 F#5 G#5 A5 B5 A5 G5
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 186
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: D5/8 C5 B4 A4
+Violin2: F#5/16 F#5 G5 A5 B5 B4 C#5 D#5
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 187
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: G4/16 A4 B4 A4 G4 A4 G4 F#4
+Violin2: E5/4 E5/8 F#5
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 188
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E4/16 F#4 G4 A4 B4 C#5 D#5 E5
+Violin2: G5/4 G5
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 189
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E5/16 A4 B4 C#5 D5 B4 E5 D5
+Violin2: F#5/4 F#5/8 G#5
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 190
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: C5/16 B4 C5 D5 E5 E4 F#4 G#4
+Violin2: A5/8 F5 E5 D5~
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 191
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: A4/4 r
+Violin2: D5/8 C5~ C5 E5~
+Viola: C4/16 D4 E4 D4 C4 D4 C4 B3
+Cello: A3/4 A3/8 B3
+Contrabass: A3/4 A3/8 B3
+
+bar 192
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: E5/8 A4~ A4 E5~
+Viola: A3/16 B3 C4 D4 E4 F#4 G#4 A4
+Cello: C4/4 C4
+Contrabass: C4/4 C4
+
+bar 193
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: E5/8 D5~ D5 E5
+Viola: G#4/16 E4 F#4 G#4 A4 B4 A4 G4
+Cello: B3/4 B3/8 C#4
+Contrabass: B3/4 B3/8 C#4
+
+bar 194
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 r/8 F#5~
+Violin2: F#5/8 E5 Eb5/16 Eb5 E5 F#5
+Viola: F#4/16 F#4 G4 A4 B4 B3 C#4 D#4
+Cello: D4/8 C4 B3 A3
+Contrabass: D4/8 C4 B3 A3
+
+bar 195
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: F#5/8 E5~ E5 B5~
+Violin2: G5/4 r
+Viola: E4/4 E4/8 F#4
+Cello: G3/16 A3 B3 A3 G3 A3 G3 F#3
+Contrabass: G3/16 A3 B3 A3 G3 A3 G3 F#3
+
+bar 196
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: B5/8 E5~ E5 B5~
+Violin2: R
+Viola: G4/4 G4
+Cello: E3/16 F#3 G3 A3 B3 C#4 D#4 E4
+Contrabass: E3/16 F#3 G3 A3 B3 C#4 D#4 E4
+
+bar 197
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: B5/8 A5~ A5 B5
+Violin2: R
+Viola: F#4/4 F#4/8 G#4
+Cello: E4/16 A3 B3 C#4 D4 B3 E4 D4
+Contrabass: E4/16 A3 B3 C#4 D4 B3 E4 D4
+
+bar 198
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: C6/8 A5 G#5/16 G#5 A5 B5
+Violin2: R
+Viola: A4/8 F4 E4 D4
+Cello: C4/16 B3 C4 D4 E4 E3 F#3 G#3
+Contrabass: C4/16 B3 C4 D4 E4 E3 F#3 G#3
+
+bar 199
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: A5/4 r
+Violin2: r/4 r/16 Db5 D5 E5
+Viola: D#4/16 Eb4 E4 F4 A3 A3 B3 C4
+Cello: A3/8 G3 F#3 E3
+Contrabass: A3/8 G3 F#3 E3
+
+bar 200
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 r/16 F#5 G5 A5
+Violin2: D5/4 r
+Viola: D4/8 C4 Bb3 A3
+Cello: F#3/16 F#3 G3 A3 D3 D3 E3 F#3
+Contrabass: F#3/16 F#3 G3 A3 D3 D3 E3 F#3
+
+bar 201
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: G5/8 G4 C5/4~
+Violin2: r/4 r/16 B4 C5 D5
+Viola: B3/16 B3 C4 D4 G3 G3 A3 B3
+Cello: G3/8 F3 E3 D3~
+Contrabass: G3/8 F3 E3 D3~
+
+bar 202
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: C5/4 C5/8 D5
+Violin2: E5/16 F5 G5 F5 E5 F5 E5 D5
+Viola: C4/4 r
+Cello: D3/8 C3~ C3 G3~
+Contrabass: D3/8 C3~ C3 G3~
+
+bar 203
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E5/4 E5
+Violin2: C5/16 D5 E5 F5 G5 A5 B5 C6
+Viola: r/4 r/8 E4~
+Cello: G3/8 C3~ C3 C4
+Contrabass: G3/8 C3~ C3 C4
+
+bar 204
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: B4/16 C5 D5 C5 B4 D5 C5 B4
+Violin2: F#5/4 F#5/8 G#5
+Viola: E4/8 D4~ D4 D4~
+Cello: R
+Contrabass: R
+
+bar 205
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: A4/16 B4 C5 D5 E5 F#5 G#5 A5
+Violin2: A5/4 A5~
+Viola: D4/8 C4~ C4 C5
+Cello: R
+Contrabass: R
+
+bar 206
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: G4/16 A4 A#4 A4 G4 A#4 A4 G4
+Violin2: A5/8 G5~ G5 G5~
+Viola: Bb3/16 C4 D4 C4 Bb3 D4 C4 Bb3
+Cello: D4/4 D4/8 E4
+Contrabass: D4/4 D4/8 E4
+
+bar 207
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: F4/16 G4 A4 A#4 C5/8 A5~
+Violin2: G5/8 F5~ F5 F5
+Viola: A3/16 A#3 C4 D4 E4 F4 G4 A4
+Cello: F4/4 F4
+Contrabass: F4/4 F4
+
+bar 208
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: A5/8 G5~ G5 G5~
+Violin2: G5/16 G4 E4 D4 Db4 E4 A4 G4
+Viola: B3/4 B3/8 C#4
+Cello: F3/16 E3 G3 F3 E3 G3 F3 E3
+Contrabass: F3/16 E3 G3 F3 E3 G3 F3 E3
+
+bar 209
+Flute: R
+Oboe: D5/4 D5/8 E5
+Clarinet: R
+Bassoon: D4/4 D4/8 E4
+Horn: R
+Horn2: R
+Timpani: R
+Violin: G5/8 F5~ F5 F5
+Violin2: F4/16 G4 A4 B4 C#5 D5 E5 F5
+Viola: D4/4 D4
+Cello: D3/16 E3 F3 G3 A3 B3 C#4 D4
+Contrabass: D3/16 E3 F3 G3 A3 B3 C#4 D4
+
+bar 210
+Flute: G#5/4 G#5/8 A5
+Oboe: F5/2~
+Clarinet: G#5/4 G#5/8 A5
+Bassoon: F4/2~
+Horn: R
+Horn2: R
+Timpani: R
+Violin: F5/16 D5 E5 F5 D5 B4 C5 D5
+Violin2: F5/16 [G#3 F4] [G#3 F4] [G#3 F4] [G#3 F4] [G#3 F4] [G#3 F4] [G#3 F4]
+Viola: [B3 D4]/16 [B3 D4] [B3 D4] [B3 D4] [B3 D4] [B3 D4] [B3 D4] [B3 D4]
+Cello: D4/16 D3 D3 D3 D3 D3 D3 D3
+Contrabass: D4/16 D3 D3 D3 D3 D3 D3 D3
+
+bar 211
+Flute: B5/4 B5/8 C6
+Oboe: F5/2~
+Clarinet: B5/4 B5/8 C6
+Bassoon: F4/2~
+Horn: R
+Horn2: R
+Timpani: R
+Violin: B4/16 G#4 A4 B4 G#4 A4 B4 C5
+Violin2: [G#3 F4]/16 [G#3 F4] [G#3 F4] [G#3 F4] [G#3 F4] [G#3 F4] [G#3 F4] [G#3 F4]
+Viola: [B3 D4]/16 [B3 D4] [B3 D4] [B3 D4] [B3 D4] [B3 D4] [B3 D4] [B3 D4]
+Cello: D3/16 D3 D3 D3 D3 D3 D3 D3
+Contrabass: D3/16 D3 D3 D3 D3 D3 D3 D3
+
+bar 212
+Flute: D6/4 D6/8 E6
+Oboe: F5/2~
+Clarinet: D6/4 D6/8 E6
+Bassoon: F4/2~
+Horn: R
+Horn2: R
+Timpani: R
+Violin: D5/16 E5 F5 G#5 A5 B5 C6 C#6
+Violin2: [G#3 F4]/16 [G#3 F4] [G#3 F4] [G#3 F4] [G#3 F4] [G#3 F4] [G#3 F4] [G#3 F4]
+Viola: [B3 D4]/16 [B3 D4] [B3 D4] [B3 D4] [B3 D4] [B3 D4] [B3 D4] [B3 D4]
+Cello: D3/16 D3 D3 D3 D3 D3 D3 D3
+Contrabass: D3/16 D3 D3 D3 D3 D3 D3 D3
+
+bar 213
+Flute: F6/8 E6/16 Eb6 E6 E5 F#5 G#5
+Oboe: F5/8 E5/16 Eb5 E5 [E4 E5] [F#4 F#5] [G#4 G#5]
+Clarinet: F6/8 E6/16 Eb6 E6 E5 F#5 G#5
+Bassoon: F4/8 E4/16 Eb4 E4 E3 F#3 G#3
+Horn: r/8 [E4 E5]~ [E4 E5]/4
+Horn2: r/8 B5~ B5/4
+Timpani: r/8 E3/16 E3 E3 E3 E3 E3
+Violin: D6/16 E6 E6 E6 E6 E6 E6 E6
+Violin2: [G#3 F4]/16 B4 B4 B4 B4 B4 E5 D5
+Viola: [B3 D4]/16 B3 B3 B3 B3 B3 E4 D4
+Cello: D3/16 D3 D3 D3 D3 D3 C3 B2
+Contrabass: D3/16 D3 D3 D3 D3 D3 C3 B2
+
+bar 214
+Flute: A5/16 B5 C6 B5 A5 C6 B5 A5
+Oboe: [A4 A5]/16 [B4 B5] [C5 C6] [B4 B5] [A4 A5] [C5 C6] [B4 B5] [A4 A5]
+Clarinet: A5/16 B5 C6 B5 A5 C6 B5 A5
+Bassoon: A3/16 B3 C4 B3 A3 C4 B3 A3
+Horn: E5/4 E5/8 E5
+Horn2: B5/4 B5/8 B5
+Timpani: E3/4 E3/8 E3
+Violin: [E5 E6]/4 [E5 E6]/8 [E5 E6]
+Violin2: [E4 C5]/4 [E4 C5]/8 [E4 C5]
+Viola: [E3 C4]/4 [E3 C4]/8 [E3 C4]
+Cello: A2/4 A2/8 A2
+Contrabass: A2/4 A2/8 A2
+
+bar 215
+Flute: E5/16 F#5 G#5 A5 B5 C6 D6 E6
+Oboe: [E4 E5]/16 [F#4 F#5] [G#4 G#5] [A4 A5] [B4 B5] C5 D5 E5
+Clarinet: E5/16 F#5 G#5 A5 B5 C6 D6 E6
+Bassoon: E3/16 F#3 G#3 A3 B3 C4 D4 E4
+Horn: E5/4 E5
+Horn2: B5/4 B5
+Timpani: E3/4 E3
+Violin: [E5 E6]/4 [E5 E6]
+Violin2: [E4 B4]/4 [E4 B4]
+Viola: [E3 C4]/4 [E3 C4]
+Cello: G#2/4 G#2
+Contrabass: G#2/4 G#2
+
+bar 216
+Flute: D6/16 B5 C6 D6 E6 D6 C6 B5
+Oboe: D5/16 B4 C5 D5 E5 D5 C5 B4
+Clarinet: D6/16 B5 C6 D6 E6 D6 C6 B5
+Bassoon: D4/16 B3 C4 D4 E4 D4 C4 B3
+Horn: E5/4 E5/8 E5
+Horn2: B5/4 B5/8 B5
+Timpani: E3/4 E3/8 E3
+Violin: [E5 E6]/4 [E5 E6]/8 [E5 E6]
+Violin2: [B4 G#5]/4 [B4 G#5]/8 [B4 G#5]
+Viola: [E3 C4]/4 [E3 C4]/8 [E3 C4]
+Cello: E2/4 E2/8 E2
+Contrabass: E2/4 E2/8 E2
+
+bar 217
+Flute: C6/16 B5 C6 D6 E6 E5 F#5 G#5
+Oboe: C5/16 B4 C5 D5 E5 [E4 E5] [F#4 F#5] [G#4 G#5]
+Clarinet: C6/16 B5 C6 D6 E6 E5 F#5 G#5
+Bassoon: C4/16 B3 C4 D4 E4 E3 F#3 G#3
+Horn: E5/4 E5
+Horn2: B5/4 B5
+Timpani: E3/4 E3
+Violin: [E5 E6]/4 [E5 E6]
+Violin2: [C5 A5]/4 [C5 A5]
+Viola: [E3 C4]/4 [E3 C4]
+Cello: A2/4 A2
+Contrabass: A2/4 A2
+
+bar 218
+Flute: A5/16 B5 C6 B5 A5 C6 B5 A5
+Oboe: [A4 A5]/16 [B4 B5] [C5 C6] [B4 B5] [A4 A5] [C5 C6] [B4 B5] [A4 A5]
+Clarinet: A5/16 B5 C6 B5 A5 C6 B5 A5
+Bassoon: A3/16 B3 C4 B3 A3 C4 B3 A3
+Horn: E5/4 E5/8 E5
+Horn2: B5/4 B5/8 B5
+Timpani: E3/4 E3/8 E3
+Violin: [E5 E6]/4 [E5 E6]/8 [E5 E6]
+Violin2: [C5 A5]/4 [C5 A5]/8 [C5 A5]
+Viola: [E3 C4]/4 [E3 C4]/8 [E3 C4]
+Cello: A2/4 A2/8 A2
+Contrabass: A2/4 A2/8 A2
+
+bar 219
+Flute: E5/16 F#5 G#5 A5 B5 C6 D6 E6
+Oboe: E5/16 F#5 G#5 A5 B5 C5 D5 E5
+Clarinet: E5/16 F#5 G#5 A5 B5 C6 D6 E6
+Bassoon: E3/16 F#3 G#3 A3 B3 C4 D4 E4
+Horn: E5/4 E5
+Horn2: B5/4 B5
+Timpani: E3/4 E3
+Violin: [E5 E6]/4 [E5 E6]
+Violin2: [D5 B5]/4 [C5 A5]
+Viola: [E3 D4]/4 [E3 C4]
+Cello: G#2/4 A2
+Contrabass: G#2/4 A2
+
+bar 220
+Flute: D6/16 B5 C6 D6 E6 D6 C6 B5
+Oboe: D5/16 B4 C5 D5 E5 D5 C5 B4
+Clarinet: D6/16 B5 C6 D6 E6 D6 C6 B5
+Bassoon: D4/16 B3 C4 D4 E4 D4 C4 B3
+Horn: E5/4 F#5/8 G#5
+Horn2: B5/4 B5/8 B5
+Timpani: E3/4 E3/8 E3
+Violin: [E5 E6]/4 F#5/8 G#5
+Violin2: [B4 G#5]/4 [A4 F#5]/8 [B4 G#5]
+Viola: [E3 B3]/4 [E3 A3]/8 [E3 B3]
+Cello: E2/4 E3/8 E3
+Contrabass: E2/4 E3/8 E3
+
+bar 221
+Flute: A5/4 r
+Oboe: A4/4 r
+Clarinet: A5/4 r
+Bassoon: A3/4 r
+Horn: A5/4 r
+Horn2: [E4 E5]/4 r
+Timpani: A2/4 r
+Violin: A5/4 r
+Violin2: [C5 A5]/4 r
+Viola: [E3 C4]/4 r
+Cello: A2/4 r
+Contrabass: A2/4 r
+
+bar 222
+Flute: R
+Oboe: E5/4 [E5 F#5]/8 [E5 G#5]
+Clarinet: [B5 D6]/4 [B5 D6]/8 [B5 D6]
+Bassoon: [B3 D4]/4 [B3 D4]/8 [B3 D4]
+Horn: [E4 E5]/4 [E4 E5]/8 [E4 E5]
+Horn2: R
+Timpani: R
+Violin: D5/16 B4 C5 D5 E5 D5 C5 B4
+Violin2: R
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 223
+Flute: R
+Oboe: [E5 A5]/8 r r/4
+Clarinet: [A5 C6]/8 r r/4
+Bassoon: [A3 C4]/8 r r/4
+Horn: E5/8 r r/4
+Horn2: R
+Timpani: R
+Violin: A4/4 r
+Violin2: R
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 224
+Flute: R
+Oboe: R
+Clarinet: r/4 E6~
+Bassoon: r/4 E4~
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 3{E5/8 D5 B4}
+Violin2: D4/16 B3 C#4 D4 E4 D4 Db4 B3
+Viola: R
+Cello: E2/4 F#2/8 G#2
+Contrabass: E2/4 F#2/8 G#2
+
+bar 225 key=A
+Flute: R
+Oboe: R
+Clarinet: E6/4 C#6
+Bassoon: E4/4 C#4
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{E5/8 C#5 A4} 3{C#5 A4 E4}
+Violin2: A3/2~
+Viola: [C#3 E3]/2~
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 226
+Flute: R
+Oboe: R
+Clarinet: A5/4 C#6
+Bassoon: A3/4 C#4
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{A4/8 E4 C#4} 3{C#5 A4 E4}
+Violin2: A3/2
+Viola: [C#3 E3]/2
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 227
+Flute: R
+Oboe: R
+Clarinet: C#6/4 [D5 B5]~
+Bassoon: C#4/4 [D3 B3]~
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{C#5/8 F#4 D4} 3{B4 F#4 D4}
+Violin2: B3/2~
+Viola: [D3 F#3]/2~
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 228
+Flute: R
+Oboe: R
+Clarinet: [D5 B5]/4 [C#5 A5]
+Bassoon: [D3 B3]/4 [C#3 A3]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{B4/8 F#4 D4} 3{A4 C#4 A4}
+Violin2: B3/4 A3
+Viola: [D3 F#3]/4 [C#3 E3]/8 C#4
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 229
+Flute: R
+Oboe: R
+Clarinet: [B4 G#5]/4 [C#5 A5]
+Bassoon: [B2 G#3]/4 [C#3 A3]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{B3/8 D4 G#4} 3{A4 C#4 A4}
+Violin2: G#3/4 A3
+Viola: [B3 D4]/4 [A3 C#4]/8 [C#3 E3]
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 230
+Flute: R
+Oboe: R
+Clarinet: [D5 B5]/4 [E5 C#6]
+Bassoon: [D3 B3]/4 [E3 C#4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{D4/8 F#4 B4} 3{C#5 E4 C#5}
+Violin2: A3/4 G3
+Viola: [D3 F#3]/4 E3
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 231
+Flute: R
+Oboe: R
+Clarinet: [F#5 D6]/4 [G#5 E6]
+Bassoon: [F#3 D4]/4 [G#3 E4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{F#4/8 A4 D5} 3{E5 G#4 E5}
+Violin2: A3/4 B3
+Viola: F#3/4 G#3
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 232
+Flute: R
+Oboe: R
+Clarinet: [B5 D6]/4 [A5 C#6]/8 [C#6 A6]
+Bassoon: [B3 D4]/4 [A3 C#4]/8 [C#4 E4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{D5/8 G#4 B4} 3{A4 C#5 A5}
+Violin2: B3/4 A3/8 [G3 Fx4]
+Viola: G#3/4 E3/8 E3
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 233
+Flute: r/4 [E6 Fx6]~
+Oboe: r/4 [E5 G5]~
+Clarinet: [C#6 A6]/4 [C#6 E6]
+Bassoon: [C#4 E4]/2
+Horn: R
+Horn2: r/4 [E4 E5]~
+Timpani: R
+Violin: 3{A5/8 C#5 A4} 3{E5 C#5 G4}
+Violin2: [G3 G4]/4 [G3 G4]~
+Viola: E3/4 C#3~
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 234
+Flute: [E6 Fx6]/2~
+Oboe: [E5 G5]/2~
+Clarinet: [A5 C#6]/4 [C#6 E6]
+Bassoon: [A3 C#4]/4 [C#4 E4]
+Horn: R
+Horn2: [E4 E5]/2~
+Timpani: R
+Violin: 3{C#5/8 G4 E4} 3{E5 C#5 G4}
+Violin2: [G3 G4]/2~
+Viola: C#3/2~
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 235
+Flute: [E6 Fx6]/4 [D6 F#6]~
+Oboe: [E5 G5]/4 [D5 F#5]/8 r
+Clarinet: [C#6 E6]/4 [D6 F#6]~
+Bassoon: [C#4 E4]/4 [D4 F#4]~
+Horn: R
+Horn2: [E4 E5]/2~
+Timpani: R
+Violin: 3{E5/8 C#5 G4} 3{F#4 D5 E5}
+Violin2: [G3 G4]/8 [A3 G4] [A3 F#4]/4~
+Viola: C#3/4 D3~
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 236
+Flute: [D6 F#6]/4 [C#6 E6]
+Oboe: R
+Clarinet: [D6 F#6]/4 [C#6 E6]
+Bassoon: [D4 F#4]/4 [C#4 E4]
+Horn: R
+Horn2: [E4 E5]/2~
+Timpani: R
+Violin: 3{F#5/8 D5 F#4} 3{E4 C#5 E5}
+Violin2: [A3 F#4]/4 A3
+Viola: D3/4 E3
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 237
+Flute: [F#5 D6]/4 [E5 C#6]
+Oboe: R
+Clarinet: [F#5 D6]/4 [E5 C#6]
+Bassoon: [F#3 D4]/4 [E3 C#4]
+Horn: R
+Horn2: [E4 E5]/2
+Timpani: R
+Violin: 3{D5/8 A4 F#4} 3{E4 Fx4 C#5}
+Violin2: A3/4 G3
+Viola: F#3/4 E3
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 238
+Flute: [F#5 D6]/4 [G#5 E6]
+Oboe: R
+Clarinet: [F#5 D6]/4 [G#5 E6]
+Bassoon: [F#3 D4]/4 [G#3 E4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{D5/8 A4 F#4} 3{E4 B4 E5}
+Violin2: A3/4 B3
+Viola: F#3/4 G#3
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 239
+Flute: [A5 C#6]/2
+Oboe: R
+Clarinet: [A5 C#6]/2
+Bassoon: [A3 C#4]/2
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{C#5/8 A4 E4} 3{C#5 A4 E4}
+Violin2: A3/4. G3/8
+Viola: E3/2
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 240
+Flute: [F#5 D6]/4 [G#5 E6]
+Oboe: R
+Clarinet: [F#5 D6]/4 [G#5 E6]
+Bassoon: [F#3 D4]/4 [G#3 E4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{D5/8 A4 F#4} 3{E5 B4 E4}
+Violin2: A3/4 B3
+Viola: F#3/4 G#3
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 241
+Flute: [A5 C#6]/2
+Oboe: R
+Clarinet: [A5 C#6]/2
+Bassoon: [A3 C#4]/2
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{C#5/8 A4 E4} 3{C#5 A4 E4}
+Violin2: A3/4. G3/8
+Viola: E3/2
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 242
+Flute: [F#5 D6]/4 [G#5 E6]
+Oboe: R
+Clarinet: [F#5 D6]/4 [G#5 E6]
+Bassoon: [F#3 D4]/4 [G#3 E4]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: 3{D5/8 A4 F#4} 3{E5 B4 E5}
+Violin2: A3/4 B3
+Viola: F#3/4 G#3
+Cello: A2/4 A3/8 A3
+Contrabass: A2/4 A3/8 A3
+
+bar 243
+Flute: A5/4 A5/8 A5
+Oboe: R
+Clarinet: A5/4 A5/8 A5
+Bassoon: [A2 A3]/4 [A2 A3]/8 [A2 A3]
+Horn: R
+Horn2: R
+Timpani: R
+Violin: A4/2~
+Violin2: C#4/2
+Viola: E3/2
+Cello: A3/2
+Contrabass: A3/2
+
+bar 244
+Flute: A5/4 A5
+Oboe: R
+Clarinet: A5/4 A5
+Bassoon: [A2 A3]/4 [A2 A3]
+Horn: R
+Horn2: [E4 E5]/4 [E4 E5]/8 [E4 E5]
+Timpani: A2/4 A2/8 A2
+Violin: A4/2~
+Violin2: D4/2
+Viola: A3/2
+Cello: F3/2
+Contrabass: F3/2
+
+bar 245
+Flute: A5/4 A5/8 A5
+Oboe: R
+Clarinet: A5/4 A5/8 A5
+Bassoon: [A2 A3]/4 [A2 A3]/8 [A2 A3]
+Horn: R
+Horn2: [E4 E5]/4 r
+Timpani: A2/4 r
+Violin: A4/2~
+Violin2: C#4/2
+Viola: G3/2
+Cello: E3/2
+Contrabass: E3/2
+
+bar 246
+Flute: A5/4 A5
+Oboe: R
+Clarinet: A5/4 A5
+Bassoon: [A2 A3]/4 [A2 A3]
+Horn: R
+Horn2: [E4 E5]/4 [E4 E5]/8 [E4 E5]
+Timpani: A2/4 A2/8 A2
+Violin: A4/2
+Violin2: D4/2
+Viola: F3/2
+Cello: D3/2
+Contrabass: D3/2
+
+bar 247
+Flute: [D5 B5]/4 [C5 A5]/8 [D5 B5]
+Oboe: [D5 B5]/4 [C5 A5]/8 [D5 B5]
+Clarinet: [B5 D6]/4 [A5 C6]/8 [B5 D6]
+Bassoon: [B3 D4]/4 [A3 C4]/8 [B3 D4]
+Horn: Fx5/4 G5/8 G5
+Horn2: R
+Timpani: R
+Violin: [D4 B4]/8 r [D5 B5] r
+Violin2: D4/8 r [D4 B4 Fx5] r
+Viola: Fx3/8 r [G3 Fx4] r
+Cello: G2/8 r Fx3 r
+Contrabass: G2/8 r Fx3 r
+
+bar 248 key=Am
+Flute: [E5 C6]/8 r r/4
+Oboe: [E5 C6]/8 r r/4
+Clarinet: [C6 E6]/8 r r/4
+Bassoon: [C4 E4]/8 r r/4
+Horn: G5/8 r r/4
+Horn2: B5/8 r r/4
+Timpani: E3/8 r r/4
+Violin: [E5 C6]/4 r
+Violin2: [E4 C5 E5]/4 r
+Viola: [C3 C4]/4 r
+Cello: C3/4 r
+Contrabass: C3/4 r
+
+bar 249
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: G#4/4 F#4/8 G#4
+Violin2: D4/4 D4/8 D4
+Viola: B3/4 B3/8 B3
+Cello: E3/4 E3/8 E3
+Contrabass: E3/4 E3/8 E3
+
+bar 250
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: A4/8 r r/4
+Violin2: C4/8 r r/4
+Viola: A3/8 r r/4
+Cello: A2/8 r r/4
+Contrabass: A2/8 r r/4
+
+bar 251
+Flute: [D5 B5]/4 [C5 A5]/8 [D5 B5]
+Oboe: [D5 B5]/4 [C5 A5]/8 [D5 B5]
+Clarinet: [B5 D6]/4 [A5 C6]/8 [B5 D6]
+Bassoon: [B3 D4]/4 [A3 C4]/8 [B3 D4]
+Horn: G5/4 G5/8 G5
+Horn2: R
+Timpani: R
+Violin: [D4 B4]/8 r [D5 B5] r
+Violin2: [D4 B4]/8 r [D4 B4 G5] r
+Viola: G3/8 r [G3 G4] r
+Cello: G2/8 r G3 r
+Contrabass: G2/8 r G3 r
+
+bar 252
+Flute: [E5 C6]/8 r r/4
+Oboe: [E5 C6]/8 r r/4
+Clarinet: [C6 E6]/8 r r/4
+Bassoon: [C4 E4]/8 r r/4
+Horn: G5/8 r r/4
+Horn2: B5/8 r r/4
+Timpani: E3/8 r r/4
+Violin: [E5 C6]/4 r
+Violin2: [E4 C5 E5]/4 r
+Viola: [C3 C4]/4 r
+Cello: C3/4 r
+Contrabass: C3/4 r
+
+bar 253
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: G#4/4 F#4/8 G#4
+Violin2: D4/4 D4/8 D4
+Viola: B3/4 B3/8 B3
+Cello: E3/4 E3/8 E3
+Contrabass: E3/4 E3/8 E3
+
+bar 254
+Flute: B5/4 A5/8 [B5 E6]
+Oboe: G#5/4 F#5/8 G#5
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 255
+Flute: [C6 E6]/4 [C6 E6]/8 [C6 E6]
+Oboe: A5/4 A5/8 A5
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 A4
+Violin2: r/4 A3
+Viola: r/4 A3
+Cello: r/4 A2
+Contrabass: r/4 A2
+
+bar 256
+Flute: [B5 E6]/4 [B5 E6]
+Oboe: G#5/4 G#5
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 E4
+Violin2: r/4 E4
+Viola: r/4 E3
+Cello: r/4 E3
+Contrabass: r/4 E3
+
+bar 257
+Flute: R
+Oboe: B4/4 B4/8 B4
+Clarinet: [G#5 E6]/4 [G#5 E6]/8 [G#5 E6]
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 E4
+Violin2: r/4 E4
+Viola: r/4 E3
+Cello: r/4 E3
+Contrabass: r/4 E3
+
+bar 258
+Flute: R
+Oboe: C5/4 C5
+Clarinet: [A5 E6]/4 [A5 E6]
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 A4
+Violin2: r/4 A3
+Viola: r/4 A3
+Cello: r/4 A3
+Contrabass: r/4 A3
+
+bar 259
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: [A3 C4]/4 [A3 C4]/8 [A3 C4]
+Horn: E5/4 E5/8 F#5
+Horn2: R
+Timpani: R
+Violin: r/4 E4
+Violin2: r/4 C4
+Viola: r/4 A3
+Cello: r/4 A3
+Contrabass: r/4 A3
+
+bar 260
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: [G3 C4]/4 [G3 C4]
+Horn: [E5 G5]/4 [E5 G5]
+Horn2: R
+Timpani: R
+Violin: r/4 E4
+Violin2: r/4 C4
+Viola: r/4 G3
+Cello: r/4 G3
+Contrabass: r/4 G3
+
+bar 261
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: D4/4 C4/8 D4
+Violin2: B3/4 A3/8 B3
+Viola: G3/4 G3/8 G3
+Cello: G2/4 G2/8 G2
+Contrabass: G2/4 G2/8 G2
+
+bar 262
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: E4/4 r
+Violin2: C4/4 r
+Viola: G3/4 r
+Cello: G2/4 r
+Contrabass: G2/4 r
+
+bar 263
+Flute: E6/4 E6/8 E6
+Oboe: G5/4 G5/8 A5
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 C4
+Violin2: r/4 C4
+Viola: r/4 C4
+Cello: r/4 C4
+Contrabass: r/4 C4
+
+bar 264
+Flute: Eb6/4 D6
+Oboe: B5/4 B5
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 B4
+Violin2: r/4 B3
+Viola: r/4 B3
+Cello: r/4 B3
+Contrabass: r/4 B3
+
+bar 265
+Flute: R
+Oboe: D5/4 D5/8 D5
+Clarinet: [B5 F#6]/4 [B5 F#6]/8 [B5 G#6]
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 E4
+Violin2: r/4 E4
+Viola: r/4 E4
+Cello: r/4 E4
+Contrabass: r/4 E4
+
+bar 266
+Flute: R
+Oboe: Db5/4 C5
+Clarinet: [A5 A6]/4 [A5 A6]
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: r/4 A4
+Violin2: r/4 A3
+Viola: r/4 A3
+Cello: r/4 A3
+Contrabass: r/4 A3
+
+bar 267
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: [A3 C4]/4 [A3 C4]/8 [A3 C4]
+Horn: E5/4 E5/8 E5
+Horn2: R
+Timpani: R
+Violin: r/4 C4
+Violin2: r/4 A3
+Viola: r/4 E3
+Cello: r/4 A3
+Contrabass: r/4 A3
+
+bar 268
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: [G#3 D4]/4 [A3 C4]
+Horn: [B4 E5]/4 E5
+Horn2: R
+Timpani: R
+Violin: D4/4 C4
+Violin2: B3/4 A3
+Viola: E3/4 E3
+Cello: G#3/4 A3
+Contrabass: G#3/4 A3
+
+bar 269
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: D4/4 D4/8 D4
+Violin2: B3/4 B3/8 B3
+Viola: E3/4 E3/8 E3
+Cello: E2/4 F#2/8 G#2
+Contrabass: E2/4 F#2/8 G#2
+
+bar 270
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: C4/4 r
+Violin2: A3/4 r
+Viola: E3/4 r
+Cello: A2/4 r
+Contrabass: A2/4 r
+
+bar 271
+Flute: R
+Oboe: E5/4 [E5 F#5]/8 [E5 G#5]
+Clarinet: [B5 D6]/4 [B5 D6]/8 [B5 D6]
+Bassoon: [B3 D4]/4 [B3 D4]/8 [B3 D4]
+Horn: [E4 E5]/4 [E4 E5]/8 [E4 E5]
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 272
+Flute: R
+Oboe: [E5 A5]/4 r
+Clarinet: [A5 C6]/4 r
+Bassoon: [A3 C4]/4 r
+Horn: E5/4 r
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 273
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: D4/4 D4/8 D4
+Violin2: B3/4 B3/8 B3
+Viola: E3/4 E3/8 E3
+Cello: E2/4 F#2/8 G#2
+Contrabass: E2/4 F#2/8 G#2
+
+bar 274
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: C4/4 r
+Violin2: A3/4 r
+Viola: E3/4 F#3/8 G#3
+Cello: A2/4 r
+Contrabass: A2/4 r
+
+bar 275
+Flute: R
+Oboe: R
+Clarinet: R
+Bassoon: R
+Horn: R
+Horn2: R
+Timpani: R
+Violin: C4/4 E5
+Violin2: E4/4 F#4/8 G#4
+Viola: A3/4 r
+Cello: A2/4 r
+Contrabass: A2/4 r
+
+bar 276
+Flute: R
+Oboe: [C5 E5]/2~
+Clarinet: [E5 A5]/2~
+Bassoon: [A3 C4]/2~
+Horn: [E4 E5]/2~
+Horn2: R
+Timpani: R
+Violin: F#5/8 G#5 A5/4
+Violin2: [A3 A4]/4 r
+Viola: A3/4 r
+Cello: A2/4 r
+Contrabass: A2/4 r
+
+bar 277
+Flute: R
+Oboe: [C5 E5]/2~
+Clarinet: [E5 A5]/2~
+Bassoon: [A3 C4]/2~
+Horn: [E4 E5]/2~
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: R
+Cello: R
+Contrabass: R
+
+bar 278
+Flute: R
+Oboe: [C5 E5]/4 r
+Clarinet: [E5 A5]/4 r
+Bassoon: [A3 C4]/4 r
+Horn: [E4 E5]/4 r
+Horn2: R
+Timpani: R
+Violin: R
+Violin2: R
+Viola: R
+Cello: R
+Contrabass: R

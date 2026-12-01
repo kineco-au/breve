@@ -1,0 +1,11 @@
+bar 11 key=D meter=4/4
+tempo: @1 ...rit( to=56 @4 !ferm
+Vn: <clef=treble> ...cresc( F#5/2. cresc) f E5/4~
+Pf.R: <clef=treble> ~[D4 F#4 A4]/2. [C#4 E4 A4]/4
+Pf.L: <clef=bass> ...ped( F#2/2. ped) A2/4
+
+bar 12
+tempo: @1 rit) a-tempo
+Vn: E5/2 (D5/4 C#5~
+Pf.R: [D4 F#4 A4]/1
+Pf.L: D2/1

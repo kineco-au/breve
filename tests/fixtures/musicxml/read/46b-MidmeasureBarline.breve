@@ -1,0 +1,7 @@
+% report: 1 × barline in the middle of a measure (bar 1 on P1)
+breve 0.1
+
+instrument P1 name="P1"
+
+bar 1 key=C meter=4/4
+P1: C5/4 A4 F4 C5

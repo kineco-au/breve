@@ -1,0 +1,13 @@
+% report: 2 × sign on a barline (bars 1, 2 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: F4/1
+
+bar 2
+MusicXMLPart: F4/1
+
+bar 3 barline=final
+MusicXMLPart: F4/1

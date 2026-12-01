@@ -1,0 +1,19 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument P1 name="P1" staves=R,L clef=treble,treble
+
+bar 1 key=C meter=4/4
+P1.R v1: [C5 E5]/2!arp [C5 E5]!arp
+P1.R v2: [D4 F4]/2!arp [D4 F4]!arp
+P1.L: r/2 [G3 B3]!arp
+
+bar 2
+P1.R v1: [C5 E5]/2!arp [C5 E5]!arp
+P1.R v2: [D4 F4]/2!arp [D4 F4]!arp
+P1.L: r/2 [G3 B3]!arp
+
+bar 3 barline=final
+P1.R v1: [C5 E5]/2!arp [C5 E5]!arp
+P1.R v2: [D4 F4]/2!arp [D4 F4]!arp
+P1.L: r/2 [G3 B3]!arp

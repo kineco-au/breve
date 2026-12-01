@@ -1,0 +1,20 @@
+[package]
+name = "breve-render"
+description = "Breve and MEI rendered as SVG through Verovio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+links = "verovio"
+
+[dependencies]
+breve.workspace = true
+clap.workspace = true
+krilla.workspace = true
+krilla-svg.workspace = true
+lopdf.workspace = true
+usvg.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+breve.workspace = true
+lopdf.workspace = true

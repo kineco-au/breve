@@ -1,0 +1,3 @@
+% expect 3:5: bar 1: a tie joins notes of different pitch
+bar 1  key=C  meter=4/4
+Vn: C5/2~ D5/2

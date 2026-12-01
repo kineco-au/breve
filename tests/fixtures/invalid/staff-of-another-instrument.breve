@@ -1,0 +1,8 @@
+% expect 6:12: bar 1: notes can only cross to another staff of their own instrument, not "Vc"
+breve 0.1
+instrument Pf name="Piano"  staves=R,L clef=treble,bass
+instrument Vc name="Cello"  clef=bass
+bar 1  key=C  meter=4/4
+Pf.R: C5/2 <staff=Vc> C3
+Pf.L: R
+Vc: R

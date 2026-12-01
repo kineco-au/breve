@@ -1,0 +1,137 @@
+% report: 2 × non-arpeggiate (bar 2 on P1); 7 × accidental-mark (bars 2, 11 on P1); 1 × detached-legato (bar 4 on P1); 1 × spiccato (bar 4 on P1); 1 × scoop (bar 4 on P1); 1 × plop (bar 5 on P1); 1 × doit (bar 5 on P1); 1 × falloff (bar 5 on P1); 1 × stress (bar 6 on P1); 1 × unstress (bar 6 on P1); 1 × soft-accent (bar 6 on P1); 1 × delayed-turn (bar 7 on P1); 1 × inverted-turn (bar 7 on P1); 1 × delayed-inverted-turn (bar 8 on P1); 1 × vertical-turn (bar 8 on P1); 1 × inverted-vertical-turn (bar 8 on P1); 1 × shake (bar 8 on P1); 1 × inverted-mordent (bar 10 on P1); 1 × schleifer (bar 10 on P1); 1 × haydn (bar 10 on P1); 50 × technical (bars 12, 13, 14, 15, 16, 5 more on P1); 3 × dynamics (bar 23 on P1)
+% break: system before bar 3
+% break: system before bar 5
+% break: system before bar 7
+% break: system before bar 9
+% break: system before bar 11
+% break: system before bar 13
+% break: system before bar 15
+% break: system before bar 17
+% break: system before bar 19
+% break: system before bar 21
+% break: system before bar 23
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+
+bar 1 key=C meter=4/4
+P1: C5/4!ferm C5!ferm C5!ferm C5!ferm
+P1 lyrics: fermata fermata normal angled
+P1 lyrics 2: upright inverted fermata fermata
+
+bar 2 barline=double
+P1: C5/4!ferm [C5 E5 G5]!arp [C5 E5 G5] C5
+P1 lyrics: square arpeggio "non-" accidental
+P1 lyrics 2: fermata _ arpeggio "mark ↑"
+
+bar 3
+P1: C5/4!acc C5!marc C5!stacc C5!ten
+P1 lyrics: accent strong staccato tenuto
+P1 lyrics 2: _ accent _ _
+
+bar 4
+P1: C5/4 C5!stacciss C5 C5
+P1 lyrics: detached "stacca-" spiccato scoop
+P1 lyrics 2: legato tissimo _ _
+
+bar 5
+P1: C5/4 C5 C5 C5 <breath>
+P1 lyrics: plop doit falloff breath
+P1 lyrics 2: _ _ _ mark
+
+bar 6 barline=double
+P1: C5/4 <caesura> C5 C5 C5
+P1 lyrics: caesura stress "un-" soft
+P1 lyrics 2: _ _ stress accent
+
+bar 7
+P1: C5/4!tr C5!turn C5 C5
+P1 lyrics: trill turn delayed inverted
+P1 lyrics 2: mark _ turn turn
+
+bar 8
+P1: C5/4 C5 C5 C5
+P1 lyrics: delayed vertical inverted shake
+P1 lyrics 2: inverted turn vertical _
+P1 lyrics 3: turn _ turn _
+
+bar 9
+P1: tr( C5/4 C5 C5 tr) C5!mord
+P1 lyrics: wa- vy- line mordent
+
+bar 10
+P1: C5/4 C5 C5!trem32 C5
+P1 lyrics: inverted schleifer tremolo haydn
+P1 lyrics 2: mordent _ _ _
+
+bar 11 barline=double
+P1: C5/4!turn C5!turn C5!turn C5!tr
+P1 lyrics: "turn + acc." "turn + acc." "turn + acc." "trill + acc."
+P1 lyrics 2: "mark ↓" "marks ↑↓" "marks ↑[↑]" "mark ↑"
+
+bar 12
+P1: C5/4 C5 G5 G5
+P1 lyrics: "up-" "down-" harmonic natural
+P1 lyrics 2: bow bow _ harmonic
+
+bar 13
+P1: A5/4 [G3 C4] C4 [C4 G5]
+P1 lyrics: artificial natural natural natural
+P1 lyrics 2: harmonic harmonic harmonic harmonic
+P1 lyrics 3: _ (base+touch) (touch) (touch+sound)
+
+bar 14
+P1: [G3 C4 G5]/4 [A3 D4] [A3 D4 A5] C5
+P1 lyrics: "nat. harm." artificial "art. harm." open
+P1 lyrics 2: (base+touch harmonic (base+touch string
+P1 lyrics 3: +sound) (base+touch) +sound) _
+
+bar 15
+P1: C5/4 C5 [C5 D5 E5 F5] C5
+P1 lyrics: "thumb-" fingering fingering fingering
+P1 lyrics 2: position 1 2,3,4,5 0,1,2↑
+P1 lyrics 3: _ _ _ 3,4,5↓
+
+bar 16
+P1: C5/4 C5 C5 C5
+P1 lyrics: fingering fingering pluck pluck
+P1 lyrics 2: "2, subst. 3" "2, alt. 3" a a,m,i↓
+
+bar 17
+P1: C5/4 C5 C5 C5
+P1 lyrics: double triple stopped "snap-"
+P1 lyrics 2: tongue tongue _ pizz.
+
+bar 18
+P1: C5/4 C5 C5 C5
+P1 lyrics: fret string hammer- on
+P1 lyrics 2: 0 5 _ _
+
+bar 19
+P1: C5/4 C5 C5 C5
+P1 lyrics: pull- off "bend 4" "bend 3"
+P1 lyrics 2: _ _ _ "with bar"
+
+bar 20
+P1: C5/4 C5 C5 C5
+P1 lyrics: "bend -0.5" "bend 3.5" tap tap
+P1 lyrics 2: pre-bend release _ T
+
+bar 21 barline=double
+P1: C5/4 C5 C5 C5
+P1 lyrics: heel toe heel-toe "finger-"
+P1 lyrics 2: _ _ subst. nails
+
+bar 22
+P1: R!ferm
+
+bar 23
+P1: C5/4 C5 C5/2
+P1 lyrics: f sfp other
+P1 lyrics 2: _ _ dynamics
+
+bar 24 barline=final
+P1: G4/4!stacc!marc G4!stacc!ten!acc r/2
+P1 lyrics: "strong ↑" "acc. ↓"
+P1 lyrics 2: "stacc. ↑" "ten. ↓"
+P1 lyrics 3: _ "stacc. ↑"

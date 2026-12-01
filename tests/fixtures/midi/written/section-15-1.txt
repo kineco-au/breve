@@ -1,0 +1,12 @@
+Parallel Metrical(u15(480))
+track 0
+  0 time 4/4
+  0 key 2 false
+  0 tempo 120.0
+  1440 tempo 109.3
+  1920 tempo 98.7
+  2400 tempo 88.0
+  2880 tempo 77.3
+  3360 tempo 33.3
+  3840 tempo 120.0
+  3840 end

@@ -1,0 +1,77 @@
+% report: 1 × scordatura (bar 1 on MusicXMLPart); 1 × symbol cClef (bar 2 on MusicXMLPart); 1 × ppppp (dynamic) (bar 4 on MusicXMLPart); 1 × pppppp (dynamic) (bar 4 on MusicXMLPart); 1 × fffff (dynamic) (bar 5 on MusicXMLPart); 1 × ffffff (dynamic) (bar 5 on MusicXMLPart); 1 × sfp (dynamic) (bar 6 on MusicXMLPart); 1 × sfpp (dynamic) (bar 7 on MusicXMLPart); 1 × rf (dynamic) (bar 7 on MusicXMLPart); 1 × sffz (dynamic) (bar 8 on MusicXMLPart); 1 × other-dynamics (dynamic) (bar 8 on MusicXMLPart); 2 × bracket (bar 10 on MusicXMLPart); 1 × pedal change (bar 11 on MusicXMLPart); 1 × harp-pedals (bar 12 on MusicXMLPart); 1 × damp (bar 12 on MusicXMLPart); 1 × damp-all (bar 12 on MusicXMLPart); 1 × accordion-registration (bar 13 on MusicXMLPart); 2 × string-mute (bar 13 on MusicXMLPart); 1 × eyeglasses (bar 13 on MusicXMLPart); 1 × percussion (bar 14 on MusicXMLPart); 1 × staff-divide (bar 14 on MusicXMLPart); 2 × principal-voice (bar 14 on MusicXMLPart); 1 × image (bar 15 on MusicXMLPart)
+% break: system before bar 3
+% break: system before bar 6
+% break: system before bar 9
+% break: system before bar 15
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4 rehearsal=A
+MusicXMLPart: C4/4 C4 C4 C4
+MusicXMLPart lyrics: "reh. A↓" "reh. B↑" "reh. Test" "reh. Crc"
+MusicXMLPart lyrics 2: (def=square) (none) (rect.) (circle)
+
+bar 2 label=coda
+MusicXMLPart: C4/4 C4 ^"\\\"words\"" C4 C4
+MusicXMLPart lyrics: segno coda words↑ symbol
+MusicXMLPart lyrics 2: _ _ (oval) "(\"cClef\")"
+
+bar 3
+MusicXMLPart: p C4/4 pp C4 ppp C4 pppp C4
+MusicXMLPart lyrics: p pp ppp pppp
+
+bar 4
+MusicXMLPart: C4/4 C4 f C4 ff C4
+MusicXMLPart lyrics: ppppp↓ pppppp↑ f ff
+
+bar 5
+MusicXMLPart: fff C4/4 ffff C4 C4 C4
+MusicXMLPart lyrics: fff ffff fffff↓ ffffff↑
+
+bar 6
+MusicXMLPart: mp C4/4 mf C4 sf C4 C4
+MusicXMLPart lyrics: mp mf sf sfp
+
+bar 7
+MusicXMLPart: C4/4 fp C4 C4 rfz C4
+MusicXMLPart lyrics: sfpp fp rf rfz
+
+bar 8
+MusicXMLPart: sfz C4/4 C4 fz C4 C4
+MusicXMLPart lyrics: sfz sffz fz "other dyn."
+MusicXMLPart lyrics 2: _ _ _ ('ffz')
+
+bar 9
+MusicXMLPart: cresc( C4/4 cresc) C4 C4 C4
+MusicXMLPart lyrics: hair- pin dash- es↓
+MusicXMLPart lyrics 2: (cre- scendo) _ _
+
+bar 10
+MusicXMLPart: C4/4 C4 8vb( C4 8vb) C4
+MusicXMLPart lyrics: bra- cket↓ oct.- shift
+MusicXMLPart lyrics 2: _ _ (8 up)
+
+bar 11
+MusicXMLPart: ped( C4/4 C4 C4 ped) C4
+MusicXMLPart lyrics: pedal- change- _ mark
+
+bar 12
+tempo: @1 tempo=60
+MusicXMLPart: C4/4 C4 C4 C4
+MusicXMLPart lyrics: "metro-" harp damp↑ damp
+MusicXMLPart lyrics 2: nome pedal↓ _ all
+
+bar 13
+MusicXMLPart: C4/4 C4 C4 C4
+MusicXMLPart lyrics: accordion string string "eye-"
+MusicXMLPart lyrics 2: register "mute on" "mute off" glasses
+
+bar 14
+MusicXMLPart: C4/4 C4 C4 C4
+MusicXMLPart lyrics: perc. "staff-" principal- voice
+MusicXMLPart lyrics 2: (timpani) divide (Haupt- stimme)
+
+bar 15 barline=final
+MusicXMLPart: C4/1
+MusicXMLPart lyrics: image

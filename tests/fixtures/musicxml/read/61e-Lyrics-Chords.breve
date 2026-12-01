@@ -1,0 +1,8 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4 barline=final
+MusicXMLPart: [E4 C5]/4 [A4 C5] [E4 C5] [A4 C5]
+MusicXMLPart lyrics: Ly- rics on chords

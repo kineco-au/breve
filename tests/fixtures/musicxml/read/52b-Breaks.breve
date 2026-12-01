@@ -1,0 +1,15 @@
+% report: nothing was dropped
+% break: system before bar 2
+% break: page before bar 3
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part"
+
+bar 1 key=C meter=4/4
+MusicXMLPart: C5/1
+
+bar 2
+MusicXMLPart: C5/1
+
+bar 3
+MusicXMLPart: C5/1

@@ -1,0 +1,12 @@
+% report: 4 layout elements not kept
+breve 0.1
+
+instrument Part1 name="Part 1" staves=S1,S2,S3 clef=treble,treble,treble
+instrument Part2 name="Part 2" staves=R,L clef=treble,treble
+
+bar 1 key=C meter=2/4
+Part1.S1: {G5/16} fp E5/2
+Part1.S2: {G5/16 A5} E5/2
+Part1.S3: s/4 E5
+Part2.R: {G5/4} E5/2
+Part2.L: R

@@ -1,0 +1,22 @@
+% report: 6 × interchangeable (dual time signature) (bars 1, 2, 3, 4, 5, 1 more on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=3/4
+MusicXMLPart: B4/2.
+
+bar 2 meter=2/2
+MusicXMLPart: B4/1
+
+bar 3 meter=4/4
+MusicXMLPart: B4/1
+
+bar 4 meter=3/4
+MusicXMLPart: B4/2.
+
+bar 5 meter=2/2
+MusicXMLPart: B4/1
+
+bar 6 meter=3/4 barline=final
+MusicXMLPart: B4/2.

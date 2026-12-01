@@ -1,0 +1,23 @@
+skipped movement-number
+skipped work-number
+skipped creator (arranger)
+skipped creator (lyricist)
+skipped rights
+skipped cautionary accidental, bar 41, Voice
+skipped cautionary accidental, bar 46, Voice
+skipped cautionary accidental, bar 48, Voice
+skipped cautionary accidental, bar 51, Voice
+skipped cautionary accidental, bar 53, Voice
+skipped cautionary accidental, bar 17, Piano
+skipped cautionary accidental, bar 23, Piano
+skipped cautionary accidental, bar 24, Piano
+skipped cautionary accidental, bar 26, Piano
+skipped cautionary accidental, bar 29, Piano
+skipped cautionary accidental, bar 29, Piano
+skipped cautionary accidental, bar 38, Piano
+skipped cautionary accidental, bar 40, Piano
+skipped cautionary accidental, bar 47, Piano
+skipped cautionary accidental, bar 51, Piano
+skipped cautionary accidental, bar 54, Piano
+layout stem × 1114
+layout beam × 395

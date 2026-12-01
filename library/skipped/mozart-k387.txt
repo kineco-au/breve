@@ -1,0 +1,40 @@
+skipped work-number
+skipped creator (arranger)
+skipped rights
+skipped slur across voices or on grace notes, bar 83, Violin1
+skipped slur across voices or on grace notes, bar 85, Violin1
+skipped sfp (dynamic), bar 91, Violin2
+skipped sfp (dynamic), bar 91, Violoncello
+skipped slur across voices or on grace notes, bar 284, Violin1
+skipped sfp (dynamic), bar 309, Violin2
+skipped sfp (dynamic), bar 310, Violin2
+skipped sfp (dynamic), bar 311, Violin2
+skipped slur across voices or on grace notes, bar 313, Violin1
+skipped slur across voices or on grace notes, bar 313, Violin1
+skipped slur across voices or on grace notes, bar 337, Violin1
+skipped other-dynamics (dynamic), bar 430, Violin1
+skipped other-dynamics (dynamic), bar 430, Violin1
+skipped other-dynamics (dynamic), bar 622, Violin2
+skipped other-dynamics (dynamic), bar 622, Violin2
+skipped other-dynamics (dynamic), bar 633, Violin1
+skipped other-dynamics (dynamic), bar 633, Violin1
+skipped slur across voices or on grace notes, bar 660, Violin1
+skipped grace notes at the end of a measure, bar 706, Violin2
+skipped grace notes at the end of a measure, bar 710, Violin1
+skipped grace notes at the end of a measure, bar 711, Viola
+skipped grace notes at the end of a measure, bar 712, Violoncello
+skipped grace notes at the end of a measure, bar 722, Violin1
+skipped grace notes at the end of a measure, bar 722, Violin2
+skipped grace notes at the end of a measure, bar 722, Viola
+skipped tie on only some of a chord's notes, bar 73
+skipped tie on only some of a chord's notes, bar 74
+skipped tie on only some of a chord's notes, bar 79
+layout display-step × 1
+layout display-octave × 1
+layout defaults × 1
+layout credit × 21
+layout group-symbol × 1
+layout system-layout × 87
+layout stem × 10145
+layout beam × 8268
+layout staff-layout × 261

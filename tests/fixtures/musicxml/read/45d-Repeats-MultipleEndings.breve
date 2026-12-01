@@ -1,0 +1,40 @@
+% report: nothing was dropped
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: R
+
+bar 2 repeat=end passes=1
+MusicXMLPart: R
+
+bar 3 passes=2
+MusicXMLPart: R
+
+bar 4 passes=2
+MusicXMLPart: R
+
+bar 5 repeat=end passes=2
+MusicXMLPart: R
+
+bar 6 passes=3,5,7
+MusicXMLPart: R
+
+bar 7 passes=3,5,7
+MusicXMLPart: R
+
+bar 8 passes=3,5,7
+MusicXMLPart: R
+
+bar 9 repeat=end passes=3,5,7
+MusicXMLPart: R
+
+bar 10 repeat=end passes=4,6
+MusicXMLPart: R
+
+bar 11 passes=8
+MusicXMLPart: R
+
+bar 12 barline=final
+MusicXMLPart: R

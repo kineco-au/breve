@@ -1,0 +1,13 @@
+skipped movement-number
+skipped work-number
+skipped creator (lyricist)
+skipped rights
+skipped F clef, bar 46, Pianoforte
+skipped cautionary accidental, bar 54, Pianoforte
+layout normal-type × 4
+layout defaults × 1
+layout credit × 8
+layout system-layout × 20
+layout stem × 1665
+layout beam × 1455
+layout staff-layout × 34

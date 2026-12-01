@@ -1,0 +1,4 @@
+% expect 4:8: bar 1: a clef belongs to the staff: change it in voice 1's line
+bar 1  key=C  meter=4/4
+Pf v1: C4/1
+Pf v2: <clef=bass> C3/1

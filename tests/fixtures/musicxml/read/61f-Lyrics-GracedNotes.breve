@@ -1,0 +1,12 @@
+% report: 2 layout elements not kept
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: (G4/4 {/D5/8} C5) C5 {/D5/8} C5
+MusicXMLPart lyrics: Ly- _ rics on
+
+bar 2 barline=final
+MusicXMLPart: C5/4 {E5/8 D5} C5 {D5/8} C5 C5
+MusicXMLPart lyrics: notes _ with graces

@@ -1,0 +1,23 @@
+% report: 2 layout elements not kept
+% break: system before bar 3
+% break: page before bar 5
+breve 0.1
+title "Layout options"
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+ext midi program MusicXMLPart=1
+
+bar 1 key=C meter=4/4
+MusicXMLPart: R
+
+bar 2
+MusicXMLPart: ^"‘small’ size" _"‘large’ size" R
+
+bar 3
+MusicXMLPart: ^"‘xx-small’ size" _"‘xx-large’ size" R
+
+bar 4
+MusicXMLPart: R
+
+bar 5 barline=final
+MusicXMLPart: R

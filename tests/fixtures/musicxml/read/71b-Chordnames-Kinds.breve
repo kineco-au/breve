@@ -1,0 +1,52 @@
+% report: 7 × harmony of an unknown kind (bars 3, 4, 7, 8 on P1)
+breve 0.1
+
+instrument P1 name="P1" clef=treble
+
+bar 1 key=C meter=4/4
+chords: @1 Caug @2 Caug7 @3 Cdim @4 Cdim7
+P1: C5/4 C5 C5 C5
+P1 lyrics: augmented "augmented-" diminished "diminished-"
+P1 lyrics 2: _ seventh _ seventh
+
+bar 2
+chords: @1 C7 @2 C11 @3 C13 @4 C9
+P1: C5/4 C5 C5 C5
+P1 lyrics: dominant "dominant-" "dominant-" "dominant-"
+P1 lyrics 2: _ 11th 13th ninth
+
+bar 3
+chords: @3 Cm7b5
+P1: C5/4 C5 C5 C5
+P1 lyrics: French German "half-" Italian
+P1 lyrics 2: _ _ diminished _
+
+bar 4
+chords: @1 C @3 Cmaj13 @4 CmMaj7
+P1: C5/4 C5 C5 C5
+P1 lyrics: major "major-" "major-" "major-"
+P1 lyrics 2: _ 11th 13th minor
+
+bar 5
+chords: @1 Cmaj9 @2 Cmaj7 @3 C6 @4 Cm
+P1: C5/4 C5 C5 C5
+P1 lyrics: "major-" "major-" "major-" minor
+P1 lyrics 2: ninth seventh sixth _
+
+bar 6
+chords: @1 Cm11 @2 Cm13 @3 Cm9 @4 Cm7
+P1: C5/4 C5 C5 C5
+P1 lyrics: "minor-" "minor-" "minor-" "minor-"
+P1 lyrics 2: 11th 13th ninth seventh
+
+bar 7
+chords: @1 Cm6 @3 "N.C."
+P1: C5/4 C5 C5 C5
+P1 lyrics: "minor-" Neapolitan none pedal
+P1 lyrics 2: sixth _ _ _
+
+bar 8 barline=final
+chords: @1 C5 @2 Csus4 @3 Csus2
+P1: C5/4 C5 C5 C5
+P1 lyrics: power "suspended-" "suspended-" Tristan
+P1 lyrics 2: _ fourth second _

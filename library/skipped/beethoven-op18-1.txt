@@ -1,0 +1,161 @@
+skipped work-number
+skipped creator (arranger)
+skipped rights
+skipped cautionary accidental, bar 43, Violin1
+skipped note type longer than a whole note, bar 409, Violin1
+skipped note type longer than a whole note, bar 409, Violin1
+skipped note type longer than a whole note, bar 409, Violin1
+skipped note type longer than a whole note, bar 409, Violin1
+skipped note type longer than a whole note, bar 409, Violin1
+skipped note type longer than a whole note, bar 409, Violin1
+skipped note type longer than a whole note, bar 409, Violin1
+skipped note type longer than a whole note, bar 410, Violin1
+skipped note type longer than a whole note, bar 410, Violin1
+skipped note type longer than a whole note, bar 410, Violin1
+skipped note type longer than a whole note, bar 410, Violin1
+skipped note type longer than a whole note, bar 410, Violin1
+skipped note type longer than a whole note, bar 410, Violin1
+skipped note type longer than a whole note, bar 410, Violin1
+skipped inverted-mordent, bar 599, Violin1
+skipped inverted-mordent, bar 600, Violin1
+skipped inverted-mordent, bar 600, Violin1
+skipped inverted-mordent, bar 601, Violin1
+skipped inverted-mordent, bar 833, Violin1
+skipped inverted-mordent, bar 834, Violin1
+skipped inverted-mordent, bar 834, Violin1
+skipped inverted-mordent, bar 599, Violin2
+skipped inverted-mordent, bar 600, Violin2
+skipped inverted-mordent, bar 600, Violin2
+skipped inverted-mordent, bar 601, Violin2
+skipped inverted-mordent, bar 833, Violin2
+skipped inverted-mordent, bar 834, Violin2
+skipped inverted-mordent, bar 834, Violin2
+skipped cautionary accidental, bar 384, Viola
+skipped cautionary accidental, bar 385, Viola
+skipped inverted-mordent, bar 599, Viola
+skipped inverted-mordent, bar 600, Viola
+skipped inverted-mordent, bar 600, Viola
+skipped inverted-mordent, bar 601, Viola
+skipped inverted-mordent, bar 833, Viola
+skipped inverted-mordent, bar 834, Viola
+skipped inverted-mordent, bar 834, Viola
+skipped inverted-mordent, bar 599, Violoncello
+skipped inverted-mordent, bar 600, Violoncello
+skipped inverted-mordent, bar 600, Violoncello
+skipped inverted-mordent, bar 601, Violoncello
+skipped inverted-mordent, bar 833, Violoncello
+skipped inverted-mordent, bar 834, Violoncello
+skipped inverted-mordent, bar 834, Violoncello
+skipped grace notes at the end of a measure, bar 30, Violin1
+skipped slur across voices or on grace notes, bar 30, Violin1
+skipped grace notes at the end of a measure, bar 32, Violin1
+skipped slur across voices or on grace notes, bar 32, Violin1
+skipped grace notes at the end of a measure, bar 34, Violin1
+skipped slur across voices or on grace notes, bar 34, Violin1
+skipped grace notes at the end of a measure, bar 83, Violin1
+skipped slur across voices or on grace notes, bar 83, Violin1
+skipped grace notes at the end of a measure, bar 102, Violin1
+skipped slur across voices or on grace notes, bar 102, Violin1
+skipped grace notes at the end of a measure, bar 104, Violin1
+skipped slur across voices or on grace notes, bar 104, Violin1
+skipped grace notes at the end of a measure, bar 199, Violin1
+skipped slur across voices or on grace notes, bar 199, Violin1
+skipped grace notes at the end of a measure, bar 201, Violin1
+skipped slur across voices or on grace notes, bar 201, Violin1
+skipped grace notes at the end of a measure, bar 203, Violin1
+skipped slur across voices or on grace notes, bar 203, Violin1
+skipped grace notes at the end of a measure, bar 263, Violin1
+skipped slur across voices or on grace notes, bar 263, Violin1
+skipped grace notes at the end of a measure, bar 265, Violin1
+skipped slur across voices or on grace notes, bar 265, Violin1
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 314, Violin1
+skipped other-dynamics (dynamic), bar 322, Violin2
+skipped other-dynamics (dynamic), bar 322, Violin2
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 334, Violoncello
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 354, Violin2
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 354, Viola
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 354, Violoncello
+skipped slur across voices or on grace notes, bar 357, Violin1
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 376, Violin1
+skipped other-dynamics (dynamic), bar 389, Violoncello
+skipped other-dynamics (dynamic), bar 389, Violoncello
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 404, Violin2
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 404, Viola
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 404, Violoncello
+skipped note length Breve cannot write, bar 409, Violin1
+skipped note length Breve cannot write, bar 409, Violin1
+skipped note length Breve cannot write, bar 409, Violin1
+skipped note length Breve cannot write, bar 409, Violin1
+skipped note length Breve cannot write, bar 409, Violin1
+skipped note length Breve cannot write, bar 409, Violin1
+skipped note length Breve cannot write, bar 409, Violin1
+skipped note length Breve cannot write, bar 410, Violin1
+skipped note length Breve cannot write, bar 410, Violin1
+skipped note length Breve cannot write, bar 410, Violin1
+skipped note length Breve cannot write, bar 410, Violin1
+skipped note length Breve cannot write, bar 410, Violin1
+skipped note length Breve cannot write, bar 410, Violin1
+skipped note length Breve cannot write, bar 410, Violin1
+skipped other-dynamics (dynamic), bar 411, Violin2
+skipped other-dynamics (dynamic), bar 411, Viola
+skipped other-dynamics (dynamic), bar 411, Violoncello
+skipped grace notes at the end of a measure, bar 430, Violin1
+skipped slur across voices or on grace notes, bar 430, Violin1
+skipped grace notes at the end of a measure, bar 430, Violin2
+skipped slur across voices or on grace notes, bar 430, Violin2
+skipped grace notes at the end of a measure, bar 432, Violin1
+skipped slur across voices or on grace notes, bar 432, Violin1
+skipped grace notes at the end of a measure, bar 432, Violin2
+skipped slur across voices or on grace notes, bar 432, Violin2
+skipped grace notes at the end of a measure, bar 432, Viola
+skipped slur across voices or on grace notes, bar 432, Viola
+skipped grace notes at the end of a measure, bar 470, Violin1
+skipped slur across voices or on grace notes, bar 470, Violin1
+skipped grace notes at the end of a measure, bar 470, Violin2
+skipped slur across voices or on grace notes, bar 470, Violin2
+skipped grace notes at the end of a measure, bar 472, Violin1
+skipped slur across voices or on grace notes, bar 472, Violin1
+skipped grace notes at the end of a measure, bar 472, Violin2
+skipped slur across voices or on grace notes, bar 472, Violin2
+skipped grace notes at the end of a measure, bar 472, Viola
+skipped slur across voices or on grace notes, bar 472, Viola
+skipped grace notes at the end of a measure, bar 474, Viola
+skipped slur across voices or on grace notes, bar 474, Viola
+skipped grace notes at the end of a measure, bar 474, Violoncello
+skipped slur across voices or on grace notes, bar 474, Violoncello
+skipped grace notes at the end of a measure, bar 476, Viola
+skipped slur across voices or on grace notes, bar 476, Viola
+skipped grace notes at the end of a measure, bar 476, Violoncello
+skipped slur across voices or on grace notes, bar 476, Violoncello
+skipped grace notes at the end of a measure, bar 478, Viola
+skipped slur across voices or on grace notes, bar 478, Viola
+skipped grace notes at the end of a measure, bar 478, Violoncello
+skipped slur across voices or on grace notes, bar 478, Violoncello
+skipped grace notes at the end of a measure, bar 480, Violin1
+skipped slur across voices or on grace notes, bar 480, Violin1
+skipped grace notes at the end of a measure, bar 480, Violin2
+skipped slur across voices or on grace notes, bar 480, Violin2
+skipped grace notes at the end of a measure, bar 484, Violin1
+skipped slur across voices or on grace notes, bar 484, Violin1
+skipped grace notes at the end of a measure, bar 484, Violin2
+skipped slur across voices or on grace notes, bar 484, Violin2
+skipped slur across voices or on grace notes, bar 598, Violin1
+skipped slur across voices or on grace notes, bar 598, Violin2
+skipped slur across voices or on grace notes, bar 598, Viola
+skipped slur across voices or on grace notes, bar 598, Violoncello
+skipped other-dynamics (dynamic), bar 787, Viola
+skipped other-dynamics (dynamic), bar 787, Viola
+skipped slur across voices or on grace notes, bar 832, Violin1
+skipped slur across voices or on grace notes, bar 832, Violin2
+skipped slur across voices or on grace notes, bar 832, Viola
+skipped slur across voices or on grace notes, bar 832, Violoncello
+skipped span that is never closed, Violin2
+skipped span that is never closed, Viola
+skipped span that is never closed, Violoncello
+layout defaults × 1
+layout credit × 27
+layout group-symbol × 1
+layout system-layout × 119
+layout stem × 14134
+layout beam × 15601
+layout staff-layout × 357

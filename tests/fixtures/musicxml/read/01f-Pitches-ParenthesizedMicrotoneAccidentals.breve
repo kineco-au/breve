@@ -1,0 +1,16 @@
+% report: 12 × microtone (bars 1, 3, 4 on MusicXMLPart); 12 × cautionary accidental (bars 1, 2, 3, 4 on MusicXMLPart)
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+MusicXMLPart: Db4/4 Db4 Db4 Db4
+
+bar 2
+MusicXMLPart: C#4/4 C#4 C#4 C#4
+
+bar 3
+MusicXMLPart: Dbb4/4 Dbb4 Dbb4 Dbb4
+
+bar 4
+MusicXMLPart: Cx4/4 Cx4 Cx4 Cx4

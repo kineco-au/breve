@@ -1,0 +1,52 @@
+% report: 11 × harmony of an unknown kind (bars 5, 7, 8, 9, 10 on MusicXMLPart); 1 × syllable on a grace note or a note tied into
+breve 0.1
+
+instrument MusicXMLPart name="MusicXML Part" clef=treble
+
+bar 1 key=C meter=4/4
+chords: @1 C @2 Cm @3 Caug @4 Cdim
+MusicXMLPart: C4/4 C4 C4 C4
+MusicXMLPart lyrics: major minor augmented diminished
+
+bar 2
+chords: @1 C7 @2 Cmaj7 @3 Cm7 @4 Cdim7
+MusicXMLPart: C4/4 C4 C4 C4
+MusicXMLPart lyrics: dominant major-seventh minor-seventh diminished-seventh
+
+bar 3
+chords: @1 Caug7 @2 Cm7b5 @3 CmMaj7 @4 C6
+MusicXMLPart: C4/4 C4 C4 C4
+MusicXMLPart lyrics: augmented-seventh half-diminished major-minor major-sixth
+
+bar 4
+chords: @1 Cm6 @2 C9 @3 Cmaj9 @4 Cm9
+MusicXMLPart: C4/4 C4 C4 C4
+MusicXMLPart lyrics: minor-sixth dominant-ninth major-ninth minor-ninth
+
+bar 5
+chords: @1 C11 @3 Cm11 @4 C13
+MusicXMLPart: C4/4 C4 C4 C4
+MusicXMLPart lyrics: dominant-11th major-11th minor-11th dominant-13th
+
+bar 6
+chords: @1 Cmaj13 @2 Cm13 @3 Csus2 @4 Csus4
+MusicXMLPart: C4/4 C4 C4 C4
+MusicXMLPart lyrics: major-13th minor-13th suspended-second suspended-fourth
+
+bar 7
+MusicXMLPart: C4/4 C4 C4 C4
+MusicXMLPart lyrics: Neapolitan Italians French German
+
+bar 8
+chords: @2 C5
+MusicXMLPart: C4/4 C4 C4 C4
+MusicXMLPart lyrics: pedal power Tristan other
+
+bar 9
+chords: @1 F# @3.5 G#/D# @4 C
+MusicXMLPart: C4/2 C4/8 C4 r/4
+MusicXMLPart lyrics: Inversion Fbb/C G#/D#
+
+bar 10 len=1/2 barline=final
+MusicXMLPart: C4/4 C4
+MusicXMLPart lyrics: C-3+5b C-1+6b
