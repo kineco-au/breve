@@ -15,12 +15,39 @@ fn scratch(name: &str) -> PathBuf {
     dir
 }
 
-fn run(args: &[&str]) -> Output {
+fn raw(args: &[&str]) -> Output {
     Command::new(env!("CARGO_BIN_EXE_breve-render"))
         .args(args)
         .current_dir(root())
         .output()
         .unwrap()
+}
+
+/// Runs it with `--from` and `--to` for IN's and OUT's names, as the tests'
+/// files are named for their formats. The command itself never looks at a
+/// name; `formats_are_named_not_guessed` tests that.
+fn run(args: &[&str]) -> Output {
+    let ext = |p: &str| p.rsplit('.').next().unwrap_or("").to_owned();
+    let from = match ext(args[0]).as_str() {
+        "breve" => Some("breve"),
+        "musicxml" | "xml" => Some("musicxml"),
+        "mxl" => Some("mxl"),
+        "mid" | "midi" => Some("midi"),
+        _ => None,
+    };
+    let to = match ext(args[1]).as_str() {
+        "svg" => Some("svg"),
+        "pdf" => Some("pdf"),
+        _ => None,
+    };
+    let mut all: Vec<&str> = args.to_vec();
+    if let Some(f) = from {
+        all.extend(["--from", f]);
+    }
+    if let Some(t) = to {
+        all.extend(["--to", t]);
+    }
+    raw(&all)
 }
 
 fn path(p: &Path) -> &str {
@@ -171,7 +198,12 @@ fn mistakes_exit_with_their_codes() {
             "{args:?}: {}",
             String::from_utf8_lossy(&out.stderr)
         );
-        assert!(String::from_utf8_lossy(&out.stderr).starts_with("breve-render: "));
+        // Its own errors, or clap's for a missing or unknown flag.
+        let said = String::from_utf8_lossy(&out.stderr);
+        assert!(
+            said.starts_with("breve-render: ") || said.starts_with("error: "),
+            "{said}"
+        );
     }
 }
 
@@ -233,4 +265,53 @@ fn a_part_renders_alone() {
         "1-2",
     ]);
     assert_eq!(out.status.code(), Some(2), "--part and --bars do not mix");
+}
+
+/// Story 101: the flags choose the formats, whatever the files are called.
+#[test]
+fn formats_are_named_not_guessed() {
+    let dir = scratch("named");
+    let out_file = dir.join("score.out");
+    let out = raw(&[
+        "tests/fixtures/spec/section-19-1.breve",
+        path(&out_file),
+        "--from",
+        "breve",
+        "--to",
+        "pdf",
+    ]);
+    assert_eq!(
+        out.status.code(),
+        Some(0),
+        "{}",
+        String::from_utf8_lossy(&out.stderr)
+    );
+    assert!(fs::read(&out_file).unwrap().starts_with(b"%PDF"));
+    let copy = dir.join("score.txt");
+    fs::copy(root().join("tests/fixtures/spec/section-19-1.breve"), &copy).unwrap();
+    let svg = dir.join("named.svg");
+    let out = raw(&[path(&copy), path(&svg), "--from", "breve", "--to", "svg"]);
+    assert_eq!(
+        out.status.code(),
+        Some(0),
+        "{}",
+        String::from_utf8_lossy(&out.stderr)
+    );
+    let missing = raw(&[
+        "tests/fixtures/spec/section-19-1.breve",
+        path(&svg),
+        "--from",
+        "breve",
+    ]);
+    assert_eq!(missing.status.code(), Some(2));
+    assert!(String::from_utf8_lossy(&missing.stderr).contains("--to <TO>"));
+    let stdout_svg = raw(&[
+        "tests/fixtures/spec/section-19-1.breve",
+        "-",
+        "--from",
+        "breve",
+        "--to",
+        "svg",
+    ]);
+    assert_eq!(stdout_svg.status.code(), Some(2));
 }

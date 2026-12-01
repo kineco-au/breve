@@ -121,14 +121,19 @@ fn render_passes_through_to_breve_render() {
     }
     let run = |path: &str| {
         Command::new(env!("CARGO_BIN_EXE_breve"))
-            .args(["render", "in.breve", "out.pdf", "--bars", "9-12"])
+            .args([
+                "render", "in.breve", "out.pdf", "--from", "breve", "--to", "pdf", "--bars", "9-12",
+            ])
             .env("PATH", path)
             .output()
             .unwrap()
     };
     let out = run(dir.to_str().unwrap());
     assert_eq!(out.status.code(), Some(3), "the exit code passes through");
-    assert_eq!(text(&out.stdout), "args: in.breve out.pdf --bars 9-12\n");
+    assert_eq!(
+        text(&out.stdout),
+        "args: in.breve out.pdf --from breve --to pdf --bars 9-12\n"
+    );
     let none = run("/nonexistent");
     assert_eq!(none.status.code(), Some(2));
     assert!(text(&none.stderr).contains("needs the breve-render binary"));

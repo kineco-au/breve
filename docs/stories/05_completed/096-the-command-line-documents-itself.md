@@ -98,4 +98,11 @@ Taken 2026-12-01:
     markup through edits to MIDI, audio, MEI, MusicXML and notation. Every
     example was run in the dev container before it was written down.
   - `docs/cli/README.md` links to it and is generated whole.
+- **Samples:**
+  - `docs/samples/README.md` takes four library scores (Bach's Invention
+    No. 5, Für Elise, Die Forelle, the first movement of Eine kleine
+    Nachtmusik) to MIDI, WAV (through FluidSynth), MEI and MusicXML.
+  - Each sample shows a different way in: the whole score, some bars, one
+    part, and an edit.
+  - Every command was run in the dev container before it was written down.
 

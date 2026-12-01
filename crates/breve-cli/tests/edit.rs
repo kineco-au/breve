@@ -282,7 +282,7 @@ fn usage_errors() {
 #[test]
 fn empty_input_is_refused() {
     for args in [
-        &["convert", "-", "x.mid", "--from", "breve"][..],
+        &["convert", "-", "x.mid", "--from", "breve", "--to", "midi"][..],
         &["bars", "-", "1"][..],
         &["edit", "-", "delete", "1"][..],
     ] {

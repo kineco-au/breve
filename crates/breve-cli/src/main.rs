@@ -38,20 +38,20 @@ Every error is printed as `FILE:LINE:COLUMN: bar N: message` (`<stdin>` for stan
     #[command(
         long_about = "Convert between Breve, MusicXML, MIDI and MEI.
 
-Formats come from the extensions; --from and --to name them instead. IN `-` reads standard input, as Breve unless --from says otherwise; OUT `-` writes standard output and needs --to. OUT is overwritten.
+--from and --to name the formats: file names never choose one. IN `-` reads standard input, and OUT `-` writes standard output. OUT is overwritten.
 
 Every pair converts through the score model, not through Breve text. System and page breaks read from MusicXML are written to MusicXML and MEI.
 
 What the reader could not hold prints to standard error as one summary line: `IN: 3 × wedge (bars 4, 9 on Vn); 41 layout elements not kept`.",
         after_long_help = "Formats:
 
-| Format | Extensions | Read | Written |
+| Format | What it is | Read | Written |
 |---|---|---|---|
-| `breve` | `.breve` | yes | yes |
-| `musicxml` | `.musicxml`, `.xml` | yes | yes |
-| `mxl` | `.mxl` (compressed MusicXML) | yes | yes |
-| `midi` | `.mid`, `.midi` | yes | yes |
-| `mei` | `.mei` | no | yes |
+| `breve` | Breve | yes | yes |
+| `musicxml` | MusicXML | yes | yes |
+| `mxl` | Compressed MusicXML | yes | yes |
+| `midi` | Standard MIDI file | yes | yes |
+| `mei` | MEI | no | yes |
 
 Exits 0 when written, 1 when the input does not read, a range has no bars or --strict refused, and 2 for usage and I/O errors."
     )]
@@ -62,12 +62,12 @@ Exits 0 when written, 1 when the input does not read, a range has no bars or --s
         /// The file to write, or `-` for standard output.
         #[arg(value_name = "OUT")]
         output: String,
-        /// The input's format, if not its extension's.
+        /// IN's format.
         #[arg(long, value_parser = ["breve", "musicxml", "mxl", "midi"])]
-        from: Option<String>,
-        /// The output's format, if not its extension's.
+        from: String,
+        /// What to write.
         #[arg(long, value_parser = ["breve", "musicxml", "mxl", "midi", "mei"])]
-        to: Option<String>,
+        to: String,
         /// Only these bars, `9-12`, or `2:9-12` in movement 2, written as a
         /// fragment with what is in force at its start.
         #[arg(long)]
@@ -220,8 +220,8 @@ fn main() -> ExitCode {
         }) => match convert(&Conversion {
             input: &input,
             output: &output,
-            from: from.as_deref(),
-            to: to.as_deref(),
+            from: &from,
+            to: &to,
             bars: bars.as_deref(),
             strict,
             verbose,
@@ -606,51 +606,20 @@ fn edit_run(
 struct Conversion<'a> {
     input: &'a str,
     output: &'a str,
-    from: Option<&'a str>,
-    to: Option<&'a str>,
+    from: &'a str,
+    to: &'a str,
     bars: Option<&'a str>,
     strict: bool,
     verbose: bool,
 }
 
-/// A file's format: the flag's if given, else its extension's.
-fn format_of(
-    flag: Option<&str>,
-    path: &str,
-    which: &str,
-) -> Result<Option<breve::export::Format>, (u8, String)> {
-    use breve::export::Format;
-    if let Some(name) = flag {
-        return Format::from_name(name).map(Some).ok_or_else(|| {
-            (
-                USAGE,
-                format!("--{which} is breve, musicxml, mxl, midi or mei, not {name}"),
-            )
-        });
-    }
-    if path == "-" {
-        return Ok(None);
-    }
-    let ext = std::path::Path::new(path)
-        .extension()
-        .map(|e| e.to_string_lossy().into_owned())
-        .unwrap_or_default();
-    Format::from_extension(&ext).map(Some).ok_or_else(|| {
-        (
-            USAGE,
-            format!(
-                "{path}: give a .breve, .musicxml, .xml, .mxl, .mid, .midi or .mei file, or --{which}"
-            ),
-        )
-    })
-}
-
 fn convert(c: &Conversion) -> Result<(), (u8, String)> {
     use breve::export::Format;
-    let from = format_of(c.from, c.input, "from")?.unwrap_or(Format::Breve);
-    let Some(to) = format_of(c.to, c.output, "to")? else {
-        return Err((USAGE, "writing to standard output needs --to".into()));
+    let named = |name: &str, which: &str| {
+        Format::from_name(name).ok_or_else(|| (USAGE, format!("--{which} {name} is not a format")))
     };
+    let from = named(c.from, "from")?;
+    let to = named(c.to, "to")?;
     let Some(reader) = from.reader() else {
         return Err((USAGE, format!("{} is written, not read", from.name())));
     };

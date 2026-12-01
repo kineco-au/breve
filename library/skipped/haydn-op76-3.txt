@@ -93,12 +93,12 @@ skipped words "♮" between notes, bar 367, Violin1
 skipped slur across voices or on grace notes, bar 481, Violin1
 skipped slur across voices or on grace notes, bar 485, Violin1
 skipped span that is never closed, Violin1
-skipped span that is never closed, Violoncello
 skipped span that is never closed, Violin2
 skipped span that is never closed, Viola
-skipped tie or glissando to no matching note, bar 115
-skipped tie or glissando to no matching note, bar 57
+skipped span that is never closed, Violoncello
 skipped tie or glissando to no matching note, bar 22
+skipped tie or glissando to no matching note, bar 57
+skipped tie or glissando to no matching note, bar 115
 layout display-step × 2
 layout display-octave × 2
 layout defaults × 1

@@ -133,6 +133,7 @@ epics below.
 | `096` | The command line documents itself | should | S | done | 050, 051, 052 |
 | `097` | Bars are edited from the command line | should | M | done | 051, 096 |
 | `098` | The command line installs without Docker | should | L | in progress | 096 |
+| `101` | Formats are named, not guessed | should | S | done | 051, 052, 096 |
 
 ### Epic G — Breve for real scores
 

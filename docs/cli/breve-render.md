@@ -2,24 +2,32 @@
 
 <!-- Generated from the commands' help by the cli-docs script: edit the help, not this file. -->
 
-Render a score to SVG or PDF, chosen by OUT's extension.
+Render a score to SVG or PDF.
 
 `breve-render` links Verovio, so it is a command of its own; `breve render` runs it with the same arguments.
 
-IN is Breve (`.breve`), MusicXML (`.musicxml`, `.xml`, or compressed `.mxl`) or MIDI (`.mid`, `.midi`), chosen by its extension; `-` reads Breve from standard input. Whatever an import drops is printed as its summary, as `breve convert` prints it. Other formats are printed as Breve before rendering, so `--bars` and the PDF's embedded Breve work for all of them.
+--from names IN's format: Breve, MusicXML, compressed MusicXML or MIDI; `-` reads it from standard input. File names never choose a format. Whatever an import drops is printed as its summary, as `breve convert` prints it. Other formats are printed as Breve before rendering, so `--bars` and the PDF's embedded Breve work for all of them.
 
-OUT ending in `.svg` writes SVG: one page as OUT, several as NAME-1.svg, NAME-2.svg, …. Ending in `.pdf`, one PDF; `-` writes the PDF to standard output. The files written are listed on standard output.
+--to names what is written. `svg` writes one page as OUT, several as OUT-1.svg, OUT-2.svg, … (OUT without its `.svg`). `pdf` writes one PDF; `-` writes it to standard output. The files written are listed on standard output.
 
-**Usage:** `breve-render [OPTIONS] <IN> <OUT>`
+**Usage:** `breve-render [OPTIONS] --from <FROM> --to <TO> <IN> <OUT>`
 
 Exits 0 when written, 1 when the input does not read or a part is unknown (the score's parts are listed), and 2 for usage and I/O errors. Messages go to standard error.
 
 ###### **Arguments:**
 
-* `<IN>` — Breve, MusicXML (.musicxml, .xml, .mxl) or MIDI (.mid, .midi); `-` reads Breve from standard input
-* `<OUT>` — `.svg` (several pages are written as NAME-1.svg, NAME-2.svg, …) or `.pdf`; `-` writes a PDF to standard output
+* `<IN>` — The score to read, or `-` for standard input
+* `<OUT>` — The file to write, or `-` for a PDF on standard output
 
 ###### **Options:**
+
+* `--from <FROM>` — IN's format
+
+  Possible values: `breve`, `musicxml`, `mxl`, `midi`
+
+* `--to <TO>` — What to write
+
+  Possible values: `svg`, `pdf`
 
 * `--bars <BARS>` — Only these bars, drawn in context: `9-12`, `9`, or `2:9-12` in movement 2
 * `--part <PART>` — One instrument's part, by its short name (`Vn`), with multi-bar rests and its name in the page heads

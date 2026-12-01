@@ -1373,7 +1373,10 @@ impl Reader {
                 self.notations_spans(p, b, m, &mut open_spans);
             }
         }
-        for ((p, _, _), _) in open_spans {
+        // Sorted, so that a report reads the same on every run.
+        let mut never_closed: Vec<_> = open_spans.into_keys().collect();
+        never_closed.sort_unstable();
+        for (p, _, _) in never_closed {
             let staff = Some(self.shorts.get(p).cloned().unwrap_or_default());
             self.skip("span that is never closed", None, staff);
         }
@@ -2792,6 +2795,10 @@ impl Reader {
                 }
             }
         }
+        // Voices were walked in a map's order: sorted, a report reads the same
+        // on every run.
+        partial.sort_unstable();
+        dropped.sort_unstable();
         for pid in partial {
             let b = self.bar_label(self.planned[pid].bar);
             self.skip("tie on only some of a chord's notes", b, None);

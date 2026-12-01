@@ -2,7 +2,6 @@
 //! from `breve` so that only rendering needs Verovio; `breve render` runs it.
 
 use std::io::{Read, Write};
-use std::path::Path;
 use std::process::ExitCode;
 
 use breve::import::{Format, read};
@@ -29,29 +28,26 @@ fn usage(message: impl Into<String>) -> Fail {
     (USAGE, message.into())
 }
 
-fn extension(path: &str) -> Option<String> {
-    Path::new(path)
-        .extension()
-        .map(|e| e.to_string_lossy().to_ascii_lowercase())
-}
-
-/// The input as Breve text: as written for Breve, printed for other formats.
-fn breve_text(input: &str) -> Result<String, Fail> {
-    if input == "-" {
-        let mut text = String::new();
-        std::io::stdin()
-            .read_to_string(&mut text)
-            .map_err(|e| usage(format!("standard input: {e}")))?;
-        return Ok(text);
-    }
-    let format = extension(input)
-        .and_then(|e| Format::from_extension(&e))
+/// The input, in the format `from` names, as Breve text: as written for
+/// Breve, printed for other formats.
+fn breve_text(input: &str, from: &str) -> Result<String, Fail> {
+    let format = breve::export::Format::from_name(from)
+        .and_then(breve::export::Format::reader)
         .ok_or_else(|| {
             usage(format!(
-                "{input}: give a .breve, .musicxml, .xml, .mxl, .mid or .midi file"
+                "--from is breve, musicxml, mxl or midi, not {from}"
             ))
         })?;
-    let bytes = std::fs::read(input).map_err(|e| usage(format!("{input}: {e}")))?;
+    let bytes = if input == "-" {
+        let mut b = Vec::new();
+        std::io::stdin()
+            .read_to_end(&mut b)
+            .map_err(|e| usage(format!("standard input: {e}")))?;
+        b
+    } else {
+        std::fs::read(input).map_err(|e| usage(format!("{input}: {e}")))?
+    };
+    let input = if input == "-" { "<stdin>" } else { input };
     let import = read(&bytes, format).map_err(|e| (INVALID, format!("{input}: {e}")))?;
     let report = import.report();
     if report != breve::import::Report::default() {
@@ -64,12 +60,12 @@ fn breve_text(input: &str) -> Result<String, Fail> {
 }
 
 fn run(args: Args) -> Result<(), Fail> {
-    let pdf = match extension(&args.output).as_deref() {
-        Some("pdf") => true,
-        Some("svg") => false,
-        _ if args.output == "-" => true,
-        _ => return Err(usage("OUT must end in .svg or .pdf, or be - for a PDF")),
-    };
+    let pdf = args.to == "pdf";
+    if !pdf && args.output == "-" {
+        return Err(usage(
+            "SVG is written to files, a page each: give OUT, or --to pdf for standard output",
+        ));
+    }
     if pdf && args.one_system {
         return Err(usage("--one-system is for SVG: a PDF is laid out on pages"));
     }
@@ -78,7 +74,7 @@ fn run(args: Args) -> Result<(), Fail> {
         "letter" => Page::Letter,
         other => return Err(usage(format!("--page is a4 or letter, not {other}"))),
     };
-    let mut text = breve_text(&args.input)?;
+    let mut text = breve_text(&args.input, &args.from)?;
     if let Some(bars) = &args.bars {
         let range: breve::model::BarRange = bars
             .parse()

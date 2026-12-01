@@ -44,9 +44,9 @@ Pf.L: D3/2 B2
 
     ```sh
     breve check hello.breve                  # prints nothing when it is valid
-    breve convert hello.breve hello.mid      # MIDI, to play
-    breve convert hello.breve hello.musicxml # for other notation programs
-    breve render hello.breve hello.pdf       # engraved notation
+    breve convert hello.breve hello.mid --from breve --to midi           # MIDI, to play
+    breve convert hello.breve hello.musicxml --from breve --to musicxml # for other notation programs
+    breve render hello.breve hello.pdf --from breve --to pdf             # engraved notation
     ```
 
 From here:
@@ -54,6 +54,8 @@ From here:
 - [Install](#install) has the platforms and options.
 - The [examples](#examples) edit a score a few bars at a time and pipe it to
   MIDI, audio, MEI and MusicXML.
+- The [samples](docs/samples/README.md) take four real scores (Bach, Beethoven,
+  Schubert and Mozart) to MIDI, audio, MEI and MusicXML.
 - [`docs/cli/`](docs/cli/README.md) describes every command and option.
 
 ### Install
@@ -134,27 +136,27 @@ echo "$score" | breve check -
 
 #### To MIDI, MusicXML and MEI
 
-`breve convert` reads Breve from standard input with `-`. The output's
-extension names its format:
+`breve convert` reads from standard input with `-`. `--from` and `--to` name
+the formats: file names never choose one.
 
 ```sh
-echo "$score" | breve convert - sketch.mid
-echo "$score" | breve convert - sketch.musicxml
-echo "$score" | breve convert - sketch.mxl
-echo "$score" | breve convert - sketch.mei
+echo "$score" | breve convert - sketch.mid --from breve --to midi
+echo "$score" | breve convert - sketch.musicxml --from breve --to musicxml
+echo "$score" | breve convert - sketch.mxl --from breve --to mxl
+echo "$score" | breve convert - sketch.mei --from breve --to mei
 ```
 
-`.mxl` is compressed MusicXML. To write to standard output instead, name the
-format with `--to`:
+`mxl` is compressed MusicXML. To write to standard output instead, give `-`
+as the output:
 
 ```sh
-echo "$score" | breve convert - - --to musicxml > sketch.xml
+echo "$score" | breve convert - - --from breve --to musicxml > sketch.xml
 ```
 
 Only some bars, as a fragment with what is in force where it starts:
 
 ```sh
-echo "$score" | breve convert - bar-2.musicxml --bars 2
+echo "$score" | breve convert - bar-2.musicxml --from breve --to musicxml --bars 2
 ```
 
 #### Editing on the way
@@ -175,7 +177,7 @@ echo "$score" \
   | breve edit - replace 2 --parts Vn --content <(echo "$bar2") \
   | breve edit - insert --after 2 --content <(echo "$ending") \
   | tee sketch-edited.breve \
-  | breve convert - sketch-edited.mid
+  | breve convert - sketch-edited.mid --from breve --to midi
 ```
 
 - `replace 2 --parts Vn` rewrites the violin's bar 2 and keeps the cello's.
@@ -208,7 +210,7 @@ cat > steps.json <<'EOF'
 ]
 EOF
 
-echo "$score" | breve edit - --steps steps.json | breve convert - sketch-short.mid
+echo "$score" | breve edit - --steps steps.json | breve convert - sketch-short.mid --from breve --to midi
 ```
 
 #### To audio
@@ -217,13 +219,13 @@ echo "$score" | breve edit - --steps steps.json | breve convert - sketch-short.m
 MIDI SoundFont (the dev image has the MuseScore General SoundFont):
 
 ```sh
-echo "$score" | breve convert - sketch.mid
+echo "$score" | breve convert - sketch.mid --from breve --to midi
 fluidsynth -ni -q -F sketch.wav /usr/share/sounds/sf3/MuseScore_General.sf3 sketch.mid
 ```
 
 On macOS, play the WAV with `afplay sketch.wav`. `afplay` cannot play MIDI. A
 player that reads MIDI from standard input can end the pipe itself, such as
-TiMidity++: `breve convert - - --to midi | timidity -`.
+TiMidity++: `breve convert - - --from breve --to midi | timidity -`.
 
 #### To notation
 
@@ -231,8 +233,8 @@ TiMidity++: `breve convert - - --to midi | timidity -`.
 `PATH`:
 
 ```sh
-echo "$score" | breve render - sketch.pdf
-echo "$score" | breve render - sketch.svg --bars 2
+echo "$score" | breve render - sketch.pdf --from breve --to pdf
+echo "$score" | breve render - sketch.svg --from breve --to svg --bars 2
 ```
 
 #### From another format and back
@@ -240,9 +242,9 @@ echo "$score" | breve render - sketch.svg --bars 2
 Convert an existing MusicXML file to Breve, edit it, and write it out again:
 
 ```sh
-breve convert sketch.musicxml - --to breve \
+breve convert sketch.musicxml - --from musicxml --to breve \
   | breve edit - replace 2 --parts Vn --content <(echo "$bar2") \
-  | breve convert - sketch-revised.musicxml
+  | breve convert - sketch-revised.musicxml --from breve --to musicxml
 ```
 
 MusicXML that `breve` wrote keeps its staff labels (`Vn`). A file from
@@ -250,7 +252,7 @@ another program has its staves named from its parts (`Violin`), so look at
 the header first:
 
 ```sh
-breve convert sketch.musicxml - --to breve | breve bars - --header
+breve convert sketch.musicxml - --from musicxml --to breve | breve bars - --header
 ```
 
 What MusicXML holds that Breve cannot is reported when it is read, and is not
@@ -318,7 +320,7 @@ run inside the dev container:
 
 ```sh
 docker compose run --rm dev cargo run -p breve-cli -- check score.breve
-docker compose run --rm dev cargo run -p breve-render --bin breve-render -- score.breve score.pdf
+docker compose run --rm dev cargo run -p breve-render --bin breve-render -- score.breve score.pdf --from breve --to pdf
 ```
 
 Commands, options and exit codes are in [`docs/cli/`](docs/cli/README.md).

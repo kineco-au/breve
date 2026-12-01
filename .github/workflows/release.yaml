@@ -134,8 +134,8 @@ jobs:
           export PATH="$RUNNER_TEMP/bin:$PATH"
           breve --version
           cd "$RUNNER_TEMP"
-          breve convert "$GITHUB_WORKSPACE/tests/fixtures/spec/section-19-1.breve" smoke.mid
-          breve render "$GITHUB_WORKSPACE/tests/fixtures/spec/section-19-1.breve" smoke.pdf
+          breve convert "$GITHUB_WORKSPACE/tests/fixtures/spec/section-19-1.breve" smoke.mid --from breve --to midi
+          breve render "$GITHUB_WORKSPACE/tests/fixtures/spec/section-19-1.breve" smoke.pdf --from breve --to pdf
           test -s smoke.mid && test -s smoke.pdf
 
       - uses: actions/upload-artifact@v4
@@ -212,8 +212,8 @@ jobs:
           export PATH="$RUNNER_TEMP/bin:$PATH"
           breve --version
           cd "$RUNNER_TEMP"
-          breve convert "$GITHUB_WORKSPACE/tests/fixtures/spec/section-19-1.breve" smoke.mid
-          breve render "$GITHUB_WORKSPACE/tests/fixtures/spec/section-19-1.breve" smoke.pdf
+          breve convert "$GITHUB_WORKSPACE/tests/fixtures/spec/section-19-1.breve" smoke.mid --from breve --to midi
+          breve render "$GITHUB_WORKSPACE/tests/fixtures/spec/section-19-1.breve" smoke.pdf --from breve --to pdf
           test -s smoke.mid && test -s smoke.pdf
 
       - uses: actions/upload-artifact@v4

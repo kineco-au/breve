@@ -4,23 +4,23 @@
 
 Convert between Breve, MusicXML, MIDI and MEI.
 
-Formats come from the extensions; --from and --to name them instead. IN `-` reads standard input, as Breve unless --from says otherwise; OUT `-` writes standard output and needs --to. OUT is overwritten.
+--from and --to name the formats: file names never choose one. IN `-` reads standard input, and OUT `-` writes standard output. OUT is overwritten.
 
 Every pair converts through the score model, not through Breve text. System and page breaks read from MusicXML are written to MusicXML and MEI.
 
 What the reader could not hold prints to standard error as one summary line: `IN: 3 × wedge (bars 4, 9 on Vn); 41 layout elements not kept`.
 
-**Usage:** `breve convert [OPTIONS] <IN> <OUT>`
+**Usage:** `breve convert [OPTIONS] --from <FROM> --to <TO> <IN> <OUT>`
 
 Formats:
 
-| Format | Extensions | Read | Written |
+| Format | What it is | Read | Written |
 |---|---|---|---|
-| `breve` | `.breve` | yes | yes |
-| `musicxml` | `.musicxml`, `.xml` | yes | yes |
-| `mxl` | `.mxl` (compressed MusicXML) | yes | yes |
-| `midi` | `.mid`, `.midi` | yes | yes |
-| `mei` | `.mei` | no | yes |
+| `breve` | Breve | yes | yes |
+| `musicxml` | MusicXML | yes | yes |
+| `mxl` | Compressed MusicXML | yes | yes |
+| `midi` | Standard MIDI file | yes | yes |
+| `mei` | MEI | no | yes |
 
 Exits 0 when written, 1 when the input does not read, a range has no bars or --strict refused, and 2 for usage and I/O errors.
 
@@ -31,11 +31,11 @@ Exits 0 when written, 1 when the input does not read, a range has no bars or --s
 
 ###### **Options:**
 
-* `--from <FROM>` — The input's format, if not its extension's
+* `--from <FROM>` — IN's format
 
   Possible values: `breve`, `musicxml`, `mxl`, `midi`
 
-* `--to <TO>` — The output's format, if not its extension's
+* `--to <TO>` — What to write
 
   Possible values: `breve`, `musicxml`, `mxl`, `midi`, `mei`
 
