@@ -76,6 +76,7 @@ epics below.
 | `002` | A formal grammar | must | M | done | — |
 | `003` | A canonical printed form | must | S | done | 002 |
 | `004` | Pickup and irregular bars | must | S | done | — |
+| `099` | CI caches its builds | should | S | in progress | — |
 
 ### Epic B — Core
 

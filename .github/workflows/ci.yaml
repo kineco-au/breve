@@ -1,6 +1,6 @@
 # The definition of done on every push: the dev image is built, then the
 # `check` script (formatting and clippy) and the `test` script run in it, as
-# they do locally (AGENTS.md, Scripts).
+# they do locally (AGENTS.md, Scripts). Story 099 has how it caches.
 name: CI
 
 on:
@@ -11,19 +11,32 @@ concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: read
+  packages: write
+
 jobs:
   check-and-test:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
       COMPOSE: docker compose -f compose.yaml -f docker/compose.ci.yaml
+      IMAGE_CACHE: ghcr.io/kineco-au/breve-dev:cache
+      MAIN: ${{ github.ref == 'refs/heads/main' }}
     steps:
       - uses: actions/checkout@v4
 
       - uses: docker/setup-buildx-action@v3
 
-      # Verovio is built from source in the image: its layers are cached
-      # between runs, and rebuilt only when the Dockerfile or toolchain changes.
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+
+      # The image's layers (Verovio's build, the toolchain, the cargo tools)
+      # are kept in the registry, outside the Actions cache's 10 GB, and
+      # written from main only.
       - name: Build the dev image
         uses: docker/build-push-action@v6
         with:
@@ -31,16 +44,29 @@ jobs:
           file: docker/dev.Dockerfile
           tags: breve-dev
           load: true
-          cache-from: type=gha,scope=dev-image
-          cache-to: type=gha,scope=dev-image,mode=max
+          cache-from: |
+            type=registry,ref=${{ env.IMAGE_CACHE }}
+            type=gha,scope=dev-image
+          cache-to: ${{ env.MAIN == 'true' && format('type=registry,ref={0},mode=max,image-manifest=true,oci-mediatypes=true', env.IMAGE_CACHE) || '' }}
 
-      - name: Restore the cargo registry and build output
-        uses: actions/cache@v4
+      - name: Restore the cargo registry
+        id: registry
+        uses: actions/cache/restore@v4
         with:
-          path: .ci
-          key: cargo-${{ hashFiles('rust-toolchain.toml', 'Cargo.lock') }}-${{ github.sha }}
+          path: |
+            .ci/cargo-registry
+            .ci/cargo-git
+          key: cargo-registry-${{ hashFiles('rust-toolchain.toml', 'Cargo.lock') }}
+          restore-keys: cargo-registry-
+
+      - name: Restore the build output
+        uses: actions/cache/restore@v4
+        with:
+          path: .ci/cargo-target
+          key: cargo-target-${{ hashFiles('rust-toolchain.toml', 'Cargo.lock') }}-${{ github.sha }}
           restore-keys: |
-            cargo-${{ hashFiles('rust-toolchain.toml', 'Cargo.lock') }}-
+            cargo-target-${{ hashFiles('rust-toolchain.toml', 'Cargo.lock') }}-
+            cargo-target-
 
       - name: Formatting and lint
         run: $COMPOSE run --rm dev cargo run-script check
@@ -48,7 +74,23 @@ jobs:
       - name: Tests
         run: $COMPOSE run --rm dev cargo run-script test
 
-      # The container writes as root; the cache step reads the files back.
-      - name: Make the cache readable
+      # The container writes as root; the cache steps read the files back.
+      - name: Make the caches readable
         if: always()
         run: sudo chown -R "$(id -u):$(id -g)" .ci
+
+      - name: Save the cargo registry
+        if: always() && steps.registry.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            .ci/cargo-registry
+            .ci/cargo-git
+          key: cargo-registry-${{ hashFiles('rust-toolchain.toml', 'Cargo.lock') }}
+
+      - name: Save the build output
+        if: always() && env.MAIN == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .ci/cargo-target
+          key: cargo-target-${{ hashFiles('rust-toolchain.toml', 'Cargo.lock') }}-${{ github.sha }}

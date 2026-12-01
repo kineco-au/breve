@@ -155,11 +155,15 @@ container, to try `install.sh` locally.
 
 ## Continuous integration
 
-`.github/workflows/ci.yaml` runs on every push: it builds the dev image (its
-layers cached in GitHub's Actions cache, so Verovio is rebuilt only when the
-Dockerfile changes), then the `check` and `test` scripts in it, as they run
-locally. `docker/compose.ci.yaml` puts the cargo registry and build output in
-`.ci/`, which the workflow caches between runs.
+`.github/workflows/ci.yaml` runs on every push. It builds the dev image,
+then runs the `check` and `test` scripts in it, as they run locally.
+- **The image's layers** are cached in GitHub's container registry
+  (`ghcr.io/kineco-au/breve-dev:cache`), written from `main`. Verovio is
+  rebuilt only when the Dockerfile changes.
+- **The cargo registry and build output** are kept in `.ci/` by
+  `docker/compose.ci.yaml` and cached between runs. The registry is cached
+  by `Cargo.lock`; the build output is saved from `main`. The details are in
+  story 099.
 
 ## Licence
 

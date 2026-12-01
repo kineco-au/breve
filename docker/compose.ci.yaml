@@ -1,10 +1,14 @@
-# CI only (.github/workflows/ci.yaml): the cargo registry and build output in
-# folders of the workspace (paths are from the first compose file, the repo
-# root), which the workflow caches between runs, in place
-# of the named volumes a local checkout keeps.
+# CI only (.github/workflows/ci.yaml, story 099): the cargo registry and build
+# output in folders of the workspace (paths are from the first compose file,
+# the repo root), which the workflow caches between runs, in place of the
+# named volumes a local checkout keeps. No incremental data or debug info,
+# which only make the cached build output larger.
 services:
   dev:
     volumes:
       - ./.ci/cargo-registry:/usr/local/cargo/registry
       - ./.ci/cargo-git:/usr/local/cargo/git
       - ./.ci/cargo-target:/cargo-target
+    environment:
+      CARGO_INCREMENTAL: "0"
+      CARGO_PROFILE_DEV_DEBUG: "0"
