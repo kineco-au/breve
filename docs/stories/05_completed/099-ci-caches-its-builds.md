@@ -23,16 +23,16 @@ too, under a key with the commit in it.
 
 ## Acceptance criteria
 
-- [ ] **The image's layers live outside the Actions cache.** They go to a
+- [x] **The image's layers live outside the Actions cache.** They go to a
       registry cache in GitHub's container registry
       (`ghcr.io/kineco-au/breve-dev:cache`), which has no 10 GB limit and no
       eviction. Every run reads it, and pushes to `main` write it.
-- [ ] **The cargo registry** is cached by `Cargo.lock` and the toolchain,
+- [x] **The cargo registry** is cached by `Cargo.lock` and the toolchain,
       saved only when that key is new.
-- [ ] **The cargo build output** is restored on every run, and saved only
+- [x] **The cargo build output** is restored on every run, and saved only
       from `main`. CI builds without incremental data or debug info, which
       shrinks it.
-- [ ] **Proven twice:** a second run after an unchanged Dockerfile shows the
+- [x] **Proven twice:** a second run after an unchanged Dockerfile shows the
       image's every layer as cached, and Verovio is not compiled.
 
 ## Plan
@@ -47,3 +47,23 @@ too, under a key with the commit in it.
     saved, and when, is explicit.
 - **`docker/compose.ci.yaml`:** sets `CARGO_INCREMENTAL=0` and
   `CARGO_PROFILE_DEV_DEBUG=0` for CI's container.
+
+## As built
+
+2026-12-01, as planned.
+
+| Run | Image | Check | Tests | Whole run |
+|---|---|---|---|---|
+| First, nothing cached | 19 min 38 s | 1 min 32 s | 3 min 54 s | 25 min 45 s |
+| Second, from the Actions cache | 61 s | 49 s | 1 min 43 s | about 4 min |
+| Third, from the registry cache | 46 s | | 60 s | about 3 min |
+
+- **The second run** found no registry cache yet. Its layers came from the
+  Actions cache as a fallback, and it then wrote them to
+  `ghcr.io/kineco-au/breve-dev:cache`.
+- **The third run**, started by hand on `main`, imported the registry cache.
+  Every layer was cached and Verovio was not compiled.
+- **Follow-up:** the actions run on Node 20, which GitHub is retiring
+  (they are forced onto Node 24 for now). Move to their next majors once
+  those have been released for two weeks.
+
