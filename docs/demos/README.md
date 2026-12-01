@@ -1,17 +1,13 @@
 # Demos
 
 A demo shows a language decision as notation: each option drawn by Verovio
-beside its Breve, on a local page that reloads as the file is edited (story
-083). Decisions with a visible effect are taken from a demo (`AGENTS.md`).
+beside its Breve, on a local page that reloads as the file is edited.
+Decisions with a visible effect are taken from a demo (`AGENTS.md`).
 
-## Running
+## Viewing
 
-```sh
-docker compose up demo
-```
-
-Then open <http://127.0.0.1:8070/demos>. Editing a file here reloads its open
-page. `docker compose stop demo` when done.
+The notation server's `demo` service, run against this checkout, draws them at
+<http://127.0.0.1:8070/demos>. Editing a file here reloads its open page.
 
 ## A demo file
 
@@ -62,6 +58,6 @@ Vn: C5/4.~ C5/8 r/4
 | [`lyrics`](lyrics.md) | Option A, 2026-11-30: a lyrics line per verse under the note line (`Sop lyrics:`, `Sop lyrics 2:`, `Sop v2 lyrics:`), syllables in note order with rests skipped; `-` ends a syllable joined to the next, `_` holds a syllable over another note; a syllable with a space is quoted; a count that does not match is an error. Story 062 |
 | [`transposition`](transposition.md) | Option B, 2026-11-30: `sounds=-M2`, the interval an instrument sounds at from written, kept over semitones; Breve stays at concert pitch; scores drawn transposed by default, concert pitch an option. Story 063 |
 | [`grouping`](grouping.md) | Option A, 2026-11-30: header lines `group Fl Ob` (bracket) and `subgroup Vn1 Vn2` (sub-bracket, inside a group); no overlap, neighbours only; braces only from multi-staff instruments. Story 064 |
-| [`fragment-context`](fragment-context.md) | Option A, 2026-11-30: `...` marks what is in force from before, where it belongs: `...f` before a voice's first note, `...tempo=72` at `@1` of the tempo line. Reminders, drawn in brackets, never written back as markings. Stories 072, 043 |
+| [`fragment-context`](fragment-context.md) | Option A, 2026-11-30: `...` marks what is in force from before, where it belongs: `...f` before a voice's first note, `...tempo=72` at `@1` of the tempo line. Reminders, drawn in brackets, never written back as markings. Story 043 |
 | [`grace-notes`](grace-notes.md) | Option A, 2026-11-30: `{/C#5/8}` slashed, `{C#5/8}` unslashed. Story 066 |
 | [`tremolo`](tremolo.md) | Option A, 2026-12-01: a repeated note or chord takes a mark with the value, `!trem8`, `!trem16`, `!trem32`, or `!trem` unmeasured; two notes or chords alternate in a group, `trem16{G4/2 B4/2}`, each at its shown value, the group lasting one of them. Story 091 |

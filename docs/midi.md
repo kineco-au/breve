@@ -34,8 +34,8 @@ An instrument plays, in order of preference:
    lone "Bass" is a voice when the score has other singers, else Contrabass;
 4. Acoustic Grand Piano (1).
 
-The viewer's Sounds menu edits the `ext` line (story 084), so the choice is
-saved with the score.
+A program that lets its user choose the sounds edits the `ext` line, so the
+choice is kept with the score.
 
 ## Writing
 

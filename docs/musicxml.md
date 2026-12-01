@@ -49,8 +49,8 @@ MusicXML 4.0 XSD in `tests/schemas/musicxml-4.0/`.
 
 ## Breaks
 
-Breve holds no system or page breaks; a score's layout (`breve::layout`,
-story 076) is kept beside it. `read` returns an imported file's breaks in
+Breve holds no system or page breaks; a score's layout (`breve::layout`)
+is kept beside it. `read` returns an imported file's breaks in
 `Import::layout`, from `<print new-system="yes">` and `new-page="yes"` in any
 part (a page break wins); other content of `<print>` is skipped as
 `print layout`. `write_laid_out` writes them back as `<print>` at the start of

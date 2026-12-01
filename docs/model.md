@@ -3,7 +3,7 @@
 Every conversion goes format → model → format. The model, `breve::model`, holds
 exactly what Breve can express (story 010) and grows with the spec. Anything a
 format holds beyond that is dropped on import and reported (story 024);
-preserving it is the stored score's job in the application.
+preserving it is the job of the program that keeps the score.
 
 The model stores **written values**, as Breve does (principle 1). Sounding
 lengths and onsets are derived on demand by `Score::timing()`.

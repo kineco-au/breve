@@ -218,7 +218,7 @@ fn errors_and_exit_codes() {
         (
             &["convert", SPEC, "x.mei", "--to", "png"],
             2,
-            "--to is breve",
+            "possible values: breve, musicxml, mxl, midi, mei",
         ),
         (
             &["convert", "x.mei", "y.breve"],

@@ -1,4 +1,4 @@
-//! The library (story 090) drawn: each piece's opening bars, through
+//! The library of scores (`library/`) drawn: each piece's opening bars, through
 //! Verovio.
 
 use std::fs;

@@ -18,7 +18,7 @@ mod xml;
 
 pub use parse::{ErrorKind, ParseError, parse};
 pub use part::{PartError, part};
-pub use print::{PrintError, print, print_bars, print_range, print_staves};
+pub use print::{PrintError, print, print_bars, print_header, print_range, print_staves};
 pub use spell::{BarContext, SpellError, SpellKind, spell};
 pub use validate::{Problem, ProblemKind, validate};
 

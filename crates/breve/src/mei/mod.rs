@@ -48,7 +48,7 @@ pub fn write_with(score: &Score, options: &MeiOptions) -> String {
 }
 
 /// As [`write_with`], with the system and page breaks of `layout` as `sb`
-/// and `pb` before their bars (story 076).
+/// and `pb` before their bars.
 pub fn write_laid_out(score: &Score, options: &MeiOptions, layout: &Layout) -> String {
     let shift = match options.pitch {
         PitchMode::Concert => HashMap::new(),

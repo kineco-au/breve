@@ -11,7 +11,7 @@ draws and plays as written.
 
 ## Context
 
-The library (story 090) has hundreds of tremolos: 243 in Debussy's quartet
+The library of scores (`library/`) has hundreds of tremolos: 243 in Debussy's quartet
 alone. Until now they were read as plain notes, drawn without strokes and
 played held.
 
@@ -79,14 +79,7 @@ The syntax was chosen from the [`tremolo`](../../demos/tremolo.md) demo on
 - **Tests:**
   - `crates/breve/tests/tremolo.rs`: parse and print, timing, group and
     validation rules, MEI, MusicXML both ways, and playback;
-  - the library tests draw and play the regenerated pieces;
+  - the library tests draw the regenerated pieces;
   - random scores leave tremolo marks out, since they have rules of their
     own.
 - **Scripts:** `test-lib` runs the library's tests alone.
-
-### Follow-up, not built
-
-- **VSCO's bowed-tremolo recordings** (`SViolinTrem` and the ensemble
-  ones) could play unmeasured string tremolos in place of repeated
-  sustained notes. They are not in the sample manifest, so using them needs
-  a manifest change and a re-lock.

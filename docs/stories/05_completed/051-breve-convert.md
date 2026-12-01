@@ -25,7 +25,7 @@ MusicXML.
 
 ## Plan
 
-No decisions were needed: the choices follow `breve-render` and story 077.
+No decisions were needed: the choices follow `breve-render`.
 
 ### The command
 
@@ -39,14 +39,14 @@ breve convert IN OUT [--from FORMAT] [--to FORMAT] [--bars 9-12] [--strict]
   input and needs `--from` unless it is Breve; `OUT` `-` is standard output
   and needs `--to`.
 - **Through the model:** every reader gives a `Score` and its layout
-  (story 076); every writer takes them. MusicXML to MusicXML keeps breaks;
+  (an imported file's breaks); every writer takes them. MusicXML to MusicXML keeps breaks;
   MIDI to MusicXML works without Breve in between.
 - **The report:** until story 024 shapes it, what the reader skipped prints
   to standard error as `breve-render` prints it, `IN: skipped …, bar N,
   Staff`. `--strict` exits 1 when anything was skipped, after writing
   nothing.
 - **`--bars`:** a range, `9-12` or `2:9-12`, written as the fragment
-  `breve::print_range` gives, with its reminders (story 072); the layout is
+  `breve::print_range` gives, with its reminders; the layout is
   cut to the range.
 - **Exit codes** as `breve check`: 0 written, 1 a file that does not read or
   `--strict` refused, 2 usage and I/O. `OUT` is overwritten.
@@ -55,9 +55,8 @@ breve convert IN OUT [--from FORMAT] [--to FORMAT] [--bars 9-12] [--strict]
 
 `breve::import::read` already returns score, skipped and layout. A
 `breve::export` module, the writing half: `Format` gains `Mei` for writing,
-`write(score, layout, format) -> Vec<u8>`, so the command line and the
-server's `formats.rs` share one table. The server's `formats::export` moves
-onto it.
+`write(score, layout, format) -> Vec<u8>`: one table of formats for every
+program that writes them.
 
 ### Tests
 
@@ -80,8 +79,7 @@ onto it.
 
 - **Library:** `breve::export::{Format, write}`, the writing half of
   `breve::import`: a format by name or extension, and a score with its layout
-  written in it. The server's `formats.rs` now uses it, its `Kind` an alias of
-  `export::Format`, so the command line and the server share one table.
+  written in it.
 - **Command line:** `breve convert` in `crates/breve-cli/src/main.rs`.
   Criterion 3's report is the skipped list as `breve-render` prints it, as
   story 024 has not shipped; `--strict` counts it.

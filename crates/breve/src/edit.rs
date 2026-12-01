@@ -1,4 +1,4 @@
-//! Writing bars into a score (story 073): replace, insert and delete, with
+//! Writing bars into a score: replace, insert and delete, with
 //! Breve as the content. The rules are in `docs/edit.md`.
 //!
 //! An edit rebuilds the score through [`ScoreBuilder`], copying every bar,
@@ -360,6 +360,143 @@ pub fn insert(score: &Score, movement: u32, after: u32, content: &str) -> Result
         (at, at + count),
     )
     .run()
+}
+
+/// One edit of a [`batch`], naming bars as they were before the batch.
+#[derive(Clone, PartialEq, Eq, Debug)]
+pub enum Step {
+    /// [`replace`]: `parts` are labels (`Vn`, `Pf.R v2`), every staff when empty.
+    Replace {
+        range: BarRange,
+        parts: Vec<String>,
+        content: String,
+    },
+    /// [`insert`] after bar `after` of `movement` (`0`: before the first).
+    Insert {
+        movement: u32,
+        after: u32,
+        content: String,
+    },
+    /// [`delete`].
+    Delete { range: BarRange },
+    /// [`header`].
+    Header { content: String },
+}
+
+/// Why a batch was refused: the step that was (from 0) and its errors.
+#[derive(Clone, PartialEq, Eq, Debug)]
+pub struct BatchError {
+    pub step: usize,
+    pub errors: Vec<EditError>,
+}
+
+/// Applies `steps` in order as one edit, all or none. Each step names bars,
+/// and numbers its content's bars, as they were before the first: both are
+/// carried through the earlier steps by where each bar came from. A bar an
+/// earlier step removed, or inserted, cannot be named.
+pub fn batch(score: &Score, steps: &[Step]) -> Result<Edited, BatchError> {
+    let mut current = score.clone();
+    let mut origin: Vec<Option<usize>> = (0..score.bars().len()).map(Some).collect();
+    for (step, edit) in steps.iter().enumerate() {
+        let fail = |errors: Errors| BatchError { step, errors };
+        let edited = match edit {
+            Step::Header { content } => header(&current, content),
+            Step::Delete { range } => {
+                let now = carried(score, &current, &origin, range).map_err(fail)?;
+                delete(&current, &now)
+            }
+            Step::Replace {
+                range,
+                parts: labels,
+                content,
+            } => {
+                let now = carried(score, &current, &origin, range).map_err(fail)?;
+                let labels: Vec<&str> = labels.iter().map(String::as_str).collect();
+                let parts = parts(&current, &labels).map_err(fail)?;
+                let shift = i64::from(*now.bars.start()) - i64::from(*range.bars.start());
+                replace(&current, &now, &parts, &renumbered(content, shift))
+            }
+            Step::Insert {
+                movement,
+                after,
+                content,
+            } => {
+                let now = if *after == 0 {
+                    0
+                } else {
+                    let at = BarRange {
+                        movement: *movement,
+                        bars: *after..=*after,
+                    };
+                    *carried(score, &current, &origin, &at)
+                        .map_err(fail)?
+                        .bars
+                        .start()
+                };
+                let shift = i64::from(now) - i64::from(*after);
+                insert(&current, *movement, now, &renumbered(content, shift))
+            }
+        }
+        .map_err(fail)?;
+        origin = edited
+            .origin
+            .iter()
+            .map(|o| o.and_then(|i| origin[i]))
+            .collect();
+        current = edited.score;
+    }
+    Ok(Edited {
+        score: current,
+        origin,
+    })
+}
+
+/// Content whose `bar` lines are numbered `shift` on.
+fn renumbered(content: &str, shift: i64) -> String {
+    if shift == 0 {
+        return content.to_owned();
+    }
+    let mut out = String::new();
+    for line in content.lines() {
+        let moved = line.strip_prefix("bar ").and_then(|rest| {
+            let digits = rest
+                .find(|c: char| !c.is_ascii_digit())
+                .unwrap_or(rest.len());
+            let n: i64 = rest[..digits].parse().ok()?;
+            Some(format!("bar {}{}", n + shift, &rest[digits..]))
+        });
+        out.push_str(moved.as_deref().unwrap_or(line));
+        out.push('\n');
+    }
+    out
+}
+
+/// A range of `original`'s bars as it now is in `current`, through `origin`
+/// (each current bar's index in `original`).
+fn carried(
+    original: &Score,
+    current: &Score,
+    origin: &[Option<usize>],
+    range: &BarRange,
+) -> Result<BarRange, Errors> {
+    let mut now = Vec::new();
+    for i in bars_of(original, range)? {
+        match origin.iter().position(|o| *o == Some(i)) {
+            Some(j) => now.push(j),
+            None => {
+                let number = original.bars()[i].number;
+                return Err(vec![EditError::at_bar(
+                    number,
+                    format!("bar {number} was removed by an earlier step"),
+                )]);
+            }
+        }
+    }
+    let (first, last) = (now[0], now[now.len() - 1]);
+    Ok(BarRange {
+        movement: current.movement_of(first).map_or(1, |m| m.number),
+        bars: current.bars()[first].number..=current.bars()[last].number,
+    })
 }
 
 /// Deletes `range`'s bars, renumbering the bars after them.

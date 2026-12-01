@@ -76,7 +76,7 @@ Vn: G4/2.
   no `movement` line means one movement. A movement's first bar states key
   and meter; each staff's clef carries on unless changed.
 - Addresses: `N:B` for bar B of movement N wherever bars are named (fragments,
-  operations, the CLI's and server's `bars`); `B` means movement 1.
+  edits, the CLI's `--bars`); `B` means movement 1.
 - A fragment of a later movement starts with its `movement N` line; a fragment
   never spans two movements.
 - Section 16: movement numbers in order; bar numbers increase within a
@@ -161,5 +161,5 @@ Vn: G4/2.
   about 220 MB to 90 MB each.
 - **Tests:** parse and print round trips and every error, play order across
   movements, MEI `mdiv`s with all references resolving, MusicXML joined and
-  valid against the XSD, MIDI markers, the CLI and server with `2:` ranges,
+  valid against the XSD, MIDI markers, the CLI with `2:` ranges,
   and the `movements` render fixture's snapshot.

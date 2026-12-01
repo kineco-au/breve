@@ -22,9 +22,7 @@ same report serves MIDI (031) and MEI (033) import.
 
 ## Decisions
 
-- The report is returned when the file is imported. Story 093 also stores
-  it with the score, as the flat `skipped` list, for the web app's *Import
-  report* link; this story gives the stored report its final shape too.
+- The report is returned when the file is imported.
 
 ## Plan
 
@@ -44,7 +42,7 @@ entry.
     when Breve beams by meter, `staff-layout`, `system-layout` and
     `page-layout`.
   
-  Page and system breaks are counted here even though story 076 now keeps
+  Page and system breaks are counted here even though an import now keeps
   them as layout.
 - `breve::import::Report` is built from `Import` by `Import::report()`:
   - `groups: Vec<Group { element, count, places: Vec<Place { bar, staff }> }>`

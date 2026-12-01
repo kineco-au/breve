@@ -1,4 +1,4 @@
-//! The library (story 090) as the test set for real music: every piece
+//! The library of scores (`library/`) as the test set for real music: every piece
 //! reads, validates, prints unchanged and writes every format.
 
 use std::fs;

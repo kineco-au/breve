@@ -7,6 +7,7 @@ listed here.
 
 The first version, built up while the reference implementation was written.
 
+- Section 18 shows Breve carried in another format, such as a JSON string, and no longer an application's request; sections 1 and 20 speak of what a program keeps, not of a stored score (sections 1, 18 and 20).
 - The same item twice at one beat of a `tempo:`, `chords:` or `dyn:` line, such as `@3 !ferm !ferm`, is an error; different items may still share a beat (sections 15 and 16).
 - Tremolos: `!trem8`, `!trem16`, `!trem32` repeat a note or chord in that value and `!trem` as fast as possible; `trem16{G4/2 B4/2}` alternates two notes or chords, the group lasting as long as one of them (sections 12, 14, 16 and appendix A).
 - Fragment context: `...f` and `@1 ...tempo=72` remind a fragment of the

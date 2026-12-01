@@ -11,6 +11,7 @@ license = "MIT"
 breve = { path = "crates/breve" }
 breve-render = { path = "crates/breve-render" }
 clap = { version = "4.6", features = ["derive", "string"] }
+clap-markdown = "0.1.5"
 proptest = "1.6"
 quick-xml = "0.37"
 roxmltree = "0.20"
@@ -40,12 +41,14 @@ library = "cargo build -q -p breve-cli && mkdir -p out/library library/skipped &
 midi-audio = "o=${OUT:-out/midi-audio} && mkdir -p $o && for f in ${IN:-tests/fixtures/midi/written}/*.mid; do n=$(basename $f .mid); fluidsynth -ni -q -r 44100 -F $o/$n.wav ${SOUNDFONT:-/usr/share/sounds/sf3/MuseScore_General.sf3} $f && sox $o/$n.wav -n remix - rate 6k spectrogram -x 1600 -y 513 -z 90 -t $n -o $o/$n.png || exit 1; done"
 midi-fixtures = "BREVE_BLESS=1 cargo test -p breve --test midi every_fixture_matches_its_golden_file"
 mei-fixtures = "BREVE_BLESS=1 cargo test -p breve --test mei every_spec_example_matches_its_golden_file"
+cli-docs = "BREVE_BLESS=1 cargo test -p breve-cli --bin breve the_docs_match_the_commands"
 roundtrip-sweep = "BREVE_SWEEP=${CASES:-5000} cargo test -p breve --test musicxml_roundtrip sweep -- --ignored --nocapture"
 musicxml-fixtures = "BREVE_BLESS=1 cargo test -p breve --test musicxml every_fixture_matches_its_golden_file"
 musicxml-read-fixtures = "BREVE_BLESS=1 cargo test -p breve --test musicxml_read every_file_reads_as_its_expected_breve"
 pdf-fixtures = "BREVE_PDF_OUT=out/pdf cargo test -p breve-render --test pdf review_pdfs && for f in out/pdf/*.pdf; do pdftoppm -png -r 60 -f 1 -l 1 $f ${f%.pdf} || exit 1; done"
 render-review = "mkdir -p out/render && for f in tests/fixtures/svg/*.svg; do rsvg-convert -b white -w 1400 $f -o out/render/$(basename $f .svg).png || exit 1; done"
 svg-fixtures = "BREVE_BLESS=1 cargo test -p breve-render --test render every_fixture_matches_its_snapshot"
+package = '''cargo build --release --locked -p breve-cli -p breve-render && t=${CARGO_TARGET_DIR:-target}/release && o=out/package && rm -rf $o && mkdir -p $o/breve/bin $o/breve/lib $o/breve/share/doc/verovio $o/breve/share/doc/breve && cp $t/breve $t/breve-render $o/breve/bin/ && cp ${VEROVIO_PREFIX:-/usr/local}/lib/libverovio.so $o/breve/lib/ && cp -r ${VEROVIO_PREFIX:-/usr/local}/share/verovio $o/breve/share/verovio && cp ${VEROVIO_PREFIX:-/usr/local}/share/doc/verovio/* $o/breve/share/doc/verovio/ && echo https://github.com/rism-digital/verovio > $o/breve/share/doc/verovio/SOURCE && cp LICENSE $o/breve/share/doc/breve/ && cargo pkgid -p breve-cli | sed 's/.*[#@]//' > $o/breve/VERSION && a=breve-linux-$(uname -m | sed 's/aarch64/arm64/').tar.gz && tar -czf $o/$a -C $o/breve . && cd $o && sha256sum $a > SHA256SUMS && echo $o/$a'''
 spec-fixtures = '''mkdir -p tests/fixtures/spec && rm -f tests/fixtures/spec/*.breve && awk '/^## [0-9]+\./ { sec = sprintf("%02d", $2 + 0); n[sec] = 0 } /^```breve$/ { inb = 1; n[sec]++; f = sprintf("tests/fixtures/spec/section-%s-%d.breve", sec, n[sec]); next } /^```$/ && inb { inb = 0; close(f); next } inb { print > f }' spec/SPEC.md'''
 
 # Line tables only: the test binaries that link Verovio ran the linker out of

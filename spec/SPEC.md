@@ -12,14 +12,14 @@ Breve is a **view** of a score, not the score itself.
 
 | Layer | Form | Holds |
 |---|---|---|
-| Stored score | Structured data with stable IDs | Everything, including layout and anything Breve cannot express |
-| Wire | Typed operations in JSON | What to change, where, and against which revision |
+| The score as a program keeps it | The program's own, such as MEI | Everything, including layout and anything Breve cannot express |
+| A request to read or change it | The program's own, such as JSON | What to read or change, and where |
 | Musical content | **Breve** | The notes and markings of a range of bars |
 
 Consequences:
 
 - Breve does not describe page layout, system breaks or spacing.
-- Anything in the stored score that Breve cannot express survives a read and write of the same bar, unless the edit replaces it.
+- A program that keeps more than Breve can express keeps it through a read and write of the same bar, unless the edit replaces it.
 - Column alignment never carries meaning. A printer may align lines for display; a parser ignores it. The canonical form (section 21) is never aligned.
 
 ---
@@ -723,21 +723,18 @@ From the onset, take the longest value, plain or single-dotted, that fits in wha
 
 ---
 
-## 18. Breve inside an operation
+## 18. Breve carried in other formats
 
-The operation is JSON; the musical content is Breve.
+A program may carry Breve inside its own messages, such as a string in a JSON field, with the line breaks escaped:
 
 ```json
 {
-  "op": "replace",
-  "score": "sc_81f",
-  "baseRevision": 412,
-  "target": { "staff": "Fl", "bars": [20, 21] },
+  "bars": "20-21",
   "content": "bar 20\nFl: C5/16 D5 E5 F#5 C5 D5 E5 F#5 r/2\nbar 21\nFl: R"
 }
 ```
 
-The operation set, its addressing and its concurrency rules are a separate specification, owned by the application that stores scores, not by this format. This section shows only how Breve is carried.
+The Breve carried is a document like any other: a full score, or a fragment that parses on its own (section 14). What the message around it says, and how a program applies it, is the program's, not this format's.
 
 ---
 
@@ -785,7 +782,7 @@ Pf.L:    D2/1
 
 ### Owned by the application, not the format
 
-The stored score and wire layers of section 1 are specified by the application that uses Breve, not here, including:
+What a program keeps beside Breve, and the requests it takes (section 1), are specified by that program, not here, including:
 
 - Write semantics: whether a line replaces that voice's whole bar, whether part of a bar can be edited, and what happens to spans that crossed it.
 - Stable bar identity underneath bar numbers, which shift when a bar is inserted.

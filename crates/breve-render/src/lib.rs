@@ -4,6 +4,7 @@
 //! Verovio is LGPL-3.0 and linked dynamically, from `libverovio.so`, so that it
 //! can be replaced without rebuilding this crate.
 
+pub mod cli;
 mod ffi;
 mod pdf;
 
@@ -20,6 +21,23 @@ use serde_json::json;
 
 pub const DEFAULT_RESOURCES: &str = "/usr/local/share/verovio";
 
+/// Where Verovio's resources are: `VEROVIO_DATA` if set, else
+/// `share/verovio` beside the binary's folder when it has one (an installed
+/// archive, story 098), else [`DEFAULT_RESOURCES`] (the dev image).
+pub fn resources(env: Option<PathBuf>, binary_dir: Option<&Path>) -> PathBuf {
+    if let Some(dir) = env {
+        return dir;
+    }
+    if let Some(installed) = binary_dir
+        .and_then(Path::parent)
+        .map(|prefix| prefix.join("share/verovio"))
+        .filter(|dir| dir.is_dir())
+    {
+        return installed;
+    }
+    PathBuf::from(DEFAULT_RESOURCES)
+}
+
 /// Where systems break.
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub enum Breaks {
@@ -27,7 +45,7 @@ pub enum Breaks {
     Auto,
     /// One system on one page as wide as it needs: for previews and demos.
     None,
-    /// Where the score's layout breaks (story 076), and nowhere else.
+    /// Where the score's layout breaks, and nowhere else.
     Encoded,
 }
 
@@ -142,10 +160,17 @@ impl Drop for Toolkit {
 }
 
 impl Renderer {
-    /// With resources from `VEROVIO_DATA`, or the image's default.
+    /// With Verovio's resources from [`resources`].
     pub fn new() -> Result<Renderer, RenderError> {
-        let dir = std::env::var("VEROVIO_DATA").unwrap_or_else(|_| DEFAULT_RESOURCES.into());
-        Renderer::with_resources(Path::new(&dir))
+        let beside = std::env::current_exe()
+            .and_then(|exe| exe.canonicalize())
+            .ok()
+            .and_then(|exe| exe.parent().map(Path::to_path_buf));
+        let dir = resources(
+            std::env::var_os("VEROVIO_DATA").map(PathBuf::from),
+            beside.as_deref(),
+        );
+        Renderer::with_resources(&dir)
     }
 
     pub fn with_resources(dir: &Path) -> Result<Renderer, RenderError> {
@@ -205,7 +230,7 @@ impl Renderer {
         self.svg_laid_out(score, part, &breve::layout::Layout::default(), options)
     }
 
-    /// Breve drawn with an imported layout's breaks (story 076): systems and
+    /// Breve drawn with an imported layout's breaks: systems and
     /// pages break where it says, unless `options` asks for no breaks.
     pub fn laid_out(
         &self,
@@ -267,8 +292,7 @@ impl Renderer {
         self.pdf_of(&score, false, &Default::default(), options)
     }
 
-    /// As [`pdf`](Self::pdf), breaking where an imported layout says
-    /// (story 076).
+    /// As [`pdf`](Self::pdf), breaking where an imported layout says.
     pub fn pdf_laid_out(
         &self,
         text: &str,
@@ -511,6 +535,25 @@ mod tests {
             stable_ids(svg, &ours),
             r##"<svg id="v1"><g id="E050-v1"/><g id="e0" class="note"><g id="v2" class="stem"/></g><use href="#E050-v1"/><g class="end v2"/></svg>"##
         );
+    }
+
+    #[test]
+    fn resources_come_from_the_environment_then_the_install_then_the_image() {
+        let prefix = std::env::temp_dir().join(format!("breve-prefix-{}", std::process::id()));
+        std::fs::create_dir_all(prefix.join("bin")).unwrap();
+        let bin = prefix.join("bin");
+        assert_eq!(
+            resources(None, Some(&bin)),
+            PathBuf::from(DEFAULT_RESOURCES)
+        );
+        std::fs::create_dir_all(prefix.join("share/verovio")).unwrap();
+        assert_eq!(resources(None, Some(&bin)), prefix.join("share/verovio"));
+        assert_eq!(
+            resources(Some(PathBuf::from("/elsewhere")), Some(&bin)),
+            PathBuf::from("/elsewhere")
+        );
+        assert_eq!(resources(None, None), PathBuf::from(DEFAULT_RESOURCES));
+        std::fs::remove_dir_all(&prefix).unwrap();
     }
 
     #[test]

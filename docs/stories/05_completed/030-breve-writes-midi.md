@@ -38,7 +38,8 @@ and pedal all affect what is played.
 - **Sounds** are saved in the score as an extension line, `ext midi program
   Vn=41 Pf=1`: option F of the
   [Score settings proposal](../../proposals/score-settings.md), over a package
-  file or a sidecar. The viewer's Sounds menu edits that line (story 084).
+  file or a sidecar. A program that lets its user choose sounds edits that
+  line.
   2026-11-30.
 - **A performance, not only the markings** (2026-12-01): the output sounded
   mechanical. Two additions were chosen, phrasing and expression
@@ -75,7 +76,7 @@ pub fn program_for(score: &Score, options: &MidiOptions, instrument: usize) -> u
 
 `program_for(score, instrument)` gives what plays: the `ext midi program`
 entry, else `MidiOptions::programs`, else `default_program`, which is public so
-the viewer's menu can show the default. A range of bars (story 078) is exported
+a program can show the default. A range of bars is exported
 from the whole score, so that its extensions apply.
 
 ### File
@@ -207,8 +208,7 @@ in [`docs/midi.md`](../../midi.md).
     ±15% drift. Several of these were heard from a stale cached file in
     Apple's Music player, so some verdicts may have been on older renders.
   - **The mordent** uses 50 ms notes.
-- **Sound:** the SoundFont was what sounded synthetic, not the MIDI. Story
-  088 plays scores with recorded instruments (VSCO 2 CE and sfizz).
+- **Sound:** the SoundFont was what sounded synthetic, not the MIDI.
 
 ## Closed
 
@@ -216,8 +216,7 @@ in [`docs/midi.md`](../../midi.md).
 stands and closed the story.
 - **Trills:** chosen as described under As built.
 - **The upper note:** played lighter (version 10).
-- **Sound:** the synthetic sound is the SoundFont's, not the MIDI's, and is
-  story 088.
+- **Sound:** the synthetic sound is the SoundFont's, not the MIDI's.
 - **Performed MIDI** (phrasing and expression controllers) is story 089.
 - **`midi-audio`** now takes `SOUNDFONT`, `IN` and `OUT`, to render with
   another font or from another folder.

@@ -93,7 +93,6 @@ snapshot; the demo's Breve becomes a spec example.
 - `breve_render::Options::concert`; `POST /render` takes `"pitch"`.
 - `SPEC.md` sections 4 (rule, example), 7, 16, 20, 21, appendix A; changelog.
 - Tests: intervals, pitch and key transposition (enharmonic keys, double
-  sharps, out-of-range), parse, print, MEI written and concert, server render
-  both ways, an invalid fixture, the section 4 example with its canonical
+  sharps, out-of-range), parse, print, MEI written and concert, an invalid fixture, the section 4 example with its canonical
   form, generated full scores with a transposing flute and cello, and a
   render fixture checked by eye (clarinet in G then E♭, horn in C then A♭).

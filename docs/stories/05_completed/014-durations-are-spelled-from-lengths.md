@@ -109,8 +109,8 @@ across. The MIDI and MusicXML importers (031, 021) call `spell` directly.
 ### Spec changes
 
 - Section 17: the shorthand on notes, chords and rests; stickiness; the rule,
-  table and examples above, in place of "standard rules"; "the server spells
-  it" becomes "it is spelled when read".
+  table and examples above, in place of "standard rules"; "it is spelled
+  when read" replaces the earlier wording.
 - Section 8: a sticky duration can be a length (section 17).
 - Section 16: the shorthand's errors.
 - Appendix A: `Shorthand` on `Chord` and `Rest`.
@@ -150,7 +150,7 @@ across. The MIDI and MusicXML importers (031, 021) call `spell` directly.
 - Decisions taken while building it, beyond the plan:
   - in a compound meter, a value that crosses a beat must last whole beats,
     so four eighths from the start of 6/8 are `/4. /8`, not `/2`. Confirmed
-    2026-11-30 from the compound-meter demo (story 083), the first decision
+    2026-11-30 from the compound-meter demo, the first decision
     taken that way;
   - spacers take a sticky length too, spelled as rests are;
   - `Empty` and `TooShort` errors, beyond the three planned.

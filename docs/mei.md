@@ -6,7 +6,7 @@
 with `quick-xml`, through a small element tree (`mei/xml`).
 
 Each construct has one encoding, so that the output can later be narrowed to
-the profile the [storage proposal](proposals/storage.md) chooses.
+a profile, if the [MEI parity proposal](proposals/mei-parity.md) chooses one.
 
 ## Mapping
 
@@ -96,7 +96,7 @@ it alone. A part differs from a score in three ways:
 
 ## Breaks
 
-`write_laid_out` takes a layout (story 076) and writes `<sb/>` or `<pb/>`
+`write_laid_out` takes a layout and writes `<sb/>` or `<pb/>`
 before each bar it breaks at, with IDs `sb-{bar}` and `pb-{bar}`. In a part,
 a multi-bar rest stops at a break.
 
@@ -107,7 +107,6 @@ a multi-bar rest stops at a break.
   event, or at beat 1 of the first bar on a beat line.
 - A span with no end ends at its line's last event, or at the end of the last
   bar.
-- Grace notes are all unslashed until story 066 brings `{/…}` for slashed ones.
 - A fragment with no staves, such as a `tempo:` line alone, gets one placeholder
   staff to hang its control events on.
 

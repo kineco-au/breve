@@ -84,7 +84,7 @@ without one.
 ## As built
 
 2026-11-30. `crates/breve-render/src/bin/breve-render.rs`, `breve::import::{Format,
-read, ImportError}`, and the pass-through in `breve`; [`docs/cli.md`](../../cli.md).
+read, ImportError}`, and the pass-through in `breve`; [`docs/cli/`](../../cli/README.md).
 
 - Other formats are printed as Breve before rendering, so `--bars` and the
   PDF's Breve work for MusicXML and MIDI too.

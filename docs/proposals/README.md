@@ -25,5 +25,5 @@ and no story number is taken until a proposal is accepted.
 | [Toolchain](toolchain.md) | accepted — 001 | 2026-11-29 |
 | [Rendering](rendering.md) | accepted — B, 032, 040 | 2026-11-30 |
 | [Proprietary formats](proprietary-formats.md) | proposed | 2026-11-29 |
-| [Storage](storage.md) | proposed | 2026-11-29 |
+| [MEI parity](mei-parity.md) | proposed | 2026-11-29 |
 | [Score settings](score-settings.md) | accepted — F, 030, 031 | 2026-11-30 |

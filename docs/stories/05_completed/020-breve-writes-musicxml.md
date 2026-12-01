@@ -44,8 +44,8 @@ Taken 2026-11-30:
 ### API and layout
 
 `breve::musicxml::write(&Score) -> String`, in `crates/breve/src/musicxml/`
-(`mod.rs`, `write.rs`, `read/` for story 021). The command line (051) and the
-server (077) call it later; nothing else is exposed here.
+(`mod.rs`, `write.rs`, `read/` for story 021). The command line (051) calls it
+later; nothing else is exposed here.
 
 ### Document
 

@@ -13,8 +13,6 @@ each player gets only their own music.
 The spec says multi-bar rests are derived when parts are printed and not stored;
 this is where they are derived.
 
-The server offers parts through story 078.
-
 ## Acceptance criteria
 
 - [x] Any instrument renders as a part with its own title block.
@@ -55,7 +53,6 @@ title, the part name and the page number.
 - `Renderer::part(text, instrument, options)` for SVG pages and
   `Renderer::part_pdf` for a PDF.
 - `breve-render IN OUT --part Vn`.
-- The server serves parts in story 078.
 
 ### Tests
 
@@ -82,8 +79,7 @@ title, the part name and the page number.
   `breve-render IN OUT --part Vn`, which does not mix with `--bars`.
 - **Found on the way:** a `tempo=N` was never drawn, in scores or parts:
   Verovio draws a tempo's text only, and the MEI held the mark as attributes.
-  It is now written out ("Andante ♩ = 72"), with the note in the music font
-  from story 072; the MEI golden files and SVG snapshots of section 5 and 19
+  It is now written out ("Andante ♩ = 72"), with the note in the music font; the MEI golden files and SVG snapshots of section 5 and 19
   were regenerated and reviewed.
 - **Tests:** `crates/breve/tests/part.rs`; in `crates/breve/tests/mei.rs`, runs
   combined, each break, a run starting at a rehearsal mark, the page heads and

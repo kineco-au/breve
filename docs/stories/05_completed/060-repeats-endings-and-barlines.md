@@ -26,7 +26,7 @@ unfolded order in story 030.
 
 ## Decisions
 
-Taken from demos (story 083), 2026-11-30:
+Taken from demos, 2026-11-30:
 
 - **Barlines** ([demo](../../demos/barlines.md)): words on the bar line, the
   feature as the key: `repeat=start`, `repeat=end`, `repeat=start-end` (a

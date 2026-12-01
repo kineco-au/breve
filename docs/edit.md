@@ -53,6 +53,22 @@ bar range.
 - **Content** with a `bar` or `movement` line is refused: bars are written
   with `replace`.
 
+## Batches
+
+`breve::edit::batch` applies a list of steps (`Step::Replace`, `Insert`,
+`Delete`, `Header`) in order as one edit, all or none.
+- Every step names bars, and numbers its content's bars, as they were before
+  the first step.
+- Both are carried through the earlier steps by where each bar came from, so
+  a delete does not move the bars a later step names.
+- A bar an earlier step removed, or one it inserted, cannot be named.
+- Steps apply in order, so a `header` step placed first lets later steps use
+  an instrument it adds.
+- A refused batch says which step failed (`BatchError::step`, from 0) with its
+  errors.
+- `Edited::origin` covers the whole batch: for each bar of the result, the
+  bar it came from before the first step.
+
 ## Edges
 
 Spans and ties crossing the edge of the bars written follow the content, as a

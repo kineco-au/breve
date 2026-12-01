@@ -34,9 +34,9 @@ waits on this, and its dependency follows from it.
 
 ## Decision
 
-**B, Verovio fed MEI** (2026-11-30): the server renders MEI, so that a proposed
-change to Breve can be shown as notation before the parser reads it (story
-083). Story 032 moves up to `must`, and 040 depends on it.
+**B, Verovio fed MEI** (2026-11-30): Breve is rendered by way of MEI, so that a
+proposed change to Breve can be shown as notation before the parser reads it.
+Story 032 moves up to `must`, and 040 depends on it.
 
 ## Recommendation, as first written
 

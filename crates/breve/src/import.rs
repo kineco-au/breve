@@ -7,7 +7,7 @@ use crate::model::Score;
 pub struct Import {
     pub score: Score,
     pub skipped: Vec<Skipped>,
-    /// Breaks the file gives, which Breve does not hold (story 076).
+    /// Breaks the file gives, which Breve does not hold.
     pub layout: crate::layout::Layout,
 }
 

@@ -304,7 +304,7 @@ fn breaks_read_back_as_written() {
 }
 
 /// A note crossing staves in a later part crosses within that part, not into
-/// the staves of the parts before it (story 090: Schumann's "Widmung").
+/// the staves of the parts before it (Schumann's "Widmung" in the library).
 #[test]
 fn cross_staff_notes_stay_in_their_own_part() {
     let text = "breve 0.1\n\ninstrument Vo name=\"Voice\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\n\

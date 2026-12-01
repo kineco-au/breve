@@ -16,6 +16,7 @@ Planned work is in [`docs/stories/`](docs/stories/README.md).
 
 ## Workflow
 
+- Every new piece of work beyond a bug fix is captured in a story doc in `docs/stories/` before it is built: a new feature, a change in behaviour, new tooling or scripts, a refactor with a purpose, or a decision the user makes. Write the story (or add to the story it belongs to), list it in `docs/stories/README.md`, then start. A bug fix needs no story of its own, but one found while building a story is recorded in that story's As built
 - Prompt for a decision for all important architectural decisions before starting work
 - Put each language decision with a visible effect as a demo in `docs/demos/` (shape in `docs/demos/README.md`); the notation server's `demo` service shows this checkout's demos at `http://127.0.0.1:8070/demos/{name}` for the user to choose from. Record the decision in the demo list and the story that needed it
 - Push back on any requests which don't make sense or where there's a simpler alternative
@@ -43,6 +44,7 @@ Planned work is in [`docs/stories/`](docs/stories/README.md).
 - Anything more than a sequence of commands is written in Rust as a binary in the workspace, and named in the scripts table like any other script
 - The `check` script (format check and lint) and the `test` script are what the definition of done means; `fmt` formats in place
 - One-time setup: `docker compose build dev`, and again whenever `rust-toolchain.toml` or `docker/dev.Dockerfile` changes
+- One exception: `install.sh`, at the root, is a user's installer, not a development command: it downloads a release and installs it without Docker. It is the only shell script; development commands still go in the scripts table
 - `cargo-run-script` is installed in the image from a pinned commit, not crates.io: the published 0.2.0 exits 0 when a script fails
 
 ## Testing

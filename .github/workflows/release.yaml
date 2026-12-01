@@ -1,0 +1,203 @@
+# Release archives of `breve` and `breve-render` for install.sh (story 098):
+# Linux built in Debian 12 containers, macOS as one universal archive. Each
+# archive is installed with install.sh and run before anything is published.
+# A pushed `v*` tag publishes; a manual run builds and tests only.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  # As in docker/dev.Dockerfile.
+  VEROVIO_VERSION: 6.4.1
+  VEROVIO_SHA256: 401e555ab19825d6843f662c8d4e40a310f0f63f349461d24b685d6e32209fbc
+  CARGO_RUN_SCRIPT_REV: 96df2827f98882cd5df2fb2155b8dc4ada384c27
+
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: The tag is the workspace's version
+        if: startsWith(github.ref, 'refs/tags/')
+        run: |
+          v=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n 1)
+          [ "$GITHUB_REF_NAME" = "v$v" ] || { echo "tag $GITHUB_REF_NAME is not v$v"; exit 1; }
+
+  linux:
+    needs: version
+    strategy:
+      matrix:
+        include:
+          - runner: ubuntu-24.04
+            arch: x86_64
+          - runner: ubuntu-24.04-arm
+            arch: arm64
+    runs-on: ${{ matrix.runner }}
+    container: rust:1.100.0-slim-bookworm
+    env:
+      VEROVIO_PREFIX: /opt/verovio
+      VEROVIO_LIB_DIR: /opt/verovio/lib
+    steps:
+      - name: Build tools
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends cmake g++ make curl ca-certificates git
+      - uses: actions/checkout@v4
+
+      - name: Restore Verovio
+        id: verovio
+        uses: actions/cache@v4
+        with:
+          path: /opt/verovio
+          key: verovio-${{ env.VEROVIO_VERSION }}-bookworm-${{ matrix.arch }}
+      - name: Build Verovio
+        if: steps.verovio.outputs.cache-hit != 'true'
+        run: |
+          curl -fsSL -o /tmp/verovio.tar.gz \
+            "https://github.com/rism-digital/verovio/archive/refs/tags/version-${VEROVIO_VERSION}.tar.gz"
+          echo "${VEROVIO_SHA256}  /tmp/verovio.tar.gz" | sha256sum -c -
+          mkdir /tmp/src && tar xzf /tmp/verovio.tar.gz -C /tmp/src --strip-components=1
+          mkdir /tmp/src/build && cd /tmp/src/build
+          cmake ../cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_AS_LIBRARY=ON \
+            -DNO_HUMDRUM_SUPPORT=ON -DNO_PAE_SUPPORT=ON -DNO_ABC_SUPPORT=ON -DNO_GABC_SUPPORT=ON \
+            "-DCMAKE_SHARED_LINKER_FLAGS=-static-libstdc++ -static-libgcc"
+          make -j"$(nproc)" verovio
+          mkdir -p /opt/verovio/lib /opt/verovio/share/doc/verovio
+          cp libverovio.so /opt/verovio/lib/
+          cp -r /tmp/src/data /opt/verovio/share/verovio
+          cp /tmp/src/COPYING /tmp/src/COPYING.LESSER /opt/verovio/share/doc/verovio/
+
+      - name: Restore cargo-run-script
+        id: runscript
+        uses: actions/cache@v4
+        with:
+          path: /usr/local/cargo/bin/cargo-run-script
+          key: cargo-run-script-${{ env.CARGO_RUN_SCRIPT_REV }}-bookworm-${{ matrix.arch }}
+      - name: Install cargo-run-script
+        if: steps.runscript.outputs.cache-hit != 'true'
+        run: cargo install --git https://github.com/JoshMcguigan/cargo-run-script --rev "$CARGO_RUN_SCRIPT_REV" --locked
+
+      - name: Package
+        run: cargo run-script package
+
+      - name: Install with install.sh and run
+        run: |
+          set -e
+          a="out/package/breve-linux-${{ matrix.arch }}.tar.gz"
+          BREVE_ARCHIVE="$a" BREVE_PREFIX="$RUNNER_TEMP/prefix" BREVE_BIN="$RUNNER_TEMP/bin" sh install.sh
+          ldd "$RUNNER_TEMP/prefix/bin/breve-render" | grep "libverovio.so => $RUNNER_TEMP/prefix/lib/"
+          export PATH="$RUNNER_TEMP/bin:$PATH"
+          breve --version
+          cd "$RUNNER_TEMP"
+          breve convert "$GITHUB_WORKSPACE/tests/fixtures/spec/section-19-1.breve" smoke.mid
+          breve render "$GITHUB_WORKSPACE/tests/fixtures/spec/section-19-1.breve" smoke.pdf
+          test -s smoke.mid && test -s smoke.pdf
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-${{ matrix.arch }}
+          path: out/package/breve-linux-${{ matrix.arch }}.tar.gz
+
+  macos:
+    needs: version
+    runs-on: macos-14
+    env:
+      VEROVIO_LIB_DIR: ${{ github.workspace }}/../verovio/lib
+      MACOSX_DEPLOYMENT_TARGET: "11.0"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Restore Verovio
+        id: verovio
+        uses: actions/cache@v4
+        with:
+          path: ${{ github.workspace }}/../verovio
+          key: verovio-${{ env.VEROVIO_VERSION }}-macos-universal
+      - name: Build Verovio, for arm64 and x86_64
+        if: steps.verovio.outputs.cache-hit != 'true'
+        run: |
+          out="$GITHUB_WORKSPACE/../verovio"
+          curl -fsSL -o /tmp/verovio.tar.gz \
+            "https://github.com/rism-digital/verovio/archive/refs/tags/version-${VEROVIO_VERSION}.tar.gz"
+          echo "${VEROVIO_SHA256}  /tmp/verovio.tar.gz" | shasum -a 256 -c -
+          mkdir /tmp/src && tar xzf /tmp/verovio.tar.gz -C /tmp/src --strip-components=1
+          mkdir /tmp/src/build && cd /tmp/src/build
+          cmake ../cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_AS_LIBRARY=ON \
+            -DNO_HUMDRUM_SUPPORT=ON -DNO_PAE_SUPPORT=ON -DNO_ABC_SUPPORT=ON -DNO_GABC_SUPPORT=ON \
+            "-DCMAKE_OSX_ARCHITECTURES=arm64;x86_64" -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0
+          make -j"$(sysctl -n hw.ncpu)" verovio
+          install_name_tool -id @rpath/libverovio.dylib libverovio.dylib
+          mkdir -p "$out/lib" "$out/share/doc/verovio"
+          cp libverovio.dylib "$out/lib/"
+          cp -r /tmp/src/data "$out/share/verovio"
+          cp /tmp/src/COPYING /tmp/src/COPYING.LESSER "$out/share/doc/verovio/"
+
+      - name: Build for arm64 and x86_64, joined
+        run: |
+          rustup target add aarch64-apple-darwin x86_64-apple-darwin
+          for t in aarch64-apple-darwin x86_64-apple-darwin; do
+            cargo build --release --locked --target "$t" -p breve-cli -p breve-render
+          done
+          mkdir -p out/universal
+          for b in breve breve-render; do
+            lipo -create -output "out/universal/$b" \
+              "target/aarch64-apple-darwin/release/$b" "target/x86_64-apple-darwin/release/$b"
+          done
+
+      - name: Package
+        run: |
+          v="$GITHUB_WORKSPACE/../verovio"
+          o=out/package/breve
+          mkdir -p "$o/bin" "$o/lib" "$o/share/doc/verovio" "$o/share/doc/breve"
+          cp out/universal/breve out/universal/breve-render "$o/bin/"
+          cp "$v/lib/libverovio.dylib" "$o/lib/"
+          cp -r "$v/share/verovio" "$o/share/verovio"
+          cp "$v/share/doc/verovio/"* "$o/share/doc/verovio/"
+          echo https://github.com/rism-digital/verovio > "$o/share/doc/verovio/SOURCE"
+          cp LICENSE "$o/share/doc/breve/"
+          cargo pkgid -p breve-cli | sed 's/.*[#@]//' > "$o/VERSION"
+          tar -czf out/package/breve-macos-universal.tar.gz -C "$o" .
+
+      - name: Install with install.sh and run
+        run: |
+          set -e
+          BREVE_ARCHIVE=out/package/breve-macos-universal.tar.gz \
+            BREVE_PREFIX="$RUNNER_TEMP/prefix" BREVE_BIN="$RUNNER_TEMP/bin" sh install.sh
+          otool -L "$RUNNER_TEMP/prefix/bin/breve-render" | grep "@rpath/libverovio.dylib"
+          export PATH="$RUNNER_TEMP/bin:$PATH"
+          breve --version
+          cd "$RUNNER_TEMP"
+          breve convert "$GITHUB_WORKSPACE/tests/fixtures/spec/section-19-1.breve" smoke.mid
+          breve render "$GITHUB_WORKSPACE/tests/fixtures/spec/section-19-1.breve" smoke.pdf
+          test -s smoke.mid && test -s smoke.pdf
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos-universal
+          path: out/package/breve-macos-universal.tar.gz
+
+  publish:
+    needs: [linux, macos]
+    if: startsWith(github.ref, 'refs/tags/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp install.sh dist/
+          cd dist
+          sha256sum breve-*.tar.gz > SHA256SUMS
+          gh release create "$GITHUB_REF_NAME" --title "Breve $GITHUB_REF_NAME" --generate-notes \
+            breve-*.tar.gz SHA256SUMS install.sh

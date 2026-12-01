@@ -2,8 +2,8 @@
 
 Breve is a plain-text notation for music, written and read a bar at a time. This
 directory is its specification, kept apart from any program that implements it:
-nothing here depends on the library, the command line or the server in the rest
-of the repository.
+nothing here depends on the library or the command line in the rest of the
+repository.
 
 | File | Holds |
 |---|---|

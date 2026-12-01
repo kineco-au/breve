@@ -19,7 +19,7 @@ let pages = renderer.mei(mei, &options)?;              // MEI given directly, fo
 let pages = renderer.bars(text, 12..=16, &options)?;    // a range of a score, in context (story 043)
 let pages = renderer.part(text, "Vn", &options)?;       // one instrument's part, with multi-bar rests (story 044)
 let pdf = renderer.part_pdf(text, "Vn", &options)?;     // the same as a PDF, keeping the part's Breve
-let pages = renderer.laid_out(text, &layout, &options)?; // breaking only where an imported layout says (story 076)
+let pages = renderer.laid_out(text, &layout, &options)?; // breaking only where an imported layout says
 ```
 
 ### A range in context

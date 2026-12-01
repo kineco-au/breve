@@ -6,38 +6,9 @@ use std::path::Path;
 use std::process::ExitCode;
 
 use breve::import::{Format, read};
+use breve_render::cli::Args;
 use breve_render::{Breaks, Options, Page, Renderer};
 use clap::Parser;
-
-/// Render a score to SVG or PDF, chosen by OUT's extension.
-#[derive(Parser)]
-#[command(name = "breve-render", version)]
-struct Args {
-    /// Breve, MusicXML (.musicxml, .xml) or MIDI (.mid, .midi); `-` reads Breve
-    /// from standard input.
-    input: String,
-    /// `.svg` (several pages are written as NAME-1.svg, NAME-2.svg, …) or
-    /// `.pdf`; `-` writes a PDF to standard output.
-    output: String,
-    /// Only these bars, in context: `9-12`, `9`, or `2:9-12` in movement 2.
-    #[arg(long, conflicts_with = "part")]
-    bars: Option<String>,
-    /// One instrument's part, by its short name (`Vn`), with multi-bar rests.
-    #[arg(long)]
-    part: Option<String>,
-    /// `a4` or `letter`.
-    #[arg(long, default_value = "a4")]
-    page: String,
-    /// Transposing instruments at concert pitch.
-    #[arg(long)]
-    concert: bool,
-    /// One system on one page, as wide as it needs (SVG only).
-    #[arg(long)]
-    one_system: bool,
-    /// Leave the Breve out of a PDF's metadata.
-    #[arg(long)]
-    no_source: bool,
-}
 
 const INVALID: u8 = 1;
 const USAGE: u8 = 2;

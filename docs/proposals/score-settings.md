@@ -4,14 +4,14 @@
 
 Decide where a score keeps settings that are not notation: the MIDI sound each
 part plays (raised by story 030), and later things like default concert-pitch
-view, page size and staff size. The question came from letting the viewer's
-toolbar assign a MIDI sound to each part.
+view, page size and staff size. The question came from letting a viewer
+assign a MIDI sound to each part.
 
 ## The problem
 
 Breve says what is played and printed, never how a particular program should
-play or lay it out (`SPEC.md` section 1: Breve is a view, the stored score holds
-the rest). A sound chosen for a part still has to live somewhere that survives a
+play or lay it out (`SPEC.md` section 1: Breve is a view, and a program keeps the
+rest). A sound chosen for a part still has to live somewhere that survives a
 reload, travels with the score, and is not lost when the score is edited as
 text.
 
@@ -41,8 +41,8 @@ packages do.
 
 - The score stays one plain-text file. Anything that reads Breve today ignores
   the sidecar, and without it every setting has its default.
-- The server stores the same TOML next to each score, so a score uploaded with
-  its sidecar keeps its settings.
+- A program that stores scores keeps the same TOML next to each, so a score
+  given to it with its sidecar keeps its settings.
 - Cost: the two files can be separated, and the score then plays with default
   sounds.
 
@@ -56,12 +56,12 @@ A `program=` attribute on the instrument line.
 
 ### E — In the stored score
 
-The server's stored score (Storage proposal) holds the settings. MEI already has
+A program's own stored form of the score holds the settings. MEI already has
 `instrDef` with `midi.instrnum` for the sound.
 
 - No new format, if the stored score is MEI.
-- Cost: waits on the Storage proposal, and a `.breve` file on disk has no
-  settings at all.
+- Cost: needs a stored form beyond the `.breve` file, and a `.breve` file on
+  disk has no settings at all.
 
 ### F — Extension lines in the header
 
@@ -104,6 +104,3 @@ MIDI file's program changes.
 - Spec, parser, printer: `ext` lines (story 030).
 - Library: the `midi` namespace, `ext midi program`, read by MIDI export and
   written by MIDI import (stories 030, 031).
-- Viewer: a "Sounds" menu in the top bar lists the parts and assigns each a
-  General MIDI sound, saved as an edit of the `ext midi program` line with undo
-  (stories 082, 084).

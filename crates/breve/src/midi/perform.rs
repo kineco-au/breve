@@ -1,6 +1,6 @@
 //! What the MIDI writer plays, before it is a file: each staff's notes with
 //! how they are played, for a renderer that needs more than General MIDI
-//! can say (story 088).
+//! can say.
 
 /// How a note is played, as far as a sample library can choose by it.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]

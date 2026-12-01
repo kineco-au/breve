@@ -24,7 +24,7 @@ MEI is Verovio's native input and the route to rendering (the
 ### Decisions (2026-11-30)
 
 - **MEI 5.1, the CMN schema.** One encoding per construct (below), so that
-  narrowing to a profile later, when the storage proposal decides, is a check
+  narrowing to a profile later, if the MEI parity proposal chooses one, is a check
   rather than a rewrite.
 - **Validation with `xmllint`** (libxml2), no Java. Tried on the MEI 5.1 CMN
   schema before deciding: a hand-written score validated, eight files with

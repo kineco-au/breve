@@ -198,7 +198,7 @@ struct Ev {
     dynamic: Option<Dynamic>,
     texts: Vec<Text>,
     tied_in: bool,
-    /// `...f`: on a fragment voice's first event (story 072).
+    /// `...f`: on a fragment voice's first event.
     reminder: Option<Dynamic>,
     grace: bool,
     /// Span ids opened before this event; continued ones are opened first.

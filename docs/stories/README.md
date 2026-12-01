@@ -2,7 +2,7 @@
 
 Every piece of work in this repository, built and planned, as one story per
 deliverable: the Breve language, the library that parses, converts and renders
-it, the command line, and the notation server built on them. The language itself is specified in
+it, and the command line. The language itself is specified in
 [`../../SPEC.md`](../../spec/SPEC.md); stories that change it say so, and the spec is
 updated as part of them. Ideas not yet decided on are in
 [`../proposals/`](../proposals/README.md).
@@ -38,11 +38,11 @@ renumbering.
 ## Open decisions
 
 Two proposals still gate work below. The toolchain (a Rust core), rendering
-(Verovio fed MEI) and notation server proposals are accepted.
+(Verovio fed MEI) and score settings proposals are accepted.
 
 | Proposal | Gates |
 |---|---|
-| [Storage](../proposals/storage.md) | The stored score beneath Breve and MEI parity for Breve's vocabulary: `033` and epic G. Not `032`: writing MEI to render needs no stored-score profile |
+| [MEI parity](../proposals/mei-parity.md) | Whether Breve's features match MEI's, with a coverage matrix: `033`, `095` and epic G. Not `032`: writing MEI to render needs no profile |
 | [Proprietary formats](../proposals/proprietary-formats.md) | Whether an epic for Sibelius, Dorico, Finale, Guitar Pro or MuseScore files is cut at all |
 
 ## How the repository divides
@@ -104,7 +104,7 @@ epics below.
 | `030` | Breve writes MIDI | should | M | done | 011 |
 | `031` | MIDI reads as Breve | could | L | done | 013, 014 |
 | `032` | Breve writes MEI | must | M | done | 011 |
-| `033` | MEI reads as Breve | could | M | ready | 013, 067 |
+| `033` | MEI reads as Breve | could | L | ready | 013, 067 |
 | `034` | Breve writes LilyPond | could | M | ready | 011 |
 | `035` | ABC reads and writes | could | M | ready | 013, 011 |
 | `095` | MEI round trips | should | M | backlog | 032, 033 |
@@ -128,6 +128,9 @@ epics below.
 | `050` | `breve check` | must | S | done | 012 |
 | `051` | `breve convert` | must | M | done | 020, 021 |
 | `052` | `breve render` | must | S | done | 040 |
+| `096` | The command line documents itself | should | S | done | 050, 051, 052 |
+| `097` | Bars are edited from the command line | should | M | done | 051, 096 |
+| `098` | The command line installs without Docker | should | L | in progress | 096 |
 
 ### Epic G — Breve for real scores
 

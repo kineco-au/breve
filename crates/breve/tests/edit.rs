@@ -415,7 +415,7 @@ fn an_edit_says_where_each_bar_came_from() {
     assert_eq!(replaced.origin, [Some(0), Some(1), Some(2)]);
 }
 
-/// Story 092: the header is written on its own, every bar kept.
+/// The header is written on its own, every bar kept.
 #[test]
 fn a_header_is_replaced_and_the_bars_kept() {
     let s = score(THREE);
@@ -444,4 +444,82 @@ fn a_header_must_keep_the_instruments_the_bars_use() {
     assert!(messages(&bars).contains("no bars"), "{}", messages(&bars));
     let unread = edit::header(&s, "breve 0.1\n\ninstrument vn clef=treble").unwrap_err();
     assert!(unread[0].line.is_some(), "{}", messages(&unread));
+}
+
+/// Story 097: several edits as one, each naming bars as they were before it.
+#[test]
+fn a_batch_names_bars_as_they_were_before_it() {
+    let s = score(THREE);
+    let steps = [
+        edit::Step::Delete { range: bars(1..=1) },
+        edit::Step::Replace {
+            range: bars(3..=3),
+            parts: vec!["Vn".into()],
+            content: "bar 3 key=C meter=4/4\nVn: B5/1\n".into(),
+        },
+        edit::Step::Insert {
+            movement: 1,
+            after: 2,
+            content: "bar 3 key=C meter=4/4\nVn: F5/1\nPf.R: F5/1\nPf.L: F3/1\n".into(),
+        },
+    ];
+    let out = edit::batch(&s, &steps).unwrap();
+    // Bar 3 of the score is bar 2 after the delete; the insert goes after the
+    // score's bar 2, now bar 1.
+    assert_eq!(
+        printed(&out.score),
+        "bar 1 key=C meter=4/4\nVn: G5/1\nPf.R: D5/1\nPf.L: D3/1\n\nbar 2\nVn: F5/1\nPf.R: F5/1\nPf.L: F3/1\n\nbar 3\nVn: B5/1\nPf.R: E5/1\nPf.L: E3/1\n"
+    );
+    assert_eq!(out.origin, [Some(1), None, Some(2)]);
+}
+
+#[test]
+fn a_batch_is_all_or_none() {
+    let s = score(THREE);
+    let gone = [
+        edit::Step::Delete { range: bars(2..=2) },
+        edit::Step::Delete { range: bars(2..=3) },
+    ];
+    let e = edit::batch(&s, &gone).unwrap_err();
+    assert_eq!(e.step, 1);
+    assert!(messages(&e.errors).contains("bar 2 was removed by an earlier step"));
+    let bad = [
+        edit::Step::Delete { range: bars(1..=1) },
+        edit::Step::Replace {
+            range: bars(2..=2),
+            parts: vec![],
+            content: "bar 2 key=C meter=4/4\nVn: B5/2\n".into(),
+        },
+    ];
+    let e = edit::batch(&s, &bad).unwrap_err();
+    assert_eq!(e.step, 1);
+    assert!(!e.errors.is_empty());
+}
+
+#[test]
+fn a_header_step_first_lets_later_steps_use_its_instrument() {
+    let s = score(THREE);
+    let steps = [
+        edit::Step::Header {
+            content: format!("{HEAD}instrument Vc name=\"Cello\" clef=bass\n"),
+        },
+        edit::Step::Replace {
+            range: bars(2..=2),
+            parts: vec!["Vc".into()],
+            content: "bar 2 key=C meter=4/4\nVc: C3/1\n".into(),
+        },
+    ];
+    let out = edit::batch(&s, &steps).unwrap();
+    assert!(print(&out.score).unwrap().contains("Vc: C3/1"));
+}
+
+#[test]
+fn the_header_prints_alone() {
+    let s = score(THREE);
+    assert_eq!(
+        breve::print_header(&s).unwrap(),
+        HEAD.trim_end().to_owned() + "\n"
+    );
+    let fragment = parse("bar 1 key=C meter=4/4\nVn: C5/1\n").unwrap();
+    assert_eq!(breve::print_header(&fragment).unwrap(), "");
 }

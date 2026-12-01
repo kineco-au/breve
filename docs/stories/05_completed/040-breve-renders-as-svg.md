@@ -14,8 +14,8 @@ Verovio fed MEI (the [rendering proposal](../../proposals/rendering.md),
 option B). Verovio is C++ and LGPL-3.0: it is built from source in its own crate,
 `crates/breve-render`, so that the `breve` library keeps no dependencies, and is
 linked so that users can replace it. The dev image gains the C++ toolchain it
-needs. The server and the command line use it; the browser can use Verovio's
-own WebAssembly build.
+needs. The command line uses it; a browser can use Verovio's own WebAssembly
+build.
 
 ## Acceptance criteria
 
@@ -63,7 +63,7 @@ Verovio.
   with resource path, destructor, `setOptions`, `loadData`, `getPageCount`,
   `renderToSVG`, `getLog`), no `bindgen`.
 - `Renderer`: owns one toolkit behind a `Mutex`, since a Verovio toolkit is not
-  safe to share between threads; the server will call it from blocking tasks.
+  safe to share between threads.
 
 ```rust
 impl Renderer {
@@ -153,4 +153,4 @@ fragments in context; 041 adds PDF.
   tuplets snapshots were looked at as images: every marking where the Breve
   puts it.
 - Found while looking: short notes are not beamed. Story 045, added.
-- Unblocks `041`, `042`, `043`, `052` and `083`.
+- Unblocks `041`, `042`, `043` and `052`.

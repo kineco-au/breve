@@ -79,6 +79,19 @@ pub fn print(score: &Score) -> Result<String, PrintError> {
     Printer::new(score, 0..score.bars().len(), fragment).run()
 }
 
+/// The score's header alone, as [`print`] writes it: empty for a fragment.
+pub fn print_header(score: &Score) -> Result<String, PrintError> {
+    if score.header().is_none() {
+        return Ok(String::new());
+    }
+    let text = print(score)?;
+    let head: Vec<&str> = text
+        .lines()
+        .take_while(|l| !l.starts_with("bar ") && !l.starts_with("movement "))
+        .collect();
+    Ok(head.join("\n").trim_end().to_owned() + "\n")
+}
+
 /// The bars numbered in the range, of the first movement, as a
 /// self-contained fragment.
 pub fn print_bars(score: &Score, bars: RangeInclusive<u32>) -> Result<String, PrintError> {
@@ -148,7 +161,7 @@ pub(crate) struct Printer<'a> {
     /// For a range, each staff's clef in force at its start, to state on the
     /// staff's first voice 1 line; taken when used.
     clefs: std::cell::RefCell<std::collections::HashMap<StaffId, Clef>>,
-    /// For a range, what is in force at its start (story 072).
+    /// For a range, what is in force at its start.
     context: Context,
     /// Each voice's technique and mute reminders, for its first line; taken
     /// when used.
@@ -587,7 +600,7 @@ fn printable(ext: &Extension) -> bool {
 }
 
 /// The dynamic, tempo and techniques in force where `range` starts, from the
-/// bars before it in its movement, as reminders (story 072).
+/// bars before it in its movement, as reminders.
 #[allow(clippy::type_complexity)]
 fn context(
     score: &Score,

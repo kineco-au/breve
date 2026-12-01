@@ -1,5 +1,5 @@
 //! How a score is laid out where Breve does not say: system and page breaks
-//! from an imported file (story 076). Kept beside a score, never in it.
+//! from an imported file. Kept beside a score, never in it.
 
 use std::collections::BTreeMap;
 

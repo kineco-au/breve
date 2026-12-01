@@ -14,13 +14,10 @@ Split out of story 030 on 2026-12-01, when 030 closed. The user chose
 phrasing and expression controllers over beat weight, voicing, room and
 humanising. Both are on by default, and `literal` writes the markings alone.
 
-Since then, story 088 chose recorded instruments (VSCO 2 CE with sfizz) for
-playback. The expression controllers below were planned with MuseScore
-General's expressive presets in mind, whose dynamics follow CC2 within a
-note. 088's planning found that sfizz connects CC11 (expression) and CC7 to
-amplitude by default for every instrument, VSCO's included, so the swells
-use CC11, as planned below. VSCO's dynamics are otherwise velocity layers
-alone. In the trial, a ±15%
+The expression controllers below were planned with MuseScore General's
+expressive presets in mind, whose dynamics follow CC2 within a note. Common
+sample players connect CC11 (expression) and CC7 to amplitude by default, so
+the swells use CC11, as planned below. In the trial, a ±15%
 drift in trill note lengths sounded worse, which is a caution for anything
 humanising.
 
@@ -28,8 +25,8 @@ humanising.
 
 - [ ] The phrasing rules below, each a named constant and a row in
       `docs/midi.md`.
-- [ ] The expression controllers below, on the controller the playback
-      renderer of story 088 responds to.
+- [ ] The expression controllers below, on CC11, which sample players
+      respond to by default.
 - [ ] `MidiOptions::literal` and `--literal` write the markings alone, byte
       for byte as before.
 - [ ] Tests as planned below.
@@ -68,7 +65,6 @@ winds, as for note lengths) and not under `<pizz>`.
 
 - **The writer:** `MidiOptions { literal: bool, .. }`, false by default.
 - **Command line:** `breve convert … --literal`.
-- **Server:** exports are performed.
 - **Story 031's reader:** it reads CC1 and CC11 without reporting them,
   since they are performance, not notation. Its round-trip tests write with
   `literal`.

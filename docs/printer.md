@@ -60,7 +60,7 @@ bars)` prints bars of one movement as a fragment, starting with its
 
 A fragment taken from a longer score (`print_bars`, `print_range`,
 `print_staves`) reminds what is in force where it starts, from earlier bars
-of its movement (story 072, `SPEC.md` section 14): `...f` before each voice's
+of its movement (`SPEC.md` section 14): `...f` before each voice's
 first event unless it restates a dynamic, `@1 ...tempo=72` unless the first
 bar sets a tempo, and `<pizz>` or `<mute=on>` before the voice's first line.
 A fragment that already holds reminders prints them as they are.

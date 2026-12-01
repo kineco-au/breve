@@ -40,7 +40,7 @@ step, at a cost that varies from a few weeks to impossible.
 
 ## Outline of the work
 
-Each accepted format is an epic of its own, numbered from `070` upwards in tens:
+Each accepted format is an epic of its own, numbered from `100` upwards in tens:
 a reader into the score model, a writer if feasible, a fixture corpus exported
 from the program itself, and an entry in `breve convert`. Readers report what
 they drop through story 024.

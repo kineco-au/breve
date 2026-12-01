@@ -22,7 +22,7 @@ pub fn write(score: &Score) -> String {
 }
 
 /// As [`write`], with `layout`'s breaks as `print new-system` and
-/// `new-page` (story 076).
+/// `new-page`.
 pub fn write_laid_out(score: &Score, layout: &crate::layout::Layout) -> String {
     let shift = written_shift(score);
     let doc = if shift.is_empty() {

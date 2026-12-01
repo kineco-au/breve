@@ -1,6 +1,6 @@
 # 033 — MEI reads as Breve
 
-**Epic:** D — Open formats · **Priority:** could · **Size:** M
+**Epic:** D — Open formats · **Priority:** could · **Size:** L
 **Depends on:** 013, 067
 
 ## Story
@@ -16,6 +16,15 @@ Story 095 makes Breve → MEI → Breve the identity. Run its round-trip tests
 from this story's first commit: story 023 found most MusicXML losses in
 reader assumptions that only a round trip shows.
 
+Breve's MEI writer (story 032) was built for rendering through Verovio, not
+for round trips. `docs/mei.md` lists what it drops:
+- `rit( to=`;
+- spans continued from before a fragment, or going on past its end;
+- the placeholder staff it gives a staffless fragment.
+
+This story reads back exactly everything the writer keeps. Making the writer
+lossless is story 095's.
+
 ## Acceptance criteria
 
 - [ ] Every MEI CMN element with a Breve equivalent is read, from MEI 4.0
@@ -26,6 +35,18 @@ reader assumptions that only a round trip shows.
 - [ ] What could not be expressed is reported (story 024).
 - [ ] The MEI sample encodings read as valid scores, each with its expected
       Breve.
+- [ ] Breve's own MEI reads back exactly. Every spec, render and canonical
+      fixture written to MEI and read back is the Breve it was, except
+      fixtures the writer loses on. Those are listed in the test as known
+      losses, each naming the loss, and story 095 empties the list.
+- [ ] Generated scores go through the same round trip from the first commit.
+      Before 095 it only measures: `roundtrip-sweep` takes `FORMAT=mei` and
+      reports the kinds of failure without failing `test`.
+- [ ] The MusicXML reader's format-neutral half is shared, not copied: its
+      read fixtures, round-trip tests and sweep are unchanged by the move.
+- [ ] `import::read` and `breve convert` take `.mei`.
+- [ ] Dropped elements are reported in story 024's shape: music by bar and
+      staff, layout counted.
 
 ## Decisions
 
@@ -42,6 +63,17 @@ Taken 2026-11-30:
   `music-encoding/sample-encodings` (ECL-2.0) are vendored at a pinned
   commit, as story 021 did with the MusicXML suite.
 
+Taken 2026-12-01:
+
+- **Round trip:**
+  - The reader reads back exactly what the writer keeps.
+  - The writer's losses are listed as known and left to story 095.
+  - 095's tests run from this story's first commit, measuring only.
+- **Structure:** an MEI reader of its own. MEI's explicit layers, `xml:id`s
+  and `@startid` don't fit the MusicXML reader's file stages, which are about
+  `backup`/`forward` timing and spans matched by number. What both need moves
+  first into a shared module.
+
 ## Plan
 
 ### API
@@ -55,7 +87,32 @@ the bar.
 
 The reader follows the MusicXML reader's three stages (`docs/musicxml.md`):
 read the XML into plain structs, lay out bars and voices, then build with
-`ScoreBuilder` and validate.
+`ScoreBuilder` and validate. Only the first two are its own.
+
+### Step 1: share the format-neutral half
+
+Move out of `musicxml/read.rs` into `import::plan` (a new module beside
+`import`):
+- the planned score: `Planned`, `Item`, `BarOut`, `End`;
+- what turns it into a `Score`: `build` and `items`, the tremolo forms,
+  `check_connectors`, `drop_repeats`, `voice_order`, and the onward and
+  continued span bookkeeping;
+- the helpers both formats use: `concert`, `respelled`, `exact_duration`,
+  `with_duration`, `pitches`, `span_tag`/`span_name`;
+- the import-and-validate tail of `read`: retry without the form, and the
+  `Invalid` error.
+
+No behaviour changes. The MusicXML read fixtures, round-trip tests and sweep
+must pass unchanged before the next step.
+
+### Step 2: the writer says it wrote the file
+
+`mei::write` adds `meiHead/encodingDesc/appInfo/application` named Breve,
+with its version. The reader trusts Breve's own conventions only in such a
+file, as story 023's reader does with MusicXML's `<encoding>`. The MEI
+goldens are re-blessed.
+
+### Step 3: the reader
 
 - **Header:** `title` from `fileDesc/titleStmt/title` (or `work/title`),
   `composer` from `persName[@role="composer"]` or `composer`.
@@ -94,10 +151,32 @@ read the XML into plain structs, lay out bars and voices, then build with
   the header beyond title and composer, unknown control events, and
   anything that would make the score invalid.
 
+### Step 4: wiring
+
+- `import::Format::Mei` gets a reader.
+- `import::read` recognises MEI by its root element and namespace.
+- `.mei` and `application/mei+xml` are its extension and media type.
+- `breve convert` reads `.mei`.
+- `mei-read-fixtures` is a new script.
+- `roundtrip-sweep` takes `FORMAT` (`musicxml`, the default, or `mei`).
+- The round-trip helpers (`trip`, `first_difference`, the sweep's signature
+  and shrinking) move to `tests/common`, so both formats share them.
+
+### Order
+
+Step 1 lands green on its own. Then steps 2 and 4's wiring go in with a
+reader that reads only structure (header, `scoreDef`, measures, layers,
+notes and rests), so the round trip runs from the start. Then the rest of the
+reader grows construct by construct, each with its round-trip cases and
+sample fixtures: tuplets and graces, ties and slurs, control events, lyrics,
+movements and form, editorial markup.
+
 ### Tests
 
-- Every MEI golden file of the writer (spec examples and render fixtures) reads
-  back to the Breve it was written from.
+- Every spec, render and canonical fixture, written to MEI, reads back to the
+  Breve it was written from, except the listed known losses.
+- 300 generated scores in the round-trip proptest, measuring only until story
+  095, and the sweep with `FORMAT=mei`.
 - The vendored samples, in `tests/fixtures/mei/samples/` with their licence and
   commit, each read to an expected Breve file with its report as `%` comments,
   rewritten by a new `mei-read-fixtures` script.
