@@ -66,6 +66,8 @@ jobs:
   linux:
     needs: version
     strategy:
+      # Each platform to the end, so that one failing does not hide the other.
+      fail-fast: false
       matrix:
         include:
           - runner: ubuntu-24.04
@@ -125,7 +127,10 @@ jobs:
           set -e
           a="out/package/breve-linux-${{ matrix.arch }}.tar.gz"
           BREVE_ARCHIVE="$a" BREVE_PREFIX="$RUNNER_TEMP/prefix" BREVE_BIN="$RUNNER_TEMP/bin" sh install.sh
-          ldd "$RUNNER_TEMP/prefix/bin/breve-render" | grep "libverovio.so => $RUNNER_TEMP/prefix/lib/"
+          # ldd prints the run path unresolved (prefix/bin/../lib), so compare
+          # the library's real path.
+          lib=$(ldd "$RUNNER_TEMP/prefix/bin/breve-render" | awk '/libverovio/ { print $3 }')
+          [ "$(readlink -f "$lib")" = "$(readlink -f "$RUNNER_TEMP/prefix/lib/libverovio.so")" ]
           export PATH="$RUNNER_TEMP/bin:$PATH"
           breve --version
           cd "$RUNNER_TEMP"

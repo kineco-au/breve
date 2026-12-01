@@ -1,5 +1,8 @@
 # Breve
 
+[![CI](https://github.com/kineco-au/breve/actions/workflows/ci.yaml/badge.svg?branch=main)](https://github.com/kineco-au/breve/actions/workflows/ci.yaml?query=branch%3Amain)
+[![Release](https://github.com/kineco-au/breve/actions/workflows/release.yaml/badge.svg)](https://github.com/kineco-au/breve/actions/workflows/release.yaml)
+
 A plain-text music notation for people and AI agents, with a library and command line interface to create, edit, convert it to and from other common formats, render it, or output it as MIDI.
 
 ```

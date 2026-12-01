@@ -210,4 +210,13 @@ release. macOS is tested only by the workflow.
   WSL's Linux reads as Linux, so the Linux archive installs, given glibc
   2.36 (Ubuntu 24.04, WSL's default, or Debian 12; not Ubuntu 22.04).
   Untried on WSL itself.
+- **The first manual release run** (after moving macOS to `macos-15`):
+  - CI and the macOS universal archive passed: built, installed with
+    `install.sh`, converted and rendered.
+  - Linux arm64 installed and ran too, but the smoke test's `ldd` check
+    failed. `ldd` prints the run path unresolved
+    (`prefix/bin/../lib/libverovio.so`), and the check matched the text.
+    It now compares the library's real path.
+  - Linux x86_64 was cancelled by the arm64 failure. The Linux jobs no
+    longer fail fast, so each platform runs to the end.
 
