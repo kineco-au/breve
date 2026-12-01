@@ -6,8 +6,9 @@ description: Release the current version of Breve - check main is clean, pushed 
 # Release
 
 Releases the version in `Cargo.toml`'s `[workspace.package]`. The pushed tag
-starts `.github/workflows/release.yaml`. It runs CI's check and tests,
-builds and smoke-tests the Linux (Debian 12, x86_64 and arm64) and macOS
+starts `.github/workflows/release.yaml`. It runs CI's check and tests unless
+CI has already passed on the tagged commit, which step 1 makes sure of. It
+then builds and smoke-tests the Linux (Debian 12, x86_64 and arm64) and macOS
 (universal) archives, and publishes the GitHub Release with the archives,
 `SHA256SUMS` and `install.sh` (stories 098, 099, 100).
 
@@ -81,8 +82,15 @@ run=$(gh run list --workflow release.yaml --branch "$tag" --limit 1 --json datab
 gh run watch "$run" --exit-status
 ```
 
-Run the watch in the background: CI, Verovio and three platform builds take
-a while on a cold cache. Report when it finishes.
+Run the watch in the background: Verovio and three platform builds take a
+while on a cold cache. Report when it finishes.
+
+- **CI is not run again.** The release's `test` job is skipped, since CI
+  passed on this commit (step 1).
+- **To build and test without publishing,** run the workflow by hand:
+  - `gh workflow run release.yaml --ref main` skips the tests when CI has
+    passed;
+  - `-f tests=run` always runs them.
 
 ## 6. Report
 

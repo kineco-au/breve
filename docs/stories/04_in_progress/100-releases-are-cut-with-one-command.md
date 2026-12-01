@@ -51,3 +51,18 @@ are missing:
     login.
 - **The skill:** markdown instructions, `gh` and `git` commands only, which
   run on the host since they build nothing.
+
+## Building it
+
+- **No second CI run** (asked for while building):
+  - CI's check and tests are skipped in a release when CI has already passed
+    on its commit.
+  - The `version` job asks the Actions API for a successful `ci.yaml` run
+    on the commit (`actions: read`), and the `test` job runs only if there is
+    none.
+  - `publish` accepts the tests as passed or skipped, and still needs both
+    platform builds.
+  - A manual run takes `tests: auto | run`, `auto` by default.
+  - The skill always releases a commit CI has passed, so a tagged release
+    never runs CI twice.
+

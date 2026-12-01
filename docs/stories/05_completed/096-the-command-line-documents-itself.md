@@ -94,10 +94,8 @@ Taken 2026-12-01:
     `breve edit replace`) rather than from a fixed list.
   - Every command's list of subcommands links to their files.
 - **Examples:**
-  - `docs/cli/README.md` ends with a hand-written "Examples" section: a
-    score piped from markup through edits to MIDI, audio, MEI, MusicXML and
-    notation.
-  - `cli-docs` regenerates the README up to it and keeps the section as
-    written; the test compares the generated part.
-  - Every example was run in the dev container before it was written down.
+  - The root `README.md` has an "Examples" section: a score piped from
+    markup through edits to MIDI, audio, MEI, MusicXML and notation. Every
+    example was run in the dev container before it was written down.
+  - `docs/cli/README.md` links to it and is generated whole.
 

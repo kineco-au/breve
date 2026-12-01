@@ -769,9 +769,6 @@ mod tests {
         Cli::command().debug_assert();
     }
 
-    /// Where the README's hand-written part starts: `cli-docs` keeps it.
-    const EXAMPLES: &str = "## Examples";
-
     const GENERATED: &str = "<!-- Generated from the commands' help by the cli-docs script: edit the help, not this file. -->";
 
     /// The file a command's section goes in: `breve.md`, `breve-render.md`,
@@ -858,19 +855,11 @@ mod tests {
             ));
         }
         let readme = format!(
-            "# The command line\n\n<!-- Up to Examples, generated from the commands' help by the cli-docs script; the Examples are written by hand, and kept. -->\n\nTwo commands: `breve` needs only the library; `breve-render` links Verovio, so it is kept apart, and `breve render` runs it. Exit codes and what every command shares are in [`breve`](breve.md); the [examples](#examples) below pipe a score through edits to MIDI, audio, MEI and MusicXML.\n\n| Command | What it does |\n|---|---|\n{}\n",
+            "# The command line\n\n{GENERATED}\n\nTwo commands: `breve` needs only the library; `breve-render` links Verovio, so it is kept apart, and `breve render` runs it. Exit codes and what every command shares are in [`breve`](breve.md); the [examples](../../README.md#examples) in the root README pipe a score through edits to MIDI, audio, MEI and MusicXML.\n\n| Command | What it does |\n|---|---|\n{}\n",
             index.join("\n")
         );
         files.insert(0, ("README.md".to_owned(), readme));
         files
-    }
-
-    /// The README's hand-written part, from `## Examples` on, as written.
-    fn examples(dir: &std::path::Path) -> String {
-        let text = std::fs::read_to_string(dir.join("README.md")).unwrap_or_default();
-        text.find(EXAMPLES)
-            .map(|at| format!("\n{}", &text[at..]))
-            .unwrap_or_default()
     }
 
     /// `BREVE_BLESS=1` rewrites them, and removes any file left from a
@@ -878,9 +867,7 @@ mod tests {
     #[test]
     fn the_docs_match_the_commands() {
         let dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../docs/cli");
-        let mut docs = cli_docs();
-        let kept = examples(&dir);
-        docs[0].1.push_str(&kept);
+        let docs = cli_docs();
         let names: Vec<&str> = docs.iter().map(|(n, _)| n.as_str()).collect();
         if std::env::var_os("BREVE_BLESS").is_some() {
             std::fs::create_dir_all(&dir).unwrap();

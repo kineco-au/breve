@@ -4,12 +4,12 @@
 name: CI
 
 on:
-  # Branches only: a release tag runs CI inside the release workflow, which
-  # would otherwise share its concurrency group and cancel it.
+  # Branches only, never tags: a release reuses CI's result on its commit,
+  # or runs CI itself, and a second run would share its concurrency group.
   push:
     branches: ["**"]
   workflow_dispatch:
-  # The release workflow runs it on the tagged commit before publishing.
+  # The release workflow calls it when CI has not passed on its commit.
   workflow_call:
 
 concurrency:

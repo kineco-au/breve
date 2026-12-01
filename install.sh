@@ -88,6 +88,19 @@ mkdir -p "$work/unpacked"
 tar -xzf "$work/$archive_name" -C "$work/unpacked"
 [ -x "$work/unpacked/bin/breve" ] || fail "$archive_name holds no bin/breve"
 
+# Run both commands from the unpacked archive before touching an install, so
+# that one that cannot run here (too old a glibc) leaves the old one as it was.
+for cmd in breve breve-render; do
+    if ! "$work/unpacked/bin/$cmd" --version >"$work/out" 2>"$work/err"; then
+        why="$(head -n 1 "$work/err")"
+        case "$platform" in
+            linux-*) fail "$cmd does not run here: it needs glibc 2.36 or later (Debian 12, Ubuntu 24.04, Fedora 37, RHEL 10 and later; on Windows, a WSL 2 distribution as new). $why" ;;
+            *) fail "$cmd does not run here: $why" ;;
+        esac
+    fi
+done
+version="$("$work/unpacked/bin/breve" --version)"
+
 # Replace the old install whole, so that a failure above leaves it as it was.
 mkdir -p "$(dirname "$prefix")" "$bin"
 rm -rf "$prefix.old"
@@ -98,7 +111,7 @@ for cmd in breve breve-render; do
     ln -sf "$prefix/bin/$cmd" "$bin/$cmd"
 done
 
-say "installed $("$prefix/bin/breve" --version) into $prefix"
+say "installed $version into $prefix"
 say "linked breve and breve-render into $bin"
 case ":$PATH:" in
     *":$bin:"*) ;;

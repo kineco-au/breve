@@ -1,17 +1,26 @@
 # Release archives of `breve` and `breve-render` for install.sh (story 098):
 # Linux built in Debian 12 containers, macOS as one universal archive. Each
 # archive is installed with install.sh and run before anything is published.
-# CI's check and tests run first. A pushed `v*` tag publishes; a manual run
-# builds and tests only. The `release` skill cuts one (story 100).
+# CI's check and tests run first, unless CI has already passed on this commit.
+# A pushed `v*` tag publishes; a manual run builds and tests only. The
+# `release` skill cuts one (story 100).
 name: Release
 
 on:
   push:
     tags: ["v*"]
   workflow_dispatch:
+    inputs:
+      tests:
+        description: "CI's check and tests: auto skips them when CI has passed on this commit; run always runs them"
+        type: choice
+        options: [auto, run]
+        default: auto
 
 permissions:
   contents: write
+  # To see whether CI has passed on this commit.
+  actions: read
   # CI's registry cache login.
   packages: write
 
@@ -24,6 +33,8 @@ env:
 jobs:
   version:
     runs-on: ubuntu-latest
+    outputs:
+      tested: ${{ steps.ci.outputs.tested }}
     steps:
       - uses: actions/checkout@v4
       - name: The tag is the workspace's version
@@ -31,10 +42,25 @@ jobs:
         run: |
           v=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n 1)
           [ "$GITHUB_REF_NAME" = "v$v" ] || { echo "tag $GITHUB_REF_NAME is not v$v"; exit 1; }
+      - name: Whether CI has passed on this commit
+        id: ci
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TESTS: ${{ inputs.tests || 'auto' }}
+        run: |
+          passed=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yaml/runs?head_sha=$GITHUB_SHA&status=success" --jq '.total_count')
+          if [ "$TESTS" = "auto" ] && [ "$passed" -gt 0 ]; then
+            echo "CI passed on $GITHUB_SHA: its check and tests are not run again"
+            echo "tested=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "tested=false" >> "$GITHUB_OUTPUT"
+          fi
 
-  # The full check and tests, as on every push, on the tagged commit.
+  # The full check and tests, as on every push, unless CI has passed on this
+  # commit already.
   test:
     needs: version
+    if: needs.version.outputs.tested != 'true'
     uses: ./.github/workflows/ci.yaml
 
   linux:
@@ -192,7 +218,11 @@ jobs:
 
   publish:
     needs: [test, linux, macos]
-    if: startsWith(github.ref, 'refs/tags/')
+    # The test job may have been skipped because CI had passed.
+    if: >-
+      !cancelled() && startsWith(github.ref, 'refs/tags/')
+      && needs.linux.result == 'success' && needs.macos.result == 'success'
+      && (needs.test.result == 'success' || needs.test.result == 'skipped')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

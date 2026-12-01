@@ -196,4 +196,18 @@ release. macOS is tested only by the workflow.
 - **The first release run (`v0.1.0`)** could not start its macOS job: GitHub
   no longer offers the `macos-14` runner image. The job now runs on
   `macos-15`, Apple silicon.
+- **Bug: a binary that cannot run looked installed.** On a Linux with too
+  old a glibc (Ubuntu 22.04), the final `breve --version` sat inside a
+  message, so its failure went unnoticed.
+  - `install.sh` now runs `breve --version` and `breve-render --version`
+    from the unpacked archive before touching an install.
+  - If either fails, it stops with exit 1 and leaves the old install as it
+    was. On Linux, the message names the glibc requirement and the
+    distributions that meet it, WSL 2 included.
+  - Tried in the dev container with an archive whose binaries fail: refused,
+    and the previous install still ran.
+- **Windows through WSL 2** is documented in the README's Install section:
+  WSL's Linux reads as Linux, so the Linux archive installs, given glibc
+  2.36 (Ubuntu 24.04, WSL's default, or Debian 12; not Ubuntu 22.04).
+  Untried on WSL itself.
 
