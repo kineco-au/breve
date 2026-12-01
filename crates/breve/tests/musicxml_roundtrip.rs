@@ -190,6 +190,7 @@ fn tempo_line_text_is_told_from_a_notes_text() {
         "bar 1 key=C meter=4/4\ntempo: @1 \"dolce\"\nVc: ^\"pesante\" C3/2 D3\n",
         "bar 1 key=C meter=4/4\ntempo: @1 tempo=60 _\"rall.\"\nVc: C3/1\n",
         "bar 1 key=C meter=4/4\ntempo: @1 tempo=60 \"say \\\"hi\\\"\" \"dolce\"\nVc: C3/1\n",
+        "bar 1 key=C meter=4/4\ntempo: @1 tempo=60 _\"rall.\" \"dolce\"\nVc: C3/1\n",
     ] {
         let (got, expected, _) = trip(text).unwrap();
         assert_eq!(got, expected);

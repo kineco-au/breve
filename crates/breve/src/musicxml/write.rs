@@ -730,16 +730,19 @@ impl<'a> Writer<'a> {
                         at == o && matches!(i, TempoItem::Tempo(_) | TempoItem::Reminder(_))
                     })
                 };
-                // Only the first: a reader joins a direction's words as one
-                // text, so a second has its own direction.
+                // Only the beat's first text, and only when it can share: a
+                // reader joins a direction's words as one text, and reads
+                // the texts after it in order, so any other merge would
+                // reorder them.
                 let shared: Option<&Text> = bar
                     .tempo
                     .iter()
                     .filter(|(at, _)| at == offset)
                     .find_map(|(_, i)| match i {
-                        TempoItem::Text(t) if shares(t) => Some(t),
+                        TempoItem::Text(t) => Some(t),
                         _ => None,
-                    });
+                    })
+                    .filter(|t| shares(t));
                 let texts: Vec<El> = shared.map(|t| words(&t.text)).into_iter().collect();
                 match item {
                     TempoItem::Tempo(n) | TempoItem::Reminder(n) => {

@@ -165,3 +165,8 @@ The conventions, each loss's fix, are in `docs/musicxml.md`, "Round trips".
   It found 127 failures in 36 kinds; all are fixed, each with a test.
 - **Limits kept:** a reminder is read only at a fragment's first beat; an
   `id`-marked convention is only as good as the file keeping its `id`s.
+- **Found later, by CI's proptest** (2026-12-01): two texts on one tempo
+  beat came back in the other order when the first was placed below
+  (`_"rall." "dolce"`). Only a beat's first text shares a tempo's direction,
+  and only when it is placed above; every other text has its own.
+
