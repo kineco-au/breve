@@ -244,3 +244,12 @@ jobs:
           sha256sum breve-*.tar.gz > SHA256SUMS
           gh release create "$GITHUB_REF_NAME" --title "Breve $GITHUB_REF_NAME" --generate-notes \
             breve-*.tar.gz SHA256SUMS install.sh
+
+  # The published release, installed with curl … | sh on clean machines and
+  # tried, as a user would (verify.yaml).
+  verify:
+    needs: publish
+    uses: ./.github/workflows/verify.yaml
+    with:
+      tag: ${{ github.ref_name }}
+

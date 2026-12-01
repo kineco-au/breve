@@ -80,4 +80,11 @@ are missing:
     on it, and the tag goes on that commit.
   - No branch and no merge. CI is not skipped, since the release only skips
     its tests when CI passed on the tagged commit.
-
+- **Every release is installed and tried** (asked for at `v0.1.1`; first
+  as a local step in the skill, then moved into the pipeline):
+  - `verify.yaml` runs after `publish`. On clean Ubuntu 24.04 (x86_64,
+    arm64), Debian 12 (the oldest glibc supported) and macOS 15 runners, it
+    installs with `curl … | sh` from the release, pinned to the version.
+  - It checks that `breve --version` names the version, then runs `check`,
+    conversions to MIDI and MusicXML and a PDF render.
+  - It can be run by hand for any version (`-f tag=v0.1.1`).

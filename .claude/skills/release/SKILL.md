@@ -111,11 +111,18 @@ To build and test without publishing, run the workflow by hand:
 
 ## 8. Report
 
-**On success:**
+**On success:** the last job, `verify` (`.github/workflows/verify.yaml`), has
+installed the published release with `curl … | sh` on clean Ubuntu 24.04
+(x86_64 and arm64), Debian 12 and macOS 15 runners, and run `breve
+--version`, `check`, conversions to MIDI and MusicXML and a PDF render
+through the installed commands. Report its jobs, then:
 
 ```sh
 gh release view "v$version" --json url,assets --jq '.url, (.assets[].name)'
 ```
+
+To verify a release again, or one made before `verify` existed:
+`gh workflow run verify.yaml -f tag=v$version`.
 
 Give the user:
 - the release's URL;

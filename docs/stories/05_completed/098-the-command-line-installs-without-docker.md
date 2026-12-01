@@ -224,3 +224,7 @@ release. macOS is tested only by the workflow.
   `install.sh`, and ran on Linux x86_64, Linux arm64 and macOS universal,
   then published the archives, `SHA256SUMS` and `install.sh`. The Linux
   arm64 runner was available to the private repository after all.
+- **The repository is public** (2026-12-01): `curl … | sh` installs for
+  everyone, and the README's private-repository route is gone.
+  `BREVE_ARCHIVE` stays, for installing an archive already downloaded.
+

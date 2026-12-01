@@ -79,13 +79,9 @@ This installs `breve` (check, convert, read and edit bars) and
 - **Upgrade and remove:** run it again to upgrade; `sh install.sh
 --uninstall` removes it.
 
-While the repository is private, download the archive for your platform and
-its `SHA256SUMS` with the GitHub CLI, then install that archive:
-
-```sh
-gh release download --repo kineco-au/breve --pattern 'breve-*' --pattern SHA256SUMS --pattern install.sh
-BREVE_ARCHIVE=breve-macos-universal.tar.gz sh install.sh
-```
+To install an archive you already have, give it with `BREVE_ARCHIVE`:
+`BREVE_ARCHIVE=breve-macos-universal.tar.gz sh install.sh`. Its checksum is
+checked when `SHA256SUMS` is beside it.
 
 The commands are described in [`docs/cli/`](docs/cli/README.md).
 

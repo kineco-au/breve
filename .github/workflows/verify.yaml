@@ -1,0 +1,75 @@
+# A published release, installed as a user installs it and tried (story 100):
+# `curl … | sh` from the release on clean machines, for every platform the
+# README names, then the installed commands are run. The release workflow
+# calls it after publishing; it can also be run by hand for a version.
+name: Verify release
+
+on:
+  workflow_call:
+    inputs:
+      tag:
+        type: string
+        required: true
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "The release's tag, such as v0.1.1"
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: ubuntu-24.04 x86_64
+            runner: ubuntu-24.04
+            container: ""
+          - name: ubuntu-24.04 arm64
+            runner: ubuntu-24.04-arm
+            container: ""
+          # The oldest glibc the Linux archives support (2.36).
+          - name: debian-12 x86_64
+            runner: ubuntu-24.04
+            container: debian:bookworm
+          - name: macos-15
+            runner: macos-15
+            container: ""
+    name: install on ${{ matrix.name }}
+    runs-on: ${{ matrix.runner }}
+    container: ${{ matrix.container }}
+    env:
+      TAG: ${{ inputs.tag }}
+    steps:
+      - name: curl, on a bare Debian
+        if: matrix.container != ''
+        run: apt-get update && apt-get install -y --no-install-recommends curl ca-certificates
+
+      # Only for a score to try: the install itself uses nothing from it.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag }}
+
+      - name: Install as the README says
+        run: |
+          curl -fsSL "https://github.com/kineco-au/breve/releases/download/$TAG/install.sh" \
+            | BREVE_VERSION="${TAG#v}" sh
+
+      - name: Run the installed commands
+        run: |
+          set -e
+          export PATH="$HOME/.local/bin:$PATH"
+          breve --version | tee version.txt
+          grep -q "^breve ${TAG#v} " version.txt
+          score=tests/fixtures/spec/section-19-1.breve
+          out=$(mktemp -d)
+          breve check "$score"
+          breve convert "$score" "$out/try.mid" --from breve --to midi
+          breve convert "$score" "$out/try.musicxml" --from breve --to musicxml
+          breve render "$score" "$out/try.pdf" --from breve --to pdf
+          test -s "$out/try.mid" && test -s "$out/try.musicxml" && test -s "$out/try.pdf"
+          ls -l "$out"
