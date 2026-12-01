@@ -24,11 +24,11 @@ are missing:
 
 ## Acceptance criteria
 
-- [ ] **Tested before published:** the release workflow runs CI's check and
+- [x] **Tested before published:** the release workflow runs CI's check and
       tests as a job of its own, from `ci.yaml` (a reusable workflow, so
       there is one definition). The release is published only when they, the
       Linux archives and the macOS archive all pass.
-- [ ] **A `release` skill** (`.claude/skills/release/SKILL.md`) does a
+- [x] **A `release` skill** (`.claude/skills/release/SKILL.md`) does a
       release from the current version:
       - It checks that `main` is checked out, clean, pushed, and green in CI.
       - It checks that `v` plus the workspace's version is not tagged yet.
@@ -36,7 +36,7 @@ are missing:
       - It tags, pushes the tag, and watches the release workflow.
       - It reports the GitHub Release (its URL and assets) or the failed job
         and its log.
-- [ ] **Never forces:** it does not delete, move or force-push a tag. A
+- [x] **Never forces:** it does not delete, move or force-push a tag. A
       failed release is reported, and what to do next is the user's
       choice.
 
@@ -66,3 +66,8 @@ are missing:
   - The skill always releases a commit CI has passed, so a tagged release
     never runs CI twice.
 
+- **First release:** the skill checked `main`, waited for CI, asked, then
+  tagged `v0.1.0`. The first tag's run failed on the retired `macos-14`
+  runner; nothing was published. With the user's choice, the unpublished
+  tag was deleted and `v0.1.0` re-tagged at the fixed commit, which released
+  with the test job skipped since CI had passed.

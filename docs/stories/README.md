@@ -77,7 +77,7 @@ epics below.
 | `003` | A canonical printed form | must | S | done | 002 |
 | `004` | Pickup and irregular bars | must | S | done | — |
 | `099` | CI caches its builds | should | S | done | — |
-| `100` | Releases are cut with one command | should | S | in progress | 098, 099 |
+| `100` | Releases are cut with one command | should | S | done | 098, 099 |
 
 ### Epic B — Core
 
@@ -132,7 +132,7 @@ epics below.
 | `052` | `breve render` | must | S | done | 040 |
 | `096` | The command line documents itself | should | S | done | 050, 051, 052 |
 | `097` | Bars are edited from the command line | should | M | done | 051, 096 |
-| `098` | The command line installs without Docker | should | L | in progress | 096 |
+| `098` | The command line installs without Docker | should | L | done | 096 |
 | `101` | Formats are named, not guessed | should | S | done | 051, 052, 096 |
 
 ### Epic G — Breve for real scores

@@ -25,20 +25,20 @@ dev image already does.
 
 ## Acceptance criteria
 
-- [ ] **Releases:** a release workflow runs on a version tag (`v0.1.0`).
+- [x] **Releases:** a release workflow runs on a version tag (`v0.1.0`).
       - It builds `breve` and `breve-render` with `libverovio` and Verovio's
         resources for macOS (one universal archive, arm64 and x86_64) and
         Linux (x86_64, arm64).
       - It attaches one archive per platform to a GitHub Release, with a
         checksum file.
-- [ ] **An installed layout that finds itself:**
+- [x] **An installed layout that finds itself:**
       - Each archive unpacks to `bin/`, `lib/` and `share/verovio/`, with
         Verovio's licence in `share/doc/verovio/`.
       - `breve-render` finds `libverovio` through its run path (`$ORIGIN/../lib`
         on Linux, `@executable_path/../lib` on macOS).
       - It finds the resources at `../share/verovio` beside its binary when
         `VEROVIO_DATA` is not set; the dev image's paths still work.
-- [ ] **One command:** `install.sh`, run as `curl -fsSL … | sh`, installs
+- [x] **One command:** `install.sh`, run as `curl -fsSL … | sh`, installs
       without Docker or a Rust toolchain.
       - It detects the platform and downloads the latest release, or the one
         `BREVE_VERSION` names.
@@ -50,15 +50,15 @@ dev image already does.
       - Run again, it upgrades; `install.sh --uninstall` removes it.
       - It needs only `sh`, `curl` or `wget`, `tar` and `shasum` or
         `sha256sum`. An unsupported platform gets a clear message.
-- [ ] **Documented:** the root `README.md` gives the install command first,
+- [x] **Documented:** the root `README.md` gives the install command first,
       before the developer setup. `docs/cli/` stays the reference.
-- [ ] **Tested:**
+- [x] **Tested:**
       - The release workflow installs each archive with `install.sh` (from a
         local archive, `BREVE_ARCHIVE`) on its runner.
       - It runs `breve --version`, `breve convert` and `breve render` to a
         PDF, so that a broken run path or missing resources fail the release,
         not a user.
-- [ ] **Allowed by the rules:** `AGENTS.md` names `install.sh` as the one
+- [x] **Allowed by the rules:** `AGENTS.md` names `install.sh` as the one
       shell script, as a user's installer, not a development command, which
       still go through the scripts table.
 
@@ -220,3 +220,7 @@ release. macOS is tested only by the workflow.
   - Linux x86_64 was cancelled by the arm64 failure. The Linux jobs no
     longer fail fast, so each platform runs to the end.
 
+- **Released:** `v0.1.0` (run 46658708336) built, installed with
+  `install.sh`, and ran on Linux x86_64, Linux arm64 and macOS universal,
+  then published the archives, `SHA256SUMS` and `install.sh`. The Linux
+  arm64 runner was available to the private repository after all.
