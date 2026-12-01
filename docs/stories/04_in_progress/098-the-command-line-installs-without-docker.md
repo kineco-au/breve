@@ -191,3 +191,9 @@ release. macOS is tested only by the workflow.
   the prefix and bin folder, uninstalling, and the private-repository route
   while it lasts.
 
+## Building it
+
+- **The first release run (`v0.1.0`)** could not start its macOS job: GitHub
+  no longer offers the `macos-14` runner image. The job now runs on
+  `macos-15`, Apple silicon.
+

@@ -114,7 +114,7 @@ jobs:
 
   macos:
     needs: version
-    runs-on: macos-14
+    runs-on: macos-15
     env:
       VEROVIO_LIB_DIR: ${{ github.workspace }}/../verovio/lib
       MACOSX_DEPLOYMENT_TARGET: "11.0"
