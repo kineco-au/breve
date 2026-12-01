@@ -1,7 +1,8 @@
 # Release archives of `breve` and `breve-render` for install.sh (story 098):
 # Linux built in Debian 12 containers, macOS as one universal archive. Each
 # archive is installed with install.sh and run before anything is published.
-# A pushed `v*` tag publishes; a manual run builds and tests only.
+# CI's check and tests run first. A pushed `v*` tag publishes; a manual run
+# builds and tests only. The `release` skill cuts one (story 100).
 name: Release
 
 on:
@@ -11,6 +12,8 @@ on:
 
 permissions:
   contents: write
+  # CI's registry cache login.
+  packages: write
 
 env:
   # As in docker/dev.Dockerfile.
@@ -28,6 +31,11 @@ jobs:
         run: |
           v=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n 1)
           [ "$GITHUB_REF_NAME" = "v$v" ] || { echo "tag $GITHUB_REF_NAME is not v$v"; exit 1; }
+
+  # The full check and tests, as on every push, on the tagged commit.
+  test:
+    needs: version
+    uses: ./.github/workflows/ci.yaml
 
   linux:
     needs: version
@@ -183,7 +191,7 @@ jobs:
           path: out/package/breve-macos-universal.tar.gz
 
   publish:
-    needs: [linux, macos]
+    needs: [test, linux, macos]
     if: startsWith(github.ref, 'refs/tags/')
     runs-on: ubuntu-latest
     steps:

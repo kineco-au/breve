@@ -77,6 +77,7 @@ epics below.
 | `003` | A canonical printed form | must | S | done | 002 |
 | `004` | Pickup and irregular bars | must | S | done | — |
 | `099` | CI caches its builds | should | S | done | — |
+| `100` | Releases are cut with one command | should | S | in progress | 098, 099 |
 
 ### Epic B — Core
 

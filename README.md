@@ -149,9 +149,17 @@ on a pushed tag `v` plus the workspace's version:
 Each archive holds `bin/breve`, `bin/breve-render`, `lib/` with `libverovio`
 (LGPL-3.0, replaceable, with its licence and source), and Verovio's
 resources. Each is installed with `install.sh` and run before the release
-is published. A manual run of the workflow builds and tests without
-publishing. The `package` script builds the Linux archive in the dev
-container, to try `install.sh` locally.
+is published, and the release first runs CI's check and tests on the
+tagged commit. A manual run of the workflow builds and tests without
+publishing.
+
+To cut a release, use the `release` skill (`/release` in Claude Code). It:
+- checks that `main` is clean, pushed and green;
+- tags `v` plus the workspace's version, after you confirm;
+- pushes the tag and watches the workflow through to the published release.
+
+The `package` script builds the Linux archive in the dev container, to try
+`install.sh` locally.
 
 ## Continuous integration
 
