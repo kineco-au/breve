@@ -249,6 +249,9 @@ jobs:
   # tried, as a user would (verify.yaml).
   verify:
     needs: publish
+    # Without a condition, a job is skipped when any job before it was, and
+    # the test job is skipped whenever CI had passed.
+    if: ${{ !cancelled() && needs.publish.result == 'success' }}
     uses: ./.github/workflows/verify.yaml
     with:
       tag: ${{ github.ref_name }}

@@ -88,3 +88,8 @@ are missing:
   - It checks that `breve --version` names the version, then runs `check`,
     conversions to MIDI and MusicXML and a PDF render.
   - It can be run by hand for any version (`-f tag=v0.1.1`).
+- **Fix, at `v0.2.0`:** `verify` was skipped. A job without an `if:` is
+  skipped when any job before it was, and `test` is skipped whenever CI had
+  passed. `verify` now runs when `publish` succeeded and the run was not
+  cancelled, as `publish` itself does. `v0.2.0` was verified by hand.
+
