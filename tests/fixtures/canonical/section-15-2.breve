@@ -1,6 +1,6 @@
 bar 12 key=D meter=4/4
 Vn: D5/1
-Vn dyn: @1 p cresc( @3 cresc) dim(
+Vn dyn: @1 <p> cresc( @3 cresc) dim(
 
 bar 13
 Vn: R

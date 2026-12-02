@@ -1,5 +1,5 @@
 % report: 2 × metronome (bars 1, 2 on P1)
-breve 0.1
+breve 0.2
 
 instrument P1 name="P1" clef=treble
 

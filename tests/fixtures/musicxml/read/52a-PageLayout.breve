@@ -1,7 +1,7 @@
 % report: 2 layout elements not kept
 % break: system before bar 3
 % break: page before bar 5
-breve 0.1
+breve 0.2
 title "Layout options"
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble

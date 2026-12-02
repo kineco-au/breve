@@ -1,4 +1,4 @@
-breve 0.1
+breve 0.2
 title "Invention No. 5 in E-flat major, BWV 776"
 composer "Johann Sebastian Bach"
 
@@ -6,8 +6,8 @@ instrument Harpsichord name="Harpsichord" staves=R,L clef=treble,bass
 
 bar 1 key=Eb meter=4/4
 tempo: @1 tempo=105
-Harpsichord.R: r/8 ffff Eb4/16 D4 Eb4/8 F4 G4/4 Ab4
-Harpsichord.L: ffff Eb3/4 Eb2 r/16 Eb4 D4 Eb4 C4 D4 Bb3 C4
+Harpsichord.R: r/8 <ffff> Eb4/16 D4 Eb4/8 F4 G4/4 Ab4
+Harpsichord.L: <ffff> Eb3/4 Eb2 r/16 Eb4 D4 Eb4 C4 D4 Bb3 C4
 
 bar 2
 Harpsichord.R: r/8 F4/16 Eb4 F4/8 G4 Ab4/4 Bb4
@@ -131,5 +131,5 @@ Harpsichord.L: C3/16 F3 Eb3 Db3 C3 C#3 Bb2 C3 F2 Eb3 D3 C3 D3 Eb3 C3 D3
 
 bar 32
 Harpsichord.R v1: Ab5/16 r r [Eb5 F5] F5 r r/8 Eb5/2
-Harpsichord.R v2: ffff G5/8. r/16 F5/4 r/2
+Harpsichord.R v2: <ffff> G5/8. r/16 F5/4 r/2
 Harpsichord.L: Eb3/8 G2 Ab2 Bb2 Eb2/2

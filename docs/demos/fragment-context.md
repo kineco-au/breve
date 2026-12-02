@@ -1,6 +1,6 @@
 # Fragment context: what is in force at a fragment's first bar?
 
-**Decided 2026-11-30: A**, `...` reminders where each belongs: `...f` before a staff's first note, `...tempo=72` at `@1` of the tempo line.
+**Decided 2026-11-30: A**, `...` reminders where each belongs: `...<f>` before a staff's first note, `...tempo=72` at `@1` of the tempo line.
 
 A read of bars 10–11 of a score. Earlier bars set the tempo (72) and the
 violin's dynamic (f); nothing in bars 10–11 repeats them. A fragment already
@@ -17,12 +17,12 @@ My recommendation is A.
 
 ## A — `...` reminders where each belongs
 
-`...f` before the violin's first note and `...tempo=72` at `@1` of the tempo line: the same `...` that already marks a span continued from before (`...cresc(`), so one sign means "in force from before the fragment". Each reminder sits on the line it belongs to.
+`...<f>` before the violin's first note and `...tempo=72` at `@1` of the tempo line: the same `...` that already marks a span continued from before (`...cresc(`), so one sign means "in force from before the fragment". Each reminder sits on the line it belongs to.
 
 ```breve
 bar 10 key=D meter=4/4
 tempo: @1 ...tempo=72
-Vn: <clef=treble> ...f A4/2 B4/4 C#5
+Vn: <clef=treble> ...<f> A4/2 B4/4 C#5
 
 bar 11 barline=final
 Vn: D5/1

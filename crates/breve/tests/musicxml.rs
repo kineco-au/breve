@@ -114,7 +114,7 @@ fn has(doc: &str, needle: &str) -> bool {
 #[test]
 fn divisions_cover_tuplets_and_voices_number_by_staff() {
     let doc = written(concat!(
-        "breve 0.1\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n",
+        "breve 0.2\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n",
         "bar 1 key=C meter=2/4\n",
         "Pf.R v1: 3{C5/8 D5 E5} F5/4\n",
         "Pf.R v2: C4/2\n",
@@ -135,7 +135,7 @@ fn divisions_cover_tuplets_and_voices_number_by_staff() {
 #[test]
 fn transposing_parts_are_written_at_written_pitch() {
     let doc = written(concat!(
-        "breve 0.1\ninstrument Bcl name=\"Bass Clarinet\" clef=treble sounds=-M9\n",
+        "breve 0.2\ninstrument Bcl name=\"Bass Clarinet\" clef=treble sounds=-M9\n",
         "bar 1 key=Bb meter=4/4\nBcl: Bb2/1\n",
     ));
     for needle in [
@@ -184,7 +184,7 @@ fn movements_are_joined_in_one_file() {
 
 #[test]
 fn reminders_are_words_and_a_bracketed_metronome() {
-    let doc = written("bar 10 key=C meter=4/4\ntempo: @1 ...tempo=72\nVn: ...f C5/2 D5\n");
+    let doc = written("bar 10 key=C meter=4/4\ntempo: @1 ...tempo=72\nVn: ...<f> C5/2 D5\n");
     assert!(has(&doc, ">(f)</words>"), "{doc}");
     assert!(
         !doc.contains("<dynamics"),
@@ -198,6 +198,6 @@ fn reminders_are_words_and_a_bracketed_metronome() {
         "{doc}"
     );
     assert!(has(&doc, r#"<sound tempo="72"/>"#), "{doc}");
-    let restated = written("bar 10 key=C meter=4/4\nVn: f C5/2 D5\n");
+    let restated = written("bar 10 key=C meter=4/4\nVn: <f> C5/2 D5\n");
     assert!(restated.contains("<dynamics") && !restated.contains("(f)"));
 }

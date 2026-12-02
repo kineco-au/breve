@@ -286,7 +286,7 @@ fn repeats_and_jumps_unfold_as_the_demos_say() {
 #[test]
 fn endings_take_their_passes() {
     let score = breve::parse(concat!(
-        "breve 0.1\ninstrument Vn name=\"Violin\"\n",
+        "breve 0.2\ninstrument Vn name=\"Violin\"\n",
         "bar 1 key=C meter=4/4 repeat=start\nVn: C5/1\n",
         "bar 2 exit=fine\nVn: C5/1\n",
         "bar 3 repeat=end passes=1-4\nVn: C5/1\n",
@@ -307,7 +307,7 @@ fn endings_take_their_passes() {
 
 #[test]
 fn movements_play_one_after_another() {
-    let text = "breve 0.1\ninstrument Vn name=\"Violin\"\n\nmovement 1\n\nbar 1 key=C meter=4/4 repeat=start\nVn: C5/1\n\nbar 2 repeat=end\nVn: D5/1\n\nmovement 2\n\nbar 1 key=C meter=4/4\nVn: E5/1\n\nbar 2 repeat=end\nVn: F5/1\n";
+    let text = "breve 0.2\ninstrument Vn name=\"Violin\"\n\nmovement 1\n\nbar 1 key=C meter=4/4 repeat=start\nVn: C5/1\n\nbar 2 repeat=end\nVn: D5/1\n\nmovement 2\n\nbar 1 key=C meter=4/4\nVn: E5/1\n\nbar 2 repeat=end\nVn: F5/1\n";
     let score = breve::parse(text).unwrap();
     assert_eq!(
         score.play_order(),

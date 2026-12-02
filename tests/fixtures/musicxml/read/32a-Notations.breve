@@ -10,7 +10,7 @@
 % break: system before bar 19
 % break: system before bar 21
 % break: system before bar 23
-breve 0.1
+breve 0.2
 
 instrument P1 name="P1" clef=treble
 

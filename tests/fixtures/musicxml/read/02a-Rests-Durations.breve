@@ -1,6 +1,6 @@
 % report: 8 × note type longer than a whole note (bars 4, 5 on MusicXMLPart); 8 × note length Breve cannot write (bars 4, 5 on MusicXMLPart); 7 × gap Breve cannot spell (bars 4, 5); 1 × a voice's bar Breve cannot spell, read as a whole-bar rest (bar 5 on MusicXMLPart); 1 layout element not kept
 % break: system before bar 5
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

@@ -1,5 +1,5 @@
 % report: 3 × a voice's bar Breve cannot spell, read as a whole-bar rest (bars 10, 14, 16 on MusicXMLPart); 8 layout elements not kept
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part"
 

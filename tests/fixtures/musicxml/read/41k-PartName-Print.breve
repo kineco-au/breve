@@ -1,6 +1,6 @@
 % report: 2 layout elements not kept
 % break: system before bar 2
-breve 0.1
+breve 0.2
 
 instrument P1 name="P1"
 

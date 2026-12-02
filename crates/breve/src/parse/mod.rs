@@ -131,6 +131,12 @@ pub enum ErrorKind {
     MissingMeter,
     /// A dynamic, text or leading `~` with no event after it on its line.
     NothingToStart,
+    /// A dynamic written as a bare word, the form before Breve 0.2: `f` for
+    /// `<f>`.
+    BareDynamic {
+        found: String,
+        write: String,
+    },
     /// An instrument's `clef=` list does not match its staves.
     ClefCount {
         staves: usize,
@@ -256,6 +262,12 @@ impl fmt::Display for ErrorKind {
             ErrorKind::MissingDuration => f.write_str("the first event on a line needs a duration"),
             ErrorKind::MissingKey => f.write_str("the first bar must give key="),
             ErrorKind::MissingMeter => f.write_str("the first bar must give meter="),
+            ErrorKind::BareDynamic { found, write } => {
+                write!(
+                    f,
+                    "a dynamic is written in angle brackets: {write}, not {found}"
+                )
+            }
             ErrorKind::NothingToStart => {
                 f.write_str("a dynamic, text, change or leading ~ with no event after it")
             }

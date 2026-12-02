@@ -427,7 +427,7 @@ pub fn realize(plan: &Plan) -> Realized {
     let fragment = !plan.header;
     if plan.header {
         b.header(Header {
-            version: "0.1".into(),
+            version: breve::language_version().into(),
             title: Some("Generated \"test\"".into()),
             composer: None,
             extensions: if plan.instruments[0] {

@@ -1,5 +1,5 @@
 % report: 1 × barline in the middle of a measure (bar 1 on P1)
-breve 0.1
+breve 0.2
 
 instrument P1 name="P1"
 

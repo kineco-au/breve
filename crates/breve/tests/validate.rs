@@ -269,7 +269,7 @@ fn every_error_in_a_document_is_reported() {
 
 #[test]
 fn header_errors_have_no_bar() {
-    let e = &parse("breve 0.1\ninstrument vn \"Violin\"\n").unwrap_err()[0];
+    let e = &parse("breve 0.2\ninstrument vn \"Violin\"\n").unwrap_err()[0];
     assert_eq!((e.bar, e.token.as_str()), (None, "vn"));
     assert!(e.to_string().starts_with("2:12: expected a name"));
 }

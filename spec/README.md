@@ -13,7 +13,7 @@ repository.
 
 ## Versions
 
-A document states the version it is written in on its first line, `breve 0.1`.
+A document states the version it is written in on its first line, `breve 0.2`.
 The version changes when the language does, not when an implementation does:
 
 - **0.x** — the language is still being designed; any version may change what
@@ -22,7 +22,8 @@ The version changes when the language does, not when an implementation does:
   document stays valid with the same meaning. Only a major version may change
   or remove something.
 
-The current version is **0.1**, unreleased.
+The current version is **0.2**, unreleased. Version 0.1 was implemented by
+Breve 0.1.0 and 0.1.1.
 
 ## Conformance
 
@@ -36,4 +37,5 @@ must raise.
 
 The specification is licensed under the Creative Commons Attribution 4.0
 International licence ([`LICENSE`](LICENSE)), so that anyone may implement,
-quote and adapt it. The code in the rest of the repository is MIT licensed.
+quote and adapt it. The code in the rest of the repository is licensed under the Apache License
+2.0.

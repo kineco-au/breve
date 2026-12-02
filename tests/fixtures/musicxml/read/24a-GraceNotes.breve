@@ -1,5 +1,5 @@
 % report: 3 × slur across voices or on grace notes (bars 1, 2 on MusicXMLPart); 1 × grace notes at the end of a measure (bar 2 on MusicXMLPart); 8 layout elements not kept
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

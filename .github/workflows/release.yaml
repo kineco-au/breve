@@ -199,7 +199,7 @@ jobs:
           cp -r "$v/share/verovio" "$o/share/verovio"
           cp "$v/share/doc/verovio/"* "$o/share/doc/verovio/"
           echo https://github.com/rism-digital/verovio > "$o/share/doc/verovio/SOURCE"
-          cp LICENSE "$o/share/doc/breve/"
+          cp LICENSE NOTICE "$o/share/doc/breve/"
           cargo pkgid -p breve-cli | sed 's/.*[#@]//' > "$o/VERSION"
           tar -czf out/package/breve-macos-universal.tar.gz -C "$o" .
 

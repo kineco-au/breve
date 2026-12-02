@@ -1,13 +1,13 @@
-breve 0.1
+breve 0.2
 
 instrument Piano name="Piano" staves=R,L clef=treble,bass
 
 bar 1 key=C meter=4/4
 tempo: @1 tempo=72
-Piano.R: mp [C5 E5 G5]/2 [D5 F5 A5]/2
-Piano.L: mp ped( C3/2 G2/2 ped)
+Piano.R: <mp> [C5 E5 G5]/2 [D5 F5 A5]/2
+Piano.L: <mp> ped( C3/2 G2/2 ped)
 
 bar 2
 Piano.R v1: E5/2 D5/2
-Piano.R v2: mp C5/4 B4/4 G4/4 r/4
+Piano.R v2: <mp> C5/4 B4/4 G4/4 r/4
 Piano.L: C3/1

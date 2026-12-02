@@ -18,13 +18,12 @@ pub(crate) const LINE_TYPES: &[&str] = &[
 
 /// Lowercase words that start a note-line item.
 pub(crate) const NOTE_WORDS: &[&str] = &[
-    "r", "s", "cresc(", "dim(", "tr(", "8va(", "8vb(", "ped(", "trem{", "pppp", "ppp", "pp", "p",
-    "mp", "mf", "f", "ff", "fff", "ffff", "fp", "sf", "sfz", "fz", "rfz",
+    "r", "s", "cresc(", "dim(", "tr(", "8va(", "8vb(", "ped(", "trem{",
 ];
 
 pub(crate) const DYN_WORDS: &[&str] = &[
-    "cresc(", "dim(", "pppp", "ppp", "pp", "p", "mp", "mf", "f", "ff", "fff", "ffff", "fp", "sf",
-    "sfz", "fz", "rfz",
+    "cresc(", "dim(", "<pppp>", "<ppp>", "<pp>", "<p>", "<mp>", "<mf>", "<f>", "<ff>", "<fff>",
+    "<ffff>", "<fp>", "<sf>", "<sfz>", "<fz>", "<rfz>",
 ];
 
 pub(crate) const TEMPO_WORDS: &[&str] = &["tempo=", "a-tempo", "rit(", "accel(", "!ferm"];
@@ -33,8 +32,23 @@ pub(crate) const TEMPO_MARKS: &[&str] = &["!ferm"];
 
 pub(crate) const CONNECTORS: &[&str] = &["~", "~gliss", "~port"];
 
-/// What `<…>` accepts in a note line (section 14).
+/// What `<…>` accepts in a note line: the dynamics, then the changes (section 14).
 pub(crate) const MARKERS: &[&str] = &[
+    "pppp",
+    "ppp",
+    "pp",
+    "p",
+    "mp",
+    "mf",
+    "f",
+    "ff",
+    "fff",
+    "ffff",
+    "fp",
+    "sf",
+    "sfz",
+    "fz",
+    "rfz",
     "clef=treble",
     "clef=bass",
     "clef=alto",
@@ -137,15 +151,17 @@ mod tests {
         assert_eq!(suggest("crecs", NOTE_WORDS), Some("cresc("));
         assert_eq!(suggest("", Mark::NAMES), None);
         assert_eq!(suggest("x", NOTE_WORDS), None);
-        assert_eq!(suggest("fzz", NOTE_WORDS), Some("fz"));
-        assert_eq!(suggest("mmp", NOTE_WORDS), Some("mp"));
+        assert_eq!(suggest("fzz", MARKERS), Some("fz"));
+        assert_eq!(suggest("mmp", MARKERS), Some("mp"));
         assert_eq!(within("min7", Quality::NAMES, 2), Some("m7"));
     }
 
     #[test]
     fn word_lists_hold_every_dynamic() {
         for d in Dynamic::NAMES {
-            assert!(NOTE_WORDS.contains(d) && DYN_WORDS.contains(d), "{d}");
+            assert!(MARKERS.contains(d), "{d}");
+            assert!(DYN_WORDS.contains(&format!("<{d}>").as_str()), "{d}");
+            assert!(!NOTE_WORDS.contains(d), "{d}");
         }
     }
 }

@@ -63,7 +63,7 @@ fn generated_scores_cover_every_construct() {
         let text = print(&score).unwrap();
         let reminded = breve::model::Dynamic::ALL
             .iter()
-            .any(|d| text.contains(&format!(" ...{} ", d.name())));
+            .any(|d| text.contains(&format!(" ...<{}> ", d.name())));
         let checks: [(&str, bool); 32] = [
             ("dynamic reminder", reminded),
             ("tempo reminder", text.contains("...tempo=")),

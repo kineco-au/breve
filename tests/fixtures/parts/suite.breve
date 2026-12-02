@@ -1,4 +1,4 @@
-breve 0.1
+breve 0.2
 title "Suite"
 composer "A. Composer"
 
@@ -10,7 +10,7 @@ group Vn Vc
 bar 1 key=C meter=4/4
 tempo: @1 tempo=96
 Fl: E5/2 G5
-Vn: mf C5/4 D5 E5 F5
+Vn: <mf> C5/4 D5 E5 F5
 Vc: C3/1
 
 bar 2

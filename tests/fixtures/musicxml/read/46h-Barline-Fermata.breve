@@ -1,5 +1,5 @@
 % report: 2 × sign on a barline (bars 1, 2 on MusicXMLPart)
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

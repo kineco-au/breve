@@ -1,5 +1,5 @@
 % report: 3 × syllable on a grace note or a note tied into
-breve 0.1
+breve 0.2
 
 instrument P1 name="P1" clef=treble
 

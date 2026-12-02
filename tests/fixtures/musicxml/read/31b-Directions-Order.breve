@@ -1,5 +1,5 @@
 % report: 1 layout element not kept
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 
@@ -8,4 +8,4 @@ tempo: @1.5 tempo=56
 MusicXMLPart: ^"Lento" C4/1
 
 bar 2 barline=final
-MusicXMLPart: dim( f C4/1 dim)
+MusicXMLPart: dim( <f> C4/1 dim)

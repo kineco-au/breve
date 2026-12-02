@@ -1,5 +1,5 @@
 % report: 2 × accidental-mark (bar 6 on MusicXMLPart); 2 × grouping (bar 18 on MusicXMLPart); 4 × technical (bars 20, 21 on MusicXMLPart); 2 × octave shift other than 8 (bar 9 on MusicXMLPart); 10 × bracket (bars 10, 11, 12, 13, 14 on MusicXMLPart); 1 × pedal change (bar 22 on MusicXMLPart); 2 layout elements not kept
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

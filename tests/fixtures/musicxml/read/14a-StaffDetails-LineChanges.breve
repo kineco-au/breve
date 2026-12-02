@@ -1,5 +1,5 @@
 % report: 5 × staff-details (bars 1, 1, 2, 3, 4 on Part1, Part2); 2 layout elements not kept
-breve 0.1
+breve 0.2
 
 instrument Part1 name="Part 1"
 instrument Part2 name="Part 2"

@@ -1,10 +1,10 @@
-breve 0.1
+breve 0.2
 
 instrument Cello name="Cello" clef=bass
 
 bar 0 key=D meter=3/4 len=1/4
 tempo: @1 tempo=60
-Cello: p A2/4
+Cello: <p> A2/4
 
 bar 1
 Cello: D3/2.

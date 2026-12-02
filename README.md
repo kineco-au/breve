@@ -8,7 +8,7 @@ A plain-text music notation for people and AI agents, with a library and command
 ```
 bar 9 key=D meter=4/4
 tempo: @1 tempo=72 "Andante"
-Vn: mp "dolce" A4/2!tr B4/4!turn C#5
+Vn: <mp> "dolce" A4/2!tr B4/4!turn C#5
 Pf.R: [D4 F#4 A4]/2 [D4 G4 B4]
 Pf.L: D3/2 B2
 ```
@@ -26,7 +26,7 @@ Pf.L: D3/2 B2
 2. Write a score, `hello.breve`:
 
     ```
-    breve 0.1
+    breve 0.2
     title "Hello"
 
     instrument Pf name="Piano" clef=treble
@@ -47,6 +47,12 @@ Pf.L: D3/2 B2
     breve convert hello.breve hello.mid --from breve --to midi           # MIDI, to play
     breve convert hello.breve hello.musicxml --from breve --to musicxml # for other notation programs
     breve render hello.breve hello.pdf --from breve --to pdf             # engraved notation
+    ```
+
+4. Or edit it in your browser, with the score drawn beside the markup:
+
+    ```sh
+    breve serve hello.breve                  # opens the page; it redraws as you type, Save writes, Export PDF saves a PDF; Ctrl-C stops
     ```
 
 From here:
@@ -106,7 +112,7 @@ Keep the score in a shell variable:
 
 ```sh
 score=$(cat <<'EOF'
-breve 0.1
+breve 0.2
 title "Sketch"
 
 instrument Vn name="Violin" clef=treble
@@ -114,7 +120,7 @@ instrument Vc name="Cello" clef=bass
 
 bar 1 key=C meter=4/4
 tempo: @1 tempo=96 "Moderato"
-Vn: mf E5/4 D5 C5 D5
+Vn: <mf> E5/4 D5 C5 D5
 Vc: C3/2 G2
 
 bar 2
@@ -267,7 +273,7 @@ is the only thing to install. The rules for contributors and agents are in
 | ------------------------------------ | -------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [The language](spec/README.md)       | The Breve specification, versioned and licensed on its own, independent of any program                         | Draft 0.1                                                                                                                                                                                          |
 | The library, `crates/breve`          | Parses and validates Breve, prints it in canonical form, spells lengths as written values, and converts scores | Parser, validation, printer, spelling, MEI output, MusicXML both ways ([`docs/musicxml.md`](docs/musicxml.md)) and MIDI both ways ([`docs/midi.md`](docs/midi.md)) built; other converters planned |
-| The command line, `crates/breve-cli` | `breve check`, `convert`, `bars`, `edit` and `render` ([`docs/cli/`](docs/cli/README.md))                      | Built (`render` runs `breve-render`)                                                                                                                                                               |
+| The command line, `crates/breve-cli` | `breve check`, `convert`, `bars`, `edit`, `render` and `serve` ([`docs/cli/`](docs/cli/README.md))                      | Built (`render` runs `breve-render`)                                                                                                                                                               |
 | Rendering, `crates/breve-render`     | Breve and MEI as SVG and PDF through Verovio ([`docs/rendering.md`](docs/rendering.md))                        | Built                                                                                                                                                                                              |
 | WebAssembly, `crates/breve-wasm`     | The library for browsers and Node                                                                              | Skeleton                                                                                                                                                                                           |
 
@@ -311,13 +317,22 @@ changes.
 `breve` (`crates/breve-cli`) checks and converts scores and needs only the library.
 `breve-render` (`crates/breve-render`) renders to SVG and PDF and needs
 Verovio's `libverovio.so` and its resources, as the dev image has; `breve
-render` runs it from the `PATH`. Both build with `cargo run-script build`, and
-run inside the dev container:
+render` runs it from the `PATH`.
+
+The `cli` service runs this checkout's `breve`, with `breve-render` beside it.
+It builds both in release mode first (`cli-build`, quick once built), and
+paths are the checkout's:
 
 ```sh
-docker compose run --rm dev cargo run -p breve-cli -- check score.breve
-docker compose run --rm dev cargo run -p breve-render --bin breve-render -- score.breve score.pdf --from breve --to pdf
+docker compose run --rm cli check library/bach-invention-5.breve
+docker compose run --rm cli render library/bach-invention-5.breve out/bach.pdf --from breve --to pdf
+docker compose run --rm --service-ports cli serve library/bach-invention-5.breve
 ```
+
+- **`serve`** needs `--service-ports`. Then open http://127.0.0.1:8090/ on
+  this machine. The port is published on the host's `127.0.0.1` only.
+- **Piping** into a command needs `-T`, so that no terminal is attached:
+  `echo "$score" | docker compose run --rm -T cli check -`.
 
 Commands, options and exit codes are in [`docs/cli/`](docs/cli/README.md).
 
@@ -400,8 +415,10 @@ then runs the `check` and `test` scripts in it, as they run locally.
 
 ## Licence
 
-The code is MIT licensed; see [`LICENSE`](LICENSE). The language specification
-in `spec/` is licensed under CC BY 4.0; see [`spec/LICENSE`](spec/LICENSE).
+The code is licensed under the Apache License 2.0; see [`LICENSE`](LICENSE)
+and [`NOTICE`](NOTICE). Releases 0.1.0 and 0.1.1 were MIT licensed.
+The language specification in `spec/` is licensed under CC BY 4.0; see
+[`spec/LICENSE`](spec/LICENSE).
 
 Rendering uses [Verovio](https://www.verovio.org), which is LGPL-3.0. It is not
 part of this repository: it is built from its own source in the dev image and

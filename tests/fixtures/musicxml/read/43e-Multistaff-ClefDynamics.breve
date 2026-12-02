@@ -1,11 +1,11 @@
 % report: 1 × C clef (bar 3 on MusicXMLPart)
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" staves=R,L clef=treble,bass
 
 bar 1 key=C meter=4/4
-MusicXMLPart.R: ffff C5/4 B4 A4 G4
-MusicXMLPart.R dyn: @4.125 p
+MusicXMLPart.R: <ffff> C5/4 B4 A4 G4
+MusicXMLPart.R dyn: @4.125 <p>
 MusicXMLPart.L: cresc( A2/4 B2 cresc) C3 D3
 
 bar 2 key=D

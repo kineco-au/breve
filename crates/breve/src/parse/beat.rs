@@ -245,6 +245,16 @@ pub(crate) fn dyn_line(c: &mut Cursor) -> Result<Vec<Group<DynItem>>, ParseError
                 Err(continued_expected(c, col))
             };
         }
+        if c.eat('<') {
+            let w = c.take_while(|ch| ch.is_ascii_lowercase());
+            return match (w.parse::<Dynamic>(), c.eat('>')) {
+                (Ok(d), true) => Ok(DynItem::Dynamic(d)),
+                _ => Err(c.error_at(
+                    col,
+                    ErrorKind::unknown("dynamic", &format!("<{w}>"), DYN_WORDS),
+                )),
+            };
+        }
         let w = c.take_while(|ch| ch.is_ascii_lowercase());
         match w.as_str() {
             "cresc" => paren(
@@ -257,17 +267,24 @@ pub(crate) fn dyn_line(c: &mut Cursor) -> Result<Vec<Group<DynItem>>, ParseError
                 DynItem::Open(SpanKind::Dim),
                 DynItem::Close(SpanKind::Dim),
             ),
-            _ => w.parse::<Dynamic>().map(DynItem::Dynamic).map_err(|_| {
+            _ if w.parse::<Dynamic>().is_ok() => Err(c.error_at(
+                col,
+                ErrorKind::BareDynamic {
+                    write: format!("<{w}>"),
+                    found: w,
+                },
+            )),
+            _ => {
                 let word = if w.is_empty() {
                     c.rest_of_token()
                 } else {
                     w.clone()
                 };
-                c.error_at(
+                Err(c.error_at(
                     col,
                     ErrorKind::unknown("dynamic or hairpin", &word, DYN_WORDS),
-                )
-            }),
+                ))
+            }
         }
     })
 }
@@ -349,13 +366,18 @@ mod tests {
 
     #[test]
     fn dyn_lines() {
-        let g = dyn_line(&mut Cursor::new("@1 p cresc(  @3 cresc) dim(", 1)).unwrap();
+        let g = dyn_line(&mut Cursor::new("@1 <p> cresc(  @3 cresc) dim(", 1)).unwrap();
         assert!(matches!(g[0].items[0].0, DynItem::Dynamic(Dynamic::P)));
         assert!(matches!(g[0].items[1].0, DynItem::Open(SpanKind::Cresc)));
         assert!(matches!(g[1].items[0].0, DynItem::Close(SpanKind::Cresc)));
         assert!(matches!(g[1].items[1].0, DynItem::Open(SpanKind::Dim)));
         assert!(dyn_line(&mut Cursor::new("@1 loud", 1)).is_err());
-        let g = dyn_line(&mut Cursor::new("@1 ...dim( p", 1)).unwrap();
+        assert!(dyn_line(&mut Cursor::new("@1 <loud>", 1)).is_err());
+        assert!(matches!(
+            dyn_line(&mut Cursor::new("@1 p", 1)).unwrap_err().kind,
+            ErrorKind::BareDynamic { ref write, .. } if write == "<p>"
+        ));
+        let g = dyn_line(&mut Cursor::new("@1 ...dim( <p>", 1)).unwrap();
         assert!(matches!(g[0].items[0].0, DynItem::Continued(SpanKind::Dim)));
         assert!(dyn_line(&mut Cursor::new("@1 ...dim)", 1)).is_err());
         let g = tempo(&mut Cursor::new("@1 ...rit( to=56 @3 rit)", 1)).unwrap();

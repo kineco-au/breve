@@ -1,5 +1,5 @@
 % report: 7 × harmony of an unknown kind (bars 3, 4, 7, 8 on P1)
-breve 0.1
+breve 0.2
 
 instrument P1 name="P1" clef=treble
 

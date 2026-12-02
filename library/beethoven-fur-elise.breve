@@ -1,4 +1,4 @@
-breve 0.1
+breve 0.2
 title "Für Elise, WoO 59"
 composer "Ludwig van Beethoven"
 
@@ -6,12 +6,12 @@ instrument Piano name="Acoustic Grand Piano" staves=R,L clef=treble,bass
 
 bar 1 key=Am meter=3/8
 tempo: @1 tempo=72
-Piano.R: mp E5/16 Eb5 E5 Eb5 E5 B4
+Piano.R: <mp> E5/16 Eb5 E5 Eb5 E5 B4
 Piano.L: R
 
 bar 2
 Piano.R: D5/16 C5 A4/8 r/16 C4
-Piano.L: r/8 mp A2/16 E3 A3 r
+Piano.L: r/8 <mp> A2/16 E3 A3 r
 
 bar 3
 Piano.R: E4/16 A4 B4/8 r/16 E4
@@ -103,7 +103,7 @@ Piano.L: A2/16 E3 A3 [A#3 C4] [A3 C4] [G3 Bb3 C4]
 
 bar 25
 Piano.R v1: C5/4 F5/8
-Piano.R v2: mp [F4 A4]/16 r r/4
+Piano.R v2: <mp> [F4 A4]/16 r r/4
 Piano.L: F3/16 A3 C4 A3 C4 A3
 
 bar 26

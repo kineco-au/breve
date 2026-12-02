@@ -3,6 +3,8 @@ use std::process::{Command, ExitCode};
 
 use clap::{Parser, Subcommand};
 
+mod serve;
+
 #[derive(Parser)]
 #[command(
     name = "breve",
@@ -128,6 +130,32 @@ Exits 0 when written, 1 when the file does not read or an edit is refused, and 2
         #[command(subcommand)]
         edit: Option<EditCommand>,
     },
+    /// Open a score in the browser, to edit its markup beside its drawing.
+    #[command(
+        long_about = "Open a Breve file in the browser, to edit its markup beside its drawing.
+
+Serves one page on 127.0.0.1 (or --address), prints its URL on standard output, and opens it in the browser. The page shows the markup and the score drawn as SVG. The drawing follows the markup as it is typed, and its errors are listed as they appear; the file is written only by Save, and not while the markup has errors. Export PDF saves the markup as it stands as a PDF, through the browser's save dialog where it has one. Ctrl-C stops the server.
+
+Drawing runs `breve-render` from the PATH, as `breve render` does. Without it, the markup can still be edited and saved.
+
+Only requests to the printed address are answered, and saves from other sites are refused.",
+        after_long_help = "Exits 0 when stopped, and 2 when FILE cannot be read or the port cannot be used."
+    )]
+    Serve {
+        /// The Breve file to edit.
+        file: String,
+        /// The address to listen on. Another than 127.0.0.1 can expose the
+        /// file to the network: it is for a container, whose port is published
+        /// to the host's 127.0.0.1.
+        #[arg(long, env = "BREVE_SERVE_ADDRESS", default_value = "127.0.0.1")]
+        address: std::net::IpAddr,
+        /// The port to listen on; 0 picks a free one.
+        #[arg(long, env = "BREVE_SERVE_PORT", default_value_t = 0)]
+        port: u16,
+        /// Print the URL without opening the browser.
+        #[arg(long)]
+        no_open: bool,
+    },
     /// Render to SVG or PDF, through `breve-render`.
     #[command(
         disable_help_flag = true,
@@ -195,6 +223,12 @@ fn main() -> ExitCode {
     let cli = Cli::parse();
     ExitCode::from(match cli.command {
         Some(Commands::Check { file, json }) => check(&file, json),
+        Some(Commands::Serve {
+            file,
+            address,
+            port,
+            no_open,
+        }) => serve::serve(&file, address, port, !no_open),
         Some(Commands::Render { args }) => render(&args),
         Some(Commands::Bars {
             file,
@@ -729,7 +763,7 @@ mod tests {
     fn version_names_tool_and_language() {
         assert_eq!(
             version_text(),
-            format!("{} (Breve 0.1)", env!("CARGO_PKG_VERSION"))
+            format!("{} (Breve 0.2)", env!("CARGO_PKG_VERSION"))
         );
     }
 

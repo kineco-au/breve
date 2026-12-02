@@ -1,4 +1,4 @@
-breve 0.1
+breve 0.2
 title "Symphony No. 7 in A major, Op. 92: II. Allegretto"
 composer "Ludwig van Beethoven"
 
@@ -18,10 +18,10 @@ instrument Contrabass name="Contrabass" clef=bass
 bar 1 key=Am meter=2/4
 tempo: @1 tempo=76
 Flute: R
-Oboe: ffff [C5 E5]/2~
-Clarinet: ffff [E5 A5]/2~
-Bassoon: ffff [A3 C4]/2~
-Horn: ffff [E4 E5]/2~
+Oboe: <ffff> [C5 E5]/2~
+Clarinet: <ffff> [E5 A5]/2~
+Bassoon: <ffff> [A3 C4]/2~
+Horn: <ffff> [E4 E5]/2~
 Horn2: R
 Timpani: R
 Violin: R
@@ -54,9 +54,9 @@ Horn2: R
 Timpani: R
 Violin: R
 Violin2: R
-Viola: ffff E3/4 E3/8 E3
-Cello: ffff C3/4 C3/8 C3
-Contrabass: ffff A2/4 A2/8 A2
+Viola: <ffff> E3/4 E3/8 E3
+Cello: <ffff> C3/4 C3/8 C3
+Contrabass: <ffff> A2/4 A2/8 A2
 
 bar 4
 Flute: R
@@ -389,7 +389,7 @@ Horn: R
 Horn2: R
 Timpani: R
 Violin: R
-Violin2: ffff E4/4 E4/8 E4
+Violin2: <ffff> E4/4 E4/8 E4
 Viola: C4/2
 Cello: C4/2
 Contrabass: r/4 A2/8 A2
@@ -419,9 +419,9 @@ Timpani: R
 Violin: R
 Violin2: E4/4 E4/8 E4
 Viola v1: D4/4. C4/16 B3
-Viola v2: ffff C4/16 r r/8 r/4
+Viola v2: <ffff> C4/16 r r/8 r/4
 Cello v1: D4/4. C4/16 B3
-Cello v2: ffff C4/16 r r/8 r/4
+Cello v2: <ffff> C4/16 r r/8 r/4
 Contrabass: r/4 E2/8 E2
 
 bar 30
@@ -738,7 +738,7 @@ Bassoon: R
 Horn: R
 Horn2: R
 Timpani: R
-Violin: ffff E5/4 E5/8 E5
+Violin: <ffff> E5/4 E5/8 E5
 Violin2: C5/2
 Viola: r/8 A3 C4 E3
 Cello: r/8 A3 C4 E3
@@ -768,7 +768,7 @@ Horn2: R
 Timpani: R
 Violin: E5/4 E5/8 E5
 Violin2 v1: D5/4. C5/16 B4
-Violin2 v2: ffff C5/16 r r/8 r/4
+Violin2 v2: <ffff> C5/16 r r/8 r/4
 Viola: r/8 G#3 B3 E3
 Cello: r/8 G#3 B3 E3
 Contrabass: E2/4 r/8 E3
@@ -1045,7 +1045,7 @@ Cello: r/8 B3 E4 E3
 Contrabass: G#2/4 r/8 G#3
 
 bar 73
-Flute: r/4 ffff G#5
+Flute: r/4 <ffff> G#5
 Oboe: r/4 [B4 E5]
 Clarinet: R
 Bassoon: r/4 [B3 D4]
@@ -1079,8 +1079,8 @@ Oboe: E5/4 E5/8 E5
 Clarinet: [E6 E7]/4 [E6 E7]/8 [E6 E7]
 Bassoon: [E3 E4]/4 [E3 E4]/8 [E3 E4]
 Horn: [E4 E5]/4 [E4 E5]/8 [E4 E5]
-Horn2: ffff [E4 E5]/4 r
-Timpani: ffff A2/4 r
+Horn2: <ffff> [E4 E5]/4 r
+Timpani: <ffff> A2/4 r
 Violin: C6/2
 Violin2: r/8 A4 C5 E4
 Viola: 3{r/8 A3 C4} E3/4
@@ -1110,7 +1110,7 @@ Horn: [E4 E5]/4 [E4 E5]/8 [E4 E5]
 Horn2: B5/4 r
 Timpani: E3/4 r
 Violin v1: D6/4. C6/16 B5
-Violin v2: ffff C6/16 r r/8 r/4
+Violin v2: <ffff> C6/16 r r/8 r/4
 Violin2: r/8 B4 D5 G#4
 Viola: 3{r/8 G#3 B3} E3/4
 Cello: 3{E2/8 G#3 B3} E2/4
@@ -1757,9 +1757,9 @@ Contrabass: E3/4 E4/8 E4
 bar 123
 Flute: R
 Oboe v1: E5/2~
-Oboe v2: ffff A#4/2
+Oboe v2: <ffff> A#4/2
 Clarinet v1: E6/2~
-Clarinet v2: ffff A#5/2
+Clarinet v2: <ffff> A#5/2
 Bassoon: Bb3/2
 Horn: E5/2~
 Horn2: R
@@ -1824,7 +1824,7 @@ Oboe: R
 Clarinet v1: E6/2~
 Clarinet v2: Bb5/4. G5/8
 Bassoon v1: Bb3/4 E4~
-Bassoon v2: r/4 ffff C#3
+Bassoon v2: r/4 <ffff> C#3
 Horn: E5/2
 Horn2: R
 Timpani: R
@@ -1948,7 +1948,7 @@ Oboe: E5/2~
 Clarinet: R
 Bassoon: Bb3/4 [Bb3 E4]
 Horn v1: E5/2
-Horn v2: r/4 ffff E4
+Horn v2: r/4 <ffff> E4
 Horn2: R
 Timpani: R
 Violin: 3{E5/8 Bb4 G4} 3{E4 Fx4 A#4}
@@ -2191,7 +2191,7 @@ Contrabass: E2/4 E2
 
 bar 152
 Flute v1: D6/4~ 3{D6/8 C6 B5}
-Flute v2: ffff C6/16 r r/8 r/4
+Flute v2: <ffff> C6/16 r r/8 r/4
 Oboe v1: D5/4~ 3{D5/8 C5 B4}
 Oboe v2: C5/16 r r/8 r/4
 Clarinet: R

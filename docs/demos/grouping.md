@@ -15,7 +15,7 @@ My recommendation is A.
 After the instruments, `group Fl Ob` joins instruments with a bracket and `subgroup Vn1 Vn2` with a sub-bracket inside a group: the keyword gives the level and the level gives the symbol, as engraving convention has it. One line per group, the instrument lines unchanged; a subgroup outside a group, and overlapping or non-adjacent groups, are errors. Braces need no line: a multi-staff instrument gets one from `staves=`.
 
 ```breve
-breve 0.1
+breve 0.2
 instrument Fl name="Flute"
 instrument Ob name="Oboe"
 instrument Vn1 name="Violin I"
@@ -45,7 +45,7 @@ Vc: <clef=bass> C3/1
 Groups are declared with a name and kind, nested with `in=`, and each instrument says which group it is in. Reorder-proof, but every instrument line grows, and the shape of the grouping is spread across the header.
 
 ```breve
-breve 0.1
+breve 0.2
 group winds bracket
 group strings bracket
 group violins sub-bracket in=strings
@@ -75,7 +75,7 @@ Vc: <clef=bass> C3/1
 The brackets enclose their instruments, so the nesting is visible as indentation. The clearest picture, but Breve is otherwise one line per statement, with no blocks; this would be the only multi-line construct, and a fragment (no header) never has one to show.
 
 ```breve
-breve 0.1
+breve 0.2
 bracket {
   instrument Fl name="Flute"
   instrument Ob name="Oboe"

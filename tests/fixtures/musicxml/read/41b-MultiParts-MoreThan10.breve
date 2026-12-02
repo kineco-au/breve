@@ -1,5 +1,5 @@
 % report: 1 layout element not kept
-breve 0.1
+breve 0.2
 
 instrument P0 name="P0" clef=treble
 instrument P1 name="P1" clef=treble

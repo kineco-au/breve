@@ -80,7 +80,10 @@ pub struct Root {
 impl Root {
     fn take(s: &str) -> Option<(Root, &str)> {
         let mut chars = s.chars();
-        let step = chars.next().and_then(Step::from_letter)?;
+        let step = chars
+            .next()
+            .map(|c| c.to_ascii_uppercase())
+            .and_then(Step::from_letter)?;
         let rest = chars.as_str();
         Some(match rest.as_bytes().first() {
             Some(b'#') => (Root::with(step, Accidental::Sharp), &rest[1..]),
@@ -228,8 +231,21 @@ mod tests {
 
     #[test]
     fn rejects_unknown_symbols() {
-        for bad in ["", "H7", "Dmin7", "C/", "C/H", "C69", "C7/Bb/F", "c"] {
+        for bad in ["", "H7", "Dmin7", "C/", "C/H", "C69", "C7/Bb/F", "h"] {
             assert!(bad.parse::<ChordSymbol>().is_err(), "{bad}");
+        }
+    }
+
+    #[test]
+    fn roots_and_basses_read_in_either_case() {
+        for (written, printed) in [
+            ("g/b", "G/B"),
+            ("bb7", "Bb7"),
+            ("am", "Am"),
+            ("f#m7b5/c", "F#m7b5/C"),
+            ("c", "C"),
+        ] {
+            assert_eq!(c(written).to_string(), printed, "{written}");
         }
     }
 }

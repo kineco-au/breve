@@ -168,10 +168,10 @@ fn markings_go_to_the_first_and_last_values() {
     let ok = |s: &str| parse(s).unwrap_or_else(|e| panic!("{e:?}"));
     assert_eq!(
         ok(
-            "bar 1 key=C meter=4/4\nFl: r/4 p \"dolce\" cresc( (C5:5/8!acc!ferm~gliss cresc) D5/8)\n"
+            "bar 1 key=C meter=4/4\nFl: r/4 <p> \"dolce\" cresc( (C5:5/8!acc!ferm~gliss cresc) D5/8)\n"
         ),
         ok(
-            "bar 1 key=C meter=4/4\nFl: r/4 p \"dolce\" cresc( (C5/4!acc~ C5/4.!ferm~gliss cresc) D5/8)\n"
+            "bar 1 key=C meter=4/4\nFl: r/4 <p> \"dolce\" cresc( (C5/4!acc~ C5/4.!ferm~gliss cresc) D5/8)\n"
         )
     );
 }

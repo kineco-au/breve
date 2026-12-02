@@ -194,7 +194,7 @@ fn triplets_are_read_unless_turned_off() {
         )],
     );
     let text = body(&read(&bytes));
-    assert!(text.contains("3{mf C5/8 D5 E5} F5/4~ F5/2"), "{text}");
+    assert!(text.contains("3{<mf> C5/8 D5 E5} F5/4~ F5/2"), "{text}");
     let straight = midi::read(
         &bytes,
         &ReadOptions {
@@ -250,7 +250,7 @@ fn a_piano_across_middle_c_is_split() {
         "{text}"
     );
     assert!(
-        text.contains("Keys.R: mf C5/1") && text.contains("Keys.L: mf C3/1"),
+        text.contains("Keys.R: <mf> C5/1") && text.contains("Keys.L: <mf> C3/1"),
         "{text}"
     );
 }
@@ -266,7 +266,7 @@ fn velocities_become_dynamics_where_they_change() {
     ];
     let text = body(&read(&smf(Format::SingleTrack, vec![notes(0, &list)])));
     assert_eq!(
-        text, "Piano: p C5/4 D5 E5/2\nPiano: f F5/1\nPiano: G5/1",
+        text, "Piano: <p> C5/4 D5 E5/2\nPiano: <f> F5/1\nPiano: G5/1",
         "{text}"
     );
 }

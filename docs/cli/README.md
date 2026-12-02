@@ -15,5 +15,6 @@ Two commands: `breve` needs only the library; `breve-render` links Verovio, so i
 | [`breve edit insert`](edit-insert.md) | Insert the content's bars after a bar |
 | [`breve edit delete`](edit-delete.md) | Delete a range of bars |
 | [`breve edit header`](edit-header.md) | Replace the header, keeping every bar |
+| [`breve serve`](serve.md) | Open a score in the browser, to edit its markup beside its drawing |
 | [`breve render`](render.md) | Render to SVG or PDF, through `breve-render` |
 | [`breve-render`](breve-render.md) | Render a score to SVG or PDF |

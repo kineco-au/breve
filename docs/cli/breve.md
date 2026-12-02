@@ -16,4 +16,5 @@ Every command exits 0 on success, 1 when the input does not check or read, and 2
 * [`convert`](convert.md) — Convert between Breve, MusicXML, MIDI and MEI
 * [`bars`](bars.md) — Print a range of bars, or the header, as the edits take them back
 * [`edit`](edit.md) — Edit a Breve file's bars or header, or apply a batch of edits
+* [`serve`](serve.md) — Open a score in the browser, to edit its markup beside its drawing
 * [`render`](render.md) — Render to SVG or PDF, through `breve-render`

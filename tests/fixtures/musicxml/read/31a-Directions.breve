@@ -3,7 +3,7 @@
 % break: system before bar 6
 % break: system before bar 9
 % break: system before bar 15
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 
@@ -18,27 +18,27 @@ MusicXMLPart lyrics: segno coda words↑ symbol
 MusicXMLPart lyrics 2: _ _ (oval) "(\"cClef\")"
 
 bar 3
-MusicXMLPart: p C4/4 pp C4 ppp C4 pppp C4
+MusicXMLPart: <p> C4/4 <pp> C4 <ppp> C4 <pppp> C4
 MusicXMLPart lyrics: p pp ppp pppp
 
 bar 4
-MusicXMLPart: C4/4 C4 f C4 ff C4
+MusicXMLPart: C4/4 C4 <f> C4 <ff> C4
 MusicXMLPart lyrics: ppppp↓ pppppp↑ f ff
 
 bar 5
-MusicXMLPart: fff C4/4 ffff C4 C4 C4
+MusicXMLPart: <fff> C4/4 <ffff> C4 C4 C4
 MusicXMLPart lyrics: fff ffff fffff↓ ffffff↑
 
 bar 6
-MusicXMLPart: mp C4/4 mf C4 sf C4 C4
+MusicXMLPart: <mp> C4/4 <mf> C4 <sf> C4 C4
 MusicXMLPart lyrics: mp mf sf sfp
 
 bar 7
-MusicXMLPart: C4/4 fp C4 C4 rfz C4
+MusicXMLPart: C4/4 <fp> C4 C4 <rfz> C4
 MusicXMLPart lyrics: sfpp fp rf rfz
 
 bar 8
-MusicXMLPart: sfz C4/4 C4 fz C4 C4
+MusicXMLPart: <sfz> C4/4 C4 <fz> C4 C4
 MusicXMLPart lyrics: sfz sffz fz "other dyn."
 MusicXMLPart lyrics 2: _ _ _ ('ffz')
 

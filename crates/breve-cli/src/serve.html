@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breve</title>
+<style>
+  :root {
+    --bg: #fafaf8; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6b66;
+    --line: #dcdcd6; --accent: #2f5d8a; --bad: #b3261e; --page: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161615; --panel: #1f1f1d; --ink: #e8e8e3; --muted: #9a9a93;
+      --line: #34342f; --accent: #8db4dc; --bad: #f2a29b; --page: #f4f4f0;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+    display: flex; flex-direction: column;
+  }
+  header {
+    display: flex; align-items: center; gap: 12px;
+    padding: 8px 16px; border-bottom: 1px solid var(--line); background: var(--panel);
+  }
+  header h1 { font-size: 15px; margin: 0; font-weight: 600; }
+  #file { color: var(--muted); font-family: ui-monospace, Menlo, monospace; font-size: 12px;
+          overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+  #status { color: var(--muted); font-size: 12px; white-space: nowrap; }
+  #status.bad { color: var(--bad); }
+  button {
+    font: inherit; padding: 5px 14px; border-radius: 6px; cursor: pointer;
+    border: 1px solid var(--accent); background: var(--accent); color: var(--panel);
+  }
+  button.secondary { background: transparent; color: var(--accent); }
+  button:disabled { opacity: .5; cursor: default; }
+  main { flex: 1; display: grid; grid-template-columns: minmax(280px, 2fr) 3fr; min-height: 0; }
+  #editor { display: flex; flex-direction: column; min-height: 0; border-right: 1px solid var(--line); }
+  textarea {
+    flex: 1; width: 100%; resize: none; border: 0; outline: none; padding: 12px 16px;
+    background: var(--panel); color: var(--ink); tab-size: 4;
+    font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace; white-space: pre; overflow: auto;
+  }
+  #errors { margin: 0; padding: 0; list-style: none; max-height: 30%; overflow: auto;
+            border-top: 1px solid var(--line); }
+  #errors:empty { display: none; }
+  #errors li { padding: 4px 16px; color: var(--bad); cursor: pointer;
+               font: 12px/1.4 ui-monospace, Menlo, monospace; }
+  #errors li:hover { background: var(--bg); }
+  #drawing { overflow: auto; padding: 16px; display: flex; flex-direction: column;
+             align-items: center; gap: 16px; }
+  #drawing svg.page { width: 100%; max-width: 900px; height: auto; background: var(--page);
+                 box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+  #drawing p { color: var(--muted); max-width: 40em; }
+  #drawing g.edited, #drawing g.edited * { fill: var(--accent); transition: fill .3s; }
+  @media (max-width: 700px) {
+    main { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; }
+    #editor { border-right: 0; border-bottom: 1px solid var(--line); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Breve</h1>
+  <span id="file"></span>
+  <span id="status"></span>
+  <button id="export" class="secondary" title="Save the score as PDF">Export PDF</button>
+  <button id="save" disabled title="Save (Ctrl-S or ⌘S)">Save</button>
+</header>
+<main>
+  <section id="editor">
+    <textarea id="text" spellcheck="false" autocomplete="off" aria-label="Breve markup"></textarea>
+    <ul id="errors"></ul>
+  </section>
+  <section id="drawing" aria-label="The score, drawn"><p>Drawing…</p></section>
+</main>
+<script>
+"use strict";
+const text = document.getElementById("text");
+const save = document.getElementById("save");
+const exportButton = document.getElementById("export");
+const status = document.getElementById("status");
+const errors = document.getElementById("errors");
+const drawing = document.getElementById("drawing");
+let saved = "";
+let timer = 0;
+let latest = 0;
+let inFlight = null;
+let pdfName = "score.pdf";
+
+function say(message, bad) {
+  status.textContent = message;
+  status.className = bad ? "bad" : "";
+}
+
+function changed() {
+  const dirty = text.value !== saved;
+  save.disabled = !dirty;
+  document.title = (dirty ? "• " : "") + "Breve";
+  if (dirty) say("Not saved");
+}
+
+// A page of the drawing as SVG to place in the page, with anything that could
+// run or reach elsewhere removed: scripts, foreignObject, on… attributes and
+// links other than to the page's own #ids.
+function cleaned(svgText, n) {
+  const doc = new DOMParser().parseFromString(svgText, "image/svg+xml");
+  const svg = doc.documentElement;
+  if (svg.nodeName !== "svg" || doc.querySelector("parsererror")) return null;
+  svg.querySelectorAll("script, foreignObject").forEach((el) => el.remove());
+  for (const el of [svg, ...svg.querySelectorAll("*")]) {
+    for (const attr of [...el.attributes]) {
+      const name = attr.name.toLowerCase();
+      const link = name === "href" || name.endsWith(":href");
+      if (name.startsWith("on") || (link && !attr.value.startsWith("#"))) {
+        el.removeAttributeNode(attr);
+      }
+    }
+  }
+  svg.classList.add("page");
+  svg.setAttribute("role", "img");
+  svg.setAttribute("aria-label", "Page " + n);
+  return document.importNode(svg, true);
+}
+
+// The bar holding the cursor, as its place among the score's bars (Breve's
+// MEI names it m0, m1, …), or -1 in the header.
+function barAtCursor() {
+  const before = text.value.slice(0, text.selectionStart);
+  const lines = before.split("\n");
+  return lines.filter((line) => /^\s*bar(\s|$)/.test(line)).length - 1;
+}
+
+function draw(result, bar = -1) {
+  drawing.replaceChildren();
+  if (result.error) {
+    const p = document.createElement("p");
+    p.textContent = result.error;
+    drawing.append(p);
+  }
+  result.pages.forEach((svg, i) => {
+    const page = cleaned(svg, i + 1);
+    if (page) drawing.append(page);
+  });
+  if (bar < 0) return;
+  const measure = drawing.querySelector(`g.measure[id="m${bar}"]`);
+  if (!measure) return;
+  measure.scrollIntoView({ behavior: "smooth", block: "center", inline: "nearest" });
+  measure.classList.add("edited");
+  setTimeout(() => measure.classList.remove("edited"), 1500);
+}
+
+function goTo(line, column) {
+  const lines = text.value.split("\n");
+  let at = 0;
+  for (let i = 0; i < line - 1 && i < lines.length; i++) at += lines[i].length + 1;
+  at += Math.max(0, column - 1);
+  text.focus();
+  text.setSelectionRange(at, at);
+  const height = text.scrollHeight / Math.max(1, lines.length);
+  text.scrollTop = Math.max(0, (line - 5) * height);
+}
+
+function showErrors(list) {
+  exportButton.disabled = list.length > 0;
+  exportButton.title = list.length > 0 ? "Fix the errors to export" : "Save the score as PDF";
+  errors.replaceChildren(...list.map((e) => {
+    const li = document.createElement("li");
+    li.textContent = `${e.line}:${e.column}: ${e.bar ? "bar " + e.bar + ": " : ""}${e.message}`;
+    li.onclick = () => goTo(e.line, e.column);
+    return li;
+  }));
+}
+
+function plural(n, word) {
+  return `${n} ${word}${n === 1 ? "" : "s"}`;
+}
+
+// The drawing follows the markup: 400 ms after typing stops, the markup is
+// drawn without being saved. A reply older than the latest request is dropped.
+function schedulePreview() {
+  clearTimeout(timer);
+  timer = setTimeout(preview, 400);
+}
+
+async function preview() {
+  const run = ++latest;
+  const bar = barAtCursor();
+  if (inFlight) inFlight.abort();
+  inFlight = new AbortController();
+  try {
+    const reply = await fetch("/preview", {
+      method: "POST",
+      headers: { "Content-Type": "text/plain; charset=utf-8" },
+      body: text.value,
+      signal: inFlight.signal,
+    });
+    const result = await reply.json();
+    if (run !== latest) return;
+    const dirty = text.value !== saved;
+    if (reply.status === 422) {
+      showErrors(result.errors);
+      say(`${dirty ? "Not saved · " : ""}${plural(result.errors.length, "error")}`, true);
+    } else if (reply.ok) {
+      showErrors([]);
+      draw(result, bar);
+      say(dirty ? "Not saved" : "", Boolean(result.error));
+    }
+  } catch (e) {
+    if (e.name !== "AbortError" && run === latest) say("Not drawn: is breve serve still running?", true);
+  }
+}
+
+async function store() {
+  if (save.disabled) return;
+  clearTimeout(timer);
+  latest++;
+  if (inFlight) inFlight.abort();
+  const sent = text.value;
+  save.disabled = true;
+  say("Saving…");
+  try {
+    const reply = await fetch("/save", {
+      method: "POST",
+      headers: { "Content-Type": "text/plain; charset=utf-8" },
+      body: sent,
+    });
+    const result = await reply.json();
+    if (reply.status === 422) {
+      showErrors(result.errors);
+      say(`Not saved: ${plural(result.errors.length, "error")}`, true);
+    } else if (!reply.ok) {
+      say("Not saved: " + result.error, true);
+    } else {
+      saved = sent;
+      showErrors([]);
+      draw(result);
+      say(result.error ? "Saved, not drawn" : "Saved", Boolean(result.error));
+    }
+  } catch (e) {
+    say("Not saved: is breve serve still running?", true);
+  }
+  save.disabled = text.value === saved;
+  document.title = (save.disabled ? "" : "• ") + "Breve";
+}
+
+// The PDF is of the markup as it stands, saved or not. Where the browser has
+// a save dialog it opens on the click, before the PDF is made, since the
+// browser allows it only then; elsewhere the PDF downloads.
+async function exportPdf() {
+  if (exportButton.disabled) return;
+  let handle = null;
+  if (window.showSaveFilePicker) {
+    try {
+      handle = await window.showSaveFilePicker({
+        suggestedName: pdfName,
+        types: [{ description: "PDF", accept: { "application/pdf": [".pdf"] } }],
+      });
+    } catch (e) {
+      if (e.name === "AbortError") return;
+    }
+  }
+  exportButton.disabled = true;
+  say("Exporting…");
+  try {
+    const reply = await fetch("/pdf", {
+      method: "POST",
+      headers: { "Content-Type": "text/plain; charset=utf-8" },
+      body: text.value,
+    });
+    if (reply.status === 422) {
+      const result = await reply.json();
+      showErrors(result.errors);
+      say(`Not exported: ${plural(result.errors.length, "error")}`, true);
+      return;
+    }
+    if (!reply.ok) {
+      say("Not exported: " + (await reply.json()).error, true);
+      return;
+    }
+    const pdf = await reply.blob();
+    if (handle) {
+      const out = await handle.createWritable();
+      await out.write(pdf);
+      await out.close();
+      say("Exported " + handle.name);
+    } else {
+      const url = URL.createObjectURL(pdf);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = pdfName;
+      document.body.append(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 10000);
+      say("Exported " + pdfName);
+    }
+  } catch (e) {
+    say("Not exported: is breve serve still running?", true);
+  } finally {
+    exportButton.disabled = errors.children.length > 0;
+  }
+}
+
+text.addEventListener("input", () => {
+  changed();
+  schedulePreview();
+});
+text.addEventListener("keydown", (e) => {
+  if (e.key === "Tab" && !e.shiftKey) {
+    e.preventDefault();
+    text.setRangeText("    ", text.selectionStart, text.selectionEnd, "end");
+    changed();
+    schedulePreview();
+  }
+});
+document.addEventListener("keydown", (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") {
+    e.preventDefault();
+    store();
+  }
+});
+save.addEventListener("click", store);
+exportButton.addEventListener("click", exportPdf);
+window.addEventListener("beforeunload", (e) => {
+  if (text.value !== saved) e.preventDefault();
+});
+
+(async () => {
+  try {
+    const score = await (await fetch("/score")).json();
+    document.getElementById("file").textContent = score.file;
+    pdfName = score.file.split(/[\\/]/).pop().replace(/\.[^.]*$/, "") + ".pdf";
+    text.value = saved = score.text;
+    changed();
+    say("Drawing…");
+    draw(await (await fetch("/drawing")).json());
+    say("");
+  } catch (e) {
+    say("Could not reach breve serve", true);
+  }
+})();
+</script>
+</body>
+</html>

@@ -2,7 +2,7 @@
 % break: system before bar 5
 % break: system before bar 7
 % break: system before bar 9
-breve 0.1
+breve 0.2
 
 instrument P1 name="P1" clef=treble
 
@@ -19,7 +19,7 @@ bar 4
 P1: R
 
 bar 5 rehearsal=A
-P1: ff F4/4. F4 4{^"Adagio" F4/8 F4 F4 F4} [F4 C5 F5]/4.!arp F4
+P1: <ff> F4/4. F4 4{^"Adagio" F4/8 F4 F4 F4} [F4 C5 F5]/4.!arp F4
 P1 lyrics: _ _ _ _ _ _ _ lyrics
 
 bar 6

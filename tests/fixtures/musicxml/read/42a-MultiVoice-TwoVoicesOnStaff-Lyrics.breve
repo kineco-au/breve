@@ -1,10 +1,10 @@
 % report: 16 layout elements not kept
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 
 bar 1 key=C meter=4/4
-MusicXMLPart v1: E5/2!acc!ferm mf D5/4 B4
+MusicXMLPart v1: E5/2!acc!ferm <mf> D5/4 B4
 MusicXMLPart v1 lyrics: This is the
 MusicXMLPart v2: C5/2!acc!ferm B4/4 G4
 MusicXMLPart v2 lyrics: This is the

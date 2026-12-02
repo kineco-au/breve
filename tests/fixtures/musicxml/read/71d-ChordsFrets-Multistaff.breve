@@ -1,5 +1,5 @@
 % report: 4 × frame (chord diagram) (bar 1 on MusicXMLPart)
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" staves=R,L clef=treble,bass
 

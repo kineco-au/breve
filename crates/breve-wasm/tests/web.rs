@@ -4,5 +4,5 @@ use wasm_bindgen_test::wasm_bindgen_test;
 
 #[wasm_bindgen_test]
 fn exports_language_version() {
-    assert_eq!(breve_wasm::language_version(), "0.1");
+    assert_eq!(breve_wasm::language_version(), "0.2");
 }

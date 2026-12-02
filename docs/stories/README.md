@@ -78,6 +78,7 @@ epics below.
 | `004` | Pickup and irregular bars | must | S | done | — |
 | `099` | CI caches its builds | should | S | done | — |
 | `100` | Releases are cut with one command | should | S | done | 098, 099 |
+| `102` | The code is Apache-2.0 licensed | should | S | done | 001, 098 |
 
 ### Epic B — Core
 
@@ -88,6 +89,7 @@ epics below.
 | `012` | Errors name the bar, line and token | must | M | done | 011 |
 | `013` | The model prints as Breve | must | L | done | 003, 010 |
 | `014` | Durations are spelled from lengths | must | M | done | 010 |
+| `106` | Dynamics in brackets, pitches in any case | should | M | done | 012 |
 
 ### Epic C — MusicXML
 
@@ -134,6 +136,11 @@ epics below.
 | `097` | Bars are edited from the command line | should | M | done | 051, 096 |
 | `098` | The command line installs without Docker | should | L | done | 096 |
 | `101` | Formats are named, not guessed | should | S | done | 051, 052, 096 |
+| `103` | A score is edited in the browser | could | M | done | 050, 052 |
+| `104` | The command line runs through Docker Compose | could | S | done | 098, 103 |
+| `105` | The drawing follows the markup | could | S | done | 103 |
+| `107` | The editor exports PDF | could | S | done | 103, 105 |
+| `108` | The drawing shows the bar being edited | could | S | done | 105 |
 
 ### Epic G — Breve for real scores
 

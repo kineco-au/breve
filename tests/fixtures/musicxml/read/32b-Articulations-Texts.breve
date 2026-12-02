@@ -1,5 +1,5 @@
 % report: 1 × words "(-50,-100) bold, medium ↓" between notes (bar 1 on P1); 1 × words "(0,-120) bold, large ↓" between notes (bar 2 on P1); 1 × words "(50,-140) bold, small ↓" between notes (bar 3 on P1); 1 × words "(100,-160) normal, small, red ↓" between notes (bar 3 on P1)
-breve 0.1
+breve 0.2
 
 instrument P1 name="P1" clef=treble
 

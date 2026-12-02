@@ -1,4 +1,4 @@
-breve 0.1
+breve 0.2
 title "Brandenburg Concerto No. 5, BWV 1050: III. Allegro"
 composer "Johann Sebastian Bach"
 
@@ -13,7 +13,7 @@ instrument Harpsichord name="Harpsichord" staves=R,L clef=treble,bass
 bar 1 key=D meter=2/4
 tempo: @1 tempo=120
 Flute: R
-Violin: r/8 r/16 f A4 D5/8. A4/16
+Violin: r/8 r/16 <f> A4 D5/8. A4/16
 Violin2: R
 Viola: R
 Cello: R
@@ -32,7 +32,7 @@ Harpsichord.R: R
 Harpsichord.L: R
 
 bar 3
-Flute: r/8 r/16 mp D5 A5/8. E5/16
+Flute: r/8 r/16 <mp> D5 A5/8. E5/16
 Violin: D4/8 r C#4 r
 Violin2: R
 Viola: R
@@ -99,7 +99,7 @@ Viola: R
 Cello: R
 Contrabass: R
 Harpsichord.R: R
-Harpsichord.L: r/8 r/16 f A3 D4/8. A3/16
+Harpsichord.L: r/8 r/16 <f> A3 D4/8. A3/16
 
 bar 10
 Flute: F#5/8. B5/16 A5/8. G5/16
@@ -118,7 +118,7 @@ Violin2: R
 Viola: R
 Cello: R
 Contrabass: R
-Harpsichord.R: r/8 r/16 f D5 A5/8. E5/16
+Harpsichord.R: r/8 r/16 <f> D5 A5/8. E5/16
 Harpsichord.L: D3/8 r C#3 r
 
 bar 12
@@ -259,7 +259,7 @@ Viola: R
 Cello: R
 Contrabass: R
 Harpsichord.R v1: 3{G#4/8. F#4/16 E4 D4} 3{[B4 C#5 E5]/8. r}
-Harpsichord.R v2: 3{f E4/16 D4 E4 r/8.} 3{C#4/16 D4 C#4 r/8.}
+Harpsichord.R v2: 3{<f> E4/16 D4 E4 r/8.} 3{C#4/16 D4 C#4 r/8.}
 Harpsichord.L: r/4 3{r/8. B3/16 A3 Ab3}
 
 bar 26
@@ -298,9 +298,9 @@ bar 29
 Flute: 3{C#5/8 B4 A4} D5/4~
 Violin: A5/4~ 3{A5/8 G5 F#5}
 Violin2: R
-Viola: r/8 r/16 mp A4 D5/8. A4/16
-Cello: r/4 mf F#2/8 r
-Contrabass: r/4 mf F#2/8 r
+Viola: r/8 r/16 <mp> A4 D5/8. A4/16
+Cello: r/4 <mf> F#2/8 r
+Contrabass: r/4 <mf> F#2/8 r
 Harpsichord.R: A4/8 r r/4
 Harpsichord.L: A2/8 r F#2 r
 
@@ -317,7 +317,7 @@ Harpsichord.L: G2/8 r A2 r
 bar 31
 Flute: 3{F#4/8 E4 D4} A4 r
 Violin: 3{D5/8 C#5 B4} 3{A4 E5 G5}
-Violin2: r/8 r/16 f D5 A5/8. E5/16
+Violin2: r/8 r/16 <f> D5 A5/8. E5/16
 Viola: D4/8 r E4 r
 Cello: B2/8 r C#3 r
 Contrabass: B2/8 r C#3 r
@@ -950,7 +950,7 @@ Harpsichord.L: B2/8 r r/4
 bar 94
 Flute: 3{C#5/8 E5 G5} 3{G5 F#5 G5}
 Violin v1: F#5/16 r r/8 r/4
-Violin v2: f E5/2~
+Violin v2: <f> E5/2~
 Violin2: 3{E4/8 G4 C#5} 3{C#5 Bb4 B4}
 Viola: R
 Cello: B2/8 r r/4
@@ -1382,7 +1382,7 @@ Harpsichord.L: F#3/8 r F#2 r
 
 bar 137
 Flute v1: D5/8. [B4 C#5]/16 3{A4 r B4/8 E5}
-Flute v2: r/4 3{mp G#4/8 r/4}
+Flute v2: r/4 3{<mp> G#4/8 r/4}
 Violin v1: D5/8. [B4 C#5]/16 3{A4 r B4/8 E5}
 Violin v2: r/4 3{Ab4/8 r/4}
 Violin2: 3{B4/8 Ab4 B4} E5/8. B4/16
@@ -1514,9 +1514,9 @@ bar 149
 Flute: 3{A4/8 C#5 E5} 3{E5 D5 E5}
 Violin: 3{E4/8 A4 C#5} 3{C#5 B4 C#5}
 Violin2 v1: F#4/2~
-Violin2 v2: f E4/16 r r/8 r/4
+Violin2 v2: <f> E4/16 r r/8 r/4
 Viola v1: F#4/2~
-Viola v2: mp E4/16 r r/8 r/4
+Viola v2: <mp> E4/16 r r/8 r/4
 Cello: A2/8 r A3 r
 Contrabass: A2/8 r r/4
 Harpsichord.R: 3{C#5/8 E5 A5} 3{A5 Ab5 A5}
@@ -2232,7 +2232,7 @@ Cello: F#3/2~
 Contrabass: F#2/2~
 Harpsichord.R: F#4/8. C#4/16 D4 r r/8
 Harpsichord.L v1: [F#2 F#3]/4~ 3{[F#2 F#3]/4.}
-Harpsichord.L v2: r/4 3{r/8 f A#3 B3}
+Harpsichord.L v2: r/4 3{r/8 <f> A#3 B3}
 
 bar 220
 Flute: C#5/4~ 3{C#5/8 D5 E5}

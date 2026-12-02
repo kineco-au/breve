@@ -25,7 +25,7 @@ the octave instruments, which a key name alone cannot.
 `transpose=Bb`: the name players use ("Clarinet in B♭"). Short, but the key does not say which octave: a bass clarinet and a soprano clarinet are both in B♭ and sound a ninth and a second below, so octave instruments need more (`transpose=Bb-8`), as do piccolo and guitar, which are "in C" but sound an octave away.
 
 ```breve
-breve 0.1
+breve 0.2
 instrument Cl name="Clarinet in B♭" transpose=Bb
 instrument Vn name="Violin"
 
@@ -47,7 +47,7 @@ Vn: G5/1
 `sounds=-M2`: sounds a major second below written. Every case is the same form: bass clarinet `-M9`, horn in F `-P5`, alto sax `-M6`, piccolo `+P8`, guitar `-P8`. Needs the interval names (P, M, m, A, d and a number), which every orchestrator knows.
 
 ```breve
-breve 0.1
+breve 0.2
 instrument Cl name="Clarinet in B♭" sounds=-M2
 instrument Vn name="Violin"
 
@@ -69,7 +69,7 @@ Vn: G5/1
 The same Breve under either option, with the score shown at concert pitch: the clarinet in C major with the violin. Parts would still be transposed.
 
 ```breve
-breve 0.1
+breve 0.2
 instrument Cl name="Clarinet in B♭" sounds=-M2
 instrument Vn name="Violin"
 

@@ -1,0 +1,3 @@
+% expect 3:5: bar 1: a dynamic is written in angle brackets: <mp>, not mp
+bar 1  key=C  meter=4/4
+Vn: mp C5/1

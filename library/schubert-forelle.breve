@@ -1,4 +1,4 @@
-breve 0.1
+breve 0.2
 title "Die Forelle, D. 550"
 composer "Franz Schubert"
 
@@ -16,7 +16,7 @@ bar 1 repeat=start
 SingstimmeVo: Db5/8 Db5 F5 F5
 SingstimmeVo lyrics: ei- nem Bäch- lein
 SingstimmeVo lyrics 2: Fi- scher mit der
-Pianoforte.R: 6{p r/16 (Ab3 F4 Db4 Ab4 F4} Db5/8!acc Ab4)
+Pianoforte.R: 6{<p> r/16 (Ab3 F4 Db4 Ab4 F4} Db5/8!acc Ab4)
 Pianoforte.L: Db3/8!stacc [F3 Ab3]!stacc Db3!stacc [F3 Ab3 Db4]!stacc
 
 bar 2
@@ -154,7 +154,7 @@ Pianoforte.L: Db3/8 [F3 Ab3 Db4] Db3 [F3 Ab3 Db4]
 
 bar 21
 SingstimmeVo: R
-Pianoforte.R v1: p r/8 (Db5/4 F5/8)
+Pianoforte.R v1: <p> r/8 (Db5/4 F5/8)
 Pianoforte.R v2: [F4 Ab4]/4 [F4 Ab4]
 Pianoforte.L: 6{r/16 (Db3 F3 Gb3 G3 Ab3} Db4/8!acc Ab3)
 
@@ -168,7 +168,7 @@ bar 23
 SingstimmeVo: R
 Pianoforte.R v1: r/8 (Db4/4 F4/8)
 Pianoforte.R v2: [F3 Ab3]/4 [F3 Ab3]
-Pianoforte.L: 6{pp r/16 (Db2 F2 Gb2 G2 Ab2} Db3/8!acc Ab2)
+Pianoforte.L: 6{<pp> r/16 (Db2 F2 Gb2 G2 Ab2} Db3/8!acc Ab2)
 
 bar 24 repeat=end passes=1
 SingstimmeVo: r/4 r/8 Ab4
@@ -211,7 +211,7 @@ Pianoforte.L: Bb2/8!stacc [Db3 F3]!stacc Bb2!stacc [Db3 F3]!stacc
 bar 30
 SingstimmeVo: r/8 Db5 Db5 Db5
 SingstimmeVo lyrics: er macht das
-Pianoforte.R: 6{p (Bb3/16 Eb4 Db4 Bb3 Fb4 Db4)} 6{(Bb3 Eb4 Db4 Bb3 Fb4 Db4)}
+Pianoforte.R: 6{<p> (Bb3/16 Eb4 Db4 Bb3 Fb4 Db4)} 6{(Bb3 Eb4 Db4 Bb3 Fb4 Db4)}
 Pianoforte.L: [G2 Db3 Eb3]/8!stacc [Ab2 Db3 Fb3]!stacc [G2 Db3 Eb3]!stacc [Ab2 Db3 Fb3]!stacc
 
 bar 31
@@ -229,7 +229,7 @@ Pianoforte.L: [G2 Db3 Eb3]/8!stacc [Ab2 Db3 Fb3]!stacc [G2 Db3 Eb3]!stacc [Ab2 D
 bar 33
 SingstimmeVo: Eb5/4~ Eb5/16 Bb4 G4 Eb4
 SingstimmeVo lyrics: eh’ ich es ge-
-Pianoforte.R: p r/16 ([Bb3 Db4 Eb4]!stacc [Bb3 Db4 Eb4]!stacc [Bb3 Db4 Eb4]!stacc) [Bb3 Db4 Eb4]!stacc r r/8
+Pianoforte.R: <p> r/16 ([Bb3 Db4 Eb4]!stacc [Bb3 Db4 Eb4]!stacc [Bb3 Db4 Eb4]!stacc) [Bb3 Db4 Eb4]!stacc r r/8
 Pianoforte.L: r/16 ([G2 Eb3]!stacc [G2 Eb3]!stacc [G2 Eb3]!stacc) [G2 Eb3]!stacc r r/8
 
 bar 34
@@ -332,7 +332,7 @@ bar 50
 SingstimmeVo: R
 Pianoforte.R v1: r/8 (Db4/4 F4/8)
 Pianoforte.R v2: [F3 Ab3]/4 [F3 Ab3]
-Pianoforte.L: 6{pp r/16 (Db2 F2 Gb2 G2 Ab2} Db3/8!acc Ab2)
+Pianoforte.L: 6{<pp> r/16 (Db2 F2 Gb2 G2 Ab2} Db3/8!acc Ab2)
 
 bar 51
 SingstimmeVo: R

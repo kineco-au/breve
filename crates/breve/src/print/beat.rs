@@ -76,7 +76,7 @@ impl Printer<'_> {
             self.opens(bar, target, offset, true, tokens);
             self.closes(bar, target, offset, tokens);
             for (_, d) in dynamics.iter().filter(|(o, _)| *o == offset) {
-                tokens.push(d.name().to_owned());
+                tokens.push(format!("<{}>", d.name()));
             }
             self.opens(bar, target, offset, false, tokens);
         })

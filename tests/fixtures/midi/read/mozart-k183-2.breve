@@ -1,5 +1,5 @@
 % skipped: text, bar 1
-breve 0.1
+breve 0.2
 
 instrument Oboe name="Oboe" clef=treble
 instrument Bassoon name="Bassoon" clef=bass
@@ -12,12 +12,12 @@ instrument Cello name="Cello" clef=bass
 bar 1 key=Eb meter=2/4
 tempo: @1 tempo=56
 Oboe: R
-Bassoon: r/4 ffff [G3 Bb3]/8 [F3 Ab3]
+Bassoon: r/4 <ffff> [G3 Bb3]/8 [F3 Ab3]
 Horn: R
-Violin: ffff Bb4/8 Ab4 G4 r
-Violin2: ffff G4/8 F4 Eb4 r
-Viola: r/8 ffff D3 Eb3 r
-Cello: r/4 ffff Eb3/8 Eb2~
+Violin: <ffff> Bb4/8 Ab4 G4 r
+Violin2: <ffff> G4/8 F4 Eb4 r
+Viola: r/8 <ffff> D3 Eb3 r
+Cello: r/4 <ffff> Eb3/8 Eb2~
 
 bar 2
 Oboe: R
@@ -94,7 +94,7 @@ Cello: Eb2/8 r F3 F#3
 bar 10
 Oboe: R
 Bassoon v1: r/8 F4~ F4/4~
-Bassoon v2: r/8 ffff F3~ F3 r
+Bassoon v2: r/8 <ffff> F3~ F3 r
 Horn: R
 Violin: C#5/16 Bb4 Bbb4/8 C5 r
 Violin2: Bb4/16 G4 F4/8 Bbb3 r
@@ -148,11 +148,11 @@ Viola: r/8 C5 Bbb4 r
 Cello: F3/8 r r/4
 
 bar 16
-Oboe v1: r/8 ffff F5~ F5/4~
-Oboe v2: r/8 ffff D5~ D5/4~
+Oboe v1: r/8 <ffff> F5~ F5/4~
+Oboe v2: r/8 <ffff> D5~ D5/4~
 Bassoon: r/8 Bb3~ Bb3/4~
-Horn v1: r/8 ffff F4~ F4/4~
-Horn v2: r/8 ffff Bb3~ Bb3/4~
+Horn v1: r/8 <ffff> F4~ F4/4~
+Horn v2: r/8 <ffff> Bb3~ Bb3/4~
 Violin: R
 Violin2: r/8 D4/16 [D4 F4] [D4 F4] [D4 F4] [D4 F4] [D4 F4]
 Viola: r/4 Bb3/8 D4
@@ -197,9 +197,9 @@ Oboe v2: C5/8 Bb4 r/4
 Bassoon: Eb4/8 D4 D3 Eb3
 Horn: F4/8 [Bb3 F4] r/4
 Violin v1: C6/16 [F5 Bbb5] Eb5 r r/4
-Violin v2: r/8 ffff D5 r/4
+Violin v2: r/8 <ffff> D5 r/4
 Violin2 v1: [Eb4 F4]/16 [C4 F4] F4 r r/4
-Violin2 v2: r/8 ffff Bb3 r/4
+Violin2 v2: r/8 <ffff> Bb3 r/4
 Viola: A3/8 Bb3 D3 Eb3
 Cello: F2/8 Bb2 D3 Eb3
 
@@ -745,7 +745,7 @@ Horn: [Bb3 F4]/8 r [Eb4 G4]/4
 Violin: D5/8 Eb5 G5 r
 Violin2: F4/8 Bb4~ Bb4 G4/16 G4
 Viola v1: [Bb3 D4]/8 Eb4 G4 r
-Viola v2: r/8 ffff Ab3~ Ab3 r
+Viola v2: r/8 <ffff> Ab3~ Ab3 r
 Cello: Ab3/8 G3 Eb3 r
 
 bar 80

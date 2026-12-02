@@ -1,6 +1,6 @@
 # Breve
 
-**Status:** draft 0.1, 2026-11-29. Everything here is changeable. Sections marked _Proposed_ are a first answer to a question that is still open; section 20 lists what is not specified at all. Appendix A is the formal grammar.
+**Status:** draft 0.2, 2026-12-02. Everything here is changeable. Sections marked _Proposed_ are a first answer to a question that is still open; section 20 lists what is not specified at all. Appendix A is the formal grammar.
 
 Breve is a plain-text notation for music, written and read a bar at a time. It is designed for agents and people to read and write fragments of a score: the content of an edit, the result of a query, the preview of a spoken command.
 
@@ -40,7 +40,7 @@ Consequences:
 - UTF-8 text; all syntax is ASCII.
 - Tokens are separated by spaces or tabs. Runs of them are equivalent to one space.
 - Two words must be separated: `C5/4 D5` is two notes, `C5/4D5` is an error. Around punctuation — `(` `)` `[` `]` `{` `}` `!` `~` `^` `_` `"` — spacing is free: `C5/4!stacc` and `C5/4 !stacc` are the same, as are `(F#5` and `( F#5`, `cresc(` and `cresc (`.
-- Case matters: `F4` is a pitch, `f` is a dynamic.
+- Keywords are lowercase and names start with a capital. Pitches and chord symbols may be written in either case: `F4` and `f4` are the same note. A dynamic is always in angle brackets, `<f>`, so it is never mistaken for one.
 - `%` starts a comment that runs to the end of the line. Inside quoted text it is an ordinary character.
 - Quoted text uses double quotes; `\"` and `\\` are the only escapes.
 - A blank line separates bars for readability and has no meaning.
@@ -53,7 +53,7 @@ Consequences:
 _Proposed._ The header declares what the bar lines refer to. A fragment read from an existing score omits it.
 
 ```breve
-breve 0.1
+breve 0.2
 title "Sonatina"
 composer "A. Composer"
 
@@ -75,7 +75,7 @@ instrument Vc name="Cello"   clef=bass
 - `group` joins neighbouring instruments with a bracket, and `subgroup` joins instruments inside a group with a sub-bracket. They come after the instruments, list them in score order, and never overlap at one level. A multi-staff instrument's own staves get a brace without being grouped.
 
 ```breve
-breve 0.1
+breve 0.2
 
 instrument Fl name="Flute"      clef=treble
 instrument Ob name="Oboe"       clef=treble
@@ -90,7 +90,7 @@ subgroup Vn1 Vn2
 ```
 
 ```breve
-breve 0.1
+breve 0.2
 
 instrument Fl name="Flute"              clef=treble
 instrument Cl name="Clarinet in B♭"     clef=treble  sounds=-M2
@@ -107,7 +107,7 @@ Hn: F4/2 C4
 An `ext` line carries a setting that is not notation, such as the sound a part plays, so that it travels with the score. It names a namespace and a key, then its values.
 
 ```breve
-breve 0.1
+breve 0.2
 
 instrument Vn name="Violin" clef=treble
 instrument Pf name="Piano"  staves=R,L clef=treble,bass
@@ -131,7 +131,7 @@ A bar opens with a `bar` line and holds any number of content lines.
 bar 9  key=D  meter=4/4
 tempo:   @1 tempo=72 "Andante"
 chords:  @1 D  @3 G/B
-Vn:      mp "dolce" A4/2!tr B4/4!turn C#5
+Vn:      <mp> "dolce" A4/2!tr B4/4!turn C#5
 Pf.R:    [D4 F#4 A4]/2 [D4 G4 B4]
 Pf.L:    D3/2 B2
 ```
@@ -147,7 +147,7 @@ Pf.L:    D3/2 B2
 A score in several movements starts each with a `movement` line, its number and an optional title. Bar numbers start again in each movement.
 
 ```breve
-breve 0.1
+breve 0.2
 title "Sonatina"
 
 instrument Vn name="Violin" clef=treble
@@ -206,7 +206,7 @@ The form of a piece is written on its bar lines, each feature as `name=value`:
 | `rehearsal=` | letters and digits | A boxed rehearsal mark at the bar's start |
 
 ```breve
-breve 0.1
+breve 0.2
 
 instrument Vn name="Violin" clef=treble
 
@@ -320,7 +320,7 @@ Ebb4    E double flat
 Gn4     G natural, forcing the sign to print
 ```
 
-- Letter `A`–`G`, optional accidental, octave number. The octave is never omitted.
+- Letter `A`–`G`, in either case, optional accidental, octave number: `c#5` is `C#5`, and `bb3` is B flat. The octave is never omitted. Breve is printed with capitals.
 - Accidentals: `#`, `b`, `x`, `bb`, `n`.
 - In D major, F sharp is still written `F#5`. The key signature only decides which signs are printed.
 - Pitches are at concert pitch. A transposing instrument (section 4, `sounds=`) is transposed only where it is drawn.
@@ -453,7 +453,7 @@ A mark or connector belongs to the event before it, so one with no event before 
 
 ### Starts at a note
 
-- Dynamics: `pppp` `ppp` `pp` `p` `mp` `mf` `f` `ff` `fff` `ffff` `fp` `sf` `sfz` `fz` `rfz`
+- Dynamics, in angle brackets like the changes below: `<pppp>` `<ppp>` `<pp>` `<p>` `<mp>` `<mf>` `<f>` `<ff>` `<fff>` `<ffff>` `<fp>` `<sf>` `<sfz>` `<fz>` `<rfz>`. A bare `f` is an error that names `<f>`.
 - Printed text: `"dolce"`, `"espressivo"`
 
 Text is printed below the staff unless placed: `^"solo"` prints above, `_"sotto voce"` below.
@@ -494,7 +494,7 @@ Vn: trem16{G4/2 B4/2} [G4 G5]/2!trem8
 - A tremolo mark goes on a note or chord, not on a rest or grace note, and an event takes one at most.
 - A tremolo group holds two notes or chords of the same written length. Changes such as `<staff=Pf.R>` may stand between them, but nothing else that takes time: no rests, tuplets or grace notes. Neither may carry a tremolo mark.
 - A measured tremolo's value must fit into the written length of the note it repeats, or of each note in a group, a whole number of times, at least twice: `C5/8!trem8` is rejected. Only written values are compared: a tuplet scales the note and its tremolo alike.
-- The group's marks, dynamics, slurs and ties are written on its notes as anywhere else: `trem16{p G4/2( B4/2)}`.
+- The group's marks, dynamics, slurs and ties are written on its notes as anywhere else: `trem16{<p> G4/2( B4/2)}`.
 
 ### Spans
 
@@ -519,26 +519,26 @@ Vn: trem16{G4/2 B4/2} [G4 G5]/2!trem8
 
 A fragment of a longer score states what is in force where it starts, so that it reads, plays and draws as it sounds there. Key and meter are on its first bar (section 5), each staff's clef starts its first line, and spans and ties cut at its start are marked with `...` and `~`. The rest:
 
-- The dynamic in force: `...f` before the voice's first event, unless that event, or the voice's `dyn:` line at its position, states a dynamic. `fp` leaves `p` in force; `sf`, `sfz`, `fz` and `rfz` leave the dynamic before them.
+- The dynamic in force: `...<f>` before the voice's first event, unless that event, or the voice's `dyn:` line at its position, states a dynamic. `<fp>` leaves `<p>` in force; `<sf>`, `<sfz>`, `<fz>` and `<rfz>` leave the dynamic before them.
 - The tempo in force: `@1 ...tempo=72` on the first bar's `tempo:` line, unless `@1` sets a tempo.
 - A technique or mute in force: `<pizz>` or `<mute=on>` at the start of the voice's first line, unless the line starts by changing it.
 
 ```breve
 bar 10 key=D meter=4/4
 tempo: @1 ...tempo=72
-Vn: <clef=treble> <pizz> ...f A4/2 B4/4 C#5
+Vn: <clef=treble> <pizz> ...<f> A4/2 B4/4 C#5
 ```
 
 A reminder is not a marking. It is drawn as a courtesy mark in brackets, "(f)", "(♩ = 72)", plays as the starting level and tempo, and is dropped when the fragment is written back into its score. Like `...` before a span, it appears only in a fragment and only where the fragment starts; what is in force is taken from earlier bars of the same movement.
 
 ```
 Vn:  cresc( D5/4~gliss A5/4 G5/2!tr
-Vn:  F#5/2. cresc) f E5/4
+Vn:  F#5/2. cresc) <f> E5/4
 ```
 
 ### Changes in the line: `<…>`
 
-Something that is not a note and holds from a point in the line on is written in angle brackets: `<name>`, or `<name=value>`.
+Something that is not a note and holds from a point in the line on is written in angle brackets: `<name>`, or `<name=value>`. Dynamics are written the same way (see above): `<mp> A4/2 <ff> B4`.
 
 ```breve
 bar 1 key=C meter=4/4
@@ -606,7 +606,7 @@ chords:  @1 D  @3 G/B
 
 A chord symbol is a root, a quality, any alterations and an optional bass, with no spaces: `D`, `Bbm7`, `G7b9/B`, `Csus4`.
 
-- Root and bass: a letter `A`–`G` with an optional `#` or `b`.
+- Root and bass: a letter `A`–`G`, in either case, with an optional `#` or `b`: `g/b` is `G/B`, `bb7` is `Bb7`, and `am` is `Am`. The quality keeps its case: `m` is minor and `M` in `mMaj7` major.
 - Qualities: none (major), `m`, `dim`, `aug`, `6`, `m6`, `7`, `maj7`, `m7`, `mMaj7`, `dim7`, `aug7`, `m7b5`, `9`, `maj9`, `m9`, `11`, `m11`, `13`, `maj13`, `m13`, `sus2`, `sus4`, `5`.
 - Alterations, after the quality: `b5`, `#5`, `b9`, `#9`, `#11`, `b13`, `add9`, `add11`, `add13`, `sus2`, `sus4`.
 - Where a quality and a quality plus alteration spell the same letters, the longest quality is read: `m7b5` is half-diminished.
@@ -622,14 +622,14 @@ Dynamics normally sit on the note line. The `dyn:` line is for a dynamic that be
 ```breve
 bar 12  key=D  meter=4/4
 Vn:      D5/1
-Vn dyn:  @1 p cresc(  @3 cresc) dim(
+Vn dyn:  @1 <p> cresc(  @3 cresc) dim(
 
 bar 13
 Vn:      R
 Vn dyn:  @1 dim)
 ```
 
-It accepts dynamics, `cresc(` … `cresc)` and `dim(` … `dim)`. A hairpin opened on a `dyn:` line closes on the same voice's `dyn:` line, and one opened on a note line closes on a note line: the two are matched separately.
+It accepts dynamics in angle brackets, `cresc(` … `cresc)` and `dim(` … `dim)`. A hairpin opened on a `dyn:` line closes on the same voice's `dyn:` line, and one opened on a note line closes on a note line: the two are matched separately.
 
 ---
 
@@ -741,7 +741,7 @@ The Breve carried is a document like any other: a full score, or a fragment that
 ## 19. Complete example
 
 ```breve
-breve 0.1
+breve 0.2
 title "Example"
 
 instrument Vn name="Violin"  clef=treble
@@ -750,7 +750,7 @@ instrument Pf name="Piano"   staves=R,L clef=treble,bass
 bar 9  key=D  meter=4/4
 tempo:   @1 tempo=72 "Andante"
 chords:  @1 D  @3 G/B
-Vn:      mp "dolce" A4/2!tr B4/4!turn C#5
+Vn:      <mp> "dolce" A4/2!tr B4/4!turn C#5
 Pf.R:    [D4 F#4 A4]/2 [D4 G4 B4]
 Pf.L:    D3/2 B2
 
@@ -764,14 +764,14 @@ Pf.L:    ped( A2/1
 bar 11
 tempo:   @4 !ferm
 chords:  @1 D/F#
-Vn:      F#5/2. cresc) f E5/4
+Vn:      F#5/2. cresc) <f> E5/4
 Pf.R:    [D4 F#4 A4]/2. [C#4 E4 A4]/4
 Pf.L:    F#2/2. ped) A2/4
 
 bar 12
 tempo:   @1 rit) a-tempo
 chords:  @1 D
-Vn:      p D5/1
+Vn:      <p> D5/1
 Pf.R:    [D4 F#4 A4]/1
 Pf.L:    D2/1
 ```
@@ -846,8 +846,9 @@ Every read prints Breve in one form only, so that output is deterministic and a 
 
 - Attached forms are printed attached: `C5/4!stacc~`, `(F#5`, `C#5)`, `cresc(`, `cresc)`, `^"solo"`.
 - Clefs as `<clef=…>`, never the shorthand. A full score prints them in the header and in a line only where the clef changes; a fragment, and a range printed as one, starts each staff's first line with the clef in force.
-- Before an event, in order: a reminder (`...f`); span opens, continued (`...`) ones first, each in span-table order; then the dynamic; then text; then the slur opens touching the event, `...(` before `(`; then a leading `~` touching the event: `cresc( p (~F#5`.
+- Before an event, in order: a reminder (`...<f>`); span opens, continued (`...`) ones first, each in span-table order; then the dynamic; then text; then the slur opens touching the event, `...(` before `(`; then a leading `~` touching the event: `cresc( <p> (~F#5`.
 - After an event, in order: marks in mark-table order, then the connector, then a slur `)` touching the event, then span closes in span-table order.
+- Pitches and chord symbols with capital letters.
 - A chord's pitches in ascending pitch order.
 - Text placement, `^` or `_`, as written.
 - Tuplets in the `n{…}` shorthand where the ratio is the inferred one (section 12), otherwise `n:m{…}`.
@@ -867,7 +868,7 @@ Every read prints Breve in one form only, so that output is deterministic and a 
 Section 19's example in canonical form:
 
 ```
-breve 0.1
+breve 0.2
 title "Example"
 
 instrument Vn name="Violin" clef=treble
@@ -876,7 +877,7 @@ instrument Pf name="Piano" staves=R,L clef=treble,bass
 bar 9 key=D meter=4/4
 tempo: @1 tempo=72 "Andante"
 chords: @1 D @3 G/B
-Vn: mp "dolce" A4/2!tr B4/4!turn C#5
+Vn: <mp> "dolce" A4/2!tr B4/4!turn C#5
 Pf.R: [D4 F#4 A4]/2 [D4 G4 B4]
 Pf.L: D3/2 B2
 
@@ -890,14 +891,14 @@ Pf.L: ped( A2/1
 bar 11
 tempo: @4 !ferm
 chords: @1 D/F#
-Vn: F#5/2. cresc) f E5/4
+Vn: F#5/2. cresc) <f> E5/4
 Pf.R: [D4 F#4 A4]/2. [C#4 E4 A4]/4
 Pf.L: F#2/2. ped) A2/4
 
 bar 12
 tempo: @1 rit) a-tempo
 chords: @1 D
-Vn: p D5/1
+Vn: <p> D5/1
 Pf.R: [D4 F#4 A4]/1
 Pf.L: D2/1
 ```
@@ -910,8 +911,8 @@ The grammar uses the EBNF notation of the XML 1.0 specification: `?` optional, `
 
 Two rules apply on top of the productions:
 
-- **[Longest match]** Where literals overlap, the longest is taken: `stacciss` before `stacc`, `sfz` before `sf`, `Bbb3` as B double flat, `m7b5` as one quality.
-- **[Separation]** Two adjacent tokens in a line must be separated by `S` when both are words: a token is a word when it begins and ends with a letter, digit, `.`, `#`, `/` or `@`. So `C5/4 D5` is two notes, `rfz` is one dynamic and never `r` followed by `fz`, and `C5/4D5` does not parse. Tokens that begin or end with `(` `)` `[` `]` `{` `}` `!` `~` `^` `_` or `"` need no separation.
+- **[Longest match]** Where literals overlap, the longest is taken: `stacciss` before `stacc`, `<sfz>` before `<sf>`, `Bbb3` as B double flat, `m7b5` as one quality.
+- **[Separation]** Two adjacent tokens in a line must be separated by `S` when both are words: a token is a word when it begins and ends with a letter, digit, `.`, `#`, `/` or `@`. So `C5/4 D5` is two notes, and `C5/4D5` does not parse. Tokens that begin or end with `(` `)` `[` `]` `{` `}` `!` `~` `^` `_` or `"` need no separation.
 
 ### Document
 
@@ -970,7 +971,7 @@ Voice         ::= 'v' [1-9]
 ```ebnf
 NoteLine      ::= StaffLabel S? ':' (S? NoteContent)?
 NoteContent   ::= Item (S? Item)*           /* [Separation] */
-Item          ::= Event | Dynamic | Text | SpanOpen | SpanClose | SlurOpen | SlurClose | Marker
+Item          ::= Event | Text | SpanOpen | SpanClose | SlurOpen | SlurClose | Marker
                 | ContinuedOpen | Reminder | TieIn   /* fragments only, before a voice's first event */
 
 Event         ::= Sounding | Rest | Spacer | BarRest | Tuplet | TremoloGroup | GraceGroup
@@ -981,7 +982,7 @@ Rest          ::= 'r' (Duration | Shorthand)? (S? Mark)*
 Spacer        ::= 's' Duration?
 BarRest       ::= 'R' (S? Mark)*
 
-Pitch         ::= [A-G] Accidental? [0-9]
+Pitch         ::= [A-Ga-g] Accidental? [0-9]
 Accidental    ::= 'bb' | 'b' | '#' | 'x' | 'n'
 Duration      ::= '/' ('1' | '2' | '4' | '8' | '16' | '32' | '64' | '128') ('.' '.'?)?
 Shorthand     ::= ':' Digits '/' Digits     /* input only, section 17 */
@@ -995,23 +996,24 @@ MarkName      ::= 'stacc' | 'stacciss' | 'ten' | 'acc' | 'marc' | 'ferm' | 'tr' 
                 | 'trem' | 'trem8' | 'trem16' | 'trem32'
 Connector     ::= '~' ('gliss' | 'port')?
 
-Dynamic       ::= 'pppp' | 'ppp' | 'pp' | 'p' | 'mp' | 'mf' | 'f' | 'ff' | 'fff' | 'ffff'
+Dynamic       ::= '<' DynamicName '>'
+DynamicName   ::= 'pppp' | 'ppp' | 'pp' | 'p' | 'mp' | 'mf' | 'f' | 'ff' | 'fff' | 'ffff'
                 | 'fp' | 'sf' | 'sfz' | 'fz' | 'rfz'
 Text          ::= ('^' | '_')? String
 SpanName      ::= 'cresc' | 'dim' | 'tr' | '8va' | '8vb' | 'ped'
 SpanOpen      ::= SpanName S? '('
 SpanClose     ::= SpanName S? ')'
-Marker        ::= '<' MarkerBody '>'     /* section 14; no spaces inside */
+Marker        ::= Dynamic | '<' MarkerBody '>'     /* sections 13 and 14; no spaces inside */
 MarkerBody    ::= 'clef=' Clef | Clef | 'pizz' | 'arco' | 'mute=on' | 'mute=off'
                 | 'breath' | 'caesura' | 'staff=' Name ('.' Name)?
 SlurOpen      ::= '('
 SlurClose     ::= ')'
 ContinuedOpen ::= '...' S? (SpanOpen | SlurOpen)
-Reminder      ::= '...' Dynamic
+Reminder      ::= '...' S? Dynamic
 TieIn         ::= '~'                       /* with no event before it on the line */
 ```
 
-A `SpanOpen` or `SpanClose` is tried before a slur, so `cresc (` is a crescendo; `(` with no span name before it is a slur.
+A `SpanOpen` or `SpanClose` is tried before a slur, so `cresc (` is a crescendo; `(` with no span name before it is a slur. A lowercase pitch has a letter, an optional accidental and a digit, which no lowercase word of a note line has, so `d4` is a note and `dim(` a span.
 
 ### Beat-positioned lines (section 15)
 
@@ -1028,7 +1030,7 @@ TempoItem     ::= 'tempo=' Digits | Text | 'a-tempo' | '!ferm'
 ChordLine     ::= 'chords' S? ':' (S? ChordGroup (S ChordGroup)*)?
 ChordGroup    ::= Position (S (ChordSymbol | String))*
 ChordSymbol   ::= Root Quality? Alteration* ('/' Root)?
-Root          ::= [A-G] ('#' | 'b')?
+Root          ::= [A-Ga-g] ('#' | 'b')?
 Quality       ::= 'm' | 'dim' | 'aug' | '6' | 'm6' | '7' | 'maj7' | 'm7' | 'mMaj7' | 'dim7'
                 | 'aug7' | 'm7b5' | '9' | 'maj9' | 'm9' | '11' | 'm11' | '13' | 'maj13'
                 | 'm13' | 'sus2' | 'sus4' | '5'

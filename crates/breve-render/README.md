@@ -10,7 +10,7 @@ let pages = renderer.breve(text, &breve_render::Options::default())?;
 
 ## Verovio's licence
 
-This crate is MIT licensed. Verovio is licensed under the GNU Lesser General
+This crate is licensed under the Apache License 2.0. Verovio is licensed under the GNU Lesser General
 Public License, version 3 (LGPL-3.0). It is not part of this crate: the crate
 links it dynamically, from `libverovio.so`, so that it can be replaced without
 rebuilding anything here.

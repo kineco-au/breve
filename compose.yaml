@@ -13,6 +13,29 @@ services:
     environment:
       CARGO_TARGET_DIR: /cargo-target
 
+  # This checkout's command line (story 104): builds breve and breve-render
+  # (cli-build), then runs breve with the arguments given.
+  #   docker compose run --rm cli check library/bach-invention-5.breve
+  #   docker compose run --rm --service-ports cli serve library/bach-invention-5.breve
+  cli:
+    image: breve-dev
+    working_dir: /work
+    volumes:
+      - .:/work
+      - cargo-registry:/usr/local/cargo/registry
+      - cargo-git:/usr/local/cargo/git
+      - cargo-target:/cargo-target
+    environment:
+      CARGO_TARGET_DIR: /cargo-target
+      PATH: /cargo-target/release:/usr/local/cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+      # breve serve listens on every address in the container; the port is
+      # published to the host's 127.0.0.1 only.
+      BREVE_SERVE_ADDRESS: 0.0.0.0
+      BREVE_SERVE_PORT: "8090"
+    ports:
+      - "127.0.0.1:8090:8090"
+    entrypoint: ["sh", "-c", "cargo run-script cli-build >&2 && exec breve \"$$@\"", "breve"]
+
 volumes:
   cargo-registry:
   cargo-git:

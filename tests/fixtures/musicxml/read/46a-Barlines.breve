@@ -1,5 +1,5 @@
 % report: 1 × dotted barline (bar 3 on MusicXMLPart); 1 × heavy barline (bar 5 on MusicXMLPart); 1 × heavy-light barline (bar 8 on MusicXMLPart); 1 × heavy-heavy barline (bar 9 on MusicXMLPart); 1 × tick barline (bar 10 on MusicXMLPart); 1 × short barline (bar 11 on MusicXMLPart); 1 × none barline (bar 12 on MusicXMLPart)
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

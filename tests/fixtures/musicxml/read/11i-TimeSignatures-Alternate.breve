@@ -1,5 +1,5 @@
 % report: 6 × interchangeable (dual time signature) (bars 1, 2, 3, 4, 5, 1 more on MusicXMLPart)
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

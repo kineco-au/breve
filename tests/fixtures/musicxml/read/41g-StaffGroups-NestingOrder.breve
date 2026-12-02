@@ -1,5 +1,5 @@
 % report: 4 × part-group nested in a subgroup; 13 layout elements not kept
-breve 0.1
+breve 0.2
 
 instrument P1 name="P1" clef=treble
 instrument P2 name="P2" clef=treble

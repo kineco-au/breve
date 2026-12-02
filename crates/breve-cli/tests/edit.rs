@@ -47,7 +47,7 @@ fn stderr(out: &Output) -> String {
     String::from_utf8_lossy(&out.stderr).into_owned()
 }
 
-const HEAD: &str = "breve 0.1\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n";
+const HEAD: &str = "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n";
 
 const THREE: &str = "bar 1 key=C meter=4/4\nVn: C5/4 D5 E5 F5\nPf.R: C5/1\nPf.L: C3/1\n\nbar 2\nVn: G5/1\nPf.R v1: D5/1\nPf.R v2: B4/1\nPf.L: D3/1\n\nbar 3\nVn: A5/1\nPf.R: E5/1\nPf.L: E3/1\n";
 

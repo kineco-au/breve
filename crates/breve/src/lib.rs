@@ -24,7 +24,7 @@ pub use validate::{Problem, ProblemKind, validate};
 
 /// The version of the Breve language this library implements.
 pub fn language_version() -> &'static str {
-    "0.1"
+    "0.2"
 }
 
 #[cfg(test)]
@@ -33,6 +33,6 @@ mod tests {
 
     #[test]
     fn implements_spec_version() {
-        assert_eq!(language_version(), "0.1");
+        assert_eq!(language_version(), "0.2");
     }
 }

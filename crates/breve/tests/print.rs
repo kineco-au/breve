@@ -75,14 +75,14 @@ fn a_range_of_bars_prints_as_a_fragment() {
             "bar 10 key=D meter=4/4\n",
             "tempo: @1 ...tempo=72 @3 rit( to=56\n",
             "chords: @1 A7\n",
-            "Vn: <clef=treble> ...mp cresc( D5/4~gliss A5 G5/2!tr\n",
+            "Vn: <clef=treble> ...<mp> cresc( D5/4~gliss A5 G5/2!tr\n",
             "Pf.R: <clef=treble> [C#4 E4 G4]/1!arp\n",
             "Pf.L: <clef=bass> ped( A2/1\n",
             "\n",
             "bar 11\n",
             "tempo: @4 !ferm\n",
             "chords: @1 D/F#\n",
-            "Vn: F#5/2. cresc) f E5/4\n",
+            "Vn: F#5/2. cresc) <f> E5/4\n",
             "Pf.R: [D4 F#4 A4]/2. [C#4 E4 A4]/4\n",
             "Pf.L: F#2/2. ped) A2/4\n",
         )
@@ -99,7 +99,7 @@ fn a_cut_start_is_continued() {
             "bar 11 key=D meter=4/4\n",
             "tempo: @1 ...tempo=72 ...rit( to=56 @4 !ferm\n",
             "chords: @1 D/F#\n",
-            "Vn: <clef=treble> ...mp ...cresc( F#5/2. cresc) f E5/4\n",
+            "Vn: <clef=treble> ...<mp> ...cresc( F#5/2. cresc) <f> E5/4\n",
             "Pf.R: <clef=treble> [D4 F#4 A4]/2. [C#4 E4 A4]/4\n",
             "Pf.L: <clef=bass> ...ped( F#2/2. ped) A2/4\n",
         )
@@ -140,7 +140,7 @@ fn print_errors() {
     let fragment = ok("bar 1 key=C meter=4/4\nVn: C5/1\n");
     let mut b = ScoreBuilder::new();
     b.header(Header {
-        version: "0.1".into(),
+        version: breve::language_version().into(),
         title: None,
         composer: None,
         extensions: Vec::new(),
@@ -153,7 +153,7 @@ fn print_errors() {
     assert!(print(&fragment).is_ok());
     let mut b = ScoreBuilder::new();
     b.header(Header {
-        version: "0.1".into(),
+        version: breve::language_version().into(),
         title: None,
         composer: None,
         extensions: Vec::new(),
@@ -173,7 +173,7 @@ fn print_errors() {
 #[test]
 fn clefs_print_in_the_header_and_where_they_change() {
     let text = concat!(
-        "breve 0.1\n",
+        "breve 0.2\n",
         "\n",
         "instrument Vc name=\"Cello\" clef=bass\n",
         "instrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n",
@@ -200,17 +200,17 @@ fn clefs_print_in_the_header_and_where_they_change() {
 
 #[test]
 fn transposition_prints_after_the_clefs() {
-    let text = "breve 0.1\n\ninstrument Cl name=\"Clarinet\" clef=treble sounds=-M2\n\nbar 1 key=C meter=4/4\nCl: C5/1\n";
+    let text = "breve 0.2\n\ninstrument Cl name=\"Clarinet\" clef=treble sounds=-M2\n\nbar 1 key=C meter=4/4\nCl: C5/1\n";
     assert_eq!(print(&breve::parse(text).unwrap()).unwrap(), text);
 }
 
 #[test]
 fn verses_print_after_their_note_line() {
-    let text = "bar 1 key=C meter=4/4\nSop: C5/4 D5 E5 F5\nSop lyrics: Twin- kle \"New York\" \"a-\"-\nSop lyrics 2: _ la \"_\" lu\nSop dyn: @1 p\n";
+    let text = "bar 1 key=C meter=4/4\nSop: C5/4 D5 E5 F5\nSop lyrics: Twin- kle \"New York\" \"a-\"-\nSop lyrics 2: _ la \"_\" lu\nSop dyn: @1 <p>\n";
     assert_eq!(print(&parse(text).unwrap()).unwrap(), text);
 }
 
-const CONTEXT: &str = "breve 0.1\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\nbar 1 key=C meter=4/4\ntempo: @1 tempo=72\nVn: f C5/4 <pizz> D5 E5 F5\nVc: p C3/1\n\nbar 2\nVn: G5/1\nVc: mf D3/1\n";
+const CONTEXT: &str = "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\nbar 1 key=C meter=4/4\ntempo: @1 tempo=72\nVn: <f> C5/4 <pizz> D5 E5 F5\nVc: <p> C3/1\n\nbar 2\nVn: G5/1\nVc: <mf> D3/1\n";
 
 #[test]
 fn a_range_reminds_what_is_in_force() {
@@ -218,7 +218,7 @@ fn a_range_reminds_what_is_in_force() {
     let fragment = breve::print_bars(&score, 2..=2).unwrap();
     assert_eq!(
         fragment,
-        "bar 2 key=C meter=4/4\ntempo: @1 ...tempo=72\nVn: <clef=treble> <pizz> ...f G5/1\nVc: <clef=bass> mf D3/1\n"
+        "bar 2 key=C meter=4/4\ntempo: @1 ...tempo=72\nVn: <clef=treble> <pizz> ...<f> G5/1\nVc: <clef=bass> <mf> D3/1\n"
     );
     let reread = breve::parse(&fragment).unwrap();
     let first = reread.bars()[0].voices[0].events()[0];
@@ -240,13 +240,13 @@ fn chosen_staves_keep_the_tempo_line() {
     let text = breve::print_staves(&score, 1, 2..=2, &[vn]).unwrap();
     assert_eq!(
         text,
-        "bar 2 key=C meter=4/4\ntempo: @1 ...tempo=72\nVn: <clef=treble> <pizz> ...f G5/1\n"
+        "bar 2 key=C meter=4/4\ntempo: @1 ...tempo=72\nVn: <clef=treble> <pizz> ...<f> G5/1\n"
     );
 }
 
 #[test]
 fn reminders_belong_to_fragments_only() {
-    let full = "breve 0.1\ninstrument Vn name=\"Violin\"\nbar 1 key=C meter=4/4\nVn: ...f C5/1\n";
+    let full = "breve 0.2\ninstrument Vn name=\"Violin\"\nbar 1 key=C meter=4/4\nVn: ...<f> C5/1\n";
     let e = &breve::parse(full).unwrap_err()[0];
     assert!(
         e.kind
@@ -255,7 +255,7 @@ fn reminders_belong_to_fragments_only() {
         "{}",
         e.kind
     );
-    let late = breve::parse("bar 1 key=C meter=4/4\nVn: C5/2 ...f D5\n").unwrap_err();
+    let late = breve::parse("bar 1 key=C meter=4/4\nVn: C5/2 ...<f> D5\n").unwrap_err();
     assert!(
         late[0]
             .kind

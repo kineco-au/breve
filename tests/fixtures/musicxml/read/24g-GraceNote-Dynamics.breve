@@ -1,8 +1,8 @@
 % report: 1 × wedge (bar 1 on MusicXMLPart); 8 layout elements not kept
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 
 bar 1 key=C meter=4/4 len=1/4
-MusicXMLPart: {G5/16 F5 E5 D5} f C5/4
-MusicXMLPart dyn: @1 p
+MusicXMLPart: {G5/16 F5 E5 D5} <f> C5/4
+MusicXMLPart dyn: @1 <p>

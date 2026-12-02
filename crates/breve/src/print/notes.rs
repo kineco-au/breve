@@ -85,14 +85,14 @@ impl Printer<'_> {
             .reminder
             .or_else(|| self.context.dynamics.get(&id).copied())
         {
-            tokens.push(format!("...{}", d.name()));
+            tokens.push(format!("...<{}>", d.name()));
         }
         for &(kind, continued) in opens.iter().filter(|(k, _)| *k != SpanKind::Slur) {
             let name = kind.name().expect("not a slur");
             tokens.push(format!("{}{name}(", if continued { "..." } else { "" }));
         }
         if let Some(d) = event.dynamic {
-            tokens.push(d.name().to_owned());
+            tokens.push(format!("<{}>", d.name()));
         }
         for text in &event.texts {
             tokens.push(text_token(text));

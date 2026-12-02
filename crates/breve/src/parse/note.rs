@@ -56,17 +56,39 @@ fn sequence(c: &mut Cursor, in_group: bool) -> Result<Vec<Item>, ParseError> {
             '.' if c.starts_with("...") => {
                 c.eat_str("...");
                 c.skip_ws();
+                if c.peek() == Some('<') {
+                    let at = c.col();
+                    match marker(c)? {
+                        ItemKind::Dynamic(d) => {
+                            items.push(Item {
+                                col,
+                                kind: ItemKind::Reminder(d),
+                            });
+                            continue;
+                        }
+                        _ => {
+                            return Err(c.error_at(
+                                at,
+                                ErrorKind::Expected {
+                                    expected: "a dynamic such as <f> after '...'",
+                                    found: c.rest_of_token(),
+                                },
+                            ));
+                        }
+                    }
+                }
                 let at = c.save();
                 let w = c.take_while(|ch| ch.is_ascii_lowercase());
-                let reminder = (c.peek() != Some('('))
-                    .then(|| w.parse::<Dynamic>().ok())
-                    .flatten();
-                if let Some(d) = reminder {
-                    items.push(Item {
+                if c.peek() != Some('(')
+                    && let Ok(d) = w.parse::<Dynamic>()
+                {
+                    return Err(c.error_at(
                         col,
-                        kind: ItemKind::Reminder(d),
-                    });
-                    continue;
+                        ErrorKind::BareDynamic {
+                            found: format!("...{d}"),
+                            write: format!("...<{d}>"),
+                        },
+                    ));
                 }
                 c.restore(at);
                 match span_open(c)? {
@@ -106,6 +128,7 @@ fn sequence(c: &mut Cursor, in_group: bool) -> Result<Vec<Item>, ParseError> {
             }
             '0'..='9' => tuplet(c)?,
             'A'..='G' => ItemKind::Event(note(c)?),
+            'a'..='g' if starts_pitch(c) => ItemKind::Event(note(c)?),
             'R' => {
                 c.bump();
                 ItemKind::Event(event(col, EventSyntaxKind::BarRest))
@@ -138,9 +161,17 @@ fn word(c: &mut Cursor, col: usize) -> Result<ItemKind, ParseError> {
         "ped" => span_paren(c, SpanKind::Pedal)?,
         "trem" => tremolo(c, col)?,
         _ => match w.parse::<Dynamic>() {
-            Ok(d) => ItemKind::Dynamic(d),
+            Ok(_) => {
+                return Err(c.error_at(
+                    col,
+                    ErrorKind::BareDynamic {
+                        write: format!("<{w}>"),
+                        found: w,
+                    },
+                ));
+            }
             Err(_) => {
-                return Err(c.error_at(col, ErrorKind::unknown("dynamic or span", &w, NOTE_WORDS)));
+                return Err(c.error_at(col, ErrorKind::unknown("rest or span", &w, NOTE_WORDS)));
             }
         },
     })
@@ -250,10 +281,21 @@ fn attach(c: &mut Cursor, items: &mut [Item]) -> Result<(), ParseError> {
     Ok(())
 }
 
+/// Whether a pitch starts here, in either case: a letter, an optional
+/// accidental and the octave, which no lowercase word of a note line has.
+fn starts_pitch(c: &mut Cursor) -> bool {
+    let at = c.save();
+    let found = pitch(c).is_ok();
+    c.restore(at);
+    found
+}
+
+/// A pitch, its letter in either case: `C#4`, `c#4`.
 pub(crate) fn pitch(c: &mut Cursor) -> Result<Pitch, ParseError> {
     let col = c.col();
     let step = c
         .peek()
+        .map(|ch| ch.to_ascii_uppercase())
         .and_then(Step::from_letter)
         .ok_or_else(|| c.expected("a pitch"))?;
     c.bump();
@@ -381,7 +423,7 @@ fn grace(c: &mut Cursor) -> Result<ItemKind, ParseError> {
     loop {
         let e = match c.peek() {
             Some('[') => chord(c)?,
-            Some('A'..='G') => note(c)?,
+            Some('A'..='G' | 'a'..='g') => note(c)?,
             _ => return Err(c.expected("a grace note or chord")),
         };
         events.push(e);
@@ -402,6 +444,9 @@ fn marker(c: &mut Cursor) -> Result<ItemKind, ParseError> {
     let word = c.take_while(|ch| !matches!(ch, '>' | ' ' | '\t'));
     if !c.eat('>') {
         return Err(c.expected("'>' to close the change"));
+    }
+    if let Ok(d) = word.parse::<Dynamic>() {
+        return Ok(ItemKind::Dynamic(d));
     }
     let marker = match word.as_str() {
         "pizz" => Marker::Technique(Technique::Pizz),
@@ -574,11 +619,11 @@ mod tests {
             vec![Mark::Stacciss]
         );
         assert!(matches!(
-            parse("rfz C5/4")[0].kind,
+            parse("<rfz> C5/4")[0].kind,
             ItemKind::Dynamic(Dynamic::Rfz)
         ));
         assert!(matches!(
-            parse("sfz C5/4")[0].kind,
+            parse("<sfz> C5/4")[0].kind,
             ItemKind::Dynamic(Dynamic::Sfz)
         ));
         assert!(matches!(
@@ -704,8 +749,93 @@ mod tests {
     }
 
     #[test]
+    fn dynamics_are_in_angle_brackets() {
+        assert!(matches!(
+            parse("<ff> C5/4")[0].kind,
+            ItemKind::Dynamic(Dynamic::Ff)
+        ));
+        assert!(matches!(
+            parse("<p> cresc( C5/4")[0].kind,
+            ItemKind::Dynamic(Dynamic::P)
+        ));
+        assert!(matches!(
+            parse("...<f> C5/4")[0].kind,
+            ItemKind::Reminder(Dynamic::F)
+        ));
+        assert!(matches!(
+            parse("... <f> C5/4")[0].kind,
+            ItemKind::Reminder(Dynamic::F)
+        ));
+        assert_eq!(
+            err("ff C5/4"),
+            (
+                1,
+                ErrorKind::BareDynamic {
+                    found: "ff".into(),
+                    write: "<ff>".into()
+                }
+            )
+        );
+        assert_eq!(
+            err("C5/4 sfz D5"),
+            (
+                6,
+                ErrorKind::BareDynamic {
+                    found: "sfz".into(),
+                    write: "<sfz>".into()
+                }
+            )
+        );
+        assert_eq!(
+            err("...f C5/4"),
+            (
+                1,
+                ErrorKind::BareDynamic {
+                    found: "...f".into(),
+                    write: "...<f>".into()
+                }
+            )
+        );
+        assert!(matches!(
+            err("...<pizz> C5/4"),
+            (4, ErrorKind::Expected { .. })
+        ));
+        assert!(matches!(
+            err("<fzz> C5/4"),
+            (1, ErrorKind::Unknown { ref suggestion, .. }) if suggestion.as_deref() == Some("fz")
+        ));
+    }
+
+    #[test]
+    fn pitches_read_in_either_case() {
+        let pitch_of = |s: &str| match &event_of(&parse(s)[0]).kind {
+            EventSyntaxKind::Note(p, _) => p.to_string(),
+            other => panic!("{other:?}"),
+        };
+        assert_eq!(pitch_of("c#5/4"), "C#5");
+        assert_eq!(pitch_of("bb3/4"), "Bb3");
+        assert_eq!(pitch_of("bbb3/4"), "Bbb3");
+        assert_eq!(pitch_of("en4"), "En4");
+        assert_eq!(pitch_of("fx5"), "Fx5");
+        assert!(matches!(
+            &event_of(&parse("[d4 f#4 A4]/2")[0]).kind,
+            EventSyntaxKind::Chord(p, _) if p.len() == 3
+        ));
+        assert!(matches!(parse("{a4/8} b4/4")[1].kind, ItemKind::Event(_)));
+        assert!(matches!(
+            parse("dim( d4/4 dim)")[0].kind,
+            ItemKind::Open(SpanKind::Dim)
+        ));
+        assert!(matches!(
+            parse("cresc( c5/4")[0].kind,
+            ItemKind::Open(SpanKind::Cresc)
+        ));
+        assert!(matches!(parse("d4/4 r")[1].kind, ItemKind::Event(_)));
+    }
+
+    #[test]
     fn text_with_placement() {
-        let items = parse("mp \"dolce\" ^\"solo\" _ \"sotto voce\" A4/2");
+        let items = parse("<mp> \"dolce\" ^\"solo\" _ \"sotto voce\" A4/2");
         assert!(matches!(&items[1].kind, ItemKind::Text(t) if t.placement.is_none()));
         assert!(
             matches!(&items[2].kind, ItemKind::Text(t) if t.placement == Some(Placement::Above))
@@ -750,7 +880,7 @@ mod tests {
             items[4].kind,
             ItemKind::Continued(SpanKind::Pedal)
         ));
-        assert!(matches!(parse("p ~[C4 E4]/2")[1].kind, ItemKind::TieIn));
+        assert!(matches!(parse("<p> ~[C4 E4]/2")[1].kind, ItemKind::TieIn));
         assert!(matches!(err("...C5/4"), (1, ErrorKind::Expected { .. })));
         assert!(matches!(
             err("...cresc) C5/4"),
@@ -781,7 +911,7 @@ mod tests {
             (
                 1,
                 ErrorKind::Unknown {
-                    what: "dynamic or span",
+                    what: "rest or span",
                     ..
                 }
             )

@@ -1,10 +1,10 @@
-breve 0.1
+breve 0.2
 
 instrument Soprano name="Soprano" clef=treble
 
 bar 1 key=C meter=4/4
 tempo: @1 tempo=90
-Soprano: mf C5/4 D5/4 E5/2
+Soprano: <mf> C5/4 D5/4 E5/2
 Soprano lyrics: Hel- lo world
 
 bar 2

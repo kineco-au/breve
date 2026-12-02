@@ -36,7 +36,7 @@ pub fn symbol(s: &str) -> ChordItem {
 pub fn section_19() -> Score {
     let mut b = ScoreBuilder::new();
     b.header(Header {
-        version: "0.1".into(),
+        version: breve::language_version().into(),
         title: Some("Example".into()),
         composer: None,
         extensions: Vec::new(),

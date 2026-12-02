@@ -5,12 +5,12 @@ members = ["crates/*"]
 [workspace.package]
 version = "0.1.1"
 edition = "2024"
-license = "MIT"
+license = "Apache-2.0"
 
 [workspace.dependencies]
 breve = { path = "crates/breve" }
 breve-render = { path = "crates/breve-render" }
-clap = { version = "4.6", features = ["derive", "string"] }
+clap = { version = "4.6", features = ["derive", "string", "env"] }
 clap-markdown = "0.1.5"
 proptest = "1.6"
 quick-xml = "0.37"
@@ -22,6 +22,7 @@ usvg = "0.47"
 zip = { version = "=9.6.1", default-features = false, features = ["deflate-flate2-zlib-rs"] }
 midly = { version = "0.5", default-features = false, features = ["std"] }
 serde_json = "1"
+tiny_http = "0.12"
 wasm-bindgen = "0.2.130"
 wasm-bindgen-test = "0.3.80"
 
@@ -49,7 +50,8 @@ pdf-fixtures = "BREVE_PDF_OUT=out/pdf cargo test -p breve-render --test pdf revi
 render-review = "mkdir -p out/render && for f in tests/fixtures/svg/*.svg; do rsvg-convert -b white -w 1400 $f -o out/render/$(basename $f .svg).png || exit 1; done"
 svg-fixtures = "BREVE_BLESS=1 cargo test -p breve-render --test render every_fixture_matches_its_snapshot"
 bump-version = '''test -n "$VERSION" || { echo "give VERSION, such as VERSION=0.1.1"; exit 2; } && sed -i "0,/^version = \".*\"/s//version = \"$VERSION\"/" Cargo.toml && cargo update --workspace --offline --quiet && grep -m 1 "^version = " Cargo.toml'''
-package = '''cargo build --release --locked -p breve-cli -p breve-render && t=${CARGO_TARGET_DIR:-target}/release && o=out/package && rm -rf $o && mkdir -p $o/breve/bin $o/breve/lib $o/breve/share/doc/verovio $o/breve/share/doc/breve && cp $t/breve $t/breve-render $o/breve/bin/ && cp ${VEROVIO_PREFIX:-/usr/local}/lib/libverovio.so $o/breve/lib/ && cp -r ${VEROVIO_PREFIX:-/usr/local}/share/verovio $o/breve/share/verovio && cp ${VEROVIO_PREFIX:-/usr/local}/share/doc/verovio/* $o/breve/share/doc/verovio/ && echo https://github.com/rism-digital/verovio > $o/breve/share/doc/verovio/SOURCE && cp LICENSE $o/breve/share/doc/breve/ && cargo pkgid -p breve-cli | sed 's/.*[#@]//' > $o/breve/VERSION && a=breve-linux-$(uname -m | sed 's/aarch64/arm64/').tar.gz && tar -czf $o/$a -C $o/breve . && cd $o && sha256sum $a > SHA256SUMS && echo $o/$a'''
+cli-build = "cargo build --release --locked --quiet -p breve-cli -p breve-render"
+package = '''cargo build --release --locked -p breve-cli -p breve-render && t=${CARGO_TARGET_DIR:-target}/release && o=out/package && rm -rf $o && mkdir -p $o/breve/bin $o/breve/lib $o/breve/share/doc/verovio $o/breve/share/doc/breve && cp $t/breve $t/breve-render $o/breve/bin/ && cp ${VEROVIO_PREFIX:-/usr/local}/lib/libverovio.so $o/breve/lib/ && cp -r ${VEROVIO_PREFIX:-/usr/local}/share/verovio $o/breve/share/verovio && cp ${VEROVIO_PREFIX:-/usr/local}/share/doc/verovio/* $o/breve/share/doc/verovio/ && echo https://github.com/rism-digital/verovio > $o/breve/share/doc/verovio/SOURCE && cp LICENSE NOTICE $o/breve/share/doc/breve/ && cargo pkgid -p breve-cli | sed 's/.*[#@]//' > $o/breve/VERSION && a=breve-linux-$(uname -m | sed 's/aarch64/arm64/').tar.gz && tar -czf $o/$a -C $o/breve . && cd $o && sha256sum $a > SHA256SUMS && echo $o/$a'''
 spec-fixtures = '''mkdir -p tests/fixtures/spec && rm -f tests/fixtures/spec/*.breve && awk '/^## [0-9]+\./ { sec = sprintf("%02d", $2 + 0); n[sec] = 0 } /^```breve$/ { inb = 1; n[sec]++; f = sprintf("tests/fixtures/spec/section-%s-%d.breve", sec, n[sec]); next } /^```$/ && inb { inb = 0; close(f); next } inb { print > f }' spec/SPEC.md'''
 
 # Line tables only: the test binaries that link Verovio ran the linker out of

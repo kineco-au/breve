@@ -1,4 +1,4 @@
-breve 0.1
+breve 0.2
 title "Melody"
 
 instrument Violin name="Violin" clef=treble
@@ -6,13 +6,13 @@ ext midi program Violin=42
 
 bar 1 key=G meter=3/4
 tempo: @1 tempo=96
-Violin: mf G4/4 A4 B4
+Violin: <mf> G4/4 A4 B4
 
 bar 2
 Violin: C5/2 D5/8 E5/8
 
 bar 3
-Violin: f D5/2.~
+Violin: <f> D5/2.~
 
 bar 4
 Violin: D5/4 r/4 F#5/4

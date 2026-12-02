@@ -1,4 +1,4 @@
-breve 0.1
+breve 0.2
 title "Symphony No. 5 in C minor, Op. 67: I. Allegro con brio"
 composer "Ludwig van Beethoven"
 
@@ -19,16 +19,16 @@ bar 1 key=Cm meter=2/4
 tempo: @1 tempo=192
 Flute: R
 Oboe: R
-Clarinet: r/8 f G4 G4 G4
+Clarinet: r/8 <f> G4 G4 G4
 Bassoon: R
 Horn: R
 Horn2: R
 Timpani: R
-Violin: r/8 f G4 G4 G4
-Violin2: r/8 f G4 G4 G4
-Viola: r/8 f G3 G3 G3
-Cello: r/8 f G2 G2 G2
-Contrabass: r/8 f G3 G3 G3
+Violin: r/8 <f> G4 G4 G4
+Violin2: r/8 <f> G4 G4 G4
+Viola: r/8 <f> G3 G3 G3
+Cello: r/8 <f> G2 G2 G2
+Contrabass: r/8 <f> G3 G3 G3
 
 bar 2
 Flute: R
@@ -104,7 +104,7 @@ bar 7
 Flute: R
 Oboe: R
 Clarinet: R
-Bassoon: f C4/2~
+Bassoon: <f> C4/2~
 Horn: R
 Horn2: R
 Timpani: R
@@ -255,13 +255,13 @@ Cello: C4/2
 Contrabass: R
 
 bar 18
-Flute: r/8 f [D6 G6] [D6 G6] [D6 F6]
-Oboe: r/8 f [D5 G5] [D5 G5] [D5 F5]
+Flute: r/8 <f> [D6 G6] [D6 G6] [D6 F6]
+Oboe: r/8 <f> [D5 G5] [D5 G5] [D5 F5]
 Clarinet: r/8 [G3 B3] [B3 D4] [D4 G4]
 Bassoon: B3/8 B3 B3 B3
-Horn: r/8 f G4 G4 G4
-Horn2: r/8 f [G3 G4] [G3 G4] [G3 G4]
-Timpani: r/8 f G2 G2 G2
+Horn: r/8 <f> G4 G4 G4
+Horn2: r/8 <f> [G3 G4] [G3 G4] [G3 G4]
+Timpani: r/8 <f> G2 G2 G2
 Violin: D5/8 G5 G5 F5
 Violin2: G4/8 D5 D5 G4
 Viola: G4/4. D4/8
@@ -305,7 +305,7 @@ Horn: [G3 G4]/4 r
 Horn2: [G3 G4]/4 r
 Timpani: G2/4 r
 Violin v1: G5/2
-Violin v2: f [G3 D4 B4]/4 r
+Violin v2: <f> [G3 D4 B4]/4 r
 Violin2: [G3 D4 B4]/4 r
 Viola: G3/4 r
 Cello: G2/4 r
@@ -1939,7 +1939,7 @@ bar 138
 Flute: R
 Oboe: R
 Clarinet v1: C5/2~
-Clarinet v2: f Ab4/2
+Clarinet v2: <f> Ab4/2
 Bassoon: [F3 F4]/2
 Horn: R
 Horn2: R
@@ -2239,7 +2239,7 @@ Flute: Bb5/8 G5 A5 Bb5
 Oboe: G5/4 r
 Clarinet: [G4 Bb4]/8 G4 A4 Bb4
 Bassoon v1: G2/2
-Bassoon v2: r/8 f G3 A3 Bb3
+Bassoon v2: r/8 <f> G3 A3 Bb3
 Horn: [G3 G4]/4 r
 Horn2: R
 Timpani: R
@@ -5030,7 +5030,7 @@ Contrabass: G4/4 r
 
 bar 358
 Flute v1: G6/8 Gb6 G6 Gb6
-Flute v2: f B5/4 r
+Flute v2: <f> B5/4 r
 Oboe: [D5 B5]/4 r
 Clarinet: [B4 D5]/4 r
 Bassoon: [G2 G3]/4 r
@@ -5438,7 +5438,7 @@ Contrabass: F3/2
 bar 387
 Flute: [Ab5 C#6]/2~
 Oboe v1: C#6/4 Ab5~
-Oboe v2: f Db5/2~
+Oboe v2: <f> Db5/2~
 Clarinet: [Ab4 C#5]/2~
 Bassoon: [F3 Ab3]/2~
 Horn: [F4 Ab4]/2~
@@ -5712,7 +5712,7 @@ Clarinet v1: Ab5/2~
 Clarinet v2: B4/2~
 Bassoon: D4/2~
 Horn v1: Ab4/2~
-Horn v2: f F4/2~
+Horn v2: <f> F4/2~
 Horn2: R
 Timpani: R
 Violin: F5/8 G5 Ab5 G5

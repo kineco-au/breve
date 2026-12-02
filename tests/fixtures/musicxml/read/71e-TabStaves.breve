@@ -1,5 +1,5 @@
 % report: 8 × TAB clef (bars 1, 1, 1, 1, 1, 3 more on Gtr, Gtr2, Gtr3, Gtr4, Bass, Bjo, L, Uk); 8 × staff-details (bars 1, 1, 1, 1, 1, 3 more on Gtr, Gtr2, Gtr3, Gtr4, Bass, Bjo, L, Uk); 65 × technical (bars 1, 2, 1, 2, 1, 11 more on Gtr, Gtr2, Gtr3, Gtr4, Bass, Bjo, L, Uk); 67 layout elements not kept
-breve 0.1
+breve 0.2
 
 instrument Gtr name="Guitar" abbr="Gtr."
 instrument Gtr2 name="Guitar" abbr="Gtr."

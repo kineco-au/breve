@@ -1,4 +1,4 @@
-breve 0.1
+breve 0.2
 title "Gretchen am Spinnrade, Op.2, D.118"
 composer "Franz Schubert"
 
@@ -9,7 +9,7 @@ ext midi program SingstimmeVo=69 Pianoforte=1
 bar 1 key=F meter=6/8
 tempo: @1 tempo=108 "Nicht zu geschwind"
 SingstimmeVo: ^"*)" R
-Pianoforte.R: pp "sempre staccato" "sempre ligato" F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
+Pianoforte.R: <pp> "sempre staccato" "sempre ligato" F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
 Pianoforte.L v1: A3/8 r A3 A3 r A3
 Pianoforte.L v2: D3/2.
 
@@ -58,7 +58,7 @@ Pianoforte.L v2: C3/2.
 bar 8
 SingstimmeVo: B4/4.~ B4/8 C5 D5
 SingstimmeVo lyrics: fin- de sie
-Pianoforte.R: f Ab4/16 dim( D5 Ab4 G4 F4 dim) G4 Ab4 D5 Ab4 G4 F4 Ab4
+Pianoforte.R: <f> Ab4/16 dim( D5 Ab4 G4 F4 dim) G4 Ab4 D5 Ab4 G4 F4 Ab4
 Pianoforte.L v1: [F3 B3]/8 r [Ab3 B3] [F3 B3] r [Ab3 B3]
 Pianoforte.L v2: C3/2.
 
@@ -92,7 +92,7 @@ Pianoforte.L v2: C3/4. A2
 bar 13
 SingstimmeVo: r/4 r/8 r F4 G4
 SingstimmeVo lyrics: Wo ich
-Pianoforte.R: pp F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
+Pianoforte.R: <pp> F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
 Pianoforte.L v1: _"*)" _"ursprünglich “Etwas schnell.”" A3/8 r A3 A3 r A3
 Pianoforte.L v2: D3/2.
 
@@ -127,7 +127,7 @@ Pianoforte.L v2: A2/2.
 bar 18
 SingstimmeVo: A4/4.~ A4/4 F#4/8
 SingstimmeVo lyrics: gan- ze
-Pianoforte.R: mf C4/16 D#4 C4 B3 A3 B3 C4 D#4 C4 B3 A3 C4
+Pianoforte.R: <mf> C4/16 D#4 C4 B3 A3 B3 C4 D#4 C4 B3 A3 C4
 Pianoforte.L v1: B2/8 r B2 B2 r B2
 Pianoforte.L v2: B1/2.
 
@@ -183,7 +183,7 @@ Pianoforte.L v2: E2/4.~ E2/4 A2/8
 bar 26
 SingstimmeVo: F5/4.~ F5/8 G5 F5
 SingstimmeVo lyrics: ar- _ mer
-Pianoforte.R: f C4/16 F4 C4 Bb3 A3 Bb3 C4 F4 C4 Bb3 A3 C4
+Pianoforte.R: <f> C4/16 F4 C4 Bb3 A3 Bb3 C4 F4 C4 Bb3 A3 C4
 Pianoforte.L v1: F3/8 r F3 F3 r F3
 Pianoforte.L v2: F2/2.
 
@@ -217,7 +217,7 @@ Pianoforte.L v2: F2/4. A2
 bar 31
 SingstimmeVo: r/4 r/8 r F4 G4
 SingstimmeVo lyrics: Mei- ne
-Pianoforte.R: pp F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
+Pianoforte.R: <pp> F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
 Pianoforte.L v1: A3/8 r A3 A3 r A3
 Pianoforte.L v2: D3/2.
 
@@ -259,7 +259,7 @@ Pianoforte.L v2: C3/2.
 bar 37
 SingstimmeVo: B4/4.~ B4/8 C5 D5
 SingstimmeVo lyrics: fin- de sie
-Pianoforte.R: f Ab4/16 dim( D5 Ab4 G4 F4 dim) G4 Ab4 D5 Ab4 G4 F4 Ab4
+Pianoforte.R: <f> Ab4/16 dim( D5 Ab4 G4 F4 dim) G4 Ab4 D5 Ab4 G4 F4 Ab4
 Pianoforte.L v1: [F3 B3]/8 r [Ab3 B3] [F3 B3] r [Ab3 B3]
 Pianoforte.L v2: C3/2.
 
@@ -293,7 +293,7 @@ Pianoforte.L v2: C3/4. A2
 bar 42
 SingstimmeVo: r/4 r/8 r (F4 G4)
 SingstimmeVo lyrics: Nach _
-Pianoforte.R: pp F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
+Pianoforte.R: <pp> F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
 Pianoforte.L v1: A3/8 r A3 A3 r A3
 Pianoforte.L v2: D3/2.
 
@@ -356,7 +356,7 @@ Pianoforte.L v2: A2/2.
 bar 51
 SingstimmeVo: A4/4.~ A4/8 Bb4 C5
 SingstimmeVo lyrics: ho- _ her
-Pianoforte.R: pp F4/16 A4 F4 C4 A3 C4 F4 A4 F4 C4 A3 C4
+Pianoforte.R: <pp> F4/16 A4 F4 C4 A3 C4 F4 A4 F4 C4 A3 C4
 Pianoforte.L: [F2 C3 F3]/2.
 
 bar 52
@@ -410,7 +410,7 @@ Pianoforte.L: [F2 F3]/2.
 bar 60
 SingstimmeVo: D5/4. Bb4
 SingstimmeVo lyrics: Re- de
-Pianoforte.R: f Bb4/16 D5 Bb4 F4 D4 F4 Bb4 D5 Bb4 F4 D4 F4
+Pianoforte.R: <f> Bb4/16 D5 Bb4 F4 D4 F4 Bb4 D5 Bb4 F4 D4 F4
 Pianoforte.L: [Bb2 F3]/2.
 
 bar 61
@@ -429,42 +429,42 @@ bar 63
 SingstimmeVo: r/4 r/8 D5/4.
 SingstimmeVo lyrics: sein
 Pianoforte.R: G#4/16 D5 G#4 _"accel." F4 D4 F4 A4 D5 A4 F4 D4 F4
-Pianoforte.L: fz [Bb2 Bb3]/2.
+Pianoforte.L: <fz> [Bb2 Bb3]/2.
 
 bar 64
 SingstimmeVo: F5/4 D5/8 D5/4.
 SingstimmeVo lyrics: Hän- de- druck,
-Pianoforte.R: ff Bb4/16 D5 Bb4 F4 D4 F4 A4 D5 A4 F4 D4 F4
-Pianoforte.L: fz [Bb2 Bb3]/2.
+Pianoforte.R: <ff> Bb4/16 D5 Bb4 F4 D4 F4 A4 D5 A4 F4 D4 F4
+Pianoforte.L: <fz> [Bb2 Bb3]/2.
 
 bar 65
 SingstimmeVo: r/4 r/8 D5/4.
 SingstimmeVo lyrics: und
 Pianoforte.R: G#4/16 D5 G#4 F4 D4 F4 A4 D5 A4 F4 D4 F4
-Pianoforte.L: fz [Bb2 Bb3]/2.
+Pianoforte.L: <fz> [Bb2 Bb3]/2.
 
 bar 66
 SingstimmeVo: F5/2.
 SingstimmeVo lyrics: ach,
-Pianoforte.R: fz [D4 F4 Bb4 D5]/2.
+Pianoforte.R: <fz> [D4 F4 Bb4 D5]/2.
 Pianoforte.L: Bb3/2.
 
 bar 67
 SingstimmeVo: r/4 r/8 D5/4.
 SingstimmeVo lyrics: sein
-Pianoforte.R: fz [F4 G#4]/2.
+Pianoforte.R: <fz> [F4 G#4]/2.
 Pianoforte.L: [B3 D4]/2.
 
 bar 68
 SingstimmeVo: G5/2.!ferm
 SingstimmeVo lyrics: Kuss!
-Pianoforte.R v1: dim( fz (A4/4. Bb4!ferm) dim)
+Pianoforte.R v1: dim( <fz> (A4/4. Bb4!ferm) dim)
 Pianoforte.R v2: Gn4/2.!ferm
 Pianoforte.L: [C#4 E4]/2.!ferm
 
 bar 69
 SingstimmeVo: R
-Pianoforte.R: pp r/4 r/8 Bb3/16 C#4 Bb3 A3 G3 A3
+Pianoforte.R: <pp> r/4 r/8 Bb3/16 C#4 Bb3 A3 G3 A3
 Pianoforte.L v1: r/4 A2/8~ A2/4.
 Pianoforte.L v2: A1/2.
 
@@ -530,7 +530,7 @@ Pianoforte.L v2: C3/2.
 bar 79
 SingstimmeVo: B4/4.~ B4/8 C5 D5
 SingstimmeVo lyrics: fin- de sie
-Pianoforte.R: f Ab4/16 dim( D5 Ab4 G4 F4 dim) G4 Ab4 D5 Ab4 G4 F4 Ab4
+Pianoforte.R: <f> Ab4/16 dim( D5 Ab4 G4 F4 dim) G4 Ab4 D5 Ab4 G4 F4 Ab4
 Pianoforte.L v1: [F3 B3]/8 r [Ab3 B3] [F3 B3] r [Ab3 B3]
 Pianoforte.L v2: C3/2.
 
@@ -564,7 +564,7 @@ Pianoforte.L v2: C3/4. A2
 bar 84
 SingstimmeVo: r/4 r/8 r/4 A4/8
 SingstimmeVo lyrics: Mein
-Pianoforte.R: p F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
+Pianoforte.R: <p> F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
 Pianoforte.L v1: A3/8 r A3 A3 r A3
 Pianoforte.L v2: D3/2.
 
@@ -613,7 +613,7 @@ Pianoforte.L v2: G3/2.
 bar 91
 SingstimmeVo: En5/4. E5/8 F5 E5
 SingstimmeVo lyrics: hal- _ _ ten
-Pianoforte.R: f B4/16 E5 B4 A4 G#4 A4 B4 E5 B4 A4 G#4 B4
+Pianoforte.R: <f> B4/16 E5 B4 A4 G#4 A4 B4 E5 B4 A4 G#4 B4
 Pianoforte.L v1: r/8 r [D4 E4] [D4 E4] r [D4 E4]
 Pianoforte.L v2: En3/2.
 
@@ -627,7 +627,7 @@ Pianoforte.L v2: E3/2.
 bar 93
 SingstimmeVo: F#5/4.~ F#5/8 E5 D#5
 SingstimmeVo lyrics: küs- _ sen
-Pianoforte.R: ff C5/16 F#5 C5 B4 A4 B4 C5 F#5 C5 B4 A4 C5
+Pianoforte.R: <ff> C5/16 F#5 C5 B4 A4 B4 C5 F#5 C5 B4 A4 C5
 Pianoforte.L v1: r/8 r [C4 D#4] [C4 D#4] r [C4 D#4]
 Pianoforte.L v2: E3/2.
 
@@ -684,77 +684,77 @@ bar 101
 SingstimmeVo: D5/4.~ D5/8 E5 F5
 SingstimmeVo lyrics: könnt’ ich ihn
 Pianoforte.R: F4/16 Bb4 F4 E4 D4 E4 F4 Bb4 F4 E4 D4 E4
-Pianoforte.L v1: fz r/8 r [D3 F3] [D3 F3] r [D3 F3]
+Pianoforte.L v1: <fz> r/8 r [D3 F3] [D3 F3] r [D3 F3]
 Pianoforte.L v2: G2/2.
 
 bar 102
 SingstimmeVo: F5/4. D5/8 r D5
 SingstimmeVo lyrics: küs- sen, so
 Pianoforte.R: F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
-Pianoforte.L v1: fz r/8 r [D3 F3] [D3 F3] r [D3 F3]
+Pianoforte.L v1: <fz> r/8 r [D3 F3] [D3 F3] r [D3 F3]
 Pianoforte.L v2: A2/2.
 
 bar 103
 SingstimmeVo: D5/4.~ D5/8 E5 F5
 SingstimmeVo lyrics: wie _ ich
 Pianoforte.R: F4/16 G4 F4 E4 D4 E4 F4 G4 F4 E4 D4 E4
-Pianoforte.L v1: fz r/8 r [D3 F3] [D3 F3] r [D3 F3]
+Pianoforte.L v1: <fz> r/8 r [D3 F3] [D3 F3] r [D3 F3]
 Pianoforte.L v2: Bb2/2.
 
 bar 104
 SingstimmeVo: F5/4. r/8 r D5
 SingstimmeVo lyrics: wollt; an
 Pianoforte.R: F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
-Pianoforte.L v1: fz r/8 r [D3 F3] [D3 F3] r [D3 F3]
+Pianoforte.L v1: <fz> r/8 r [D3 F3] [D3 F3] r [D3 F3]
 Pianoforte.L v2: A2/2.
 
 bar 105
 SingstimmeVo: D5/4.~ D5/8 E5 F5
 SingstimmeVo lyrics: sei- _ nen
 Pianoforte.R: F4/16 Bb4 F4 E4 D4 E4 F4 Bb4 F4 E4 D4 E4
-Pianoforte.L v1: fz r/8 r [D3 F3] [D3 F3] r [D3 F3]
+Pianoforte.L v1: <fz> r/8 r [D3 F3] [D3 F3] r [D3 F3]
 Pianoforte.L v2: G2/2.
 
 bar 106
 SingstimmeVo: F5/4. D5/8 r D5
 SingstimmeVo lyrics: Küs- sen ver-
 Pianoforte.R: F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 F4
-Pianoforte.L v1: fz r/8 r [D3 F3] [D3 F3] r [D3 F3]
+Pianoforte.L v1: <fz> r/8 r [D3 F3] [D3 F3] r [D3 F3]
 Pianoforte.L v2: A2/2.
 
 bar 107
 SingstimmeVo: A5/4.~ A5/4 E5/8
 SingstimmeVo lyrics: ge- hen
 Pianoforte.R: E4/16 A4 E4 D4 C#4 D4 E4 A4 E4 D4 C#4 E4
-Pianoforte.L v1: fz r/8 r [E3 G3] [E3 G3] r [E3 G3]
+Pianoforte.L v1: <fz> r/8 r [E3 G3] [E3 G3] r [E3 G3]
 Pianoforte.L v2: A2/2.
 
 bar 108
 SingstimmeVo: F5/4. r/8 r D5
 SingstimmeVo lyrics: sollt; an
 Pianoforte.R: F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
-Pianoforte.L v1: fz r/8 r [F3 A3] [F3 A3] r [F3 A3]
+Pianoforte.L v1: <fz> r/8 r [F3 A3] [F3 A3] r [F3 A3]
 Pianoforte.L v2: D3/2.
 
 bar 109
 SingstimmeVo: D5/4.~ D5/8 E5 F5
 SingstimmeVo lyrics: sei- _ nen
 Pianoforte.R: F4/16 Bb4 F4 E4 D4 E4 F4 Bb4 F4 E4 D4 E4
-Pianoforte.L v1: fz r/8 r [D3 F3] [D3 F3] r [D3 F3]
+Pianoforte.L v1: <fz> r/8 r [D3 F3] [D3 F3] r [D3 F3]
 Pianoforte.L v2: G2/2.
 
 bar 110
 SingstimmeVo: F5/4. D5/8 r D5
 SingstimmeVo lyrics: Küs- sen ver-
 Pianoforte.R: F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 F4
-Pianoforte.L v1: fz r/8 r [D3 F3] [D3 F3] r [D3 F3]
+Pianoforte.L v1: <fz> r/8 r [D3 F3] [D3 F3] r [D3 F3]
 Pianoforte.L v2: A2/2.
 
 bar 111
 SingstimmeVo: A5/4.~ A5/4 C#5/8
 SingstimmeVo lyrics: ge- hen
 Pianoforte.R: E4/16 A4 E4 D4 C#4 D4 E4 A4 E4 D4 C#4 E4
-Pianoforte.L v1: fz r/8 r [E3 G3] [E3 G3] r [E3 G3]
+Pianoforte.L v1: <fz> r/8 r [E3 G3] [E3 G3] r [E3 G3]
 Pianoforte.L v2: A2/2.
 
 bar 112
@@ -773,7 +773,7 @@ Pianoforte.L v2: D3/2.
 bar 114
 SingstimmeVo: r/4 r/8 r F4 G4
 SingstimmeVo lyrics: Mei- ne
-Pianoforte.R: pp F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
+Pianoforte.R: <pp> F4/16 A4 F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
 Pianoforte.L v1: A3/8 r A3 A3 r A3
 Pianoforte.L v2: D3/2.
 
@@ -807,7 +807,7 @@ Pianoforte.L v2: D3/4 A2/8!stacc D3 r A2
 
 bar 119
 SingstimmeVo: R
-Pianoforte.R: F4/16 A4 ppp F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
+Pianoforte.R: F4/16 A4 <ppp> F4 E4 D4 E4 F4 A4 F4 E4 D4 E4
 Pianoforte.L v1: A3/8 r A3 A3 r A3
 Pianoforte.L v2: D3/8 r A2 D3 r A2
 

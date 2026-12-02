@@ -1,5 +1,5 @@
 % report: 1 × dynamics (bar 85 on MusicXMLPart); 17 layout elements not kept
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" staves=R,L clef=treble,bass
 

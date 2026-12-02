@@ -1,5 +1,5 @@
 % expect 6:7: a group joins neighbouring instruments, in score order
-breve 0.1
+breve 0.2
 instrument Fl name="Flute"
 instrument Ob name="Oboe"
 instrument Vn name="Violin"

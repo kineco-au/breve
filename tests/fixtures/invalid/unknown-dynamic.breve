@@ -1,4 +1,4 @@
-% expect 3:12: bar 1: unknown dynamic or hairpin "mmp", did you mean "mp"? Valid: cresc(, dim(, pppp, ppp, pp, p, mp, mf, f, ff, fff, ffff, fp, sf, sfz, fz, rfz
+% expect 3:12: bar 1: unknown dynamic "<mmp>", did you mean "<mp>"? Valid: cresc(, dim(, <pppp>, <ppp>, <pp>, <p>, <mp>, <mf>, <f>, <ff>, <fff>, <ffff>, <fp>, <sf>, <sfz>, <fz>, <rfz>
 bar 1  key=C  meter=4/4
-Vn dyn: @1 mmp
+Vn dyn: @1 <mmp>
 Vn: C5/1

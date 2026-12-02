@@ -169,7 +169,7 @@ they read the file as normal.
 | Movements | Every measure numbered `M.N` with `text` the bar's number; a movement's title as bold, large words at its first measure |
 | Tempo text with a tempo | The words and the metronome in one `<direction>` |
 | `...tempo=72` | A metronome in parentheses, at a fragment's first beat, its direction marked `id="cont-tempo"` (a parenthesised metronome alone is editorial, as at the top of Dvořák's Op. 96) |
-| `...f` | Words `(f)` at a fragment's first beat |
+| `...<f>` | Words `(f)` at a fragment's first beat |
 | A forced natural, `Fn5` | `<accidental cautionary="yes">natural</accidental>` |
 | Text on the tempo line (`tempo: @1 "dolce"`) | Words above the top staff marked `id="tempo-…"`; unmarked, they are the note's there |
 | `!ferm` on the tempo line | A fermata on every staff's note at that beat, marked `id="tempo-…"`; with no note there, `<symbol>fermataAbove</symbol>` in a direction |

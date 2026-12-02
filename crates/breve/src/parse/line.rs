@@ -664,7 +664,7 @@ mod tests {
 
     #[test]
     fn header_lines() {
-        assert!(matches!(line("breve 0.1"), Line::Version(v) if v == "0.1"));
+        assert!(matches!(line("breve 0.2"), Line::Version(v) if v == "0.2"));
         assert!(matches!(line("title \"Say \\\"hi\\\"\""), Line::Title(t) if t == "Say \"hi\""));
         match line(
             "instrument Pf name=\"Piano\" abbr=\"Pno. \\\"P\\\"\" staves=R,L clef=treble,bass",
@@ -788,8 +788,8 @@ mod tests {
         for (s, staff, voice, is_dyn) in [
             ("Vn: R", "Vn", 1, false),
             ("Pf.R v2: R", "Pf.R", 2, false),
-            ("Vn dyn: @1 p", "Vn", 1, true),
-            ("Pf.R v2 dyn: @1 p", "Pf.R", 2, true),
+            ("Vn dyn: @1 <p>", "Vn", 1, true),
+            ("Pf.R v2 dyn: @1 <p>", "Pf.R", 2, true),
             ("Hn_2 :R", "Hn_2", 1, false),
         ] {
             match line(s) {

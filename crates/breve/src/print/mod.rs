@@ -232,7 +232,8 @@ impl<'a> Printer<'a> {
 
     fn header(&self, lines: &mut Vec<String>) -> Result<(), PrintError> {
         let header = self.score.header().expect("a full score has a header");
-        lines.push(format!("breve {}", header.version));
+        // The text printed is this version's, whatever version was read.
+        lines.push(format!("breve {}", crate::language_version()));
         if let Some(t) = &header.title {
             lines.push(format!("title {}", quote(t)));
         }

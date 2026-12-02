@@ -3,7 +3,18 @@
 Changes to the Breve language, newest first. Implementation changes are not
 listed here.
 
-## 0.1 — unreleased
+## 0.2 — unreleased
+
+- Dynamics are written in angle brackets, like the changes of section 14:
+  `<mp> A4/2 <ff> B4`, on note lines and `dyn:` lines, with `...<f>` as a
+  reminder. A bare dynamic, which 0.1 wrote, is an error that names the
+  bracketed form (sections 14, 15, 21 and appendix A).
+- Pitches and chord symbols may be written in either case: `c#5` is `C#5`,
+  `bb3` is B flat, and `g/b` is `G/B`. Accidentals and chord qualities keep
+  their case, and Breve is printed with capitals (sections 3, 7, 15, 21 and
+  appendix A).
+
+## 0.1 — implemented by Breve 0.1.0 and 0.1.1
 
 The first version, built up while the reference implementation was written.
 

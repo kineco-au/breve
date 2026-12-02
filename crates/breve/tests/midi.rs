@@ -121,12 +121,12 @@ fn lines(bytes: &[u8], track: usize, what: &str) -> Vec<String> {
 }
 
 fn score(body: &str) -> String {
-    format!("breve 0.1\n\ninstrument Vn name=\"Violin\" clef=treble\n\n{body}")
+    format!("breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\n\n{body}")
 }
 
 /// The same, for a piano, whose notes are detached by default.
 fn piano(body: &str) -> String {
-    format!("breve 0.1\n\ninstrument Vn name=\"Piano\" clef=treble\n\n{body}")
+    format!("breve 0.2\n\ninstrument Vn name=\"Piano\" clef=treble\n\n{body}")
 }
 
 /// `BREVE_BLESS=1` rewrites the golden dumps, and a `.mid` of each to listen to.
@@ -179,7 +179,7 @@ fn a_type_1_file_with_a_track_per_staff_and_a_tempo_track() {
 #[test]
 fn dynamics_set_velocity_and_hairpins_move_it() {
     let bytes = written(&score(
-        "bar 1 key=C meter=4/4\nVn: C5/4 p D5 cresc( E5 F5\n\nbar 2\nVn: G5/4 A5 cresc) f B5 C6\n",
+        "bar 1 key=C meter=4/4\nVn: C5/4 <p> D5 cresc( E5 F5\n\nbar 2\nVn: G5/4 A5 cresc) <f> B5 C6\n",
     ));
     let vel: Vec<u8> = notes(&bytes, 1).iter().map(|n| n.3).collect();
     assert_eq!(vel[0], 80, "mf before the first dynamic");
@@ -188,14 +188,16 @@ fn dynamics_set_velocity_and_hairpins_move_it() {
     assert!(vel[3] > 48 && vel[4] > vel[3] && vel[5] > vel[4] && vel[5] < 96);
     assert_eq!(vel[6], 96);
     let bytes = written(&score(
-        "bar 1 key=C meter=4/4\nVn: f C5/4 dim( D5 E5 F5 dim)\n",
+        "bar 1 key=C meter=4/4\nVn: <f> C5/4 dim( D5 E5 F5 dim)\n",
     ));
     let vel: Vec<u8> = notes(&bytes, 1).iter().map(|n| n.3).collect();
     assert!(
         vel[3] < vel[1] && vel[3] > 80,
         "one step down without a dynamic after"
     );
-    let bytes = written(&score("bar 1 key=C meter=4/4\nVn: fp C5/4 D5 sfz E5 F5\n"));
+    let bytes = written(&score(
+        "bar 1 key=C meter=4/4\nVn: <fp> C5/4 D5 <sfz> E5 F5\n",
+    ));
     let vel: Vec<u8> = notes(&bytes, 1).iter().map(|n| n.3).collect();
     assert_eq!(vel, [96, 48, 112, 48]);
 }
@@ -329,7 +331,7 @@ fn score_with_repeat() -> String {
 
 #[test]
 fn programs_come_from_ext_then_options_then_names() {
-    let text = "breve 0.1\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument X name=\"Ondes\" clef=treble\n\next midi program Vn=42\n\nbar 1 key=C meter=4/4\nVn: C5/1\nX: C5/1\n";
+    let text = "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument X name=\"Ondes\" clef=treble\n\next midi program Vn=42\n\nbar 1 key=C meter=4/4\nVn: C5/1\nX: C5/1\n";
     let s = parse(text).unwrap();
     assert_eq!(midi::program_for(&s, &MidiOptions::default(), 0), 42);
     assert_eq!(midi::program_for(&s, &MidiOptions::default(), 1), 1);
@@ -351,7 +353,7 @@ fn pizz_and_mutes_change_program() {
         lines(&bytes, 1, "program"),
         ["0 program 0 41", "480 program 0 46", "1440 program 0 41"]
     );
-    let text = "breve 0.1\n\ninstrument Tp name=\"Trumpet\" clef=treble\n\nbar 1 key=C meter=4/4 repeat=start\nTp: C5/2 <mute=on> D5/2\n\nbar 2 repeat=end\nTp: C5/1\n";
+    let text = "breve 0.2\n\ninstrument Tp name=\"Trumpet\" clef=treble\n\nbar 1 key=C meter=4/4 repeat=start\nTp: C5/2 <mute=on> D5/2\n\nbar 2 repeat=end\nTp: C5/1\n";
     let bytes = written(text);
     assert_eq!(
         lines(&bytes, 1, "program"),
@@ -383,13 +385,13 @@ fn irregular_bars_get_their_own_time_signature() {
 
 #[test]
 fn ext_lines_parse_print_and_check() {
-    let text = "breve 0.1\n\ninstrument Vn name=\"Violin\" clef=treble\next midi program Vn=41\next notation-app layout \"A4 portrait\" staff=7 compact\n\nbar 1 key=C meter=4/4\nVn: C5/1\n";
+    let text = "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\next midi program Vn=41\next notation-app layout \"A4 portrait\" staff=7 compact\n\nbar 1 key=C meter=4/4\nVn: C5/1\n";
     let s = parse(text).unwrap();
     assert_eq!(s.header().unwrap().extensions.len(), 2);
     assert_eq!(print(&s).unwrap(), text);
     let message = |ext: &str| {
         let text = format!(
-            "breve 0.1\n\ninstrument Vn name=\"Violin\" clef=treble\n\n{ext}\n\nbar 1 key=C meter=4/4\nVn: C5/1\n"
+            "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\n\n{ext}\n\nbar 1 key=C meter=4/4\nVn: C5/1\n"
         );
         let e = &parse(&text).unwrap_err()[0];
         format!("{}:{} {}", e.line, e.column, e.kind)
@@ -407,7 +409,7 @@ fn ext_lines_parse_print_and_check() {
     assert_eq!(
         parse(&format!(
             "{}ext midi program\next midi program\n",
-            "breve 0.1\n"
+            "breve 0.2\n"
         ))
         .unwrap_err()[0]
             .kind
@@ -527,7 +529,7 @@ fn a_fragment_plays_from_what_it_reminds() {
     let plain = written("bar 10 key=C meter=4/4\nVn: C5/2 D5\n");
     assert_eq!(notes(&plain, 1)[0].3, 80, "mf with nothing reminded");
     let bytes =
-        written("bar 10 key=C meter=4/4\ntempo: @1 ...tempo=72 @3 a-tempo\nVn: ...f C5/2 D5\n");
+        written("bar 10 key=C meter=4/4\ntempo: @1 ...tempo=72 @3 a-tempo\nVn: ...<f> C5/2 D5\n");
     let vel: Vec<u8> = notes(&bytes, 1).iter().map(|n| n.3).collect();
     assert_eq!(vel, [96, 96], "the reminded f holds");
     let tempo = lines(&bytes, 0, "tempo");
@@ -536,7 +538,7 @@ fn a_fragment_plays_from_what_it_reminds() {
         tempo.iter().all(|t| t.ends_with(" 72.0")),
         "a tempo returns to the reminded tempo: {tempo:?}"
     );
-    let swell = written("bar 10 key=C meter=4/4\nVn: ...p C5/4 cresc( D5 E5 cresc) f F5\n");
+    let swell = written("bar 10 key=C meter=4/4\nVn: ...<p> C5/4 cresc( D5 E5 cresc) <f> F5\n");
     let vel: Vec<u8> = notes(&swell, 1).iter().map(|n| n.3).collect();
     assert_eq!(vel[0], 48, "the hairpin starts from the reminded p");
     assert!(vel[2] > vel[1] && vel[1] >= 48 && vel[3] == 96, "{vel:?}");
@@ -545,7 +547,7 @@ fn a_fragment_plays_from_what_it_reminds() {
 #[test]
 fn a_performance_says_how_each_note_is_played() {
     let parsed = breve::parse(&score(
-        "bar 1 key=C meter=4/4\ntempo: @1 tempo=60\nVn: mf C5/4!stacc D5!marc <pizz> E5 <arco> F5\n\nbar 2\nVn: G5/2!tr A5/4!ten r\n",
+        "bar 1 key=C meter=4/4\ntempo: @1 tempo=60\nVn: <mf> C5/4!stacc D5!marc <pizz> E5 <arco> F5\n\nbar 2\nVn: G5/2!tr A5/4!ten r\n",
     ))
     .unwrap();
     let p = midi::perform(&parsed, &midi::MidiOptions::default());
@@ -592,7 +594,7 @@ fn a_performance_says_how_each_note_is_played() {
     assert!(p.end >= 3840);
 
     let muted = breve::parse(
-        "breve 0.1\n\ninstrument Tp name=\"Trumpet\" clef=treble\n\nbar 1 key=C meter=4/4\nTp: <mute=on> C5/2 <mute=off> D5\n",
+        "breve 0.2\n\ninstrument Tp name=\"Trumpet\" clef=treble\n\nbar 1 key=C meter=4/4\nTp: <mute=on> C5/2 <mute=off> D5\n",
     )
     .unwrap();
     let notes = &midi::perform(&muted, &midi::MidiOptions::default()).staves[0].notes;

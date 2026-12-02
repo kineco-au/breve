@@ -133,7 +133,7 @@ fn voices_staves_and_durations_come_from_the_file() {
     let text = breve::print(&read(&xml).score).unwrap();
     assert_eq!(
         text,
-        "breve 0.1\n\ninstrument Pno name=\"Piano\" abbr=\"Pno.\" staves=R,L clef=treble,bass\n\nbar 1 key=C meter=2/4\nPno.R v1: C5/4 D5\nPno.R v2: s/4 G4\nPno.L: C3/2\n"
+        "breve 0.2\n\ninstrument Pno name=\"Piano\" abbr=\"Pno.\" staves=R,L clef=treble,bass\n\nbar 1 key=C meter=2/4\nPno.R v1: C5/4 D5\nPno.R v2: s/4 G4\nPno.L: C3/2\n"
     );
 }
 
@@ -271,7 +271,7 @@ fn written_files_read_back() {
 fn breaks_read_back_as_written() {
     use breve::layout::{Break, Layout};
     let mut text = String::from(
-        "breve 0.1\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\n",
+        "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\n",
     );
     for b in 1..=6 {
         let head = if b == 1 { " key=C meter=4/4" } else { "" };
@@ -307,7 +307,7 @@ fn breaks_read_back_as_written() {
 /// the staves of the parts before it (Schumann's "Widmung" in the library).
 #[test]
 fn cross_staff_notes_stay_in_their_own_part() {
-    let text = "breve 0.1\n\ninstrument Vo name=\"Voice\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\n\
+    let text = "breve 0.2\n\ninstrument Vo name=\"Voice\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\n\
 bar 1 key=C meter=4/4\nVo: C5/1\nPf.R: E4/2 G4\nPf.L: C3/4 E3 <staff=Pf.R> G4 C3\n";
     let score = breve::parse(text).unwrap();
     let back = read(&breve::musicxml::write(&score));

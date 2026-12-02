@@ -1,4 +1,4 @@
-breve 0.1
+breve 0.2
 title "Widmung, from Myrthen, Op. 25"
 composer "Robert Schumann"
 
@@ -8,7 +8,7 @@ ext midi program Voice=69 Piano=1
 
 bar 1 key=Ab meter=3/2
 Voice: ^"Innig, lebhaft" R
-Piano.R: cresc( mf (C4/8 Eb4 Ab4/8. C5/16) (C5/8 Ab4 cresc) Eb4 C4) (C4 Eb4 Bb3 Eb4)
+Piano.R: cresc( <mf> (C4/8 Eb4 Ab4/8. C5/16) (C5/8 Ab4 cresc) Eb4 C4) (C4 Eb4 Bb3 Eb4)
 Piano.L v1: ped( (Eb3/8 Ab3 C4/8. Eb4/16) (Eb4/8 C4 Ab3 ped) Eb3) ped( (Eb3 Ab3 Eb3 ped) G3)
 Piano.L v2: Ab2/1 Ab2/2
 
@@ -102,9 +102,9 @@ Piano.L v1: (Eb3/8 Ab3 <staff=Piano.R> C4/8. Eb4/16) (Eb4/8 C4 <staff=Piano.L> A
 Piano.L v2: Ab2/1 Ab2/2
 
 bar 14 key=E
-Voice: p G#4/1 F#4/4 G#4
+Voice: <p> G#4/1 F#4/4 G#4
 Voice lyrics: Du bist die
-Piano.R: 3{p [B3 E4 G#4]/4 [B3 E4 G#4] [B3 E4 G#4]} 3{[B3 E4 G#4] [B3 E4 G#4] [B3 E4 G#4]} 3{[B3 E4 G#4] [B3 E4 G#4] [B3 E4 G#4]}
+Piano.R: 3{<p> [B3 E4 G#4]/4 [B3 E4 G#4] [B3 E4 G#4]} 3{[B3 E4 G#4] [B3 E4 G#4] [B3 E4 G#4]} 3{[B3 E4 G#4] [B3 E4 G#4] [B3 E4 G#4]}
 Piano.L v1: E3/1 D3/2
 Piano.L v2: E2/1.
 
@@ -184,7 +184,7 @@ Piano.L: 3{[A2 E3]/4 [A2 E3] [A2 E3]} 3{[A2 E3] [A2 E3] [A2 E3]} 3{A3 A3 A3}
 bar 26 key=Ab
 Voice: Db5/2~ Db5/4 Db5 Eb5/4. Bb4/8
 Voice lyrics: lie- bend ü- ber
-Piano.R: p Db5/2~ Db5/4 (Db5 Eb5/4. Bb4/8)
+Piano.R: <p> Db5/2~ Db5/4 (Db5 Eb5/4. Bb4/8)
 Piano.L v1: ped( Bb3/8 Db4 <staff=Piano.R> Eb4/8. G4/16 (G4/8 Eb4 <staff=Piano.L> Db4 Bb3) (Bb3 Db4 <staff=Piano.R> Eb4 Bb4) ped)
 Piano.L v2: Eb3/1 Eb3/2
 
@@ -210,9 +210,9 @@ Piano.L v1: cresc( ped( ([Eb3 G3]/8 Bb3 <staff=Piano.R> Db4/8. Eb4/16) cresc) (E
 Piano.L v2: Eb3/1 Ab2/2!arp
 
 bar 30
-Voice: f C5/4 C5/8 C5 Eb5/4. Ab4/8 Ab4/4 Bb4
+Voice: <f> C5/4 C5/8 C5 Eb5/4. Ab4/8 Ab4/4 Bb4
 Voice lyrics: Du mei- ne See- le, du mein
-Piano.R: f (C4/8 Eb4 Ab4/8. C5/16) (C5/8 Ab4 Eb4 C4) (C4 Eb4 Bb3 Eb4)
+Piano.R: <f> (C4/8 Eb4 Ab4/8. C5/16) (C5/8 Ab4 Eb4 C4) (C4 Eb4 Bb3 Eb4)
 Piano.L v1: ped( (Eb3/8 Ab3 C4/8. Eb4/16) (Eb4/8 C4 Ab3 ped) Eb3) ped( (Eb3 Ab3 Eb3 ped) G3)
 Piano.L v2: Ab2/1 Ab2/2
 
@@ -279,7 +279,7 @@ Piano.L: ([Eb3 Ab3 C4]/4!stacc [Eb3 Cb4]!stacc) [Eb3 Bb3]/2~ [Eb2 Eb3]
 bar 39
 Voice: Ab4/2 r/1
 Voice lyrics: Ich!
-Piano.R: p Ab4/1.)
+Piano.R: <p> Ab4/1.)
 Piano.L v1: (Eb3/8 Ab3 <staff=Piano.R> C4/8. Eb4/16) (Eb4/8 C4 <staff=Piano.L> Ab3 Eb3) (Eb3 Ab3 <staff=Piano.R> C4 Eb4)
 Piano.L v2: Ab2/1 G2/2
 

@@ -1,4 +1,4 @@
-breve 0.1
+breve 0.2
 title "Ständchen, from Schwanengesang, D. 957"
 composer "Franz Schubert"
 
@@ -8,7 +8,7 @@ ext midi program Voice=69 Piano=1
 
 bar 1 key=F meter=3/4
 Voice: ^"Mässig" R
-Piano.R: pp r/8 [A3 D4]!stacc [D4 F4]!stacc [A3 D4]!stacc [D4 F4]!stacc [A3 D4]!stacc
+Piano.R: <pp> r/8 [A3 D4]!stacc [D4 F4]!stacc [A3 D4]!stacc [D4 F4]!stacc [A3 D4]!stacc
 Piano.L: [D2 D3]/2 r/4
 
 bar 2
@@ -120,7 +120,7 @@ bar 19
 Voice: 3{{Bb4/16 C5} Bb4/8 A4 Bb4} D5/4. Bb4/8
 Voice lyrics: in _ des Mon- des
 Voice lyrics 2: ken- _ nen Lie- bes-
-Piano.R: pp r/8 [F3 Bb3 D4] [Bb3 D4 F4] [F3 Bb3 D4] [Bb3 D4 F4] [F3 Bb3 D4]
+Piano.R: <pp> r/8 [F3 Bb3 D4] [Bb3 D4 F4] [F3 Bb3 D4] [Bb3 D4 F4] [F3 Bb3 D4]
 Piano.L: [Bb1 Bb2]/2 r/4
 
 bar 20
@@ -173,10 +173,10 @@ Piano.R: r/8 [F#3 A3 D4] [A3 D4 F#4] [F#3 A3 D4] [A3 D4 F#4] [F#3 A3 D4]
 Piano.L: [D2 D3]/2 r/4
 
 bar 27
-Voice: 3{f E5/8 D#5 E5} G5/4. C#5/8
+Voice: 3{<f> E5/8 D#5 E5} G5/4. C#5/8
 Voice lyrics: für- _ chte, Hol- de,
 Voice lyrics 2: je- _ des wei che
-Piano.R: 3{f ([G4 G5]/8 [F#4 F#5] [G4 G5]} [B4 B5]/4.!acc [G4 G5]/8)
+Piano.R: 3{<f> ([G4 G5]/8 [F#4 F#5] [G4 G5]} [B4 B5]/4.!acc [G4 G5]/8)
 Piano.L: [A1 A2]/8 [E3 A3] [A3 C#4] [E3 A3] [A3 C#4] [E3 A3]
 
 bar 28 passes=1
@@ -187,7 +187,7 @@ Piano.L: D2/8 [D3 F#3 A3] [F#3 A3 D4] [D3 F#3 A3] [F#3 A3 D4] [D3 F#3 A3]
 
 bar 29 passes=1
 Voice: R
-Piano.R: mf ([G4 Bb4]/2 [Bb4 D5]/8.!acc [G4 Bb4]/16)
+Piano.R: <mf> ([G4 Bb4]/2 [Bb4 D5]/8.!acc [G4 Bb4]/16)
 Piano.L: [D2 D3]/8 [D3 G3 Bb3] [G3 Bb3 D4] [D3 G3 Bb3] [G3 Bb3 D4] [D3 G3 Bb3]
 
 bar 30 passes=1
@@ -202,7 +202,7 @@ Piano.L: [A1 A2]/8 [E3 A3] [A3 C#4] [E3 A3] [A3 C#4] [E3 A3]
 
 bar 32 passes=1
 Voice: R
-Piano.R: [F#4 A4]/2 pp [F#4 A4]/4
+Piano.R: [F#4 A4]/2 <pp> [F#4 A4]/4
 Piano.L: D2/8 [F#3 A3] [A3 D4] [F#3 A3] [A3 D4] [F#3 A3]
 
 bar 33 passes=1
@@ -258,7 +258,7 @@ Piano.L: [A1 A2]/8 [A2 E3] [E3 G3] [A2 E3] [A#2 C#3 E3]!acc [C#3 E3 G3]
 bar 42
 Voice: F#5/4. E5/8 3{E5 D5 C#5}
 Voice lyrics: be- bend harr’ _ ich
-Piano.R: dim( f ((([E4 F#4 C#5]/2. dim)
+Piano.R: dim( <f> ((([E4 F#4 C#5]/2. dim)
 Piano.L: [A#1 A#2]/8 [E3 F#3] [F#3 C#4] [E3 F#3] [F#3 C#4] [E3 F#3]
 
 bar 43
@@ -269,7 +269,7 @@ Piano.L: [B1 B2]/8 [D3 F#3] [F#3 B3] [D3 F#3] [F#3 B3] [D3 F#3]
 
 bar 44
 Voice: R
-Piano.R v1: f B4/8. C#5/16 (D5/4!acc B4/8) r
+Piano.R v1: <f> B4/8. C#5/16 (D5/4!acc B4/8) r
 Piano.R v2: [E4 G4]/4 [E4 G4]/2
 Piano.L: [B1 B2]/8 [B2 E3 G3] [E3 G3 B3] [B2 E3 G3] [E3 G3 B3] [B2 E3 G3]
 
@@ -282,7 +282,7 @@ Piano.L: [B1 B2]/8 [B2 D3 F#3] [D3 F#3 B3] [B2 D3 F#3] [D3 F#3 B3] [B2 D3 F#3]
 bar 46
 Voice: 3{{B4/16 C#5} Bn4/8 A#4 B4} D5/4. B4/8
 Voice lyrics: komm, _ be- glü- cke
-Piano.R: p r/8 [G3 B3 D4] [B3 D4 G4] [G3 B3 D4] [B3 D4 G4] [G3 B3 D4]
+Piano.R: <p> r/8 [G3 B3 D4] [B3 D4 G4] [G3 B3 D4] [B3 D4 G4] [G3 B3 D4]
 Piano.L: [G1 G2]/2 r/4
 
 bar 47
@@ -292,10 +292,10 @@ Piano.R: r/8 [F#3 A3 D4] [A3 D4 F#4] [F#3 A3 D4] [A3 D4 F#4] [F#3 A3 D4]
 Piano.L: [D2 D3]/2 r/4
 
 bar 48
-Voice: 3{f E5/8 D#5 E5} G5/4. C#5/8
+Voice: 3{<f> E5/8 D#5 E5} G5/4. C#5/8
 Voice lyrics: komm, _ be- glü- cke
 Piano.R: 3{([G4 G5]/8 [F#4 F#5] [G4 G5]} [B4 B5]/4.!acc [G4 G5]/8)
-Piano.L: f [A1 A2]/8 [E3 A3] [A3 C#4] [E3 A3] [A3 C#4] [E3 A3]
+Piano.L: <f> [A1 A2]/8 [E3 A3] [A3 C#4] [E3 A3] [A3 C#4] [E3 A3]
 
 bar 49
 Voice: (D5/2.
@@ -324,7 +324,7 @@ Piano.L: [A1 A2]/8 [E3 G3] [G3 A3] [E3 G3] [G3 A3] [E3 G3]
 bar 53
 Voice: F#4/2.
 Voice lyrics: mich!
-Piano.R: [D4 D5]/2 pp [F#4 A4]/4
+Piano.R: [D4 D5]/2 <pp> [F#4 A4]/4
 Piano.L: D2/8 [D3 F#3] [F#3 A3] [D3 F#3] [F#3 A3] [D3 F#3]
 
 bar 54

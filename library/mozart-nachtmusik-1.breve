@@ -1,4 +1,4 @@
-breve 0.1
+breve 0.2
 title "Eine kleine Nachtmusik, K. 525: I. Allegro"
 composer "Wolfgang Amadeus Mozart"
 
@@ -9,10 +9,10 @@ instrument Cello name="Cello" clef=bass
 
 bar 1 key=G meter=4/4
 tempo: @1 tempo=144
-Violin: ffff [D4 B4 G5]/4 r/8 D5 G5/4 r/8 D5
-Violin2: ffff [D4 B4 G5]/4 r/8 D5 G5/4 r/8 D5
-Viola: ffff G4/4 r/8 D4 G4/4 r/8 D4
-Cello: ffff G3/4 r/8 D3 G3/4 r/8 D3
+Violin: <ffff> [D4 B4 G5]/4 r/8 D5 G5/4 r/8 D5
+Violin2: <ffff> [D4 B4 G5]/4 r/8 D5 G5/4 r/8 D5
+Viola: <ffff> G4/4 r/8 D4 G4/4 r/8 D4
+Cello: <ffff> G3/4 r/8 D3 G3/4 r/8 D3
 
 bar 2
 Violin: G5/8 D5 G5 B5 D6/4 r
@@ -40,7 +40,7 @@ Cello: G3/8 G3 G3 G3 G3 G3 G3 G3
 
 bar 6
 Violin v1: A5/16 [G5 A5] G5 r F#5/4~ F#5/8 A5 C6 F#5
-Violin v2: r/8 ffff F#5 r/4 r/2
+Violin v2: r/8 <ffff> F#5 r/4 r/2
 Violin2: [C4 D4]/16 [C4 D4] [C4 D4] [C4 D4] [C4 D4] [C4 D4] [C4 D4] [C4 D4] [C4 D4] [C4 D4] [C4 D4] [C4 D4] [C4 D4] [C4 D4] [C4 D4] [C4 D4]
 Viola: A4/8 A4 A4 A4 A4 C5 F#4 A4
 Cello: G3/8 G3 G3 G3 G3 G3 G3 G3
@@ -82,7 +82,7 @@ bar 12
 Violin v1: D5/16 r r/8 C5/4 B4 B4
 Violin v2: C5/4 r r/2
 Violin2 v1: B4/16 r r/8 A4/4 G4 G4
-Violin2 v2: ffff A4/4 r r/2
+Violin2 v2: <ffff> A4/4 r r/2
 Viola: F#3/2 G3
 Cello: D3/2 E3
 

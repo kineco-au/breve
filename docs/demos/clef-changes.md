@@ -19,7 +19,7 @@ My recommendation is A.
 `tenor` between two events changes the clef from the next one on, as `mp` starts a dynamic there. Lowercase words on a note line are already markings that start at a note (dynamics, span names, `r`, `s`); the four clef names clash with none, and a misspelt one lists the valid words.
 
 ```breve
-breve 0.1
+breve 0.2
 instrument Vc name="Cello"
 
 bar 1 key=C meter=4/4
@@ -41,7 +41,7 @@ Vc: bass C3/1
 `<tenor>`: marked out as a change of state rather than something played. `<` and `>` are unused so far, so nothing clashes; a new symbol to learn, and `<`/`>` could otherwise have gone to hairpins.
 
 ```breve
-breve 0.1
+breve 0.2
 instrument Vc name="Cello"
 
 bar 1 key=C meter=4/4
@@ -63,7 +63,7 @@ Vc: <bass> C3/1
 `&tenor`, like `!stacc` for a mark. Also unambiguous, but `&` has no musical meaning and reads oddly; marks with `!` attach to the event before, a clef applies from the next one, so sharing a sigil style could mislead.
 
 ```breve
-breve 0.1
+breve 0.2
 instrument Vc name="Cello"
 
 bar 1 key=C meter=4/4
@@ -96,7 +96,7 @@ of section 20's list:
 Dynamics stay bare words (`mp`), and layout stays out of Breve.
 
 ```breve
-breve 0.1
+breve 0.2
 instrument Vc name="Cello"
 
 bar 1 key=C meter=4/4
@@ -118,7 +118,7 @@ Vc: <clef=bass> C3/1
 What the parser would also read; the printer writes the form above.
 
 ```breve
-breve 0.1
+breve 0.2
 instrument Vc name="Cello"
 
 bar 1 key=C meter=4/4

@@ -20,7 +20,7 @@ fn root() -> PathBuf {
 fn long_score() -> String {
     let line = "Vn: C5/8 D5 E5 F5 G5 A5 B5 C6\nVa: C4/8 D4 E4 F4 G4 A4 B4 C5\nVc: C3/8 D3 E3 F3 G3 A3 B3 C4\n";
     let mut text = String::from(
-        "breve 0.1\ntitle \"Long\"\ncomposer \"A. Composer\"\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Va name=\"Viola\" clef=alto\ninstrument Vc name=\"Cello\" clef=bass\n\n",
+        "breve 0.2\ntitle \"Long\"\ncomposer \"A. Composer\"\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Va name=\"Viola\" clef=alto\ninstrument Vc name=\"Cello\" clef=bass\n\n",
     );
     text.push_str(&format!("bar 1 key=C meter=4/4\n{line}"));
     for n in 2..=60 {
@@ -135,7 +135,7 @@ fn the_breve_reads_back_from_the_metadata() {
         .expect("the XMP is not compressed");
     let stored = &raw[start..raw[start..].find("</breve:source>").unwrap() + start];
     assert!(!stored.contains("\n\n"), "minified: no blank lines");
-    assert!(raw.contains("<breve:version>0.1</breve:version>"));
+    assert!(raw.contains("<breve:version>0.2</breve:version>"));
     let off = Options {
         embed_source: false,
         ..Options::default()
@@ -145,7 +145,7 @@ fn the_breve_reads_back_from_the_metadata() {
 
 #[test]
 fn awkward_text_reads_back_unchanged() {
-    let text = "breve 0.1\ntitle \"Fish & <Chips> \\\"à la\\\" carte\"\n\ninstrument Vn name=\"Violin é\" clef=treble\n\nbar 1 key=C meter=4/4\nVn: \"<dolce> & più\" C5/1\n";
+    let text = "breve 0.2\ntitle \"Fish & <Chips> \\\"à la\\\" carte\"\n\ninstrument Vn name=\"Violin é\" clef=treble\n\nbar 1 key=C meter=4/4\nVn: \"<dolce> & più\" C5/1\n";
     let pdf = renderer().pdf(text, &Options::default()).unwrap();
     let canonical = breve::print(&breve::parse(text).unwrap()).unwrap();
     assert_eq!(pdf_source(&pdf).as_deref(), Some(canonical.as_str()));

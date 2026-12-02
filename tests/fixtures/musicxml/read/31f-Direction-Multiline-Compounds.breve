@@ -1,7 +1,7 @@
 % report: nothing was dropped
-breve 0.1
+breve 0.2
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 
 bar 1 key=C meter=4/4 barline=final
-MusicXMLPart: p ^"text in a small box" C4/1
+MusicXMLPart: <p> ^"text in a small box" C4/1
