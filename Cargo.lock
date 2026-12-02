@@ -192,7 +192,7 @@ dependencies = [
 
 [[package]]
 name = "breve"
-version = "0.1.1"
+version = "0.2.0"
 dependencies = [
  "midly",
  "proptest",
@@ -203,7 +203,7 @@ dependencies = [
 
 [[package]]
 name = "breve-cli"
-version = "0.1.1"
+version = "0.2.0"
 dependencies = [
  "breve",
  "breve-render",
@@ -215,7 +215,7 @@ dependencies = [
 
 [[package]]
 name = "breve-render"
-version = "0.1.1"
+version = "0.2.0"
 dependencies = [
  "breve",
  "clap",
@@ -228,7 +228,7 @@ dependencies = [
 
 [[package]]
 name = "breve-wasm"
-version = "0.1.1"
+version = "0.2.0"
 dependencies = [
  "breve",
  "wasm-bindgen",
