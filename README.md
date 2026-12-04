@@ -479,7 +479,9 @@ then runs the `check` and `test` scripts in it, as they run locally.
 
 - **The image's layers** are cached in GitHub's container registry
   (`ghcr.io/kineco-au/breve-dev:cache`), written from `main`. Verovio is
-  rebuilt only when the Dockerfile changes.
+  rebuilt only when the Dockerfile changes. It is built without fused
+  multiply-adds (`-ffp-contract=off`), so an arm64 machine draws the same
+  SVG snapshots as CI's x86_64.
 - **The cargo registry and build output** are kept in `.ci/` by
   `docker/compose.ci.yaml` and cached between runs. The registry is cached
   by `Cargo.lock`; the build output is saved from `main`. The details are in

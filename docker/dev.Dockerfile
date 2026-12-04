@@ -15,9 +15,11 @@ RUN curl -fsSL -o /tmp/verovio.tar.gz \
  && mkdir /src && tar xzf /tmp/verovio.tar.gz -C /src --strip-components=1
 
 # Breve only ever feeds Verovio MEI, so the other input formats are left out,
-# except MusicXML: 6.4.1 does not build without it.
+# except MusicXML: 6.4.1 does not build without it. `-ffp-contract=off` keeps
+# arm64 from fusing multiply-adds, so the SVG snapshots match on every CPU.
 RUN mkdir /src/build && cd /src/build \
  && cmake ../cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_AS_LIBRARY=ON \
+      -DCMAKE_CXX_FLAGS=-ffp-contract=off \
       -DNO_HUMDRUM_SUPPORT=ON -DNO_PAE_SUPPORT=ON -DNO_ABC_SUPPORT=ON \
       -DNO_GABC_SUPPORT=ON \
  && make -j"$(nproc)" verovio \
