@@ -94,12 +94,12 @@ fn standard_input_and_missing_files() {
         .stderr(Stdio::piped())
         .spawn()
         .unwrap();
-    child
+    // A usage error exits before reading its input: the pipe may be closed.
+    let _ = child
         .stdin
         .take()
         .unwrap()
-        .write_all(b"bar 1 key=C meter=4/4\nVn: C5/1!staccato\n")
-        .unwrap();
+        .write_all(b"bar 1 key=C meter=4/4\nVn: C5/1!staccato\n");
     let out = child.wait_with_output().unwrap();
     assert_eq!(out.status.code(), Some(1));
     assert!(text(&out.stderr).starts_with("<stdin>:2:9: bar 1: unknown mark"));

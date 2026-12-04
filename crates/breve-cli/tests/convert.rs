@@ -164,12 +164,12 @@ fn flags_and_standard_streams() {
         .stdout(Stdio::piped())
         .spawn()
         .unwrap();
-    child
+    // A usage error exits before reading its input: the pipe may be closed.
+    let _ = child
         .stdin
         .take()
         .unwrap()
-        .write_all(&fs::read(root().join(SPEC)).unwrap())
-        .unwrap();
+        .write_all(&fs::read(root().join(SPEC)).unwrap());
     let out = child.wait_with_output().unwrap();
     assert_eq!(out.status.code(), Some(0));
     assert!(String::from_utf8_lossy(&out.stdout).contains("<mei "));
