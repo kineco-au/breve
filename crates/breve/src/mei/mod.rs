@@ -12,7 +12,7 @@ use crate::model::Bar;
 use crate::model::score_repeats;
 use crate::model::{
     Anchor, Barline, BeatScope, Clef, Connector, Duration, Event, EventId, EventKind, Exit,
-    Fraction, GroupLevel, Interval, JumpTarget, Key, Lyric, Mark, Marker, Pitch, Placement, Score,
+    Fraction, GroupLevel, Interval, JumpTarget, Key, Lyric, Mark, Marker, Placement, Score,
     SpanKind, SpanLine, StaffId, Technique, TempoItem, Timing, Tremolo, Voice, VoiceItem,
 };
 use crate::xml::{self, El};
@@ -78,33 +78,7 @@ pub(crate) fn written_shift(score: &Score) -> HashMap<StaffId, Interval> {
 
 /// The score with each transposing staff's notes moved to written pitch.
 pub(crate) fn transposed(score: &Score, shift: &HashMap<StaffId, Interval>) -> Score {
-    let mut out = score.clone();
-    for bar in score.bars() {
-        for voice in &bar.voices {
-            let Some(by) = shift.get(&voice.staff) else {
-                continue;
-            };
-            let (_, steps, semis) = bar.key.transposed(*by);
-            let moved = |p: Pitch| {
-                p.shift(steps, semis)
-                    .or_else(|| p.shift(steps + 1, semis))
-                    .or_else(|| p.shift(steps - 1, semis))
-                    .unwrap_or(p)
-            };
-            for id in voice.events() {
-                match &mut out.events[id.index()].kind {
-                    EventKind::Note { pitch, .. } => *pitch = moved(*pitch),
-                    EventKind::Chord { pitches, .. } => {
-                        for p in pitches.iter_mut() {
-                            *p = moved(*p);
-                        }
-                    }
-                    _ => {}
-                }
-            }
-        }
-    }
-    out
+    crate::transpose::written(score, shift)
 }
 
 struct Mei<'a> {
@@ -886,7 +860,7 @@ impl<'a> Mei<'a> {
             }
         }
         for (index, span) in score.spans().iter().enumerate() {
-            if let Some((bar, el)) = self.span(index, span.kind, span.start, span.end) {
+            if let Some((bar, el)) = self.span(index, span.kind, span.start, span.end, span.place) {
                 out.entry(bar).or_default().push(el);
             }
         }
@@ -1144,6 +1118,46 @@ impl<'a> Mei<'a> {
         out
     }
 
+    /// The staff an event is drawn on: its own, unless a `<staff=…>` before
+    /// it in its bar moved it.
+    fn drawn_staff(&self, id: EventId) -> StaffId {
+        fn walk(items: &[VoiceItem], id: EventId, draw: &mut StaffId) -> bool {
+            for item in items {
+                match item {
+                    VoiceItem::Marker(Marker::Staff(s)) => *draw = *s,
+                    VoiceItem::Event(e) if *e == id => return true,
+                    VoiceItem::Tuplet(t) if walk(&t.items, id, draw) => return true,
+                    VoiceItem::Grace(g) if g.events.contains(&id) => return true,
+                    _ => {}
+                }
+            }
+            false
+        }
+        let at = self.score.event(id).at;
+        let mut draw = at.staff;
+        if let Some(v) = self.score.bars()[at.bar]
+            .voices
+            .iter()
+            .find(|v| v.staff == at.staff && v.number == at.voice)
+        {
+            walk(&v.items, id, &mut draw);
+        }
+        draw
+    }
+
+    /// The side a slur between notes drawn on two staves curves to: toward
+    /// its voice's own staff, which Verovio's own choice crosses the beam
+    /// from or loops around.
+    fn cross_staff_side(&self, first: EventId, last: EventId) -> Option<&'static str> {
+        let (a, b) = (self.drawn_staff(first), self.drawn_staff(last));
+        if a == b {
+            return None;
+        }
+        let home = self.score.event(first).at.staff;
+        let higher = if a.0 < b.0 { a } else { b };
+        Some(if home.0 > higher.0 { "below" } else { "above" })
+    }
+
     /// A span as a control event, and the bar it starts in.
     fn span(
         &self,
@@ -1151,6 +1165,7 @@ impl<'a> Mei<'a> {
         kind: SpanKind,
         start: Anchor,
         end: Option<Anchor>,
+        place: Option<Placement>,
     ) -> Option<(usize, El)> {
         let (name, extra): (&'static str, Vec<(&'static str, &'static str)>) = match kind {
             SpanKind::Slur => ("slur", vec![]),
@@ -1165,6 +1180,15 @@ impl<'a> Mei<'a> {
         let mut el = El::new(name);
         for (k, v) in extra {
             el.set(k, v);
+        }
+        let side = |p: Placement| match p {
+            Placement::Above => "above",
+            Placement::Below => "below",
+        };
+        match (kind, place) {
+            (SpanKind::Slur, Some(p)) => el.set("curvedir", side(p)),
+            (SpanKind::Cresc | SpanKind::Dim, Some(p)) => el.set("place", side(p)),
+            _ => {}
         }
         let line = |a: Anchor| -> SpanLine {
             match a {
@@ -1212,7 +1236,16 @@ impl<'a> Mei<'a> {
                         let beat = self.tstamp(bar, t.onset + t.length);
                         el.set("tstamp2", format!("{}m+{beat}", bar - start_bar));
                     }
-                    Some(Anchor::Event(last)) => el.set("endid", format!("#{}", event_id(last))),
+                    Some(Anchor::Event(last)) => {
+                        if kind == SpanKind::Slur
+                            && !continued
+                            && place.is_none()
+                            && let Some(dir) = self.cross_staff_side(first, last)
+                        {
+                            el.set("curvedir", dir);
+                        }
+                        el.set("endid", format!("#{}", event_id(last)))
+                    }
                     _ => {
                         // Cut by a fragment's end: drawn open to the last bar line.
                         let last = self.score.bars().len() - 1;

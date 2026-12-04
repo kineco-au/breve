@@ -1,6 +1,6 @@
 % report: 2 layout elements not kept
 % break: system before bar 2
-breve 0.2
+breve 0.3
 
 instrument Abbrev name="Part name" abbr="Abbrev."
 instrument Abbrev2 name="Part name" abbr="Abbrev."

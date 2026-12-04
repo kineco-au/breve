@@ -1,5 +1,5 @@
 % report: 2 × tie on only some of a chord's notes (bar 2)
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

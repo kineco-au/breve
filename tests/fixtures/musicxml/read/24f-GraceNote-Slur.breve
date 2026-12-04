@@ -1,5 +1,5 @@
 % report: 1 × slur across voices or on grace notes (bar 25 on MusicXMLPart)
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

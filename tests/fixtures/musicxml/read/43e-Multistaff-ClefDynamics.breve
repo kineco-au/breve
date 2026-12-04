@@ -1,5 +1,5 @@
 % report: 1 × C clef (bar 3 on MusicXMLPart)
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" staves=R,L clef=treble,bass
 

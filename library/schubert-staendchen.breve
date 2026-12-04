@@ -1,4 +1,4 @@
-breve 0.2
+breve 0.3
 title "Ständchen, from Schwanengesang, D. 957"
 composer "Franz Schubert"
 
@@ -89,7 +89,7 @@ bar 14
 Voice: A4/2 r/4
 Voice lyrics: mir!
 Voice lyrics 2: mich.
-Piano.R: r/8 [F3 A3 C4] [A3 C4 F4] [F3 A3 C4] [A3 C4 F4] (([F4 D5]
+Piano.R: r/8 [F3 A3 C4] [A3 C4 F4] [F3 A3 C4] [A3 C4 F4] (^([F4 D5]
 Piano.L: [F1 F2]/2 r/4
 
 bar 15
@@ -246,7 +246,7 @@ Piano.L: [A1 A2]/8 [A2 E3] [E3 G3] [A2 E3] [Bb2 C#3 E3]!acc [C#3 E3 G3]
 bar 40
 Voice: A4/4. C#5/8 E5/8. D5/16
 Voice lyrics: Lieb- chen hö- re
-Piano.R: (([D4 D5]/4 dim) [C#4 C#5])) r
+Piano.R: ^(([D4 D5]/4 dim) [C#4 C#5])) r
 Piano.L: [A1 A2]/8 [A2 E3] [E3 G3] [A2 E3] [Bb2 C#3 E3]!acc [C#3 E3 G3]
 
 bar 41
@@ -258,7 +258,7 @@ Piano.L: [A1 A2]/8 [A2 E3] [E3 G3] [A2 E3] [A#2 C#3 E3]!acc [C#3 E3 G3]
 bar 42
 Voice: F#5/4. E5/8 3{E5 D5 C#5}
 Voice lyrics: be- bend harr’ _ ich
-Piano.R: dim( <f> ((([E4 F#4 C#5]/2. dim)
+Piano.R: dim( <f> ^((([E4 F#4 C#5]/2. dim)
 Piano.L: [A#1 A#2]/8 [E3 F#3] [F#3 C#4] [E3 F#3] [F#3 C#4] [E3 F#3]
 
 bar 43
@@ -307,7 +307,7 @@ bar 50
 Voice: D5/4) r D5
 Voice lyrics: _ be-
 Piano.R: [Fn4 Fn5]/2.
-Piano.L: dim( [D2 D3]/8 [D3 Fn3 A3] dim) [F3 A3 D4] [D3 F3 A3] [F3 A3 D4] [D3 F3 A3]
+Piano.L: ^dim( [D2 D3]/8 [D3 Fn3 A3] dim) [F3 A3 D4] [D3 F3 A3] [F3 A3 D4] [D3 F3 A3]
 
 bar 51
 Voice: Bb4/2.

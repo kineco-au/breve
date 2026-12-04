@@ -57,7 +57,7 @@ Score
 | Spec | Model |
 |---|---|
 | Header (section 4) | `Header { version, title, composer, extensions }`; `None` in a fragment. `extensions` holds the `ext` lines in the order written, as `Extension { namespace, key, args }`, known or not |
-| `sounds=-M2` | `Instrument::sounds: Option<Interval>`; `Interval` has `steps()`, `semitones()`, `inverted()`; `Pitch::transpose` and `Key::transpose` move by it, re-spelling keys past seven sharps or flats. Events stay at concert pitch |
+| `sounds=-M2` | `Instrument::sounds: Option<Interval>`; `Interval` has `steps()`, `semitones()`, `inverted()`; `Pitch::transpose` and `Key::transpose` move by it, re-spelling keys past seven sharps or flats; `breve::transpose` moves a score ([`transpose.md`](transpose.md)). Events stay at concert pitch |
 | `group Fl Ob`, `subgroup Vn1 Vn2` | `Score::groups`: `Group { level, instruments: Range<usize> }`, groups then subgroups in score order |
 | `instrument Vn name="Violin" abbr="Vln." clef=treble` | `Instrument { short: "Vn", name: Some("Violin"), abbr: Some("Vln.") }` and one `Staff { part: None, clef: Some(Treble) }`; `ScoreBuilder::abbr` sets the abbreviation |
 | `staves=R,L clef=treble,bass` | One `Staff` per entry, `part: Some("R")` and `Some("L")` |

@@ -1,5 +1,5 @@
 % report: nothing was dropped
-breve 0.2
+breve 0.3
 
 instrument Part1 name="Part 1" clef=treble
 instrument Part2 name="Part 2" clef=treble

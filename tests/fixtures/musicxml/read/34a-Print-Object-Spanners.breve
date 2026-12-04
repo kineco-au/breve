@@ -1,5 +1,5 @@
 % report: 8 × technical (bars 8, 9 on MusicXMLPart); 12 layout elements not kept
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 
@@ -10,7 +10,7 @@ bar 2
 MusicXMLPart: 3{B4/4 B4 B4} 3{B4 B4 B4}
 
 bar 3
-MusicXMLPart: (A4/4 C5) (A4 C5)
+MusicXMLPart: ^(A4/4 C5) _(A4 C5)
 
 bar 4
 MusicXMLPart: tr( B4/4 B4 tr) tr( B4 B4 tr)

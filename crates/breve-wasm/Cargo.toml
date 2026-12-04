@@ -10,6 +10,7 @@ crate-type = ["cdylib", "rlib"]
 
 [dependencies]
 breve.workspace = true
+serde_json.workspace = true
 wasm-bindgen.workspace = true
 
 [dev-dependencies]

@@ -29,13 +29,6 @@
           <line>4</line>
         </clef>
       </attributes>
-      <direction placement="above">
-        <direction-type>
-          <words>pizz.</words>
-        </direction-type>
-        <staff>1</staff>
-        <sound pizzicato="yes"/>
-      </direction>
       <note>
         <pitch>
           <step>C</step>
@@ -54,35 +47,49 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
+      <attributes>
+        <clef>
+          <sign>C</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
       <note>
         <pitch>
-          <step>G</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>1</duration>
-        <voice>1</voice>
-        <type>quarter</type>
-        <notations>
-          <articulations>
-            <breath-mark/>
-          </articulations>
-        </notations>
-      </note>
-      <direction placement="above">
-        <direction-type>
-          <words>arco</words>
-        </direction-type>
-        <staff>1</staff>
-        <sound pizzicato="no"/>
-      </direction>
-      <note>
-        <pitch>
-          <step>C</step>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
         <voice>1</voice>
         <type>quarter</type>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+      </note>
+    </measure>
+    <measure number="2">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>half</type>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>half</type>
       </note>
     </measure>
   </part>

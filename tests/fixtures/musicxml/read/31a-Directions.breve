@@ -3,7 +3,7 @@
 % break: system before bar 6
 % break: system before bar 9
 % break: system before bar 15
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

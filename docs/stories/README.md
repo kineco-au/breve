@@ -113,6 +113,7 @@ epics below.
 | `035` | ABC reads and writes | could | M | ready | 013, 011 |
 | `095` | MEI round trips | should | M | backlog | 032, 033 |
 | `089` | MIDI plays as a performance | could | M | ready | 030 |
+| `115` | LilyPond reads as Breve | could | L | ready | 013, 014, 067 |
 
 ### Epic E — Notation output
 
@@ -141,6 +142,12 @@ epics below.
 | `105` | The drawing follows the markup | could | S | done | 103 |
 | `107` | The editor exports PDF | could | S | done | 103, 105 |
 | `108` | The drawing shows the bar being edited | could | S | done | 105 |
+| `109` | A score is transposed from the command line | should | M | done | 063, 097 |
+| `110` | Rhythms are quantised from the command line | could | L | done | 109 |
+| `111` | Note values are scaled from the command line | could | M | done | 109 |
+| `112` | Bars and parts are copied and moved from the command line | should | L | done | 097, 109 |
+| `113` | A Breve 0.1 file is upgraded to 0.2 | should | S | done | 106 |
+| `114` | Every Breve file is checked by the tests | should | S | done | 113 |
 
 ### Epic G — Breve for real scores
 
@@ -155,4 +162,6 @@ epics below.
 | `066` | Slashed grace notes | should | S | done | 011 |
 | `067` | Scores have movements | should | L | done | 011, 013 |
 | `091` | Tremolos | should | M | done | 011, 030 |
+| `116` | Mutopia's pieces are a local library by composer | could | M | backlog | 115 |
+| `117` | Slurs and hairpins take a side | should | M | done | 011, 021 |
 

@@ -6,7 +6,7 @@
 % skipped: aftertouch, bar 315
 % skipped: aftertouch, bar 316
 % skipped: aftertouch, bar 318
-breve 0.2
+breve 0.3
 title "sforzando VST_x64"
 
 instrument Piano name="Acoustic Grand Piano" staves=R,L clef=treble,bass

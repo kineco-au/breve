@@ -1,2 +1,5 @@
 bar 1 key=C meter=4/4
-Vc: <clef=bass> <pizz> C3/4 E3 G3 <breath> <arco> C4
+Vc: <clef=bass> C3/4 E3 <clef=tenor> D4 E4
+
+bar 2
+Vc: F4/2 G4

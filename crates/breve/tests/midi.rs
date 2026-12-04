@@ -121,12 +121,12 @@ fn lines(bytes: &[u8], track: usize, what: &str) -> Vec<String> {
 }
 
 fn score(body: &str) -> String {
-    format!("breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\n\n{body}")
+    format!("breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\n\n{body}")
 }
 
 /// The same, for a piano, whose notes are detached by default.
 fn piano(body: &str) -> String {
-    format!("breve 0.2\n\ninstrument Vn name=\"Piano\" clef=treble\n\n{body}")
+    format!("breve 0.3\n\ninstrument Vn name=\"Piano\" clef=treble\n\n{body}")
 }
 
 /// `BREVE_BLESS=1` rewrites the golden dumps, and a `.mid` of each to listen to.
@@ -331,7 +331,7 @@ fn score_with_repeat() -> String {
 
 #[test]
 fn programs_come_from_ext_then_options_then_names() {
-    let text = "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument X name=\"Ondes\" clef=treble\n\next midi program Vn=42\n\nbar 1 key=C meter=4/4\nVn: C5/1\nX: C5/1\n";
+    let text = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument X name=\"Ondes\" clef=treble\n\next midi program Vn=42\n\nbar 1 key=C meter=4/4\nVn: C5/1\nX: C5/1\n";
     let s = parse(text).unwrap();
     assert_eq!(midi::program_for(&s, &MidiOptions::default(), 0), 42);
     assert_eq!(midi::program_for(&s, &MidiOptions::default(), 1), 1);
@@ -353,7 +353,7 @@ fn pizz_and_mutes_change_program() {
         lines(&bytes, 1, "program"),
         ["0 program 0 41", "480 program 0 46", "1440 program 0 41"]
     );
-    let text = "breve 0.2\n\ninstrument Tp name=\"Trumpet\" clef=treble\n\nbar 1 key=C meter=4/4 repeat=start\nTp: C5/2 <mute=on> D5/2\n\nbar 2 repeat=end\nTp: C5/1\n";
+    let text = "breve 0.3\n\ninstrument Tp name=\"Trumpet\" clef=treble\n\nbar 1 key=C meter=4/4 repeat=start\nTp: C5/2 <mute=on> D5/2\n\nbar 2 repeat=end\nTp: C5/1\n";
     let bytes = written(text);
     assert_eq!(
         lines(&bytes, 1, "program"),
@@ -385,13 +385,13 @@ fn irregular_bars_get_their_own_time_signature() {
 
 #[test]
 fn ext_lines_parse_print_and_check() {
-    let text = "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\next midi program Vn=41\next notation-app layout \"A4 portrait\" staff=7 compact\n\nbar 1 key=C meter=4/4\nVn: C5/1\n";
+    let text = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\next midi program Vn=41\next notation-app layout \"A4 portrait\" staff=7 compact\n\nbar 1 key=C meter=4/4\nVn: C5/1\n";
     let s = parse(text).unwrap();
     assert_eq!(s.header().unwrap().extensions.len(), 2);
     assert_eq!(print(&s).unwrap(), text);
     let message = |ext: &str| {
         let text = format!(
-            "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\n\n{ext}\n\nbar 1 key=C meter=4/4\nVn: C5/1\n"
+            "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\n\n{ext}\n\nbar 1 key=C meter=4/4\nVn: C5/1\n"
         );
         let e = &parse(&text).unwrap_err()[0];
         format!("{}:{} {}", e.line, e.column, e.kind)
@@ -409,7 +409,7 @@ fn ext_lines_parse_print_and_check() {
     assert_eq!(
         parse(&format!(
             "{}ext midi program\next midi program\n",
-            "breve 0.2\n"
+            "breve 0.3\n"
         ))
         .unwrap_err()[0]
             .kind
@@ -594,7 +594,7 @@ fn a_performance_says_how_each_note_is_played() {
     assert!(p.end >= 3840);
 
     let muted = breve::parse(
-        "breve 0.2\n\ninstrument Tp name=\"Trumpet\" clef=treble\n\nbar 1 key=C meter=4/4\nTp: <mute=on> C5/2 <mute=off> D5\n",
+        "breve 0.3\n\ninstrument Tp name=\"Trumpet\" clef=treble\n\nbar 1 key=C meter=4/4\nTp: <mute=on> C5/2 <mute=off> D5\n",
     )
     .unwrap();
     let notes = &midi::perform(&muted, &midi::MidiOptions::default()).staves[0].notes;

@@ -1,5 +1,5 @@
 % report: 4 × tie or glissando to no matching note (bars 1, 2); 15 layout elements not kept
-breve 0.2
+breve 0.3
 
 instrument P1 name="P1" clef=treble
 

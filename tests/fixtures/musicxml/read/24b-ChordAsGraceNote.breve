@@ -1,5 +1,5 @@
 % report: 2 × tie or glissando on a grace note (bar 1 on MusicXMLPart); 4 layout elements not kept
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

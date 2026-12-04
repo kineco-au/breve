@@ -1,4 +1,4 @@
-breve 0.2
+breve 0.3
 title "Melody"
 
 instrument Violin name="Violin" clef=treble

@@ -1,4 +1,4 @@
-breve 0.2
+breve 0.3
 title "String Quartet No.14 in G major, K.387 (Op. 10, No. 1)"
 composer "Wolfgang Amadeus Mozart"
 
@@ -24,7 +24,7 @@ Violoncello: <f> G3/4 B3 (A3/4. G3/8)
 bar 2
 Violin1: <p> (D5/8 D#5 E5 B4) (D5/4 C5/8) r
 Violin2: <p> (A4/4 B4~ B4 A4/8) r
-Viola: <p> ((A3/4 E4~) E4/8 G#4 A4) r
+Viola: <p> ^(^(A3/4 E4~) E4/8 G#4 A4) r
 Violoncello: <p> (F#3/4 G#3 (A3) A3/8) r
 
 bar 3
@@ -34,7 +34,7 @@ Viola: <f> A3/4 (E3/8 C4) (B3/4 A3/8 G3)
 Violoncello: <f> A2/4 C3 D3/4. E3/8
 
 bar 4
-Violin1: <p> D4/8 (D5 C#5 C5) (A#4/4 B4/8) r
+Violin1: <p> D4/8 (D5 C#5 C5) ^(A#4/4 B4/8) r
 Violin2: <p> D4/2~ (D4/8 F#4 G4) r
 Viola: <p> A3/2 (C4/4 B3/8) r
 Violoncello: <p> F#3/2 G3/4~ G3/8 r
@@ -114,14 +114,14 @@ Violoncello: <p> C#4/4 r D4 r
 bar 17
 Violin1: B5/1~
 Violin2: r/8 (B3 C4 C#4 D4 D#4 E4 E#4
-Viola: r/2 r/8 (B3 C4 C#4
+Viola: r/2 r/8 ^(B3 C4 C#4
 Violoncello: R
 
 bar 18
 Violin1: B5/1~
 Violin2: F#4/8) (B4 A4 G4 F#4) (C5 B4 A4
 Viola: D4/8 D#4 E4/4) (D4/8 A4 G4 F#4)
-Violoncello: r/8 (B2 C3 C#3 D3 D#3 E3 F#3)
+Violoncello: r/8 ^(B2 C3 C#3 D3 D#3 E3 F#3)
 
 bar 19
 Violin1: B5/8!stacc (B5 A#5 A5 _"cresc." G#5 G5 F#5 E5)
@@ -169,7 +169,7 @@ bar 26
 Violin1: R
 Violin2: A4/4.) (F#4/8 A4/4.) (F#4/8
 Viola: r/8 F#3!stacc (F#4 A3) r F#3!stacc (F#4 A3)
-Violoncello: r/8 (D2 D3/4.) (D2/8 D3/4)
+Violoncello: r/8 ^(D2 D3/4.) ^(D2/8 D3/4)
 
 bar 27
 Violin1: R
@@ -181,7 +181,7 @@ bar 28
 Violin1: R
 Violin2: G4/4.) (E4/8 G4/4.) (E4/8
 Viola: r/8 E3!stacc (B3 G3) r E3!stacc (E4 C#4)
-Violoncello: r/8 (G2 G3/4.) (G2/8 G3/4)
+Violoncello: r/8 ^(G2 G3/4.) ^(G2/8 G3/4)
 
 bar 29
 Violin1: R
@@ -203,9 +203,9 @@ Violoncello: r/8 <f> D3 r D3 r D3 D3 r
 
 bar 32
 Violin1: (A5/4.) F#5/8 A5/4. F#5/8)
-Violin2: r/8 (A4 D5/4.) (A4/8 D5/4)
+Violin2: r/8 ^(A4 D5/4.) ^(A4/8 D5/4)
 Viola: (F#4/4.) D4/8 F#4/4. D4/8)
-Violoncello: r/8 (D2 D3/4.) (D2/8 D3/4)
+Violoncello: r/8 ^(D2 D3/4.) ^(D2/8 D3/4)
 
 bar 33
 Violin1: E5/4 E5 E5/16!stacc D#5!stacc E5!stacc D#5!stacc E5/8!stacc (E5
@@ -217,7 +217,7 @@ bar 34
 Violin1: (G5/4.) E5/8 G5/4. E5/8)
 Violin2: r/8 (A3 A4/4.) (A3/8 A4/4~)
 Viola: (E4/4.) C#4/8 E4/4. C#4/8)
-Violoncello: r/8 (G2 G3/4.) (G2/8 G3/4)
+Violoncello: r/8 ^(G2 G3/4.) ^(G2/8 G3/4)
 
 bar 35
 Violin1: <p> (D5/4 D#5 E5 F5)
@@ -233,13 +233,13 @@ Viola v2: A4/4 G4 F#4 s
 Violoncello: (A3/2 D4/4) r
 
 bar 37
-Violin1: <p> (D4/4 <f> C5 <p> B4 <f> B5)
+Violin1: <p> ^(D4/4 <f> C5 <p> B4 <f> B5)
 Violin2: <p> (D4/4 <f> D#4 <p> E4 <f> F4)
 Viola: <p> (F#3/2 G3/4) <f> D4~
 Violoncello: <p> (B2/4 <f> A2 <p> G2 <f> G#2)
 
 bar 38
-Violin1: <p> (A4/4 <f> C#6 <p> D6/8) r (D6/16 C#6) B5!stacc A5!stacc
+Violin1: <p> ^(A4/4 <f> C#6 <p> D6/8) r (D6/16 C#6) B5!stacc A5!stacc
 Violin2: <p> F#4/4 {A4/16} G4/8 F#4/16 E4 D4/8 r r/4
 Viola: <p> (D4/4 E4/8) G3!stacc F#3 r r/4
 Violoncello: <p> (A2/2 D2/8) r r/4
@@ -286,19 +286,19 @@ Violoncello: <p> A3/8 A3 A3 A3 (D3/16 E3 F#3 G3 A3 B3 C#4 D4)
 
 bar 45
 Violin1: _"cresc." (F#5/2) G5
-Violin2: _"cresc." (A4/2) B4)
+Violin2: _"cresc." ^(A4/2) B4)
 Viola: _"cresc." D4/2~ (D4/16 E4 F#4 G4 A4 B4 C5 D5)
-Violoncello: _"cresc." (C4/16 B3 A3 G3 F#3 E3 D3 C3) (B2 C3 D3 E3 F#3 G3 A3 B3)
+Violoncello: _"cresc." (C4/16 B3 A3 G3 F#3 E3 D3 C3) ^(B2 C3 D3 E3 F#3 G3 A3 B3)
 
 bar 46
 Violin1: A5/2 B5)
 Violin2: (F#5/2 G5)
 Viola: (C5/16 B4 A4 G4 F#4 E4 D4 C4) (B3 C4 D4 E4 F#4 G4 A4 B4)
-Violoncello: (A3/16 G3 F#3 E3 D3 C3 B2 A2) (G2 A2 B2 C3 D3 E3 F#3 G3)
+Violoncello: (A3/16 G3 F#3 E3 D3 C3 B2 A2) ^(G2 A2 B2 C3 D3 E3 F#3 G3)
 
 bar 47
 Violin1: <f> (C#5/16 D5 E5 F#5 G5 A5 B5 C#6) D6/8 r <p> B5 r
-Violin2: <f> (G4/16 A4 B4 C#5 D5 E5 F#5 G5) F#5/8 r <p> G5 r
+Violin2: <f> ^(G4/16 A4 B4 C#5 D5 E5 F#5 G5) F#5/8 r <p> G5 r
 Viola: <f> (E4/16 F#4 G4 A4 B4 C#5 D5 E5 D5/8) r <p> D5 r
 Violoncello: <f> (A2/2 B2/8) r <p> G3 r
 
@@ -357,7 +357,7 @@ Viola: R
 Violoncello: R
 
 bar 57
-Violin1: (A4/4 D5) D5/2~
+Violin1: ^(A4/4 D5) D5/2~
 Violin2: <f> D4/4!stacc A4!stacc G4/2~
 Viola: <f> F#3/4!stacc A3!stacc E4/2~
 Violoncello: <f> D3/4!stacc F#3!stacc E3/2~
@@ -431,7 +431,7 @@ Violoncello: G2/2 r
 bar 69
 Violin1: r/2 <f> ([G3 F4]
 Violin2: r/2 <f> [G3 D4]~
-Viola: (G3/4 C4) C4/2~
+Viola: ^(G3/4 C4) C4/2~
 Violoncello: <f> E2/4!stacc C2!stacc G2/2~
 
 bar 70
@@ -564,7 +564,7 @@ bar 91
 Violin1: <sf> F4/2~ (F4/8 <p> G4/16 A4 G4 F4 E4 D4)
 Violin2: B3/1~
 Viola: <sf> D3/2.~ <p> (D3/8 E3/16 F3)
-Violoncello: (G2/1
+Violoncello: _(G2/1
 
 bar 92
 Violin1: (D4/8 C4) <fp> C5/4~ (C5/8 D5/16 E5 D5 C5 B4 A4)
@@ -676,7 +676,7 @@ Violoncello: <f> G2/4 B3 (A3/4. G3/8)
 
 bar 110
 Violin1: <p> (D5/8 D#5 E5 B4) (D5 C#5 C5) r
-Violin2: <p> (A4/4 B4) (G#4/8 A4 E4) r
+Violin2: <p> ^(A4/4 B4) (G#4/8 A4 E4) r
 Viola: <p> F#4/4 (E4/2 A3/8) r
 Violoncello: <p> (F#3/4 G#3) A3~ A3/8 r
 
@@ -687,7 +687,7 @@ Viola: <f> (A3/4 E3/8 C4) (B3/4 A3/8 G3)
 Violoncello: <f> A2/4 C3 (D3/4. E3/8)
 
 bar 112
-Violin1: D4/8 <p> (E5 D5 C#5 C5 A#4 B4) r
+Violin1: D4/8 <p> ^(E5 D5 C#5 C5 A#4 B4) r
 Violin2: <p> D4/4 A4~ (A4/8 F#4 G4) r
 Viola: <p> A3/4 D4/2~ D4/8 r
 Violoncello: <p> F#3/2 G3/4~ G3/8 r
@@ -737,7 +737,7 @@ Violoncello: _"cresc." D3/4) D2 G2 r
 bar 120
 Violin1: r/2 r/4 r/8 <f> G4
 Violin2: (D4/4 G4) (G4 F#4/8 E4)
-Viola: <f> (B3/4 D4) (C4/4. B3/8)
+Viola: <f> ^(B3/4 D4) (C4/4. B3/8)
 Violoncello: <f> (G2/4 B2) (A2/4. G2/8)
 
 bar 121
@@ -753,7 +753,7 @@ Viola: <p> (D4/8 A4 B4 G#4) E4/4 A3~
 Violoncello: <p> (F#3/4 G#3) A3/2
 
 bar 123
-Violin1: r/8 (C5!tr D5 A4) (A#4/4 B4/8) r
+Violin1: r/8 (C5!tr D5 A4) ^(A#4/4 B4/8) r
 Violin2: (G4/4 F#4/8) r r (F#4!tr G4 D#4)
 Viola: A3/4 D4/2 G3/8 <f> B4~
 Violoncello: D3/2 G3
@@ -802,13 +802,13 @@ Violoncello: Eb4/4 r r/8 <f> D4 Eb4/4~
 
 bar 131
 Violin1: r/8 <p> (C6/16 B5 D6 C6 Bb5 A5) (G5 F#5 <fp> C6 B5 D6 C6 Bb5 A5)
-Violin2: C5/2~ C5/8 <fp> (A4/4 Bb4/8)
+Violin2: C5/2~ C5/8 <fp> ^(A4/4 Bb4/8)
 Viola: A4/2~ A4/8 <fp> (F#4/4 G4/8)
 Violoncello: Eb4/4 r r/8 <fp> (Eb4 D4/4~)
 
 bar 132
 Violin1: (G5/16 F#5 <fp> C6 B5 D6 C6 Bb5 A5) G5/2~
-Violin2: C5/8 <fp> (A4/4 Bb4/8) C5/2~
+Violin2: C5/8 <fp> ^(A4/4 Bb4/8) C5/2~
 Viola: A4/8 <fp> (F#4/4 G4/8) A4/2~
 Violoncello: D4/8 <fp> (Eb4 D4/4.) <p> D3/8 D4 D4
 
@@ -828,7 +828,7 @@ bar 135
 Violin1: R
 Violin2: (D5/4.) B4/8 D5/4. B4/8)
 Viola: r/8 B3!stacc (B4 D4) r B3!stacc (B4 D4)
-Violoncello: r/8 (G2 G3/4.) (G2/8 G3/4)
+Violoncello: r/8 ^(G2 G3/4.) ^(G2/8 G3/4)
 
 bar 136
 Violin1: R
@@ -840,17 +840,17 @@ bar 137
 Violin1: R
 Violin2: (C5/4.) A4/8 C5/4. A4/8)
 Viola: r/8 A3 (E4 C4) r A3 (A4 F#4)
-Violoncello: r/8 (C3 C4/4.) (C3/8 C4/4)
+Violoncello: r/8 ^(C3 C4/4.) ^(C3/8 C4/4)
 
 bar 138
 Violin1: R
-Violin2: (G4/4 G#4 A4 A#4
+Violin2: ^(G4/4 G#4 A4 A#4
 Viola: r/8 (D4/4!stacc D4!stacc D4!stacc D4/8!stacc)
 Violoncello: (B3/2 F#3)
 
 bar 139
 Violin1: r/2 r/4 r/8 <f> (D5
-Violin2: B4/4) (C5/16 D5 E5 C5) (B4/4 A4/8) r
+Violin2: B4/4) (C5/16 D5 E5 C5) _(B4/4 A4/8) r
 Viola: (D4/8 G4) (A4/16 B4 C5 A4) (G4/4 F#4/8) r
 Violoncello: (G3/4 C3) (D3/16 C#3 D3 C#3 D3/8) r
 
@@ -864,7 +864,7 @@ bar 141
 Violin1: (D6/4.) B5/8 D6/4. B5/8)
 Violin2: r/8 (D5 G5/4.) (D5/8 G5/4)
 Viola: (B4/4.) G4/8 B4/4. G4/8)
-Violoncello: r/8 (G2 G3/4.) (G2/8 G3/4)
+Violoncello: r/8 ^(G2 G3/4.) ^(G2/8 G3/4)
 
 bar 142
 Violin1: A5/4 A5 A5/16!stacc G#5!stacc A5!stacc G#5!stacc A5/8 (A5
@@ -874,9 +874,9 @@ Violoncello: r/8 C3 r C3 r C3 C3 r
 
 bar 143
 Violin1: (C6/4.) A5/8 C6/4. A5/8)
-Violin2: <p> r/8 (D4 D5/4.) (D4/8 D5/4~)
+Violin2: <p> r/8 ^(D4 D5/4.) ^(D4/8 D5/4~)
 Viola: (A4/4.) F#4/8 A4/4. F#4/8)
-Violoncello: r/8 (C2 C3/4.) (C3/8 C4/4)
+Violoncello: r/8 (C2 C3/4.) ^(C3/8 C4/4)
 
 bar 144
 Violin1: <p> (G5/4 G#5 A5 Bb5
@@ -891,7 +891,7 @@ Viola: (D5/4 C5 B4) r
 Violoncello: (D4/2 G4/4) r
 
 bar 146
-Violin1: <p> (G3/4 <f> F4 <p> E4 <f> E5)
+Violin1: <p> ^(G3/4 <f> F4 <p> E4 <f> E5)
 Violin2: <p> (G4/4 <f> G#4 <p> A4 <f> Bb4)
 Viola: <p> B3/2 C4/4!stacc <f> G4~
 Violoncello: <p> (E3/4 <f> D3 <p> C3 <f> C#3)
@@ -915,13 +915,13 @@ Viola: r/8 C4 r C4 D4/4 r
 Violoncello: C3/8 r A2 r D3/4 r
 
 bar 150
-Violin1: (C#5/16 D5 C#5 D5 C#5 D5 E5 C5) (A#4 B4 A#4 B4 A#4 B4 D5 B4)
+Violin1: (C#5/16 D5 C#5 D5 C#5 D5 E5 C5) ^(A#4 B4 A#4 B4 A#4 B4 D5 B4)
 Violin2: (C#4/16 D4 C#4 D4 C#4 D4 E4 C4) (A#3 B3 A#3 B3 A#3 B3 D4 B3)
 Viola: [D3 A3]/8 [D3 A3] [D3 A3] r [D3 G3] [D3 G3] [D3 G3] r
 Violoncello: F#2/8 F#2 F#2 r G2 G2 G2 r
 
 bar 151
-Violin1: (B4/16 A4 G#4 A4 C5 B4 A#4 B4) (D5 C5 B4 C5 B4 C5 E5 C5)
+Violin1: ^(B4/16 A4 G#4 A4 C5 B4 A#4 B4) (D5 C5 B4 C5 B4 C5 E5 C5)
 Violin2: (B3/16 A3 G#3 A3 C4 B3 A#3 B3) (D4 C4 B3 C4 B3 C4 E4 C4)
 Viola: r/8 [G3 G4] r [G3 G4] r [G3 G4] [G3 G4] [G3 G4]
 Violoncello: C3/8 r D3 r E3 r r/4
@@ -941,14 +941,14 @@ Violoncello: E3/8 r B2 r C3 r r/4
 bar 154
 Violin1: (G5/16 F#5 E#5 F#5 E#5 F#5 A5 F#5) (G5/2
 Violin2: (G4/16 F#4 E#4 F#4 E#4 F#4 C5 A4) B4/2
-Viola: r/8 [C4 D4] [C4 D4] [A3 D4] (G3/16 A3 B3 C4 D4 E4 F#4 G4)
+Viola: r/8 [C4 D4] [C4 D4] [A3 D4] ^(G3/16 A3 B3 C4 D4 E4 F#4 G4)
 Violoncello: A3/8 r r/4 r/2
 
 bar 155
 Violin1: _"cresc." B5/2 C6)
 Violin2 v1: _"cresc." G5/1
 Violin2 v2: D5/2 E5
-Viola: (F4/16 E4 D4 C4 _"cresc." B3 A3 G3 F3) (E3 F3 G3 A3 B3 C4 D4 E4)
+Viola: (F4/16 E4 D4 C4 _"cresc." B3 A3 G3 F3) ^(E3 F3 G3 A3 B3 C4 D4 E4)
 Violoncello: R
 
 bar 156
@@ -960,15 +960,15 @@ Violoncello: r/2 <p> (G3/16 A3 B3 C4 D4 E4 F#4 G4)
 
 bar 157
 Violin1: _"cresc." (B4/2 C5)
-Violin2: _"cresc." ([G3 D4]/2 E4)
-Viola: r/2 _"cresc." (G3/16 A3 B3 C4 D4 E4 F4 G4)
+Violin2: _"cresc." ^([G3 D4]/2 E4)
+Viola: r/2 _"cresc." ^(G3/16 A3 B3 C4 D4 E4 F4 G4)
 Violoncello: (F4/16 E4 D4 C4 B3 A3 G3 F3) _"cresc." (E3 F3 G3 A3 B3 C4 D4 E4)
 
 bar 158
 Violin1: (D5/2 E5)
-Violin2 v1: (B4/2 C5)
+Violin2 v1: ^(B4/2 C5)
 Violin2 v2: G4/1
-Viola: (F4/16 E4 D4 C4 B3 A3 G3 F3) (E3 F3 G3 A3 B3 C4 D4 E4)
+Viola: (F4/16 E4 D4 C4 B3 A3 G3 F3) ^(E3 F3 G3 A3 B3 C4 D4 E4)
 Violoncello: (D4/16 C4 B3 A3 G3 F3 E3 D3) (C3 D3 E3 F3 G3 A3 B3 C4)
 
 bar 159
@@ -978,7 +978,7 @@ Viola: G4/8 r r/4 <f> (E4/16 D4 C4 B3 A3 G3 F3 E3)
 Violoncello: B3/8 r r/4 <f> (C4/16 B3 A3 G3 F3 E3 D3 C3)
 
 bar 160
-Violin1: <f> (F#4/16 G4 A4 B4 C5 D5 E5 F#5 G5/8) r r/4
+Violin1: <f> ^(F#4/16 G4 A4 B4 C5 D5 E5 F#5 G5/8) r r/4
 Violin2: (C4/16 D4 E4 F#4 G4 A4 B4 C5 B4/8) r r/4
 Viola: (A3/16 B3 C4 D4 E4 F#4 G4 A4 G4/8) r r/4
 Violoncello: D3/2 (E3/16 F#3 G3 A3 B3 C#4 D#4 E4)
@@ -1074,7 +1074,7 @@ Viola: R
 Violoncello: R
 
 bar 176
-Violin1: <p> (A4/4 <f> Bb4 <p> B4
+Violin1: <p> ^(A4/4 <f> Bb4 <p> B4
 Violin2: R
 Viola: R
 Violoncello: R
@@ -1104,7 +1104,7 @@ Viola: E4/2.
 Violoncello: <f> C3/4 A2 C3
 
 bar 181
-Violin1: (G4/8 F#4 D5 B4 C5 A4)
+Violin1: ^(G4/8 F#4 D5 B4 C5 A4)
 Violin2: (B3/8 A3) (B4 G4 A4 F#4)
 Viola: D4/4 r r
 Violoncello: D3/4 r r
@@ -1130,24 +1130,24 @@ Violoncello: R
 bar 185
 Violin1: <p> G5/2~ (G5/8 A5/16 G5)
 Violin2: <f> D5/4 <p> D#5 <f> E5)
-Viola: <p> (B3/4 <f> C4 <p> C#4)
+Viola: <p> ^(B3/4 <f> C4 <p> C#4)
 Violoncello: R
 
 bar 186
 Violin1: F#5/4 r r
-Violin2: <p> (A4/4 <f> Bb4 <p> B4
+Violin2: <p> ^(A4/4 <f> Bb4 <p> B4
 Viola: D4/4 r r
 Violoncello: R
 
 bar 187
 Violin1: F5/2~ (F5/8 G5/16 F5)
 Violin2: <f> C5/4 <p> C#5 <f> D5)
-Viola: <p> (A3/4 <f> Bb3 <p> B3
+Viola: <p> ^(A3/4 <f> Bb3 <p> B3
 Violoncello: R
 
 bar 188
 Violin1: (E5/4 _"cresc." F#5 G5
-Violin2: (G4/4 _"cresc." C5 B4
+Violin2: ^(G4/4 _"cresc." C5 B4
 Viola: C4/4) _"cresc." (D4 E4
 Violoncello: r/4 _"cresc." (A3 G3
 
@@ -1202,7 +1202,7 @@ Violoncello: (D3/4 F#3 D3
 bar 197
 Violin1: _"cresc." (E5/4 G5 B5)
 Violin2: _"cresc." (B4/2 C#5/4)
-Viola: _"cresc." (G3/4 B3 E4)
+Viola: _"cresc." ^(G3/4 B3 E4)
 Violoncello: _"cresc." G3/2.)
 
 bar 198
@@ -1315,7 +1315,7 @@ Violoncello: A4/2.~
 
 bar 216
 Violin1: R
-Violin2: (F#4/4 A4 C5)
+Violin2: ^(F#4/4 A4 C5)
 Viola: C5/2.~
 Violoncello: A4/2.~
 
@@ -1442,12 +1442,12 @@ Violoncello: R
 bar 237
 Violin1: <p> G5/2~ (G5/8 A5/16 G5)
 Violin2: <f> D5/4 <p> D#5 <f> E5)
-Viola: <p> (B3/4 <f> C4 <p> C#4
+Viola: <p> ^(B3/4 <f> C4 <p> C#4
 Violoncello: R
 
 bar 238
 Violin1: F#5/4 r r
-Violin2: <p> (A4/4 <f> Bb4 <p> B4
+Violin2: <p> ^(A4/4 <f> Bb4 <p> B4
 Viola: <f> D4/4) r r
 Violoncello: R
 
@@ -1485,7 +1485,7 @@ bar 244
 Violin1: (E5/4 D5) F#4
 Violin2: (A3/4 B3) C4
 Viola: (G3/2 A3/4)
-Violoncello: (C3/4 D3) D2
+Violoncello: ^(C3/4 D3) D2
 
 bar 245
 Violin1: <p> (D5/2 G4/8. F#4/16)
@@ -1519,7 +1519,7 @@ Violoncello: <f> G2/4 B2 G2
 
 bar 250
 Violin1: (A5/4 C6 E6)
-Violin2: (A4/4 C5 E5)
+Violin2: ^(A4/4 C5 E5)
 Viola: (E4/2 F#4/4)
 Violoncello: C3/2.
 
@@ -1632,7 +1632,7 @@ Viola: (C#4/4 D4) r
 Violoncello: (C#4/4 D4) r
 
 bar 269
-Violin1: <p> (C4/4 Eb5) Eb5!stacc
+Violin1: <p> ^(C4/4 Eb5) Eb5!stacc
 Violin2: R
 Viola: R
 Violoncello: R
@@ -1646,7 +1646,7 @@ Violoncello: <p> (D3/2 E3/4)
 bar 271
 Violin1: A4/4 (D5 C5)
 Violin2: (D4/4 F#4 A4)
-Viola: (F#3/4 A3 D4)
+Viola: ^(F#3/4 A3 D4)
 Violoncello: F#3/2.
 
 bar 272
@@ -1688,7 +1688,7 @@ Violoncello: (D4/4 Eb4) r
 bar 278
 Violin1: r/4 <p> (Eb5!stacc Eb5!stacc)
 Violin2: <p> Eb4/2.~
-Viola: <p> (G3/2.
+Viola: <p> ^(G3/2.
 Violoncello: <p> (Eb3/2.
 
 bar 279
@@ -1737,7 +1737,7 @@ bar 286
 Violin1: (G#5/2.
 Violin2 v1: F5/2.~
 Violin2 v2: D5/2.~
-Viola: (Bb3/4 D4 F4)
+Viola: ^(Bb3/4 D4 F4)
 Violoncello: R
 
 bar 287
@@ -1745,7 +1745,7 @@ Violin1: A5/4) r r
 Violin2 v1: F5/4 r r
 Violin2 v2: D5/4 s s
 Viola: D4/4 r r
-Violoncello: (A2/4 D3 F3)
+Violoncello: ^(A2/4 D3 F3)
 
 bar 288
 Violin1: <p> (C#5/2.
@@ -1767,7 +1767,7 @@ Violoncello: R
 
 bar 291
 Violin1: C5/2 B4/4)
-Violin2: (Ab4/4 G4 F4
+Violin2: ^(Ab4/4 G4 F4
 Viola: (F4/4 Eb4 D4
 Violoncello: R
 
@@ -1834,14 +1834,14 @@ Violoncello: (C#4/4 D4) r/8. D3/16
 bar 302
 Violin1: (B4/4 C5) r
 Violin2: (B4/4 C5) r
-Viola: (B3/4 C4) r
+Viola: ^(B3/4 C4) r
 Violoncello: (B3/4 C4) r
 
 bar 303
 Violin1: r/4 <p> (C5!stacc C5!stacc)
 Violin2: <p> C4/2.~
-Viola: <p> (E3/2.
-Violoncello: <p> (C2/2.
+Viola: <p> ^(E3/2.
+Violoncello: <p> ^(C2/2.
 
 bar 304
 Violin1: r/4 C5/8.!tr B4/16 C5/4
@@ -1877,7 +1877,7 @@ bar 309
 Violin1: r/4 (C6 C5)
 Violin2: D4/4 E4/2~
 Viola: Bb3/2.)
-Violoncello: (G2/2.
+Violoncello: ^(G2/2.
 
 bar 310
 Violin1: r/4 (D6 D5)
@@ -1896,7 +1896,7 @@ Violin1: (D5/4 C5 Bb4)
 Violin2: <f> (G4/4 F#4 G4)
 Violin2 dyn: @1 <f>
 Viola: (D4/4 A3 G3)
-Violoncello: (Bb2/4 D3 Eb3)
+Violoncello: ^(Bb2/4 D3 Eb3)
 
 bar 313
 Violin1: {Bb4/16} A4/4 G4 F#4!stacc
@@ -1905,7 +1905,7 @@ Viola: C4/4 Bb3 A3
 Violoncello: C3/4 D3 D2
 
 bar 314
-Violin1: (G4/4 Bb4 D5)
+Violin1: ^(G4/4 Bb4 D5)
 Violin2: Bb3/4 r r
 Viola: G3/4 r r
 Violoncello: G2/4 r r
@@ -1980,7 +1980,7 @@ bar 326
 Violin1: R
 Violin2: (C4/8. E4/32 D4 C4/4) r
 Viola v1: G3/2 r/4
-Viola v2: (E3/8. F3/16 E3/4) s
+Viola v2: _(E3/8. F3/16 E3/4) s
 Violoncello: <pp> (G2/4 C2/8) _"cresc." (C3!stacc C3!stacc C3!stacc)
 
 bar 327
@@ -2003,9 +2003,9 @@ Violoncello: F2/4. _"cresc." (F3/16. E3/32 D3/8 C3)
 
 bar 330
 Violin1: r/4 r/8 _"cresc." (G5!stacc G5!stacc G5!stacc)
-Violin2: (G5/16 F5 E5 D5) (C5 B4 A4 G4 A4 C5 B4 D5)
+Violin2: (G5/16 F5 E5 D5) ^(C5 B4 A4 G4 A4 C5 B4 D5)
 Viola: [G3 D4]/4. (C4/16 B3 C4 A3 D4 B3)
-Violoncello: (B2/4 F3/2)
+Violoncello: ^(B2/4 F3/2)
 
 bar 331
 Violin1: (A5/16 G5 F5 E5) (D5/8 <f> C5~) C5/32 D5 E5 F5 G5 A5 B5 C6
@@ -2106,7 +2106,7 @@ Violoncello: D3/2.
 
 bar 347
 Violin1: 6{(D6/16 C#6 A5 D6 C#6 A5} 6{D6 C6 A5 D6 C6 A5} 6{Bb5 D6 C6 Bb5 A5 G5)}
-Violin2: (A4/8 F#4/4 D4 D5/8)
+Violin2: ^(A4/8 F#4/4 D4 D5/8)
 Viola: (F#3/8 A3) r (F#3 G3 Bb3)
 Violoncello: D2/2.
 
@@ -2197,7 +2197,7 @@ Violoncello: G3/8!stacc D3!stacc G2!stacc r r (D3/16. E3/64 F#3
 bar 362
 Violin1: G5/2.~
 Violin2: r/4 r/8 (C4/16. D4/64 E4 (F4/4!stacc)
-Viola: r/8 (G3/16. A3/64 B3 (C4/4) B3/8) (G4/16. A4/64 B4
+Viola: r/8 (G3/16. A3/64 B3 ^(C4/4) B3/8) (G4/16. A4/64 B4
 Violoncello: G3/8!stacc) (F3 E3) E3 D3 D3
 
 bar 363
@@ -2288,7 +2288,7 @@ bar 377
 Violin1: R
 Violin2: C4/8. E4/32 D4 C4/4 r
 Viola v1: G3/2 r/4
-Viola v2: (E3/8. F3/16 E3/4) s
+Viola v2: _(E3/8. F3/16 E3/4) s
 Violoncello: <pp> (G2/4 C2/8) _"cresc." (C3!stacc C3!stacc C3!stacc)
 
 bar 378
@@ -2343,7 +2343,7 @@ bar 386
 Violin1: (A4/8 Gb5) Gb5 (A4!stacc A4!stacc A4!stacc)
 Violin2: Gb4/2.~
 Viola: Eb4/2.~
-Violoncello: (Cb3/4 Cb4/2)
+Violoncello: ^(Cb3/4 Cb4/2)
 
 bar 387
 Violin1: (Bb4/8 Gb5) Gb5 (Bb4!stacc Bb4!stacc Bb4!stacc)
@@ -2355,7 +2355,7 @@ bar 388
 Violin1: (C5/8 F#5) _"cresc." (F#5 Eb5 D5 C5)
 Violin2: _"cresc." F#4/2.)
 Viola: _"cresc." Eb4/4. (C4/8 B3 C4)
-Violoncello: _"cresc." (Ab2/4 Ab3/2)
+Violoncello: _"cresc." ^(Ab2/4 Ab3/2)
 
 bar 389
 Violin1: <f> B4/4. <p> (G5/8!stacc G5!stacc G5!stacc)
@@ -2443,7 +2443,7 @@ Violoncello: G2/2.~
 
 bar 403
 Violin1: 6{(G5/16 F#5 D5 G5 F#5 D5} 6{G5 F5 D5 G5 F5 D5} 6{Eb5 G5 F5 Eb5 D5 C5)}
-Violin2: (([B3 D4]/2 [C4 Eb4]/4))
+Violin2: (^([B3 D4]/2 [C4 Eb4]/4))
 Viola: G3/4 r/8 <f> (G4!stacc G4!stacc G4!stacc)
 Violoncello: G2/4 r/8 <f> (G3!stacc G3!stacc G3!stacc)
 
@@ -2574,14 +2574,14 @@ Viola: 3{C5/16!stacc (E5 D5} 3{C5!stacc) (G4 F4} 3{E4!stacc) G4!stacc F4!stacc} 
 Violoncello: C4/8) r r/4 <pp> G3
 
 bar 425 barline=final
-Violin1: ([G3 F4]/4~ [G3 E4]/8) r r/4
+Violin1: ^([G3 F4]/4~ [G3 E4]/8) r r/4
 Violin2: (D4/4 C4/8) r r/4
 Viola: (B3/4 C4/8) r r/4
 Violoncello: (C3/4 C2/8) r r/4
 
 bar 426 key=G meter=4/4
 Violin1: ^"IV" ^"Molto Allegro" R
-Violin2: <p> (G4/1
+Violin2: <p> ^(G4/1
 Viola: R
 Violoncello: R
 
@@ -2604,7 +2604,7 @@ Viola: R
 Violoncello: R
 
 bar 430
-Violin1: <p> (D5/1
+Violin1: <p> ^(D5/1
 Violin2: D5/2 r/4 (D5~
 Viola: R
 Violoncello: R
@@ -2631,7 +2631,7 @@ bar 434
 Violin1: G5/2 r/4 (G5~
 Violin2: C5/4 B4) D5/2~
 Viola: R
-Violoncello: <p> (G3/1
+Violoncello: <p> ^(G3/1
 
 bar 435
 Violin1: G5/4 F#5) r (F#5~
@@ -2641,24 +2641,24 @@ Violoncello: B3/1
 
 bar 436
 Violin1: F#5/4 E5) r (B5~
-Violin2: A4/4 (G4 G5/2~)
+Violin2: A4/4 ^(G4 G5/2~)
 Viola: R
 Violoncello: E4/1
 
 bar 437
 Violin1: B5/4 A5) r (G5~
-Violin2: G5/4 (A4 E5/2~)
+Violin2: G5/4 ^(A4 E5/2~)
 Viola: R
 Violoncello: C#4/1)
 
 bar 438
 Violin1: G5/4 F#5 A5/2~)
 Violin2: (E5/4 D5 F#5 F#4)
-Viola: <p> (D4/1
+Viola: <p> ^(D4/1
 Violoncello: D4/2 r/4 (D4~
 
 bar 439
-Violin1: A5/4 (A4 D5/2~)
+Violin1: A5/4 ^(A4 D5/2~)
 Violin2: r/4 (E4 F#4 G#4)
 Viola: E4/1
 Violoncello: D4/4 C4) r (B3~
@@ -2671,7 +2671,7 @@ Violoncello: B3/4 A3) r (E4~
 
 bar 441
 Violin1: C6/4 D5 (A5/2~
-Violin2: r/4 (A4 C5 D4)
+Violin2: r/4 ^(A4 C5 D4)
 Viola: F#4/1)
 Violoncello: E4/4 D4) r (C4~
 
@@ -2793,7 +2793,7 @@ Violoncello: (G3/8 F#3) E3!stacc D3!stacc C#3/4 F#3
 
 bar 460
 Violin1: D5/2. D5/4~
-Violin2: C#5/4 C#5 (F#4 B4)
+Violin2: C#5/4 C#5 ^(F#4 B4)
 Viola: D4/4 F#4 B4/2
 Violoncello: B2/2 (D4/8 C#4) B3!stacc A3!stacc
 
@@ -3111,7 +3111,7 @@ Violoncello: (G3/2 F#3
 
 bar 513
 Violin1: <p> G4/1~
-Violin2: <p> (C#4/2 D4
+Violin2: <p> ^(C#4/2 D4
 Viola: <p> Bb3/1
 Violoncello: <p> E3/2 D3)
 
@@ -3356,10 +3356,10 @@ Viola: E5/1~
 Violoncello: R
 
 bar 554
-Violin1: (B5/1~
-Violin2: (F#4/1~
+Violin1: ^(B5/1~
+Violin2: ^(F#4/1~
 Viola: E5/1
-Violoncello: r/2 r/4 <p> (C#3
+Violoncello: r/2 r/4 <p> ^(C#3
 
 bar 555
 Violin1: B5/1~
@@ -3369,8 +3369,8 @@ Violoncello: D3/4 D#3 E3 E#3
 
 bar 556
 Violin1: B5/1
-Violin2: (C#5/1
-Viola: r/2 r/4 <p> (G#3
+Violin2: ^(C#5/1
+Viola: r/2 r/4 <p> ^(G#3
 Violoncello: F#3/2) r
 
 bar 557
@@ -3380,7 +3380,7 @@ Viola: A3/4 A#3 B3 B#3
 Violoncello: R
 
 bar 558
-Violin1: (G#5/1
+Violin1: ^(G#5/1
 Violin2: F#5/1
 Viola: C#4/2) r
 Violoncello: r/2 r/4 (Eb3
@@ -3393,8 +3393,8 @@ Violoncello: E3/4 F3 Gb3 G3
 
 bar 560
 Violin1: C#6/1
-Violin2: (D#5/1
-Viola: r/2 r/4 (Bb3
+Violin2: ^(D#5/1
+Viola: r/2 r/4 ^(Bb3
 Violoncello: Ab3/2) r
 
 bar 561
@@ -3404,7 +3404,7 @@ Viola: Cb4/4 C4 Db4 D4
 Violoncello: R
 
 bar 562
-Violin1: (Bb5/1
+Violin1: ^(Bb5/1
 Violin2: G#5/1
 Viola: Eb4/2) r
 Violoncello: r/2 r/4 (F3
@@ -3417,7 +3417,7 @@ Violoncello: Gb3/4 G3 Ab3 A3
 
 bar 564
 Violin1: Eb6/1
-Violin2: (F5/1
+Violin2: ^(F5/1
 Viola: r/2 r/4 (C4
 Violoncello: Bb3/2) r
 
@@ -3440,7 +3440,7 @@ Viola: F4/4!stacc r r/2
 Violoncello: F3/4!stacc r r/2
 
 bar 568
-Violin1: (Bb3/1
+Violin1: ^(Bb3/1
 Violin2: R
 Viola: R
 Violoncello: R
@@ -3467,7 +3467,7 @@ bar 572
 Violin1: F4/2 r
 Violin2: (Db5/4 C5) C5/2
 Viola: (Bb4/4 Ab4) Ab4/2
-Violoncello: (F2/1
+Violoncello: ^(F2/1
 
 bar 573
 Violin1: R
@@ -3488,7 +3488,7 @@ Viola: Ab4/4 Ab4 Ab4 Ab4
 Violoncello: B2/1)
 
 bar 576
-Violin1: (C5/1
+Violin1: ^(C5/1
 Violin2: (F5/4 Eb5) Eb5/2
 Viola: (Ab4/4 G4) G4/2
 Violoncello: C3/2 r
@@ -3515,7 +3515,7 @@ bar 580
 Violin1: G5/2 r
 Violin2: (Eb4/4 D4) D4/2
 Viola: (C4/4 Bb3) Bb3/2
-Violoncello: (G2/1
+Violoncello: ^(G2/1
 
 bar 581
 Violin1: R
@@ -3573,7 +3573,7 @@ Violoncello: C3/1
 
 bar 590
 Violin1: <f> (Bb5/4 A5) A5/2~
-Violin2: r/4 <f> (D#4 D#5) D#5!stacc
+Violin2: r/4 <f> ^(D#4 D#5) D#5!stacc
 Viola: r/4 <f> (C4 C5) C5!stacc
 Violoncello: <f> F2/1~
 
@@ -4042,43 +4042,43 @@ Violoncello: G2/4 r r/2
 bar 668
 Violin1: _"semplice" D6/4!stacc D6!stacc B5!stacc G6!stacc
 Violin2: (B4/8 D5 G4 D5 B4 D5 G4 D5)
-Viola: (G3/4 B3 D4 B3)
+Viola: ^(G3/4 B3 D4 B3)
 Violoncello: G2/1~
 
 bar 669
 Violin1: G6/4!stacc G6!stacc D6/2~
 Violin2: (B4/8 D5 G4 D5 B4 D5 G4 D5)
-Viola: (G3/4 B3 D4 B3)
+Viola: ^(G3/4 B3 D4 B3)
 Violoncello: G2/1
 
 bar 670
 Violin1: D6/4 D6!stacc C6!stacc A5!stacc
 Violin2: (C5/8 D5 A4 D5 C5 D5 A4 D5)
-Viola: (F#3/4 A3 D4 F#3)
+Viola: ^(F#3/4 A3 D4 F#3)
 Violoncello: D2/1
 
 bar 671
 Violin1: A5/4!stacc B5!stacc G5/2
 Violin2: (B4/8 D5 G4 D5 B4 D5 G4 D5)
-Viola: (G3/4 B3 D4 B3)
+Viola: ^(G3/4 B3 D4 B3)
 Violoncello: G2/1~
 
 bar 672
 Violin1: (C#6/8 D6 C#6 D6 B5/4) G6!stacc
 Violin2: (B4/8 D5 G4 D5 B4 D5 G4 D5)
-Viola: (G3/4 B3 D4 B3)
+Viola: ^(G3/4 B3 D4 B3)
 Violoncello: G2/1~
 
 bar 673
 Violin1: (F#6/8 G6 F#6 G6 D6/4) r
 Violin2: (B4/8 D5 G4 D5 B4 D5 G4 D5)
-Viola: (G3/4 B3 D4 B3)
+Viola: ^(G3/4 B3 D4 B3)
 Violoncello: G2/1
 
 bar 674
 Violin1: (C#6/8 D6 C#6 D6 C6/4) A5!stacc
 Violin2: (A4/8 D5 F#4 D5 A4 D5 F#4 D5)
-Viola: (F#3/4 A3 D4 C4)
+Viola: ^(F#3/4 A3 D4 C4)
 Violoncello: D2/1
 
 bar 675
@@ -4160,7 +4160,7 @@ Viola: <p> A3/2 r
 Violoncello: <p> D2/2 r
 
 bar 688
-Violin1: F#4/4) (F#4 A4) (A4
+Violin1: F#4/4) (F#4 A4) ^(A4
 Violin2: R
 Viola: R
 Violoncello: R
@@ -4228,7 +4228,7 @@ Violoncello: (D4/2 C4)
 bar 699
 Violin1: D6/1~
 Violin2: [G4 F5]/1~
-Viola: D5/2. (B3/4
+Viola: D5/2. ^(B3/4
 Violoncello: B3/2. (G3/4
 
 bar 700
@@ -4274,7 +4274,7 @@ bar 706
 Violin1: (G5/2 F#5)
 Violin2: A4/1!tr
 Viola: (E4/2 D4/4 C4)
-Violoncello: (C3/2 D3)
+Violoncello: ^(C3/2 D3)
 
 bar 707
 Violin1: <f> G5/1
@@ -4337,7 +4337,7 @@ Viola: D4/4 r r/2
 Violoncello: G2/4 r r/2
 
 bar 717
-Violin1: <p> (G4/1
+Violin1: <p> ^(G4/1
 Violin2: R
 Viola: R
 Violoncello: R
@@ -4352,7 +4352,7 @@ bar 719
 Violin1: E5/1
 Violin2: <p> Bb3/1~
 Viola: <p> G3/1~
-Violoncello: <p> (C#3/1
+Violoncello: <p> ^(C#3/1
 
 bar 720
 Violin1: C#5/1)
@@ -4364,10 +4364,10 @@ bar 721
 Violin1: D5/1
 Violin2: B3/1
 Viola: G3/1
-Violoncello: (D3/1
+Violoncello: _(D3/1
 
 bar 722
-Violin1: (F#4/1!tr
+Violin1: _(F#4/1!tr
 Violin2: C4/1!tr
 Viola: A3/1!tr
 Violoncello: D2/1)

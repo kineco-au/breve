@@ -6,7 +6,7 @@ use breve::{parse, print};
 use common::generate::{plan, realize};
 use proptest::prelude::*;
 
-const HEAD: &str = "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\n";
+const HEAD: &str = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\n";
 
 fn score(bars: &str) -> Score {
     let text = format!("{HEAD}{bars}");
@@ -130,10 +130,18 @@ fn content_outside_the_target_is_refused() {
     .map(|e| e.score)
     .unwrap_err();
     assert!(messages(&e).contains("keeps the bar's key, meter"), "{e:?}");
-    let e = edit::replace(&s, &bars(2..=2), &[], "bar 3 key=C meter=4/4\nVn: B5/1\n")
-        .map(|e| e.score)
-        .unwrap_err();
-    assert!(messages(&e).contains("the target's are [2]"), "{e:?}");
+    let e = edit::replace(
+        &s,
+        &bars(2..=2),
+        &[],
+        "bar 3 key=C meter=4/4\nVn: B5/1\n\nbar 4\nVn: C6/1\n",
+    )
+    .map(|e| e.score)
+    .unwrap_err();
+    assert!(
+        messages(&e).contains("the content has 2 bars; the target has 1"),
+        "{e:?}"
+    );
     assert!(edit::parts(&s, &["Vc"]).is_err());
 }
 
@@ -156,7 +164,7 @@ fn errors_point_into_the_content() {
 const CRESC: &str = "bar 1 key=C meter=4/4\nVn: C5/4 cresc( D5 E5 F5\n\nbar 2\nVn: G5/1\n\nbar 3\nVn: A5/1 cresc)\n";
 
 fn vn(bars: &str) -> Score {
-    let text = format!("breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\n\n{bars}");
+    let text = format!("breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\n\n{bars}");
     parse(&text).unwrap_or_else(|e| panic!("{e:?}\n{text}"))
 }
 
@@ -273,10 +281,10 @@ fn inserting_renumbers_what_follows() {
         .map(|e| e.score)
         .unwrap();
     assert!(printed(&last).ends_with("bar 4\nVn: B5/1\nPf.R: B4/1\nPf.L: B2/1\n"));
-    let e = edit::insert(&s, 1, 1, &content.replace("bar 2", "bar 5"))
+    let renumbered = edit::insert(&s, 1, 1, &content.replace("bar 2", "bar 5"))
         .map(|e| e.score)
-        .unwrap_err();
-    assert!(messages(&e).contains("numbered [2]"), "{e:?}");
+        .unwrap();
+    assert!(printed(&renumbered).contains("bar 2\nVn: B5/1\n"));
 }
 
 #[test]
@@ -419,10 +427,10 @@ fn an_edit_says_where_each_bar_came_from() {
 #[test]
 fn a_header_is_replaced_and_the_bars_kept() {
     let s = score(THREE);
-    let new = "breve 0.2\ntitle \"Sonata\"\n\ninstrument Vn name=\"Violino\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\ninstrument Vc name=\"Cello\" clef=bass";
+    let new = "breve 0.3\ntitle \"Sonata\"\n\ninstrument Vn name=\"Violino\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\ninstrument Vc name=\"Cello\" clef=bass";
     let edited = edit::header(&s, new).unwrap_or_else(|e| panic!("{}", messages(&e)));
     let text = print(&edited.score).unwrap();
-    assert!(text.starts_with("breve 0.2\ntitle \"Sonata\"\n"), "{text}");
+    assert!(text.starts_with("breve 0.3\ntitle \"Sonata\"\n"), "{text}");
     assert!(text.contains("name=\"Violino\""), "{text}");
     assert!(text.ends_with(THREE), "{text}");
     assert_eq!(edited.origin, [Some(0), Some(1), Some(2)]);
@@ -432,17 +440,17 @@ fn a_header_is_replaced_and_the_bars_kept() {
 fn a_header_must_keep_the_instruments_the_bars_use() {
     let s = score(THREE);
     let dropped =
-        edit::header(&s, "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble").unwrap_err();
+        edit::header(&s, "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble").unwrap_err();
     assert!(messages(&dropped).contains("Pf"), "{}", messages(&dropped));
     let renamed = edit::header(
         &s,
-        "breve 0.2\n\ninstrument Vl name=\"Violin\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass",
+        "breve 0.3\n\ninstrument Vl name=\"Violin\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass",
     )
     .unwrap_err();
     assert!(!renamed.is_empty());
-    let bars = edit::header(&s, "breve 0.2\n\nbar 1 key=C meter=4/4").unwrap_err();
+    let bars = edit::header(&s, "breve 0.3\n\nbar 1 key=C meter=4/4").unwrap_err();
     assert!(messages(&bars).contains("no bars"), "{}", messages(&bars));
-    let unread = edit::header(&s, "breve 0.2\n\ninstrument vn clef=treble").unwrap_err();
+    let unread = edit::header(&s, "breve 0.3\n\ninstrument vn clef=treble").unwrap_err();
     assert!(unread[0].line.is_some(), "{}", messages(&unread));
 }
 
@@ -522,4 +530,25 @@ fn the_header_prints_alone() {
     );
     let fragment = parse("bar 1 key=C meter=4/4\nVn: C5/1\n").unwrap();
     assert_eq!(breve::print_header(&fragment).unwrap(), "");
+}
+
+#[test]
+fn content_numbered_for_other_bars_is_renumbered() {
+    let s = score(THREE);
+    let content = |n: u32| format!("bar {n} key=C meter=4/4\nVn: B5/1\nPf.R: F5/1\nPf.L: F3/1\n");
+    let replaced = edit::replace(&s, &bars(2..=2), &[], &content(9)).unwrap();
+    assert!(printed(&replaced.score).contains("bar 2\nVn: B5/1\n"));
+    let inserted = edit::insert(&s, 1, 1, &content(7)).unwrap();
+    assert!(printed(&inserted.score).contains("bar 2\nVn: B5/1\n"));
+    assert!(printed(&inserted.score).contains("bar 3\nVn: G5/1\n"));
+}
+
+#[test]
+fn a_tremolo_kept_outside_the_target_stays_a_tremolo() {
+    let text = "bar 1 key=C meter=4/4\nVn: trem16{G4/2 B4} C5\n\nbar 2\nVn: D5/1\n";
+    let s = score(text);
+    let out = edit::replace(&s, &bars(2..=2), &[], "bar 2 key=C meter=4/4\nVn: E5/1\n")
+        .map(|e| e.score)
+        .unwrap();
+    assert_eq!(printed(&out), text.replace("D5/1", "E5/1"));
 }

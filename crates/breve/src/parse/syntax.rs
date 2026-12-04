@@ -2,7 +2,8 @@
 
 use crate::model::{
     BarForm, ChordItem, Clef, Connector, Duration, Dynamic, Extension, Fraction, GroupLevel,
-    Interval, Key, Lyric, Mark, Marker, Meter, Pitch, SpanKind, TempoItem, Text, Tremolo,
+    Interval, Key, Lyric, Mark, Marker, Meter, Pitch, Placement, SpanKind, TempoItem, Text,
+    Tremolo,
 };
 
 #[derive(Debug)]
@@ -93,8 +94,8 @@ pub(crate) enum TempoEntry {
 #[derive(Debug)]
 pub(crate) enum DynItem {
     Dynamic(Dynamic),
-    Open(SpanKind),
-    Continued(SpanKind),
+    Open(SpanKind, Option<Placement>),
+    Continued(SpanKind, Option<Placement>),
     Close(SpanKind),
 }
 
@@ -110,9 +111,10 @@ pub(crate) enum ItemKind {
     Event(EventSyntax),
     Dynamic(Dynamic),
     Text(Text),
-    Open(SpanKind),
+    /// `(`, `cresc(`, with the side when written `^(` or `_cresc(`.
+    Open(SpanKind, Option<Placement>),
     /// `...cresc(`: opened before the fragment.
-    Continued(SpanKind),
+    Continued(SpanKind, Option<Placement>),
     Close(SpanKind),
     /// `...f`: the dynamic in force from before the fragment.
     Reminder(Dynamic),

@@ -1,5 +1,5 @@
 % report: 8 × frame (chord diagram) (bars 1, 2 on MusicXMLPart)
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

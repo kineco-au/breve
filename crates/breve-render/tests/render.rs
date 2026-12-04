@@ -216,7 +216,7 @@ fn a_part_draws_multi_bar_rests_and_its_name() {
 #[test]
 fn an_imported_break_starts_a_system() {
     use breve::layout::{Break, Layout};
-    let mut text = String::from("breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\n\n");
+    let mut text = String::from("breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\n\n");
     for b in 1..=4 {
         let head = if b == 1 { " key=C meter=4/4" } else { "" };
         text.push_str(&format!("bar {b}{head}\nVn: C5/1\n\n"));

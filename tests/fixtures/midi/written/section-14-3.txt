@@ -7,14 +7,16 @@ track 0
 track 1
   0 name Vc
   0 program 0 43
-  0 program 0 46
   0 on 0 48 80
-  432 off 0 48
+  480 off 0 48
   480 on 0 52 80
-  912 off 0 52
-  960 on 0 55 80
-  1320 off 0 55
-  1440 program 0 43
-  1440 on 0 60 80
-  1920 off 0 60
-  1920 end
+  960 off 0 52
+  960 on 0 62 80
+  1440 off 0 62
+  1440 on 0 64 80
+  1920 off 0 64
+  1920 on 0 65 80
+  2880 off 0 65
+  2880 on 0 67 80
+  3840 off 0 67
+  3840 end

@@ -1,7 +1,7 @@
 % report: nothing was dropped
 % break: system before bar 2
 % break: page before bar 3
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part"
 

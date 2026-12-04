@@ -26,7 +26,7 @@ Pf.L: D3/2 B2
 2. Write a score, `hello.breve`:
 
     ```
-    breve 0.2
+    breve 0.3
     title "Hello"
 
     instrument Pf name="Piano" clef=treble
@@ -112,7 +112,7 @@ Keep the score in a shell variable:
 
 ```sh
 score=$(cat <<'EOF'
-breve 0.2
+breve 0.3
 title "Sketch"
 
 instrument Vn name="Violin" clef=treble
@@ -191,7 +191,8 @@ The content is numbered as the bars it writes, and starts with the key and
 meter in force, as any fragment does.
 
 To edit bars, read them out first. `breve bars` prints them as `breve edit`
-takes them back:
+takes them back; content numbered for other bars is renumbered to the bars it
+writes, so bars printed from one place can be inserted at another:
 
 ```sh
 echo "$score" | breve bars - 2 --staves Vn
@@ -214,6 +215,77 @@ EOF
 
 echo "$score" | breve edit - --steps steps.json | breve convert - sketch-short.mid --from breve --to midi
 ```
+
+#### Upgrading older files
+
+`breve upgrade` rewrites a file written in Breve 0.1 or 0.2 in the current
+version: it brackets 0.1's dynamics where they stand (`mf` becomes `<mf>`),
+makes the version line current, and keeps the rest as written:
+
+```sh
+breve upgrade old.breve --in-place
+```
+
+#### Copying and moving
+
+`breve copy` copies a range of bars after a bar, or over the bars from one,
+and prints the score; `breve move` also removes them from where they were.
+`--parts` and `--to` copy one instrument's bars to another, `--transpose`
+moves the copy by an interval on the way, and `--from` copies from another
+file:
+
+```sh
+echo "$score" | breve copy - 1-2 --after 4
+echo "$score" | breve copy - 1 --at 3 --parts Vn --to Vc --transpose -P8
+echo "$score" | breve move - 3-4 --after 0
+```
+
+The rules are in [`docs/edit.md`](docs/edit.md).
+
+#### Transposing
+
+`breve transpose` moves a score by an interval, written as `sounds=` writes
+one (`+M2`, `-P5`), or to a key with `--to`, and prints it. `--bars` and
+`--parts` move only some of it:
+
+```sh
+echo "$score" | breve transpose - +M2
+echo "$score" | breve transpose - --to Bb --down
+echo "$score" | breve transpose - -P8 --bars 2 --parts Vn
+```
+
+The result goes to standard output; `-o` writes another file, and
+`--in-place` rewrites the one read.
+
+#### Quantising
+
+`breve quantize` (or `quantise`) snaps a score's rhythm to a grid and prints
+it, listing on standard error any note that met another and was dropped. A
+triplet grid writes off-beat notes as triplets; `--triplets` keeps tuplets
+that fit:
+
+```sh
+echo "$score" | breve quantize - 1/8
+echo "$score" | breve quantize - 1/12 --bars 3-4
+echo "$score" | breve quantize - 1/16 --triplets --parts Vn
+```
+
+The rules are in [`docs/quantise.md`](docs/quantise.md).
+
+#### Scaling note values
+
+`breve scale` multiplies every note value by a factor, a power of two from
+1/8 to 8 or one of those times 3/2, as a fraction or a decimal. The meter
+scales with them; `--parts` scales some parts only, adding bars where they
+need them:
+
+```sh
+echo "$score" | breve scale - 1/2
+echo "$score" | breve scale - 1.5 --scale-tempo
+echo "$score" | breve scale - 2 --parts Vn --bars 1-2
+```
+
+The rules are in [`docs/scale.md`](docs/scale.md).
 
 #### To audio
 
@@ -275,7 +347,7 @@ is the only thing to install. The rules for contributors and agents are in
 | The library, `crates/breve`          | Parses and validates Breve, prints it in canonical form, spells lengths as written values, and converts scores | Parser, validation, printer, spelling, MEI output, MusicXML both ways ([`docs/musicxml.md`](docs/musicxml.md)) and MIDI both ways ([`docs/midi.md`](docs/midi.md)) built; other converters planned |
 | The command line, `crates/breve-cli` | `breve check`, `convert`, `bars`, `edit`, `render` and `serve` ([`docs/cli/`](docs/cli/README.md))                      | Built (`render` runs `breve-render`)                                                                                                                                                               |
 | Rendering, `crates/breve-render`     | Breve and MEI as SVG and PDF through Verovio ([`docs/rendering.md`](docs/rendering.md))                        | Built                                                                                                                                                                                              |
-| WebAssembly, `crates/breve-wasm`     | The library for browsers and Node                                                                              | Skeleton                                                                                                                                                                                           |
+| WebAssembly, `crates/breve-wasm`     | The library for browsers and Node                                                                              | `languageVersion`, `transpose`, `quantise`, `scale`, `copy` and `moveBars`, Breve text in and out (stories 110 to 112) |
 
 The specification depends on nothing here: other programs can implement Breve
 from `spec/` alone. The library never depends on what is built on it.
@@ -291,10 +363,10 @@ from `spec/` alone. The library never depends on what is built on it.
 | Path                                    | Holds                                                                                                                                                                                           |
 | --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `spec/`                                 | The language: `SPEC.md`, its changelog and its licence                                                                                                                                          |
-| `crates/breve`                          | The library: `parse`, `validate`, `print` and `print_bars`, `spell`, `mei::write`, the score model (`model`), the converters, and `import::read` for any format it reads                        |
+| `crates/breve`                          | The library: `parse`, `validate`, `print` and `print_bars`, `spell`, `transpose`, `quantise`, `scale`, `edit` (with `copy` and `move_bars`), `mei::write`, the score model (`model`), the converters, and `import::read` for any format it reads           |
 | `crates/breve-render`                   | Rendering through Verovio, linked dynamically, and the `breve-render` command                                                                                                                   |
 | `crates/breve-cli`                      | The `breve` command line                                                                                                                                                                        |
-| `crates/breve-wasm`                     | WebAssembly bindings, built with `wasm-pack`                                                                                                                                                    |
+| `crates/breve-wasm`                     | WebAssembly bindings, built with `wasm-pack`: `languageVersion`, `transpose`, `quantise`, `scale`, `copy`, `moveBars`                                                                                                                                            |
 | `library`                               | Real scores, the test set for real music: string quartets, songs, piano and orchestral pieces, all out of copyright, with their sources and licences ([`library/README.md`](library/README.md)) |
 | `tests/fixtures`                        | Fixtures shared by every crate's tests, including the spec's conformance fixtures                                                                                                               |
 | `tests/schemas`                         | Schemas output is validated against, such as MEI 5.1's                                                                                                                                          |

@@ -12,7 +12,7 @@
     <body>
       <mdiv xml:id="mdiv">
         <score xml:id="score">
-          <scoreDef xml:id="scoredef" keysig="2s" meter.count="4" meter.unit="4">
+          <scoreDef xml:id="scoredef" keysig="0" meter.count="4" meter.unit="4">
             <staffGrp xml:id="staffgrp">
               <staffDef xml:id="staffdef-1" n="1" lines="5" clef.shape="G" clef.line="2">
                 <label xml:id="label-1">Vn</label>
@@ -20,17 +20,33 @@
             </staffGrp>
           </scoreDef>
           <section xml:id="section">
-            <measure n="10" xml:id="m0">
+            <measure n="1" xml:id="m0">
               <staff xml:id="m0-s1" n="1">
                 <layer xml:id="m0-s1-l1" n="1">
-                  <note xml:id="e0" pname="a" oct="4" dur="2"/>
-                  <note xml:id="e1" pname="b" oct="4" dur="4"/>
-                  <note xml:id="e2" pname="c" oct="5" accid.ges="s" dur="4"/>
+                  <bTrem xml:id="bt0" unitdur="16">
+                    <note xml:id="e0" pname="c" oct="5" dur="2"/>
+                  </bTrem>
+                  <bTrem xml:id="bt1" unitdur="32" form="unmeas">
+                    <note xml:id="e1" pname="e" oct="5" dur="2"/>
+                  </bTrem>
                 </layer>
               </staff>
-              <dynam staff="1" startid="#e0" xml:id="c0">(f)</dynam>
-              <dir staff="1" startid="#e0" place="above" xml:id="c1">pizz.</dir>
-              <tempo staff="1" tstamp="1" place="above" midi.bpm="72" mm="72" mm.unit="4" xml:id="c2">(<rend glyph.auth="smufl"></rend> = 72)</tempo>
+            </measure>
+            <measure n="2" xml:id="m1">
+              <staff xml:id="m1-s1" n="1">
+                <layer xml:id="m1-s1-l1" n="1">
+                  <fTrem xml:id="ft2" unitdur="16">
+                    <note xml:id="e2" pname="g" oct="4" dur="2"/>
+                    <note xml:id="e3" pname="b" oct="4" dur="2"/>
+                  </fTrem>
+                  <bTrem xml:id="bt4" unitdur="8">
+                    <chord xml:id="e4" dur="2">
+                      <note xml:id="e4-0" pname="g" oct="4"/>
+                      <note xml:id="e4-1" pname="g" oct="5"/>
+                    </chord>
+                  </bTrem>
+                </layer>
+              </staff>
             </measure>
           </section>
         </score>

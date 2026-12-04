@@ -3,7 +3,7 @@
 use breve::midi::{MidiOptions, perform};
 use breve::model::{Mark, Tremolo, Value, VoiceItem};
 
-const HEAD: &str = "breve 0.2\ntitle \"T\"\n\ninstrument Vn name=\"Violin\" clef=treble\n\n";
+const HEAD: &str = "breve 0.3\ntitle \"T\"\n\ninstrument Vn name=\"Violin\" clef=treble\n\n";
 
 fn score(bars: &str) -> breve::model::Score {
     let text = format!("{HEAD}{bars}");

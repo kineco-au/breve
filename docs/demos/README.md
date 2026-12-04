@@ -62,3 +62,4 @@ Vn: C5/4.~ C5/8 r/4
 | [`fragment-context`](fragment-context.md) | Option A, 2026-11-30: `...` marks what is in force from before, where it belongs: `...<f>` before a voice's first note, `...tempo=72` at `@1` of the tempo line. Reminders, drawn in brackets, never written back as markings. Story 043 |
 | [`grace-notes`](grace-notes.md) | Option A, 2026-11-30: `{/C#5/8}` slashed, `{C#5/8}` unslashed. Story 066 |
 | [`tremolo`](tremolo.md) | Option A, 2026-12-01: a repeated note or chord takes a mark with the value, `!trem8`, `!trem16`, `!trem32`, or `!trem` unmeasured; two notes or chords alternate in a group, `trem16{G4/2 B4/2}`, each at its shown value, the group lasting one of them. Story 091 |
+| [`span-placement`](span-placement.md) | Option A, 2026-12-04, optional: `^` or `_` before a slur's or hairpin's opening, `^(`, `_cresc(`, as text has it. Unmarked, a hairpin is below the staff and a slur the engraver's choice. Story 117 |

@@ -664,7 +664,7 @@ mod tests {
 
     #[test]
     fn header_lines() {
-        assert!(matches!(line("breve 0.2"), Line::Version(v) if v == "0.2"));
+        assert!(matches!(line("breve 0.3"), Line::Version(v) if v == "0.3"));
         assert!(matches!(line("title \"Say \\\"hi\\\"\""), Line::Title(t) if t == "Say \"hi\""));
         match line(
             "instrument Pf name=\"Piano\" abbr=\"Pno. \\\"P\\\"\" staves=R,L clef=treble,bass",

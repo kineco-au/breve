@@ -208,7 +208,7 @@ mod tests {
 
     #[test]
     fn a_pickup_beams_on_the_bar_s_real_beats() {
-        let score = parse("breve 0.2\ninstrument Vn name=\"V\"\n\nbar 0 key=C meter=4/4 len=3/8\nVn: C5/8 D5 E5\n\nbar 1\nVn: C5/1\n").unwrap();
+        let score = parse("breve 0.3\ninstrument Vn name=\"V\"\n\nbar 0 key=C meter=4/4 len=3/8\nVn: C5/8 D5 E5\n\nbar 1\nVn: C5/1\n").unwrap();
         let timing = score.timing();
         let items = &score.bars()[0].voices[0].items;
         assert_eq!(groups(&score, &timing, 0, items), vec![0..3]);

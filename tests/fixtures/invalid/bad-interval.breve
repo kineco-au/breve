@@ -1,3 +1,3 @@
 % expect 3:40: expected an interval such as -M2, -P5 or +P8, found "-M5"
-breve 0.2
+breve 0.3
 instrument Hn name="Horn in F"  sounds=-M5

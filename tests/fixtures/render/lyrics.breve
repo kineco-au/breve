@@ -1,4 +1,4 @@
-breve 0.2
+breve 0.3
 instrument Sop name="Soprano" clef=treble
 
 bar 1 key=C meter=4/4

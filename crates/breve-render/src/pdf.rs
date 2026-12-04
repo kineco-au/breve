@@ -231,8 +231,8 @@ mod tests {
     #[test]
     fn minified_drops_blank_lines() {
         assert_eq!(
-            minified("breve 0.2\n\nbar 1\n\nbar 2\n"),
-            "breve 0.2\nbar 1\nbar 2\n"
+            minified("breve 0.3\n\nbar 1\n\nbar 2\n"),
+            "breve 0.3\nbar 1\nbar 2\n"
         );
     }
 }

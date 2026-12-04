@@ -1,5 +1,5 @@
 % report: 2 × percussion clef (bars 1, 1 on Cym, Tri); 6 × unpitched note, read as a rest (bars 1, 2, 1, 2 on Cym, Tri); 1 × staff-details (bar 1 on Tri); 14 layout elements not kept
-breve 0.2
+breve 0.3
 
 instrument Timp name="Timpani" abbr="Timp." clef=bass
 instrument Cym name="Cymbals" abbr="Cym."

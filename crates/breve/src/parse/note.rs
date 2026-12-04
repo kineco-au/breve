@@ -91,8 +91,12 @@ fn sequence(c: &mut Cursor, in_group: bool) -> Result<Vec<Item>, ParseError> {
                     ));
                 }
                 c.restore(at);
+                let place = side(c);
                 match span_open(c)? {
-                    Some(kind) => ItemKind::Continued(kind),
+                    Some(kind) if place.is_none() || placeable(kind) => {
+                        ItemKind::Continued(kind, place)
+                    }
+                    Some(_) => return Err(unplaceable(c, col)),
                     None => {
                         return Err(c.error_at(
                             col,
@@ -106,7 +110,7 @@ fn sequence(c: &mut Cursor, in_group: bool) -> Result<Vec<Item>, ParseError> {
             }
             '(' => {
                 c.bump();
-                ItemKind::Open(SpanKind::Slur)
+                ItemKind::Open(SpanKind::Slur, None)
             }
             ')' => {
                 c.bump();
@@ -115,6 +119,13 @@ fn sequence(c: &mut Cursor, in_group: bool) -> Result<Vec<Item>, ParseError> {
             '[' => ItemKind::Event(chord(c)?),
             '{' => grace(c)?,
             '<' => marker(c)?,
+            '^' | '_' if !placed_text(c) => {
+                let place = side(c);
+                match span_open(c)? {
+                    Some(kind) if placeable(kind) => ItemKind::Open(kind, place),
+                    _ => return Err(unplaceable(c, col)),
+                }
+            }
             '^' | '_' | '"' => ItemKind::Text(text(c)?),
             '8' if c.starts_with("8va") || c.starts_with("8vb") => {
                 let kind = if c.starts_with("8va") {
@@ -195,7 +206,7 @@ fn span_open(c: &mut Cursor) -> Result<Option<SpanKind>, ParseError> {
         return Ok(None);
     };
     match item {
-        ItemKind::Open(kind) => Ok(Some(kind)),
+        ItemKind::Open(kind, _) => Ok(Some(kind)),
         _ => {
             c.restore(start);
             Ok(None)
@@ -203,11 +214,47 @@ fn span_open(c: &mut Cursor) -> Result<Option<SpanKind>, ParseError> {
     }
 }
 
+/// `^` or `_` before a slur or hairpin opening: the side it is drawn on.
+pub(crate) fn side(c: &mut Cursor) -> Option<Placement> {
+    let place = if c.eat('^') {
+        Placement::Above
+    } else if c.eat('_') {
+        Placement::Below
+    } else {
+        return None;
+    };
+    c.skip_ws();
+    Some(place)
+}
+
+/// Whether the `^` or `_` here places text rather than a span.
+fn placed_text(c: &Cursor) -> bool {
+    let mut ahead = 1;
+    while c.peek_at(ahead).is_some_and(char::is_whitespace) {
+        ahead += 1;
+    }
+    c.peek_at(ahead) == Some('"')
+}
+
+pub(crate) fn placeable(kind: SpanKind) -> bool {
+    matches!(kind, SpanKind::Slur | SpanKind::Cresc | SpanKind::Dim)
+}
+
+fn unplaceable(c: &Cursor, col: usize) -> ParseError {
+    c.error_at(
+        col,
+        ErrorKind::Expected {
+            expected: "text, a slur or a hairpin after '^' or '_'",
+            found: c.rest_of_token(),
+        },
+    )
+}
+
 /// After a span's name: `(` opens it and `)` closes it, spaced or not.
 fn span_paren(c: &mut Cursor, kind: SpanKind) -> Result<ItemKind, ParseError> {
     c.skip_ws();
     if c.eat('(') {
-        Ok(ItemKind::Open(kind))
+        Ok(ItemKind::Open(kind, None))
     } else if c.eat(')') {
         Ok(ItemKind::Close(kind))
     } else {
@@ -641,7 +688,7 @@ mod tests {
         for s in ["cresc( D5/4 cresc)", "cresc ( D5/4 cresc )"] {
             let items = parse(s);
             assert!(
-                matches!(items[0].kind, ItemKind::Open(SpanKind::Cresc)),
+                matches!(items[0].kind, ItemKind::Open(SpanKind::Cresc, None)),
                 "{s}"
             );
             assert!(
@@ -650,11 +697,14 @@ mod tests {
             );
         }
         let items = parse("(F#5/8 E5 D5 C#5)");
-        assert!(matches!(items[0].kind, ItemKind::Open(SpanKind::Slur)));
+        assert!(matches!(
+            items[0].kind,
+            ItemKind::Open(SpanKind::Slur, None)
+        ));
         assert!(matches!(items[5].kind, ItemKind::Close(SpanKind::Slur)));
         assert!(matches!(
             parse("8va( C6/1 8va)")[0].kind,
-            ItemKind::Open(SpanKind::Ottava8va)
+            ItemKind::Open(SpanKind::Ottava8va, None)
         ));
         assert!(matches!(
             parse("tr( C6/1 tr)")[2].kind,
@@ -824,13 +874,39 @@ mod tests {
         assert!(matches!(parse("{a4/8} b4/4")[1].kind, ItemKind::Event(_)));
         assert!(matches!(
             parse("dim( d4/4 dim)")[0].kind,
-            ItemKind::Open(SpanKind::Dim)
+            ItemKind::Open(SpanKind::Dim, None)
         ));
         assert!(matches!(
             parse("cresc( c5/4")[0].kind,
-            ItemKind::Open(SpanKind::Cresc)
+            ItemKind::Open(SpanKind::Cresc, None)
         ));
         assert!(matches!(parse("d4/4 r")[1].kind, ItemKind::Event(_)));
+    }
+
+    #[test]
+    fn a_side_before_a_slur_or_hairpin_opening() {
+        let items = parse("^cresc( _(C5/4 D5) ^ dim( E5 ^\"solo\" F5");
+        assert!(matches!(
+            items[0].kind,
+            ItemKind::Open(SpanKind::Cresc, Some(Placement::Above))
+        ));
+        assert!(matches!(
+            items[1].kind,
+            ItemKind::Open(SpanKind::Slur, Some(Placement::Below))
+        ));
+        assert!(matches!(
+            items[5].kind,
+            ItemKind::Open(SpanKind::Dim, Some(Placement::Above))
+        ));
+        assert!(matches!(&items[7].kind, ItemKind::Text(t) if t.text == "solo"));
+        let continued = parse("..._cresc( C5/1");
+        assert!(matches!(
+            continued[0].kind,
+            ItemKind::Continued(SpanKind::Cresc, Some(Placement::Below))
+        ));
+        for bad in ["^tr( C5/1 tr)", "^cresc) C5/1", "_ped( C5/1"] {
+            assert_eq!(err(bad).0, 1, "{bad}");
+        }
     }
 
     #[test]
@@ -872,13 +948,16 @@ mod tests {
         assert!(matches!(parse("(~F#5/2")[1].kind, ItemKind::TieIn));
         assert!(matches!(
             items[0].kind,
-            ItemKind::Continued(SpanKind::Cresc)
+            ItemKind::Continued(SpanKind::Cresc, None)
         ));
-        assert!(matches!(items[1].kind, ItemKind::Continued(SpanKind::Slur)));
+        assert!(matches!(
+            items[1].kind,
+            ItemKind::Continued(SpanKind::Slur, None)
+        ));
         assert!(matches!(items[2].kind, ItemKind::TieIn));
         assert!(matches!(
             items[4].kind,
-            ItemKind::Continued(SpanKind::Pedal)
+            ItemKind::Continued(SpanKind::Pedal, None)
         ));
         assert!(matches!(parse("<p> ~[C4 E4]/2")[1].kind, ItemKind::TieIn));
         assert!(matches!(err("...C5/4"), (1, ErrorKind::Expected { .. })));

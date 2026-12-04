@@ -1426,6 +1426,7 @@ impl Reader {
                             Some((s, e)) => b
                                 .span(Span {
                                     kind: SpanKind::Pedal,
+                                    place: None,
                                     start: Anchor::Event(s.1),
                                     end: Some(Anchor::Event(e.1)),
                                 })

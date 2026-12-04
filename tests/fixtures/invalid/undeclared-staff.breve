@@ -1,5 +1,5 @@
 % expect 7:1: bar 1: staff "Va" is not declared, did you mean "Vn"? Declared: Vn, Vc
-breve 0.2
+breve 0.3
 instrument Vn name="Violin"  clef=treble
 instrument Vc name="Cello"  clef=bass
 

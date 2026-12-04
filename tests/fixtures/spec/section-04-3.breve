@@ -1,4 +1,4 @@
-breve 0.2
+breve 0.3
 
 instrument Fl name="Flute"              clef=treble
 instrument Cl name="Clarinet in B♭"     clef=treble  sounds=-M2

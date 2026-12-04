@@ -33,7 +33,7 @@ pub struct EditError {
 }
 
 impl EditError {
-    fn new(message: impl Into<String>) -> EditError {
+    pub(crate) fn new(message: impl Into<String>) -> EditError {
         EditError {
             line: None,
             column: None,
@@ -43,7 +43,7 @@ impl EditError {
         }
     }
 
-    fn at_bar(bar: u32, message: impl Into<String>) -> EditError {
+    pub(crate) fn at_bar(bar: u32, message: impl Into<String>) -> EditError {
         EditError {
             bar: Some(bar),
             ..EditError::new(message)
@@ -64,6 +64,8 @@ impl std::fmt::Display for EditError {
 }
 
 type Errors = Vec<EditError>;
+
+pub use crate::copy::{Destination, Passage, copy, move_bars};
 
 /// An edit's result: the new score, and for each of its bars the index of the
 /// bar it came from in the score edited, or `None` for a bar inserted.
@@ -105,7 +107,7 @@ fn labels_of(score: &Score) -> Vec<String> {
 }
 
 /// The indexes of a range's bars, in order.
-fn bars_of(score: &Score, range: &BarRange) -> Result<Vec<usize>, Errors> {
+pub(crate) fn bars_of(score: &Score, range: &BarRange) -> Result<Vec<usize>, Errors> {
     let movement = score
         .movement_ranges()
         .into_iter()
@@ -159,13 +161,18 @@ pub fn replace(
     content: &str,
 ) -> Result<Edited, Errors> {
     let targets = bars_of(score, range)?;
-    let frag = fragment(content)?;
+    let mut frag = fragment(content)?;
     let numbers: Vec<u32> = targets.iter().map(|&i| score.bars()[i].number).collect();
     let given: Vec<u32> = frag.bars().iter().map(|b| b.number).collect();
-    if numbers != given {
+    if given.len() != numbers.len() {
         return Err(vec![EditError::new(format!(
-            "the content's bars are {given:?}; the target's are {numbers:?}"
+            "the content has {} bars; the target has {}",
+            given.len(),
+            numbers.len()
         ))]);
+    }
+    if numbers != given {
+        frag = fragment(&numbered(content, &numbers))?;
     }
     let whole = parts.is_empty();
     let staves = staff_map(score, &frag)?;
@@ -293,7 +300,7 @@ pub fn insert(score: &Score, movement: u32, after: u32, content: &str) -> Result
         } else {
             bars_of(score, &range)?[0] + 1
         };
-    let frag = fragment(content)?;
+    let mut frag = fragment(content)?;
     let count = frag.bars().len();
     let before = position
         .checked_sub(1)
@@ -302,9 +309,7 @@ pub fn insert(score: &Score, movement: u32, after: u32, content: &str) -> Result
     let expected: Vec<u32> = (1..=count as u32).map(|k| before + k).collect();
     let given: Vec<u32> = frag.bars().iter().map(|b| b.number).collect();
     if expected != given {
-        return Err(vec![EditError::new(format!(
-            "the bars inserted are numbered {expected:?}, from where they go; the content has {given:?}"
-        ))]);
+        frag = fragment(&numbered(content, &expected))?;
     }
     let staves = staff_map(score, &frag)?;
     let in_movement = |i: usize| score.movement_of(i).map_or(1, |m| m.number) == movement;
@@ -464,6 +469,26 @@ fn renumbered(content: &str, shift: i64) -> String {
                 .unwrap_or(rest.len());
             let n: i64 = rest[..digits].parse().ok()?;
             Some(format!("bar {}{}", n + shift, &rest[digits..]))
+        });
+        out.push_str(moved.as_deref().unwrap_or(line));
+        out.push('\n');
+    }
+    out
+}
+
+/// Content whose `bar` lines are numbered `numbers`, in order.
+pub(crate) fn numbered(content: &str, numbers: &[u32]) -> String {
+    let mut out = String::new();
+    let mut k = 0;
+    for line in content.lines() {
+        let moved = line.strip_prefix("bar ").and_then(|rest| {
+            let digits = rest
+                .find(|c: char| !c.is_ascii_digit())
+                .unwrap_or(rest.len());
+            rest[..digits].parse::<u32>().ok()?;
+            let n = numbers.get(k)?;
+            k += 1;
+            Some(format!("bar {n}{}", &rest[digits..]))
         });
         out.push_str(moved.as_deref().unwrap_or(line));
         out.push('\n');
@@ -773,10 +798,21 @@ impl<'a> Rebuild<'a> {
         if !errors.is_empty() {
             return Err(errors);
         }
-        let score = self
+        let mut score = self
             .b
             .build()
             .map_err(|e| vec![EditError::new(e.to_string())])?;
+        // A tie cut at an edge leaves a note that now takes a syllable.
+        for bar in 0..score.bars().len() {
+            let voices: Vec<(StaffId, u8)> = score.bars()[bar]
+                .voices
+                .iter()
+                .map(|v| (v.staff, v.number))
+                .collect();
+            for (staff, voice) in voices {
+                crate::quantise::fit_lyrics(&mut score, bar, staff, voice);
+            }
+        }
         let problems = validate(&score);
         if problems.is_empty() {
             let origin = self.out.iter().map(|o| o.orig).collect();
@@ -828,7 +864,10 @@ impl<'a> Rebuild<'a> {
             match item {
                 VoiceItem::Event(id) => self.event(*id, state)?,
                 VoiceItem::Tuplet(t) => {
-                    self.b.start_tuplet(t.actual, t.normal).map_err(fail)?;
+                    match t.tremolo {
+                        Some(tremolo) => self.b.start_tremolo(tremolo).map_err(fail)?,
+                        None => self.b.start_tuplet(t.actual, t.normal).map_err(fail)?,
+                    }
                     self.items(&t.items, state)?;
                     self.b.end_tuplet().map_err(fail)?;
                 }
@@ -1158,19 +1197,23 @@ impl<'a> Rebuild<'a> {
     fn edge_event(&self, line: Line, before: bool) -> Option<Anchor> {
         let (start, end) = self.edge;
         let (staff, voice) = match line {
-            Line::Notes(s, v) | Line::Dyn(s, v) => (s, v),
-            Line::Tempo => {
+            Line::Notes(s, v) => (s, v),
+            Line::Dyn(..) | Line::Tempo => {
                 let at = if before { start.checked_sub(1)? } else { end };
                 let bar = self.source_bar(at)?;
                 let offset = if before {
-                    bar.length() - bar.meter.beat_length()
+                    bar.length() - bar.meter.beat_length().min(bar.length())
                 } else {
                     crate::model::Fraction::ZERO
+                };
+                let scope = match line {
+                    Line::Dyn(staff, voice) => BeatScope::Voice { staff, voice },
+                    _ => BeatScope::Score,
                 };
                 return Some(Anchor::Beat {
                     bar: at,
                     offset,
-                    scope: BeatScope::Score,
+                    scope,
                 });
             }
         };
@@ -1258,6 +1301,7 @@ impl<'a> Rebuild<'a> {
                                 if let (Some(s), Some(e)) = (self.map_orig(span.start), head_end) {
                                     out.push(Span {
                                         kind: span.kind,
+                                        place: span.place,
                                         start: s,
                                         end: Some(e),
                                     });
@@ -1267,6 +1311,7 @@ impl<'a> Rebuild<'a> {
                                     if let Some(s) = self.map_frag(frag_spans[o].start) {
                                         out.push(Span {
                                             kind: span.kind,
+                                            place: frag_spans[o].place,
                                             start: s,
                                             end: span.end.and_then(|e| self.map_orig(e)),
                                         });
@@ -1287,6 +1332,7 @@ impl<'a> Rebuild<'a> {
                             if let Some(s) = start {
                                 out.push(Span {
                                     kind: span.kind,
+                                    place: span.place,
                                     start: s,
                                     end,
                                 });
@@ -1297,6 +1343,7 @@ impl<'a> Rebuild<'a> {
                             if let (Some(s), Some(e)) = (start, end) {
                                 out.push(Span {
                                     kind: span.kind,
+                                    place: span.place,
                                     start: s,
                                     end: Some(e),
                                 });
@@ -1312,6 +1359,7 @@ impl<'a> Rebuild<'a> {
                             if let Some(s) = self.map_frag(frag_spans[k].start) {
                                 out.push(Span {
                                     kind: span.kind,
+                                    place: frag_spans[k].place,
                                     start: s,
                                     end,
                                 });
@@ -1322,6 +1370,7 @@ impl<'a> Rebuild<'a> {
                             if let Some(s) = start {
                                 out.push(Span {
                                     kind: span.kind,
+                                    place: span.place,
                                     start: s,
                                     end,
                                 });
@@ -1353,6 +1402,7 @@ impl<'a> Rebuild<'a> {
                     if let Some(end) = self.map_frag(e) {
                         out.push(Span {
                             kind: f.kind,
+                            place: f.place,
                             start,
                             end: Some(end),
                         });
@@ -1363,7 +1413,17 @@ impl<'a> Rebuild<'a> {
                 ))),
             }
         }
-        for span in out {
+        // A beat span cut to an edge at or before its start has nothing left.
+        let empty = |s: &Span| match (s.start, s.end) {
+            (
+                Anchor::Beat { bar, offset, .. },
+                Some(Anchor::Beat {
+                    bar: b, offset: o, ..
+                }),
+            ) => (b, o) <= (bar, offset),
+            _ => false,
+        };
+        for span in out.into_iter().filter(|s| !empty(s)) {
             if let Err(e) = self.b.span(span) {
                 errors.push(EditError::new(e.to_string()));
             }
@@ -1376,6 +1436,7 @@ impl<'a> Rebuild<'a> {
             if span.end.is_none() || end.is_some() {
                 out.push(Span {
                     kind: span.kind,
+                    place: span.place,
                     start,
                     end,
                 });

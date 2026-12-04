@@ -1,5 +1,5 @@
 % report: 21 × note type longer than a whole note (bars 1, 2, 3, 4, 5, 1 more on MusicXMLPart); 12 × note length Breve cannot write (bars 2, 4, 6 on MusicXMLPart); 11 × gap Breve cannot spell (bars 2, 4, 6); 2 × a voice's bar Breve cannot spell, read as a whole-bar rest (bars 4, 6 on MusicXMLPart); 24 × tie on only some of a chord's notes (bars 1, 2, 3, 5)
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

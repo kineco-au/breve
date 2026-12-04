@@ -1,7 +1,7 @@
 % report: nothing was dropped
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 
 bar 1 key=C meter=4/4 barline=final
-MusicXMLPart: ([G4 C5 G5]/4 ([A4 D5] [G4 D5]) C5)
+MusicXMLPart: ^([G4 C5 G5]/4 _([A4 D5] [G4 D5]) C5)

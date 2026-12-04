@@ -133,7 +133,7 @@ fn voices_staves_and_durations_come_from_the_file() {
     let text = breve::print(&read(&xml).score).unwrap();
     assert_eq!(
         text,
-        "breve 0.2\n\ninstrument Pno name=\"Piano\" abbr=\"Pno.\" staves=R,L clef=treble,bass\n\nbar 1 key=C meter=2/4\nPno.R v1: C5/4 D5\nPno.R v2: s/4 G4\nPno.L: C3/2\n"
+        "breve 0.3\n\ninstrument Pno name=\"Piano\" abbr=\"Pno.\" staves=R,L clef=treble,bass\n\nbar 1 key=C meter=2/4\nPno.R v1: C5/4 D5\nPno.R v2: s/4 G4\nPno.L: C3/2\n"
     );
 }
 
@@ -271,7 +271,7 @@ fn written_files_read_back() {
 fn breaks_read_back_as_written() {
     use breve::layout::{Break, Layout};
     let mut text = String::from(
-        "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\n",
+        "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\n",
     );
     for b in 1..=6 {
         let head = if b == 1 { " key=C meter=4/4" } else { "" };
@@ -307,7 +307,7 @@ fn breaks_read_back_as_written() {
 /// the staves of the parts before it (Schumann's "Widmung" in the library).
 #[test]
 fn cross_staff_notes_stay_in_their_own_part() {
-    let text = "breve 0.2\n\ninstrument Vo name=\"Voice\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\n\
+    let text = "breve 0.3\n\ninstrument Vo name=\"Voice\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\n\
 bar 1 key=C meter=4/4\nVo: C5/1\nPf.R: E4/2 G4\nPf.L: C3/4 E3 <staff=Pf.R> G4 C3\n";
     let score = breve::parse(text).unwrap();
     let back = read(&breve::musicxml::write(&score));
@@ -315,4 +315,89 @@ bar 1 key=C meter=4/4\nVo: C5/1\nPf.R: E4/2 G4\nPf.L: C3/4 E3 <staff=Pf.R> G4 C3
     assert!(breve::parse(&printed).is_ok(), "{printed}");
     assert!(printed.contains("<staff=Pf.R>"), "{printed}");
     assert!(!printed.contains("<staff=Vo>"), "{printed}");
+}
+
+/// A one-voice treble part: `notes` are its `<note>` elements, and `dirs`
+/// directions before them.
+fn one_voice(dirs: &str, notes: &str) -> String {
+    format!(
+        "{HEAD}<part-list><score-part id=\"P1\"><part-name>Violin</part-name></score-part></part-list>\
+<part id=\"P1\"><measure number=\"1\"><attributes><divisions>1</divisions><key><fifths>0</fifths></key><time><beats>4</beats><beat-type>4</beat-type></time>\
+<clef><sign>G</sign><line>2</line></clef></attributes>{dirs}{notes}</measure></part></score-partwise>"
+    )
+}
+
+fn note(step: char, stem: &str, notations: &str) -> String {
+    format!(
+        "<note><pitch><step>{step}</step><octave>5</octave></pitch><duration>1</duration><voice>1</voice><type>quarter</type><stem>{stem}</stem><notations>{notations}</notations></note>"
+    )
+}
+
+#[test]
+fn a_slur_keeps_its_side_only_where_it_is_not_the_usual_one() {
+    let slur = |stem: &str, side: &str| {
+        one_voice(
+            "",
+            &[
+                note(
+                    'C',
+                    stem,
+                    &format!("<slur type=\"start\" number=\"1\" placement=\"{side}\"/>"),
+                ),
+                note('D', stem, ""),
+                note('E', stem, "<slur type=\"stop\" number=\"1\"/>"),
+                note('F', stem, ""),
+            ]
+            .concat(),
+        )
+    };
+    let line = |xml: String| {
+        let text = breve::print(&read(&xml).score).unwrap();
+        text.lines().last().unwrap().to_owned()
+    };
+    assert_eq!(
+        line(slur("down", "above")),
+        "Violin: (C5/4 D5 E5) F5",
+        "away from the stems"
+    );
+    assert_eq!(line(slur("up", "below")), "Violin: (C5/4 D5 E5) F5");
+    assert_eq!(
+        line(slur("up", "above")),
+        "Violin: ^(C5/4 D5 E5) F5",
+        "on the stems' side"
+    );
+    assert_eq!(line(slur("down", "below")), "Violin: _(C5/4 D5 E5) F5");
+}
+
+#[test]
+fn a_hairpin_above_keeps_its_side_and_one_below_does_not() {
+    let wedge = |side: &str| {
+        let open = format!(
+            "<direction placement=\"{side}\"><direction-type><wedge type=\"crescendo\" number=\"1\"/></direction-type></direction>"
+        );
+        let close = "<direction><direction-type><wedge type=\"stop\" number=\"1\"/></direction-type></direction>";
+        let xml = one_voice(
+            &open,
+            &[
+                note('C', "down", ""),
+                note('D', "down", ""),
+                close.to_owned(),
+                note('E', "down", ""),
+                note('F', "down", ""),
+            ]
+            .concat(),
+        );
+        let text = breve::print(&read(&xml).score).unwrap();
+        text.lines().last().unwrap().to_owned()
+    };
+    assert!(
+        wedge("above").starts_with("Violin: ^cresc( C5/4"),
+        "{}",
+        wedge("above")
+    );
+    assert!(
+        wedge("below").starts_with("Violin: cresc( C5/4"),
+        "{}",
+        wedge("below")
+    );
 }

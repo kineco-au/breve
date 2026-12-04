@@ -17,7 +17,8 @@ impl Printer<'_> {
         }
         self.groups(bar, offsets, |offset, tokens| {
             if let Some(n) = reminder.filter(|_| offset.is_zero()) {
-                tokens.push(format!("...tempo={n}"));
+                let dots = if self.plain { "" } else { "..." };
+                tokens.push(format!("{dots}tempo={n}"));
             }
             for (_, item) in items.iter().filter(|(o, _)| *o == offset) {
                 if let TempoItem::Reminder(n) = item {
@@ -122,8 +123,8 @@ impl Printer<'_> {
         tokens: &mut Vec<String>,
     ) {
         if let Some(opens) = self.spans.beat_open.get(&(bar, target, offset)) {
-            for &(kind, continued) in opens.iter().filter(|o| o.1 == continued_only) {
-                tokens.push(open_token((kind, continued)));
+            for &(kind, continued, place) in opens.iter().filter(|o| o.1 == continued_only) {
+                tokens.push(open_token((kind, continued, place)));
                 if let SpanKind::Rit { to: Some(to) } | SpanKind::Accel { to: Some(to) } = kind {
                     tokens.push(format!("to={to}"));
                 }
@@ -132,10 +133,11 @@ impl Printer<'_> {
     }
 }
 
-fn open_token((kind, continued): Open) -> String {
+fn open_token((kind, continued, place): Open) -> String {
     format!(
-        "{}{}(",
+        "{}{}{}(",
         if continued { "..." } else { "" },
+        super::notes::side(place),
         kind.name().expect("not a slur")
     )
 }

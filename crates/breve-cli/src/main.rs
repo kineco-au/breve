@@ -107,7 +107,7 @@ Exits 0 when written, 1 when the input does not read, a range has no bars or --s
     #[command(
         long_about = "Edit a Breve file a few bars at a time: replace a range of bars, insert bars, delete them, or replace the header. The rules (what each edit may change, spans and ties crossing the bars written, and what is refused) are the library's, in docs/edit.md.
 
-The content (Breve bars as a fragment, or for `header` the header alone) comes from standard input, or from --content FILE. It is numbered as the bars it writes: `bar 9` for a replace of bar 9, and for an insert after bar 12, `bar 13`.
+The content (Breve bars as a fragment, or for `header` the header alone) comes from standard input, or from --content FILE. It is numbered as the bars it writes, `bar 9` for a replace of bar 9 and `bar 13` for an insert after bar 12; content numbered for other bars, as `breve bars` printed them, is renumbered so.
 
 The file is rewritten in place, in canonical form, unless -o names another file, or `-` for standard output. A refused edit changes nothing: its errors are printed as `breve check` prints them, with the line and column in the content.",
         after_long_help = "A batch, --steps STEPS, applies several edits as one, all or none. STEPS is a JSON file: a list of steps, each with `edit` (`replace`, `insert`, `delete` or `header`) and what that edit takes: `bars` (`9-12`), `parts` (`[\"Vn\", \"Pf.R v2\"]`), `after` (`\"12\"`, `\"2:0\"`) and `content`. Every step names bars, and numbers its content, as they were before the first, so a delete does not move the bars a later step names. A bar an earlier step removed cannot be named. Errors say which step failed, counting from 1.
@@ -129,6 +129,185 @@ Exits 0 when written, 1 when the file does not read or an edit is refused, and 2
         steps: Option<String>,
         #[command(subcommand)]
         edit: Option<EditCommand>,
+    },
+    /// Copy bars, or some parts' bars, to another place in a Breve file.
+    #[command(
+        long_about = "Copy a range of bars, or some staves' or voices' bars, to another place in a Breve file, and print it in canonical form. The rules are the library's, in docs/edit.md.
+
+--after BAR inserts the copy after BAR (`0` before the first, `2:0` before movement 2's first), numbered from there; the bars after move along. --at BAR writes it over the bars from BAR instead. --parts copies only those staves or voices (`Vn`, `Pf.R v2`), over bars of the same meter and length, so it needs --at; --to names the parts they go to, as many, in order. Pitches are copied at concert pitch, and the destination keeps its clef and `sounds=`. --transpose INTERVAL (`+M2`, `-P5`) transposes the copy on the way, as `breve transpose` would.
+
+The copy is cut at the range's edges: a slur or hairpin crossing into it starts at its first note, one crossing out ends at its last, and ties and glides across them are dropped. The key, meter, tempo, clef and dynamic in force at the source are stated at the copy's start where they differ from the destination's, and the destination's are stated again after it. --from OTHER copies from another Breve file, whose staves must all be in FILE.
+
+The score goes to standard output unless -o names another file, or --in-place rewrites FILE. A refused copy writes nothing.",
+        after_long_help = "With --json, a refused copy prints `{\"valid\": false, \"errors\": [{\"bar\", \"message\"}, …]}` on standard output.
+
+Exits 0 when written, 1 when a file does not read or the copy is refused, and 2 for usage and I/O errors."
+    )]
+    Copy {
+        #[command(flatten)]
+        args: CopyArgs,
+        /// Copy from this Breve file instead of FILE.
+        #[arg(long, value_name = "OTHER")]
+        from: Option<String>,
+    },
+    /// Move bars, or some parts' bars, to another place in a Breve file.
+    #[command(
+        long_about = "Move a range of bars, or some staves' or voices' bars, to another place in a Breve file, and print it in canonical form: `breve copy`, then the range removed. Moved bars are deleted and the bars after renumbered; moved parts leave a whole-bar rest (`R`) in each bar they left. A move whose destination overlaps the bars it moves, in the same parts, is refused. The rules are the library's, in docs/edit.md; the arguments are `breve copy`'s, without --from.",
+        after_long_help = "With --json, a refused move prints `{\"valid\": false, \"errors\": [{\"bar\", \"message\"}, …]}` on standard output.
+
+Exits 0 when written, 1 when the file does not read or the move is refused, and 2 for usage and I/O errors."
+    )]
+    Move {
+        #[command(flatten)]
+        args: CopyArgs,
+    },
+    /// Upgrade a Breve 0.1 or 0.2 file to the current version.
+    #[command(
+        long_about = "Upgrade a file written in an older Breve to the current version, and print it. Since 0.2, dynamics are written in angle brackets and 0.1's bare ones are refused: each is bracketed where it stands (`mf` becomes `<mf>`, `...f` becomes `...<f>`). The `breve 0.1` or `breve 0.2` line becomes the current one. Everything else, comments and spacing included, is kept as written; a file in the current version comes back unchanged.
+
+The result goes to standard output unless -o names another file, or --in-place rewrites FILE. A file that still does not read once upgraded prints its errors, as `breve check` does, and nothing is written.",
+        after_long_help = "With --json, a file that does not read prints `{\"valid\": false, \"errors\": [{\"line\", \"column\", \"bar\", \"token\", \"message\"}, …]}` on standard output.
+
+Exits 0 when written, 1 when the file does not read once upgraded, and 2 for usage and I/O errors."
+    )]
+    Upgrade {
+        /// The Breve file, or `-` for standard input.
+        file: String,
+        /// Write the result here instead of standard output; not FILE itself.
+        #[arg(short, long, value_name = "OUT", conflicts_with = "in_place")]
+        output: Option<String>,
+        /// Rewrite FILE with the result.
+        #[arg(long)]
+        in_place: bool,
+        /// Print the errors of a file that does not read as JSON on standard output.
+        #[arg(long)]
+        json: bool,
+    },
+    /// Transpose a Breve file, or some of its bars and parts.
+    #[command(
+        long_about = "Transpose a Breve file by an interval, or to a key, and print it in canonical form.
+
+The interval is written as an instrument's `sounds=` is: a sign, a quality (`P`, `M`, `m`, `A`, `d`) and a number, so `+M2` is up a major second and `-P5` down a perfect fifth. The interval decides the spelling: C up an augmented unison is C#, and up a minor second Db. --to KEY transposes to a key instead, from the key of the first bar transposed, the nearer way unless --up or --down says which; it must be major or minor as that key is.
+
+Every note, chord and grace note moves, with the key and the `chords:` line. Breve is at concert pitch, so each instrument's `sounds=` stays. --bars and --parts transpose only some bars or parts: a range of bars gets a key change at its start and the old key back after it, and some parts leave the key as it is. A key past seven sharps or flats is written as the key with fewer, and its notes follow.
+
+The score goes to standard output unless -o names another file, or --in-place rewrites FILE. A note that would leave octaves 0-9 refuses the whole transposition, naming each: nothing is written.",
+        after_long_help = "With --json, a refused transposition prints `{\"valid\": false, \"errors\": [{\"bar\", \"part\", \"note\", \"message\"}, …]}` on standard output.
+
+Exits 0 when written, 1 when the file does not read or the transposition is refused, and 2 for usage and I/O errors."
+    )]
+    Transpose {
+        /// The Breve file, or `-` for standard input.
+        file: String,
+        /// The interval: `+M2`, `-P5`, `+m3`.
+        #[arg(
+            allow_hyphen_values = true,
+            required_unless_present = "to",
+            conflicts_with = "to"
+        )]
+        interval: Option<String>,
+        /// Transpose to this key instead: `D`, `Bb`, `F#m`.
+        #[arg(long, value_name = "KEY")]
+        to: Option<String>,
+        /// With --to, move up.
+        #[arg(long, requires = "to", conflicts_with = "down")]
+        up: bool,
+        /// With --to, move down.
+        #[arg(long, requires = "to")]
+        down: bool,
+        /// Only these bars: `9-12`, `9`, or `2:9-12` in movement 2.
+        #[arg(long, value_name = "RANGE")]
+        bars: Option<String>,
+        /// Only these staves or voices (`Vn,Pf.R v2`); the key stays.
+        #[arg(long, value_delimiter = ',')]
+        parts: Vec<String>,
+        /// Write the result here instead of standard output; not FILE itself.
+        #[arg(short, long, value_name = "OUT", conflicts_with = "in_place")]
+        output: Option<String>,
+        /// Rewrite FILE with the result.
+        #[arg(long)]
+        in_place: bool,
+        /// Print a refused transposition's errors as JSON on standard output.
+        #[arg(long)]
+        json: bool,
+    },
+    /// Snap a Breve file's rhythm to a coarser grid.
+    #[command(
+        visible_alias = "quantise",
+        long_about = "Snap a Breve file's rhythm to a coarser grid, and print it in canonical form. Quantising simplifies notated rhythm: every onset moves to the nearest point of GRID in its bar (halfway goes later), and values are written again to fit. The rules are the library's, in docs/quantise.md.
+
+GRID is a plain value, 1/1, 1/2, 1/4, 1/8, 1/16, 1/32 or 1/64, or a triplet grid, a third of one: 1/6, 1/12, 1/24 or 1/48, which writes beats off the plain values as triplets. A triplet grid does not fit a compound meter.
+
+A note lasts until its own end, snapped, or the next note, and tied notes are one note. Notes that snap to one onset in a voice keep the first: the others are dropped, and their marks, dynamic, text, lyrics and grace notes go to it where it has none. Rests are what is left between notes. With --triplets a tuplet whose notes fall on the grid's triplet points is kept whole; otherwise its notes are quantised as plain notes. Tremolo pairs stay as they are. The `tempo:`, `chords:` and `dyn:` lines snap with the notes.
+
+--bars and --parts quantise only some bars or parts. The score goes to standard output unless -o names another file, or --in-place rewrites FILE. What was dropped is listed on standard error.",
+        after_long_help = "With --json, standard output holds `{\"valid\": true, \"score\": …, \"dropped\": [{\"bar\", \"part\", \"what\"}, …]}`, without `score` when -o or --in-place writes it, or `{\"valid\": false, \"errors\": [{\"bar\", \"message\"}, …]}`.
+
+Exits 0 when written, 1 when the file does not read or the quantisation is refused, and 2 for usage and I/O errors."
+    )]
+    Quantize {
+        /// The Breve file, or `-` for standard input.
+        file: String,
+        /// The grid: `1/8`, `1/16`, or a triplet grid such as `1/12`.
+        grid: String,
+        /// Keep tuplets whose notes fall on the grid's triplet points.
+        #[arg(long)]
+        triplets: bool,
+        /// Only these bars: `9-12`, `9`, or `2:9-12` in movement 2.
+        #[arg(long, value_name = "RANGE")]
+        bars: Option<String>,
+        /// Only these staves or voices (`Vn,Pf.R v2`).
+        #[arg(long, value_delimiter = ',')]
+        parts: Vec<String>,
+        /// Write the result here instead of standard output; not FILE itself.
+        #[arg(short, long, value_name = "OUT", conflicts_with = "in_place")]
+        output: Option<String>,
+        /// Rewrite FILE with the result.
+        #[arg(long)]
+        in_place: bool,
+        /// Print the result, or the errors, as JSON on standard output.
+        #[arg(long)]
+        json: bool,
+    },
+    /// Multiply a Breve file's note values by a factor (not a musical scale).
+    #[command(
+        long_about = "Multiply a Breve file's note values by a factor, and print it in canonical form: augmentation and diminution, as 2/2 in half notes becomes 2/4 in quarters. It scales note values; it has nothing to do with musical scales. The rules are the library's, in docs/scale.md.
+
+FACTOR is 1/8, 1/4, 1/2, 1, 2, 4 or 8, or 3/16, 3/8, 3/4, 3/2, 3, 6 or 12, as a fraction or a decimal (0.5, 1.5).
+
+Every value is multiplied where it stands, so the notation is kept: C/4. halved is C/8. A length one value does not write is tied, and a tuplet whose notes all come out as plain values loses its bracket. The meter scales with the values: a power of two changes its unit (2/2 halved is 2/4), and 3/2 makes a simple meter compound (2/4 becomes 6/8); --meter chooses another of the same length. The tempo:, chords: and dyn: lines keep their place in the music. --scale-tempo multiplies tempo= and rit( to= by the factor, so the music sounds as before.
+
+--bars scales only some bars, with the new meter there and the old one back after. --parts scales only some staves or voices: the meter stays, the parts are written again across the bars, a part scaled down is padded with rests, and one scaled up runs on into bars added after the range, with every other part resting in them. The score goes to standard output unless -o names another file, or --in-place rewrites FILE. Bars added and tempos rounded are listed on standard error.",
+        after_long_help = "With --json, standard output holds `{\"valid\": true, \"score\": …, \"added\": N, \"notes\": […]}`, without `score` when -o or --in-place writes it, or `{\"valid\": false, \"errors\": [{\"bar\", \"part\", \"message\"}, …]}`.
+
+Exits 0 when written, 1 when the file does not read or the scaling is refused, and 2 for usage and I/O errors."
+    )]
+    Scale {
+        /// The Breve file, or `-` for standard input.
+        file: String,
+        /// The factor: `1/2` or `0.5`, `2`, `3/2` or `1.5` …
+        factor: String,
+        /// The meter of the bars scaled, if not the one the rule gives.
+        #[arg(long)]
+        meter: Option<String>,
+        /// Multiply `tempo=` and `rit( to=` too, so the music sounds as before.
+        #[arg(long)]
+        scale_tempo: bool,
+        /// Only these bars: `9-12`, `9`, or `2:9-12` in movement 2.
+        #[arg(long, value_name = "RANGE")]
+        bars: Option<String>,
+        /// Only these staves or voices (`Vn,Pf.R v2`).
+        #[arg(long, value_delimiter = ',')]
+        parts: Vec<String>,
+        /// Write the result here instead of standard output; not FILE itself.
+        #[arg(short, long, value_name = "OUT", conflicts_with = "in_place")]
+        output: Option<String>,
+        /// Rewrite FILE with the result.
+        #[arg(long)]
+        in_place: bool,
+        /// Print the result, or the errors, as JSON on standard output.
+        #[arg(long)]
+        json: bool,
     },
     /// Open a score in the browser, to edit its markup beside its drawing.
     #[command(
@@ -243,6 +422,76 @@ fn main() -> ExitCode {
             steps,
             edit,
         }) => edit_file(&file, output.as_deref(), json, steps.as_deref(), edit),
+        Some(Commands::Scale {
+            file,
+            factor,
+            meter,
+            scale_tempo,
+            bars,
+            parts,
+            output,
+            in_place,
+            json,
+        }) => report(scale(&Scaling {
+            file: &file,
+            factor: &factor,
+            meter: meter.as_deref(),
+            scale_tempo,
+            bars: bars.as_deref(),
+            parts: &parts,
+            output: output.as_deref(),
+            in_place,
+            json,
+        })),
+        Some(Commands::Quantize {
+            file,
+            grid,
+            triplets,
+            bars,
+            parts,
+            output,
+            in_place,
+            json,
+        }) => report(quantize(&Quantization {
+            file: &file,
+            grid: &grid,
+            triplets,
+            bars: bars.as_deref(),
+            parts: &parts,
+            output: output.as_deref(),
+            in_place,
+            json,
+        })),
+        Some(Commands::Copy { args, from }) => report(copy(&args, from.as_deref(), false)),
+        Some(Commands::Move { args }) => report(copy(&args, None, true)),
+        Some(Commands::Upgrade {
+            file,
+            output,
+            in_place,
+            json,
+        }) => report(upgrade(&file, output.as_deref(), in_place, json)),
+        Some(Commands::Transpose {
+            file,
+            interval,
+            to,
+            up,
+            down,
+            bars,
+            parts,
+            output,
+            in_place,
+            json,
+        }) => report(transpose(&Transposition {
+            file: &file,
+            interval: interval.as_deref(),
+            to: to.as_deref(),
+            up: (up || down).then_some(up),
+            bars: bars.as_deref(),
+            parts: &parts,
+            output: output.as_deref(),
+            in_place,
+            json,
+        })),
         Some(Commands::Convert {
             input,
             output,
@@ -637,6 +886,425 @@ fn edit_run(
     Ok(())
 }
 
+struct Scaling<'a> {
+    file: &'a str,
+    factor: &'a str,
+    meter: Option<&'a str>,
+    scale_tempo: bool,
+    bars: Option<&'a str>,
+    parts: &'a [String],
+    output: Option<&'a str>,
+    in_place: bool,
+    json: bool,
+}
+
+fn scale(s: &Scaling) -> Result<(), (u8, String)> {
+    use breve::scale::{Factor, ScaleOptions, scale};
+    use breve::transpose::Selection;
+    let target = destination(s.file, s.output, s.in_place)?;
+    let factor: Factor = s.factor.parse().map_err(|e| (USAGE, e))?;
+    let meter = s
+        .meter
+        .map(|m| {
+            m.parse::<breve::model::Meter>()
+                .map_err(|_| (USAGE, format!("{m:?} is not a meter such as 6/8")))
+        })
+        .transpose()?;
+    if !s.parts.is_empty() && (meter.is_some() || s.scale_tempo) {
+        return Err((
+            USAGE,
+            "with --parts the meter and tempo stay: leave out --meter and --scale-tempo".into(),
+        ));
+    }
+    let score = read_breve(s.file)?;
+    let name = if s.file == "-" { "<stdin>" } else { s.file };
+    let bars = s.bars.map(range_of).transpose()?;
+    let labels: Vec<&str> = s.parts.iter().map(String::as_str).collect();
+    let parts = breve::edit::parts(&score, &labels).map_err(|errors| {
+        let messages: Vec<String> = errors.iter().map(ToString::to_string).collect();
+        (INVALID, format!("{name}: {}", messages.join("; ")))
+    })?;
+    let opts = ScaleOptions {
+        meter,
+        tempo: s.scale_tempo,
+    };
+    let out = match scale(&score, factor, &Selection { bars, parts }, &opts) {
+        Ok(out) => out,
+        Err(errors) => {
+            if s.json {
+                let out = serde_json::json!({
+                    "valid": false,
+                    "errors": errors.iter().map(|e| serde_json::json!({
+                        "bar": e.bar,
+                        "part": e.part,
+                        "message": e.message,
+                    })).collect::<Vec<_>>(),
+                });
+                println!("{out}");
+            } else {
+                for e in &errors {
+                    eprintln!("{name}: {e}");
+                }
+            }
+            return Err((INVALID, String::new()));
+        }
+    };
+    let text = breve::print(&out.score).map_err(|e| (INVALID, e.to_string()))?;
+    if let Some(path) = target {
+        std::fs::write(path, &text).map_err(|e| (USAGE, format!("{path}: {e}")))?;
+    }
+    if s.json {
+        let mut value = serde_json::json!({"valid": true, "added": out.added, "notes": out.notes});
+        if target.is_none() {
+            value["score"] = serde_json::Value::String(text);
+        }
+        println!("{value}");
+        return Ok(());
+    }
+    for n in &out.notes {
+        eprintln!("{name}: {n}");
+    }
+    if target.is_none() {
+        print!("{text}");
+    }
+    Ok(())
+}
+
+struct Quantization<'a> {
+    file: &'a str,
+    grid: &'a str,
+    triplets: bool,
+    bars: Option<&'a str>,
+    parts: &'a [String],
+    output: Option<&'a str>,
+    in_place: bool,
+    json: bool,
+}
+
+fn quantize(q: &Quantization) -> Result<(), (u8, String)> {
+    use breve::quantise::{Grid, quantise};
+    use breve::transpose::Selection;
+    let target = destination(q.file, q.output, q.in_place)?;
+    let grid: Grid = q.grid.parse().map_err(|e| (USAGE, e))?;
+    if q.triplets && grid.is_triplet() {
+        return Err((
+            USAGE,
+            format!("{} is a triplet grid already; leave out --triplets", q.grid),
+        ));
+    }
+    let score = read_breve(q.file)?;
+    let name = if q.file == "-" { "<stdin>" } else { q.file };
+    let bars = q.bars.map(range_of).transpose()?;
+    let labels: Vec<&str> = q.parts.iter().map(String::as_str).collect();
+    let parts = breve::edit::parts(&score, &labels).map_err(|errors| {
+        let messages: Vec<String> = errors.iter().map(ToString::to_string).collect();
+        (INVALID, format!("{name}: {}", messages.join("; ")))
+    })?;
+    let out = match quantise(&score, grid, q.triplets, &Selection { bars, parts }) {
+        Ok(out) => out,
+        Err(errors) => {
+            if q.json {
+                let out = serde_json::json!({
+                    "valid": false,
+                    "errors": errors.iter().map(|e| serde_json::json!({
+                        "bar": e.bar,
+                        "message": e.message,
+                    })).collect::<Vec<_>>(),
+                });
+                println!("{out}");
+            } else {
+                for e in &errors {
+                    eprintln!("{name}: {e}");
+                }
+            }
+            return Err((INVALID, String::new()));
+        }
+    };
+    let text = breve::print(&out.score).map_err(|e| (INVALID, e.to_string()))?;
+    if let Some(path) = target {
+        std::fs::write(path, &text).map_err(|e| (USAGE, format!("{path}: {e}")))?;
+    }
+    if q.json {
+        let dropped: Vec<serde_json::Value> = out
+            .dropped
+            .iter()
+            .map(|d| serde_json::json!({"bar": d.bar, "part": d.part, "what": d.what}))
+            .collect();
+        let mut value = serde_json::json!({"valid": true, "dropped": dropped});
+        if target.is_none() {
+            value["score"] = serde_json::Value::String(text);
+        }
+        println!("{value}");
+        return Ok(());
+    }
+    for d in &out.dropped {
+        eprintln!("{name}: {d}");
+    }
+    if target.is_none() {
+        print!("{text}");
+    }
+    Ok(())
+}
+
+fn upgrade(
+    file: &str,
+    output: Option<&str>,
+    in_place: bool,
+    json: bool,
+) -> Result<(), (u8, String)> {
+    let target = destination(file, output, in_place)?;
+    let text = read_text(file).map_err(|e| (USAGE, e))?;
+    let name = if file == "-" { "<stdin>" } else { file };
+    let out = match breve::upgrade(&text) {
+        Ok(out) => out,
+        Err(errors) => {
+            if json {
+                let out = serde_json::json!({
+                    "valid": false,
+                    "errors": errors.iter().map(error_json).collect::<Vec<_>>(),
+                });
+                println!("{out}");
+            } else {
+                for e in &errors {
+                    eprintln!("{name}:{e}");
+                }
+            }
+            return Err((INVALID, String::new()));
+        }
+    };
+    match target {
+        None => print!("{out}"),
+        Some(path) => std::fs::write(path, out).map_err(|e| (USAGE, format!("{path}: {e}")))?,
+    }
+    Ok(())
+}
+
+/// What `breve copy` and `breve move` take.
+#[derive(clap::Args)]
+struct CopyArgs {
+    /// The Breve file, or `-` for standard input.
+    file: String,
+    /// The bars: `9-12`, `9`, or `2:9-12` in movement 2.
+    range: String,
+    /// Insert after this bar: `12`, `0` before the first, `2:0` in movement 2.
+    #[arg(
+        long,
+        value_name = "BAR",
+        allow_hyphen_values = true,
+        required_unless_present = "at",
+        conflicts_with = "at"
+    )]
+    after: Option<String>,
+    /// Write over the bars from this one: `12`, or `2:12` in movement 2.
+    #[arg(long, value_name = "BAR")]
+    at: Option<String>,
+    /// Only these staves or voices (`Vn,Pf.R v2`); needs --at.
+    #[arg(long, value_delimiter = ',')]
+    parts: Vec<String>,
+    /// The parts they go to, as many as --parts; without it, the same.
+    #[arg(long, value_delimiter = ',', requires = "parts")]
+    to: Vec<String>,
+    /// Transpose the copy by this interval: `+M2`, `-P5`.
+    #[arg(long, value_name = "INTERVAL", allow_hyphen_values = true)]
+    transpose: Option<String>,
+    /// Write the result here instead of standard output; not FILE itself.
+    #[arg(short, long, value_name = "OUT", conflicts_with = "in_place")]
+    output: Option<String>,
+    /// Rewrite FILE with the result.
+    #[arg(long)]
+    in_place: bool,
+    /// Print a refused copy's errors as JSON on standard output.
+    #[arg(long)]
+    json: bool,
+}
+
+fn copy(args: &CopyArgs, from: Option<&str>, remove: bool) -> Result<(), (u8, String)> {
+    use breve::edit::{Destination, Passage};
+    let target = destination(&args.file, args.output.as_deref(), args.in_place)?;
+    if from == Some("-") && args.file == "-" {
+        return Err((
+            USAGE,
+            "FILE and --from cannot both be standard input".into(),
+        ));
+    }
+    let score = read_breve(&args.file)?;
+    let other = from.map(read_breve).transpose()?;
+    let name = if args.file == "-" {
+        "<stdin>"
+    } else {
+        &args.file
+    };
+    let bars = range_of(&args.range)?;
+    let dest = match (&args.after, &args.at) {
+        (Some(after), _) => {
+            let (movement, after) = after_of(after)?;
+            Destination::After { movement, after }
+        }
+        (None, Some(at)) => {
+            let (movement, bar) = after_of(at)?;
+            Destination::At { movement, bar }
+        }
+        (None, None) => return Err((USAGE, "give --after BAR or --at BAR".into())),
+    };
+    let transpose = args
+        .transpose
+        .as_deref()
+        .map(|text| {
+            text.parse::<breve::model::Interval>().map_err(|_| {
+                (
+                    USAGE,
+                    format!("{text:?} is not an interval such as +M2 or -P5"),
+                )
+            })
+        })
+        .transpose()?;
+    let what = Passage {
+        bars,
+        parts: args.parts.clone(),
+        to: args.to.clone(),
+        transpose,
+    };
+    let out = if remove {
+        breve::edit::move_bars(&score, &what, &dest)
+    } else {
+        breve::edit::copy(&score, other.as_ref(), &what, &dest)
+    };
+    let out = match out {
+        Ok(out) => out,
+        Err(errors) => {
+            if args.json {
+                let out = serde_json::json!({
+                    "valid": false,
+                    "errors": errors.iter().map(|e| serde_json::json!({
+                        "bar": e.bar,
+                        "message": e.message,
+                    })).collect::<Vec<_>>(),
+                });
+                println!("{out}");
+            } else {
+                for e in &errors {
+                    eprintln!("{name}: {e}");
+                }
+            }
+            return Err((INVALID, String::new()));
+        }
+    };
+    let text = breve::print(&out.score).map_err(|e| (INVALID, e.to_string()))?;
+    match target {
+        None => print!("{text}"),
+        Some(path) => std::fs::write(path, text).map_err(|e| (USAGE, format!("{path}: {e}")))?,
+    }
+    Ok(())
+}
+
+struct Transposition<'a> {
+    file: &'a str,
+    interval: Option<&'a str>,
+    to: Option<&'a str>,
+    /// `Some(true)` for --up, `Some(false)` for --down.
+    up: Option<bool>,
+    bars: Option<&'a str>,
+    parts: &'a [String],
+    output: Option<&'a str>,
+    in_place: bool,
+    json: bool,
+}
+
+fn transpose(t: &Transposition) -> Result<(), (u8, String)> {
+    use breve::transpose::{Selection, transpose};
+    let target = destination(t.file, t.output, t.in_place)?;
+    let score = read_breve(t.file)?;
+    let name = if t.file == "-" { "<stdin>" } else { t.file };
+    let bars = t.bars.map(range_of).transpose()?;
+    let labels: Vec<&str> = t.parts.iter().map(String::as_str).collect();
+    let parts = breve::edit::parts(&score, &labels).map_err(|errors| {
+        let messages: Vec<String> = errors.iter().map(ToString::to_string).collect();
+        (INVALID, format!("{name}: {}", messages.join("; ")))
+    })?;
+    let within = Selection { bars, parts };
+    let by = match (t.interval, t.to) {
+        (Some(text), _) => text.parse::<breve::model::Interval>().map_err(|_| {
+            (
+                USAGE,
+                format!("{text:?} is not an interval such as +M2 or -P5"),
+            )
+        })?,
+        (None, Some(text)) => {
+            let target: breve::model::Key = text
+                .parse()
+                .map_err(|_| (USAGE, format!("{text:?} is not a key such as D, Bb or F#m")))?;
+            let first = within
+                .bar_indexes(&score)
+                .map_err(|e| (INVALID, format!("{name}: {e}")))?[0];
+            score.bars()[first]
+                .key
+                .interval_to(target, t.up)
+                .map_err(|e| (USAGE, e))?
+        }
+        (None, None) => return Err((USAGE, "give an interval or --to KEY".into())),
+    };
+    let out = match transpose(&score, by, &within) {
+        Ok(out) => out,
+        Err(errors) => {
+            if t.json {
+                let out = serde_json::json!({
+                    "valid": false,
+                    "errors": errors.iter().map(|e| serde_json::json!({
+                        "bar": e.bar,
+                        "part": e.part,
+                        "note": e.note.map(|n| n.to_string()),
+                        "message": e.message,
+                    })).collect::<Vec<_>>(),
+                });
+                println!("{out}");
+            } else {
+                for e in &errors {
+                    eprintln!("{name}: {e}");
+                }
+            }
+            return Err((INVALID, String::new()));
+        }
+    };
+    let text = breve::print(&out).map_err(|e| (INVALID, e.to_string()))?;
+    match target {
+        None => print!("{text}"),
+        Some(path) => std::fs::write(path, text).map_err(|e| (USAGE, format!("{path}: {e}")))?,
+    }
+    Ok(())
+}
+
+/// Where a command that prints by default writes: `None` for standard
+/// output, FILE for --in-place, or -o's file, which may not be FILE.
+fn destination<'a>(
+    file: &'a str,
+    output: Option<&'a str>,
+    in_place: bool,
+) -> Result<Option<&'a str>, (u8, String)> {
+    if in_place {
+        if file == "-" {
+            return Err((USAGE, "--in-place needs a file, not standard input".into()));
+        }
+        return Ok(Some(file));
+    }
+    match output {
+        None | Some("-") => Ok(None),
+        Some(out) => {
+            let same = |a: &str, b: &str| match (std::fs::canonicalize(a), std::fs::canonicalize(b))
+            {
+                (Ok(a), Ok(b)) => a == b,
+                _ => a == b,
+            };
+            if file != "-" && same(file, out) {
+                return Err((
+                    USAGE,
+                    format!("-o names {file} itself: use --in-place to rewrite it"),
+                ));
+            }
+            Ok(Some(out))
+        }
+    }
+}
+
 struct Conversion<'a> {
     input: &'a str,
     output: &'a str,
@@ -763,7 +1431,7 @@ mod tests {
     fn version_names_tool_and_language() {
         assert_eq!(
             version_text(),
-            format!("{} (Breve 0.2)", env!("CARGO_PKG_VERSION"))
+            format!("{} (Breve 0.3)", env!("CARGO_PKG_VERSION"))
         );
     }
 

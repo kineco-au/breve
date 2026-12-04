@@ -118,7 +118,7 @@ impl Voice {
     }
 
     /// Every event in order through tuplets, grace notes left out.
-    fn main_events(&self) -> Vec<EventId> {
+    pub(crate) fn main_events(&self) -> Vec<EventId> {
         fn walk(items: &[VoiceItem], out: &mut Vec<EventId>) {
             for item in items {
                 match item {

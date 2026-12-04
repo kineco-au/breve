@@ -1,5 +1,5 @@
 % skipped: text, bar 1
-breve 0.2
+breve 0.3
 
 instrument Oboe name="Oboe" clef=treble
 instrument Bassoon name="Bassoon" clef=bass

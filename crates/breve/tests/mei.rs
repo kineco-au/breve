@@ -297,7 +297,7 @@ fn clefs_go_in_staff_defs_and_layers() {
 #[test]
 fn changes_become_directions_signs_and_staff_moves() {
     let doc = written(concat!(
-        "breve 0.2\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n",
+        "breve 0.3\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n",
         "bar 1 key=C meter=4/4\n",
         "Pf.R: <pizz> C5/4 <breath> D5 <staff=Pf.L> C3/2\n",
         "Pf.L: R\n",
@@ -336,7 +336,7 @@ fn groups_nest_as_staff_groups() {
 #[test]
 fn transposing_staves_are_written_unless_concert_is_asked() {
     let text = concat!(
-        "breve 0.2\ninstrument Cl name=\"Clarinet\" clef=treble sounds=-M2\n",
+        "breve 0.3\ninstrument Cl name=\"Clarinet\" clef=treble sounds=-M2\n",
         "bar 1 key=Bb meter=4/4\nCl: Bb4/2 Eb5\n",
         "bar 2 key=C#\nCl: E#4/1\n",
     );
@@ -469,7 +469,7 @@ fn a_fragment_draws_what_its_edges_cut_open() {
 #[test]
 fn names_and_page_heads() {
     let mei = written(
-        "breve 0.2\ntitle \"T\"\ncomposer \"C\"\n\ninstrument Vn name=\"Violin\" abbr=\"Vln.\" clef=treble\ninstrument Pf name=\"Piano\" abbr=\"Pno.\" staves=R,L clef=treble,bass\ninstrument Vc name=\"Cello\" clef=bass\n\nbar 1 key=C meter=4/4\nVn: C5/1\nPf.R: C5/1\nPf.L: C3/1\nVc: C3/1\n",
+        "breve 0.3\ntitle \"T\"\ncomposer \"C\"\n\ninstrument Vn name=\"Violin\" abbr=\"Vln.\" clef=treble\ninstrument Pf name=\"Piano\" abbr=\"Pno.\" staves=R,L clef=treble,bass\ninstrument Vc name=\"Cello\" clef=bass\n\nbar 1 key=C meter=4/4\nVn: C5/1\nPf.R: C5/1\nPf.L: C3/1\nVc: C3/1\n",
     );
     assert!(mei.contains("<labelAbbr xml:id=\"labelabbr-1\">Vln.</labelAbbr>"));
     assert!(mei.contains("<labelAbbr xml:id=\"labelabbr-grp-2\">Pno.</labelAbbr>"));
@@ -528,7 +528,7 @@ fn part_mei(text: &str) -> String {
 
 fn rests(bars: &[&str]) -> String {
     let mut text = String::from(
-        "breve 0.2\ntitle \"Suite\"\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\n",
+        "breve 0.3\ntitle \"Suite\"\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\n",
     );
     for (k, b) in bars.iter().enumerate() {
         let (head, vn) = b.split_once('|').unwrap_or(("", b));
@@ -587,7 +587,7 @@ fn a_part_names_its_instrument_in_the_page_heads() {
 
 #[test]
 fn a_tempo_is_written_out() {
-    let score = breve::parse("breve 0.2\n\ninstrument Vn name=\"Violin\"\n\nbar 1 key=C meter=4/4\ntempo: @1 tempo=96\nVn: C5/1\n\nbar 2\ntempo: @1 tempo=60 \"Adagio\"\nVn: C5/1\n").unwrap();
+    let score = breve::parse("breve 0.3\n\ninstrument Vn name=\"Violin\"\n\nbar 1 key=C meter=4/4\ntempo: @1 tempo=96\nVn: C5/1\n\nbar 2\ntempo: @1 tempo=60 \"Adagio\"\nVn: C5/1\n").unwrap();
     let mei = breve::mei::write(&score);
     assert!(mei.contains("\u{E1D5}</rend> = 96</tempo>"), "{mei}");
     assert!(mei.contains(">Adagio <rend"), "{mei}");
@@ -626,7 +626,7 @@ fn breaks_become_sb_and_pb() {
 fn tempo_line_fermatas_sit_on_their_notes() {
     let doc = mei::write(
         &parse(
-            "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\n\
+            "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\n\
              bar 1 key=C meter=4/4\ntempo: @4 !ferm\nVn: C5/2. D5/4\nVc: C3/1\n",
         )
         .unwrap(),
@@ -655,5 +655,43 @@ fn tempo_line_fermatas_sit_on_their_notes() {
     assert!(
         fermatas.iter().all(|f| f.contains("vo=\"1\"")),
         "lifted off the note: {fermatas:?}"
+    );
+}
+
+#[test]
+fn a_slur_across_staves_curves_toward_its_voice_s_staff() {
+    let doc = written(
+        "breve 0.3\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\nbar 1 key=C meter=4/4\n\
+         Pf.R: (C5/8 A4 <staff=Pf.L> E4 C4) <staff=Pf.R> C5/2\n\
+         Pf.L: (C3/8 E3 <staff=Pf.R> G4 C5) <staff=Pf.L> (C3/8 E3 G3 C4)\n",
+    );
+    let slurs: Vec<&str> = doc
+        .split("<slur ")
+        .skip(1)
+        .map(|s| &s[..s.find("/>").unwrap()])
+        .collect();
+    assert_eq!(slurs.len(), 3, "{doc}");
+    assert!(slurs[0].contains(r#"curvedir="above""#), "{}", slurs[0]);
+    assert!(slurs[1].contains(r#"curvedir="below""#), "{}", slurs[1]);
+    assert!(
+        !slurs[2].contains("curvedir"),
+        "a slur on one staff is left to the engraver: {}",
+        slurs[2]
+    );
+}
+
+#[test]
+fn a_placed_slur_and_hairpin_take_their_side() {
+    let doc = written(
+        "breve 0.3\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=C meter=4/4\n\
+         Vn: ^cresc( _(C5/4 D5 cresc) E5) (F5\n\nbar 2\nVn: G5/1)\n",
+    );
+    assert!(has(&doc, r#"<hairpin form="cres" place="above""#), "{doc}");
+    assert!(has(&doc, r#"curvedir="below""#), "{doc}");
+    let slurs = doc.matches("<slur ").count();
+    assert_eq!(
+        doc.matches("curvedir").count(),
+        1,
+        "{slurs} slurs, one placed"
     );
 }

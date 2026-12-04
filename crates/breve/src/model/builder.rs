@@ -5,8 +5,8 @@ use std::fmt;
 use super::{
     Anchor, Bar, BarForm, ChordItem, Clef, Connector, Dynamic, Event, EventId, EventKind, Fraction,
     GraceGroup, Group, GroupLevel, Header, Instrument, Interval, Key, Location, Lyric, Mark,
-    Marker, Meter, Movement, Score, Span, SpanKind, SpanLine, Staff, StaffId, TempoItem, Text,
-    Tremolo, Tuplet, Voice, VoiceItem,
+    Marker, Meter, Movement, Placement, Score, Span, SpanKind, SpanLine, Staff, StaffId, TempoItem,
+    Text, Tremolo, Tuplet, Voice, VoiceItem,
 };
 
 #[derive(Clone, PartialEq, Eq, Debug)]
@@ -38,6 +38,8 @@ pub enum BuildError {
     UnknownBar(usize),
     UnknownSpan,
     SpanAlreadyClosed,
+    /// A side given to a span other than a slur or hairpin.
+    PlacedSpan,
     /// `tied_in` on a rest, or on an event that is not its voice's first.
     NotFirstEvent,
     /// [`Anchor::Before`] used as an end.
@@ -84,6 +86,7 @@ impl fmt::Display for BuildError {
             BuildError::UnknownBar(b) => write!(f, "no bar at index {b}"),
             BuildError::UnknownSpan => f.write_str("no such span"),
             BuildError::SpanAlreadyClosed => f.write_str("the span is already closed"),
+            BuildError::PlacedSpan => f.write_str("only a slur or hairpin takes a side"),
             BuildError::NotFirstEvent => {
                 f.write_str("only a voice's first note or chord can be tied from before")
             }
@@ -726,8 +729,19 @@ impl ScoreBuilder {
             kind,
             start,
             end: None,
+            place: None,
         });
         Ok(SpanRef(self.spans.len() - 1))
+    }
+
+    /// Puts an open span on one side of the staff: slurs and hairpins only.
+    pub fn place_span(&mut self, span: SpanRef, place: Placement) -> Result<(), BuildError> {
+        let span = self.spans.get_mut(span.0).ok_or(BuildError::UnknownSpan)?;
+        if !matches!(span.kind, SpanKind::Slur | SpanKind::Cresc | SpanKind::Dim) {
+            return Err(BuildError::PlacedSpan);
+        }
+        span.place = Some(place);
+        Ok(())
     }
 
     pub fn close_span(&mut self, span: SpanRef, end: Anchor) -> Result<(), BuildError> {

@@ -1,5 +1,5 @@
 % report: 4 × octave shift other than 8 (bar 1 on MusicXMLPart)
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

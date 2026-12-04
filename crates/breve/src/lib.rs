@@ -1,6 +1,7 @@
 //! Parser, model and converters for the Breve music notation.
 
 mod beam;
+mod copy;
 pub mod edit;
 pub mod export;
 pub mod import;
@@ -12,7 +13,12 @@ pub mod musicxml;
 pub mod parse;
 mod part;
 pub mod print;
+pub mod quantise;
+mod rebuild;
+pub mod scale;
 pub mod spell;
+pub mod transpose;
+mod upgrade;
 pub mod validate;
 mod xml;
 
@@ -20,11 +26,12 @@ pub use parse::{ErrorKind, ParseError, parse};
 pub use part::{PartError, part};
 pub use print::{PrintError, print, print_bars, print_header, print_range, print_staves};
 pub use spell::{BarContext, SpellError, SpellKind, spell};
+pub use upgrade::upgrade;
 pub use validate::{Problem, ProblemKind, validate};
 
 /// The version of the Breve language this library implements.
 pub fn language_version() -> &'static str {
-    "0.2"
+    "0.3"
 }
 
 #[cfg(test)]
@@ -33,6 +40,6 @@ mod tests {
 
     #[test]
     fn implements_spec_version() {
-        assert_eq!(language_version(), "0.2");
+        assert_eq!(language_version(), "0.3");
     }
 }

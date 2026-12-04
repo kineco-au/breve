@@ -4,7 +4,7 @@
 
 Edit a Breve file a few bars at a time: replace a range of bars, insert bars, delete them, or replace the header. The rules (what each edit may change, spans and ties crossing the bars written, and what is refused) are the library's, in docs/edit.md.
 
-The content (Breve bars as a fragment, or for `header` the header alone) comes from standard input, or from --content FILE. It is numbered as the bars it writes: `bar 9` for a replace of bar 9, and for an insert after bar 12, `bar 13`.
+The content (Breve bars as a fragment, or for `header` the header alone) comes from standard input, or from --content FILE. It is numbered as the bars it writes, `bar 9` for a replace of bar 9 and `bar 13` for an insert after bar 12; content numbered for other bars, as `breve bars` printed them, is renumbered so.
 
 The file is rewritten in place, in canonical form, unless -o names another file, or `-` for standard output. A refused edit changes nothing: its errors are printed as `breve check` prints them, with the line and column in the content.
 

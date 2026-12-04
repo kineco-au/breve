@@ -1,7 +1,7 @@
 % report: 10 × technical (bars 1, 2, 5 on P1); 8 × accidental-mark (bars 1, 2 on P1); 1 × percussion clef (bar 2 on P1); 1 × unpitched note, read as a rest (bar 2 on P1); 1 × key without fifths (bar 7 on P1); 1 × key change inside a measure (bar 7 on P1); 2 × a voice's bar Breve cannot spell, read as a whole-bar rest (bars 3, 4 on P1); 8 layout elements not kept
 % break: system before bar 3
 % break: system before bar 6
-breve 0.2
+breve 0.3
 
 instrument P1 name="P1" clef=treble
 

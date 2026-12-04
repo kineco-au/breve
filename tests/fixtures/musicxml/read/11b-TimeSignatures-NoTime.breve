@@ -1,5 +1,5 @@
 % report: nothing was dropped
-breve 0.2
+breve 0.3
 
 instrument P1 name="P1" staves=R,L clef=treble,bass
 

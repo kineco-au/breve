@@ -44,7 +44,10 @@ impl Printer<'_> {
                     }
                     let first = inner
                         .iter()
-                        .position(|t| t.trim_start_matches(['(', '.', '~']).starts_with(is_event))
+                        .position(|t| {
+                            t.trim_start_matches(['(', '.', '~', '^', '_'])
+                                .starts_with(is_event)
+                        })
                         .expect("a grace group has an event");
                     let core = inner.split_off(first);
                     tokens.extend(inner);
@@ -81,15 +84,16 @@ impl Printer<'_> {
         if in_grace && (marked || (bare && before)) {
             return Err(PrintError::GraceMarking(id));
         }
-        if let Some(d) = event
-            .reminder
-            .or_else(|| self.context.dynamics.get(&id).copied())
-        {
+        if let Some(d) = event.reminder {
             tokens.push(format!("...<{}>", d.name()));
+        } else if let Some(d) = self.context.dynamics.get(&id) {
+            let dots = if self.plain { "" } else { "..." };
+            tokens.push(format!("{dots}<{}>", d.name()));
         }
-        for &(kind, continued) in opens.iter().filter(|(k, _)| *k != SpanKind::Slur) {
+        for &(kind, continued, place) in opens.iter().filter(|o| o.0 != SpanKind::Slur) {
             let name = kind.name().expect("not a slur");
-            tokens.push(format!("{}{name}(", if continued { "..." } else { "" }));
+            let dots = if continued { "..." } else { "" };
+            tokens.push(format!("{dots}{}{name}(", side(place)));
         }
         if let Some(d) = event.dynamic {
             tokens.push(format!("<{}>", d.name()));
@@ -98,8 +102,12 @@ impl Printer<'_> {
             tokens.push(text_token(text));
         }
         let mut token = String::new();
-        for &(_, continued) in opens.iter().filter(|(k, _)| *k == SpanKind::Slur) {
-            token.push_str(if continued { "...(" } else { "(" });
+        for &(_, continued, place) in opens.iter().filter(|o| o.0 == SpanKind::Slur) {
+            if continued {
+                token.push_str("...");
+            }
+            token.push_str(side(place));
+            token.push('(');
         }
         if self.tied_in.contains(&id) {
             token.push('~');
@@ -193,4 +201,13 @@ pub(crate) fn text_token(text: &Text) -> String {
         None => "",
     };
     format!("{sign}{}", quote(&text.text))
+}
+
+/// `^` or `_` before a placed slur or hairpin.
+pub(crate) fn side(place: Option<Placement>) -> &'static str {
+    match place {
+        Some(Placement::Above) => "^",
+        Some(Placement::Below) => "_",
+        None => "",
+    }
 }

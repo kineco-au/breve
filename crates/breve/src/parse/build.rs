@@ -9,8 +9,8 @@ use super::syntax::{
 use super::{ErrorKind, ParseError};
 use crate::model::{
     Anchor, BarForm, BeatScope, BuildError, ChordItem, Clef, Connector, Duration, Dynamic, EventId,
-    EventKind, EventSpec, Fraction, Header, Key, Lyric, Mark, Marker, Meter, Score, ScoreBuilder,
-    SpanKind, SpanLine, SpanRef, StaffId, Technique, Text,
+    EventKind, EventSpec, Fraction, Header, Key, Lyric, Mark, Marker, Meter, Placement, Score,
+    ScoreBuilder, SpanKind, SpanLine, SpanRef, StaffId, Technique, Text,
 };
 use crate::spell::{BarContext, SpellKind, spell};
 use crate::validate::{BeatLine, Problem, Site};
@@ -75,7 +75,7 @@ impl Source {
 struct VoiceState {
     last: Option<EventId>,
     /// Opened on a note line, waiting for the event they start at.
-    pending: Vec<(SpanKind, usize, usize)>,
+    pending: Vec<(SpanKind, Option<Placement>, usize, usize)>,
     open: Vec<(&'static str, SpanRef)>,
 }
 
@@ -545,12 +545,12 @@ impl Build {
                     ctx.dynamic = Some((*d, item.col));
                 }
                 ItemKind::Text(t) => ctx.texts.push((t.clone(), item.col)),
-                ItemKind::Open(kind) => self
+                ItemKind::Open(kind, place) => self
                     .voices
                     .entry((ctx.staff, ctx.voice))
                     .or_default()
                     .pending
-                    .push((*kind, ctx.line, item.col)),
+                    .push((*kind, *place, ctx.line, item.col)),
                 ItemKind::Reminder(d) => {
                     self.continuation(line, col)?;
                     let state = self.voices.entry((ctx.staff, ctx.voice)).or_default();
@@ -559,7 +559,7 @@ impl Build {
                     }
                     ctx.reminder = Some(*d);
                 }
-                ItemKind::Continued(kind) => {
+                ItemKind::Continued(kind, place) => {
                     self.continuation(line, col)?;
                     let state = self.voices.entry((ctx.staff, ctx.voice)).or_default();
                     if state.last.is_some() {
@@ -570,6 +570,9 @@ impl Build {
                         voice: ctx.voice,
                     });
                     let span = self.builder.open_span(*kind, anchor).map_err(at)?;
+                    if let Some(place) = place {
+                        self.builder.place_span(span, *place).map_err(at)?;
+                    }
                     self.source.spans.insert((span.index(), false), (line, col));
                     self.voices
                         .entry((ctx.staff, ctx.voice))
@@ -771,11 +774,15 @@ impl Build {
             }
             let state = self.voices.entry((ctx.staff, ctx.voice)).or_default();
             state.last = Some(id);
-            for (kind, line, col) in std::mem::take(&mut state.pending) {
+            for (kind, place, line, col) in std::mem::take(&mut state.pending) {
+                let at = |err| error(line, col, ErrorKind::Build(err));
                 let span = self
                     .builder
                     .open_span(kind, Anchor::Event(id))
-                    .map_err(|err| error(line, col, ErrorKind::Build(err)))?;
+                    .map_err(at)?;
+                if let Some(place) = place {
+                    self.builder.place_span(span, place).map_err(at)?;
+                }
                 self.source.spans.insert((span.index(), false), (line, col));
                 self.voices
                     .entry((ctx.staff, ctx.voice))
@@ -847,8 +854,11 @@ impl Build {
                         .builder
                         .voice_dynamic(staff, label.voice, offset, *d)
                         .map_err(at)?,
-                    DynItem::Open(kind) => {
+                    DynItem::Open(kind, place) => {
                         let span = self.builder.open_span(*kind, anchor).map_err(at)?;
+                        if let Some(place) = place {
+                            self.builder.place_span(span, *place).map_err(at)?;
+                        }
                         self.source
                             .spans
                             .insert((span.index(), false), (line, *col));
@@ -857,13 +867,16 @@ impl Build {
                             .or_default()
                             .push((span_key(*kind), span));
                     }
-                    DynItem::Continued(kind) => {
+                    DynItem::Continued(kind, place) => {
                         self.continued_beat(line, *col, offset)?;
                         let before = Anchor::Before(SpanLine::Dyn {
                             staff,
                             voice: label.voice,
                         });
                         let span = self.builder.open_span(*kind, before).map_err(at)?;
+                        if let Some(place) = place {
+                            self.builder.place_span(span, *place).map_err(at)?;
+                        }
                         self.source
                             .spans
                             .insert((span.index(), false), (line, *col));
@@ -986,8 +999,8 @@ impl Build {
             .values()
             .flat_map(|v| v.pending.iter().copied())
             .collect();
-        pending.sort_by_key(|&(_, line, col)| (line, col));
-        for (kind, line, col) in pending {
+        pending.sort_by_key(|&(_, _, line, col)| (line, col));
+        for (kind, _, line, col) in pending {
             self.fail(line, col, ErrorKind::SpanNeverStarted(span_key(kind)));
         }
     }

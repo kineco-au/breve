@@ -14,7 +14,7 @@ builder in `crate::xml` (writing) and use `roxmltree` (reading).
 | Instrument | One `score-part` and `part`: `part-name` the `name=`, `part-abbreviation` the `abbr=`, else the short name |
 | `staves=R,L` | One part with `staves`, `part-symbol brace`, `clef number=`; every note carries `staff` |
 | `group`, `subgroup` | `part-group` start and stop, numbers 1 and 2, `group-symbol` `bracket` and `square`, `group-barline yes` |
-| `sounds=` | Notes and keys at written pitch (the MEI writer's transposed copy); `transpose` with `diatonic`, `chromatic`, `octave-change` |
+| `sounds=` | Notes and keys at written pitch (a copy moved by `breve::transpose`'s walk, [`transpose.md`](transpose.md)); `transpose` with `diatonic`, `chromatic`, `octave-change` |
 | Divisions | One value per score: the least that makes every length and position a whole number per quarter |
 | Bar | `measure number=`; `bar 0` with `len=` is `implicit="yes"`; `attributes` in the first measure and where key or meter change |
 | Voice *v* of staff *s* | MusicXML voice `(s − 1) × 4 + v` (`100 s + v` above 4), one after another with `backup` |

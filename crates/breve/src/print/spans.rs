@@ -3,7 +3,9 @@
 use std::collections::HashMap;
 use std::ops::Range;
 
-use crate::model::{Anchor, BeatScope, EventId, Fraction, Score, SpanKind, SpanLine, StaffId};
+use crate::model::{
+    Anchor, BeatScope, EventId, Fraction, Placement, Score, Span, SpanKind, SpanLine, StaffId,
+};
 
 /// A beat-positioned line a span is written on.
 #[derive(Clone, Copy, PartialEq, Eq, Hash, Debug)]
@@ -12,8 +14,9 @@ pub(crate) enum BeatTarget {
     Dyn(StaffId, u8),
 }
 
-/// A span open: its kind, and whether it continues from before (`...`).
-pub(crate) type Open = (SpanKind, bool);
+/// A span open: its kind, whether it continues from before (`...`), and its
+/// side when written (`^`, `_`).
+pub(crate) type Open = (SpanKind, bool, Option<Placement>);
 
 #[derive(Default)]
 pub(crate) struct Spans {
@@ -56,18 +59,21 @@ impl Spans {
                 continue;
             }
             match start {
-                Place::Inside => out.open(span.start, (span.kind, false)),
+                Place::Inside => out.open(span.start, (span.kind, false, span.place)),
                 _ => match line(score, span.start) {
                     SpanLine::Notes { staff, voice } => {
                         let Some(&first) = first_in_range.get(&(staff, voice)) else {
                             continue;
                         };
-                        out.before.entry(first).or_default().push((span.kind, true));
+                        out.before
+                            .entry(first)
+                            .or_default()
+                            .push((span.kind, true, span.place));
                     }
                     SpanLine::Dyn { staff, voice } => {
-                        out.at_start(range.start, BeatTarget::Dyn(staff, voice), span.kind)
+                        out.at_start(range.start, BeatTarget::Dyn(staff, voice), span)
                     }
-                    SpanLine::Tempo => out.at_start(range.start, BeatTarget::Tempo, span.kind),
+                    SpanLine::Tempo => out.at_start(range.start, BeatTarget::Tempo, span),
                 },
             }
             if let (Place::Inside, Some(anchor)) = (end, span.end) {
@@ -90,11 +96,11 @@ impl Spans {
         }
     }
 
-    fn at_start(&mut self, bar: usize, target: BeatTarget, kind: SpanKind) {
+    fn at_start(&mut self, bar: usize, target: BeatTarget, span: &Span) {
         self.beat_open
             .entry((bar, target, Fraction::ZERO))
             .or_default()
-            .push((kind, true));
+            .push((span.kind, true, span.place));
     }
 
     fn close(&mut self, anchor: Anchor, kind: SpanKind) {
@@ -112,7 +118,7 @@ impl Spans {
     /// Continued opens first, then span-table order.
     fn sort(&mut self) {
         for opens in self.before.values_mut().chain(self.beat_open.values_mut()) {
-            opens.sort_by_key(|&(kind, continued)| (!continued, kind.rank()));
+            opens.sort_by_key(|&(kind, continued, _)| (!continued, kind.rank()));
         }
         for closes in self.after.values_mut().chain(self.beat_close.values_mut()) {
             closes.sort_by_key(|kind| kind.rank());

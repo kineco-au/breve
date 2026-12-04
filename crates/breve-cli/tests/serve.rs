@@ -115,7 +115,7 @@ fn a_score_is_served_saved_and_drawn() {
             .contains("\"Edited\"")
     );
 
-    let (status, errors) = request(port, "POST", "/save", "breve 0.2\nbar 1\nVn: Q9\n");
+    let (status, errors) = request(port, "POST", "/save", "breve 0.3\nbar 1\nVn: Q9\n");
     assert_eq!(status, 422, "{errors}");
     assert!(
         std::fs::read_to_string(&file)

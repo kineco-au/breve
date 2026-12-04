@@ -71,6 +71,12 @@ beams from the meter (story 045, `crates/breve/src/beam.rs`), using story
 6. Clef and staff changes do not break a beam; a beam across staves is drawn
    by Verovio.
 
+A slur whose ends are drawn on different staves (`<staff=…>`) carries
+`curvedir`, toward the staff its voice belongs to: `below` for a left hand
+reaching into the right, `above` for the reverse. Left to itself, Verovio
+draws such a slur across the beam, or above the upper staff where it reads
+as a second tie.
+
 The MusicXML writer does not write beams; programs that read MusicXML beam
 on their own.
 

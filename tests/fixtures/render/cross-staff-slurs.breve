@@ -1,0 +1,23 @@
+breve 0.3
+title "Cross-staff slurs"
+
+instrument Piano name="Piano" staves=R,L clef=treble,bass
+
+bar 1 key=Ab meter=3/2
+Piano.R: (F4/8 Ab4 Db5/8. F5/16) F5/8 F4 Eb5 F4 Db5 F4 C5 F4
+Piano.L v1: (Ab3/8 Db4 <staff=Piano.R> F4/8. Ab4/16) Ab4/8 Ab3 G4 Ab3 F4 Ab3 Eb4 Ab3
+Piano.L v2: Db3/1 r/2
+
+bar 2
+Piano.R: Bb4/2 r (Bb4/4 G4/8 Eb4)
+Piano.L v1: Ab3/8 Db4 <staff=Piano.R> Fb4/8. Ab4/16 (Ab4/8 Fb4 <staff=Piano.L> Db4 Ab3) G3 Bb3 s/4
+Piano.L v2: Db3/1 [Db3 Eb3]/2
+
+bar 3
+Piano.R: C5/2 Bb4~ Bb4/4 C5
+Piano.L v1: (Ab3/8 C4 <staff=Piano.R> Eb4 Ab4) <staff=Piano.L> (Ab3 Bb3 <staff=Piano.R> Db4/8. Eb4/16) (Eb4/8 Db4 <staff=Piano.L> G3 Eb3)
+Piano.L v2: Eb3/2 Ab2/1
+
+bar 4
+Piano.R: (C5/8 Ab4 <staff=Piano.L> Eb4 C4) <staff=Piano.R> C5/2 r/2
+Piano.L: Ab2/1.

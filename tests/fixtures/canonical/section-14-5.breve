@@ -1,0 +1,3 @@
+bar 1 key=Ab meter=3/2
+Pf.R: Ab4/2 ^cresc( ^(G4/4 Ab4 cresc) ^dim( C5/4. Bb4/8) dim)
+Pf.L: (D3/8 Ab3 <staff=Pf.R> Cb4 D4) <staff=Pf.L> (Db3 Ab3 <staff=Pf.R> Bb3 Db4) <staff=Pf.L> (Db3 G3 <staff=Pf.R> Db4 Eb4)

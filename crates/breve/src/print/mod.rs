@@ -166,6 +166,8 @@ pub(crate) struct Printer<'a> {
     /// Each voice's technique and mute reminders, for its first line; taken
     /// when used.
     techniques: std::cell::RefCell<std::collections::HashMap<(StaffId, u8), Vec<&'static str>>>,
+    /// What is in force is stated as markings, not `...` reminders.
+    plain: bool,
 }
 
 /// What a range inherits from the bars before it in its movement.
@@ -201,6 +203,7 @@ impl<'a> Printer<'a> {
             clefs,
             context,
             techniques: std::cell::RefCell::new(techniques),
+            plain: false,
         }
     }
 
@@ -600,38 +603,22 @@ fn printable(ext: &Extension) -> bool {
         })
 }
 
-/// The dynamic, tempo and techniques in force where `range` starts, from the
-/// bars before it in its movement, as reminders.
-#[allow(clippy::type_complexity)]
-fn context(
-    score: &Score,
-    range: &Range<usize>,
-) -> (
-    Context,
-    std::collections::HashMap<(StaffId, u8), Vec<&'static str>>,
-) {
+/// What is in force after some bars of a movement: the tempo, each voice's
+/// dynamic, and whether it is pizzicato or muted.
+#[derive(Clone, Default, Debug)]
+pub(crate) struct InForce {
+    pub tempo: Option<u32>,
+    pub levels: std::collections::HashMap<(StaffId, u8), crate::model::Dynamic>,
+    pub pizz: std::collections::HashMap<(StaffId, u8), bool>,
+    pub muted: std::collections::HashMap<(StaffId, u8), bool>,
+}
+
+/// What `bars`, the start of a movement, leave in force.
+pub(crate) fn in_force(score: &Score, bars: Range<usize>) -> InForce {
     use crate::model::{Dynamic, Technique};
-    use std::collections::HashMap;
-    let mut out = Context::default();
-    let mut techniques = HashMap::new();
-    let first = score.movement_of(range.start).map_or(0, |m| m.bars.start);
-    if range.start <= first || range.is_empty() {
-        return (out, techniques);
-    }
+    let mut out = InForce::default();
     let timing = score.timing();
-    let mut levels: HashMap<(StaffId, u8), Dynamic> = HashMap::new();
-    let mut pizz: HashMap<(StaffId, u8), bool> = HashMap::new();
-    let mut muted: HashMap<(StaffId, u8), bool> = HashMap::new();
-    let set = |levels: &mut HashMap<(StaffId, u8), Dynamic>, key, d: Dynamic| match d {
-        Dynamic::Fp => {
-            levels.insert(key, Dynamic::P);
-        }
-        Dynamic::Sf | Dynamic::Sfz | Dynamic::Fz | Dynamic::Rfz => {}
-        d => {
-            levels.insert(key, d);
-        }
-    };
-    for bar in &score.bars()[first..range.start] {
+    for bar in &score.bars()[bars] {
         for (_, item) in &bar.tempo {
             if let TempoItem::Tempo(n) | TempoItem::Reminder(n) = item {
                 out.tempo = Some(*n);
@@ -652,23 +639,75 @@ fn context(
                 .collect();
             points.sort_by_key(|(o, _)| *o);
             for (_, d) in points {
-                set(&mut levels, key, d);
+                match d {
+                    Dynamic::Fp => {
+                        out.levels.insert(key, Dynamic::P);
+                    }
+                    Dynamic::Sf | Dynamic::Sfz | Dynamic::Fz | Dynamic::Rfz => {}
+                    d => {
+                        out.levels.insert(key, d);
+                    }
+                }
             }
             let mut markers = Vec::new();
             markers_of(&voice.items, &mut markers);
             for m in markers {
                 match m {
                     Marker::Technique(t) => {
-                        pizz.insert(key, t == Technique::Pizz);
+                        out.pizz.insert(key, t == Technique::Pizz);
                     }
                     Marker::Mute(on) => {
-                        muted.insert(key, on);
+                        out.muted.insert(key, on);
                     }
                     _ => {}
                 }
             }
         }
     }
+    out
+}
+
+/// The index of the first bar of the movement holding bar `index`.
+pub(crate) fn movement_start(score: &Score, index: usize) -> usize {
+    score.movement_of(index).map_or(0, |m| m.bars.start)
+}
+
+/// The dynamic, tempo and techniques in force where `range` starts, from the
+/// bars before it in its movement, as reminders.
+#[allow(clippy::type_complexity)]
+fn context(
+    score: &Score,
+    range: &Range<usize>,
+) -> (
+    Context,
+    std::collections::HashMap<(StaffId, u8), Vec<&'static str>>,
+) {
+    let first = movement_start(score, range.start);
+    if range.start <= first || range.is_empty() {
+        return Default::default();
+    }
+    reminders(score, range, in_force(score, first..range.start))
+}
+
+/// `state` as reminders at the start of `range`.
+#[allow(clippy::type_complexity)]
+fn reminders(
+    score: &Score,
+    range: &Range<usize>,
+    state: InForce,
+) -> (
+    Context,
+    std::collections::HashMap<(StaffId, u8), Vec<&'static str>>,
+) {
+    let mut out = Context {
+        tempo: state.tempo,
+        ..Context::default()
+    };
+    let mut techniques = std::collections::HashMap::new();
+    if range.is_empty() {
+        return (out, techniques);
+    }
+    let timing = score.timing();
     let start = &score.bars()[range.start];
     if start
         .tempo
@@ -685,14 +724,14 @@ fn context(
                 continue;
             }
             let mut reminders = Vec::new();
-            if pizz.get(&key) == Some(&true) {
+            if state.pizz.get(&key) == Some(&true) {
                 reminders.push("<pizz>");
             }
-            if muted.get(&key) == Some(&true) {
+            if state.muted.get(&key) == Some(&true) {
                 reminders.push("<mute=on>");
             }
             techniques.insert(key, reminders);
-            let Some(&level) = levels.get(&key) else {
+            let Some(&level) = state.levels.get(&key) else {
                 continue;
             };
             // The voice's very first event, whatever it is: a reminder comes
@@ -709,6 +748,23 @@ fn context(
         }
     }
     (out, techniques)
+}
+
+/// Bars `range` as content to write elsewhere: `state` and `clefs` are
+/// stated at its start as markings, not reminders.
+pub(crate) fn print_excerpt(
+    score: &Score,
+    range: Range<usize>,
+    state: InForce,
+    clefs: std::collections::HashMap<StaffId, Clef>,
+) -> Result<String, PrintError> {
+    let mut printer = Printer::new(score, range.clone(), true);
+    let (context, techniques) = reminders(score, &range, state);
+    printer.context = context;
+    printer.techniques = std::cell::RefCell::new(techniques);
+    printer.clefs = std::cell::RefCell::new(clefs);
+    printer.plain = true;
+    printer.run()
 }
 
 fn markers_of(items: &[VoiceItem], out: &mut Vec<Marker>) {

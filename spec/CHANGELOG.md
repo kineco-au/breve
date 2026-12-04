@@ -3,6 +3,13 @@
 Changes to the Breve language, newest first. Implementation changes are not
 listed here.
 
+## 0.3 — unreleased
+
+- A slur or hairpin takes a side with `^` or `_` before its opening, as text
+  does: `^(`, `_cresc(`, `^dim(`, and `...^cresc(` in a fragment. Unplaced, a
+  hairpin is below the staff and a slur away from its stems, or across two
+  staves toward its voice's staff (sections 14, 15 and appendix A).
+
 ## 0.2 — unreleased
 
 - Dynamics are written in angle brackets, like the changes of section 14:

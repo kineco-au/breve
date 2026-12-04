@@ -496,7 +496,7 @@ impl<'a> Writer<'a> {
 
     fn spans(&mut self) {
         let score = self.score;
-        let mut resolved: Vec<(SpanKind, Point, Point, bool, bool)> = score
+        let mut resolved: Vec<(SpanKind, Point, Point, bool, bool, Option<Placement>)> = score
             .spans()
             .iter()
             .filter_map(|s| {
@@ -506,16 +506,17 @@ impl<'a> Writer<'a> {
                     self.end_point(s.start, s.end)?,
                     matches!(s.start, Anchor::Before(_)),
                     s.end.is_none(),
+                    s.place,
                 ))
             })
             .collect();
-        resolved.sort_by_key(|(_, s, e, _, _)| (self.point_time(*s), self.point_time(*e)));
+        resolved.sort_by_key(|(_, s, e, ..)| (self.point_time(*s), self.point_time(*e)));
         // A measure is written staff by staff and voice by voice, not in time
         // order, so a number is reused in a measure only along one stream
         // (a voice, or a staff's beat-placed directions), where file order
         // is time order. Numbers are per element.
         let mut held: Vec<Holder> = Vec::new();
-        for (kind, start, end, continued, onward) in resolved {
+        for (kind, start, end, continued, onward, place) in resolved {
             let span = Holder {
                 part: self.part_of(self.point_staff(start)),
                 element: number_pool(kind),
@@ -536,7 +537,7 @@ impl<'a> Writer<'a> {
                 .find(|n| !held.iter().any(|h| h.number == *n && clashes(h)))
                 .unwrap_or(1);
             held.push(Holder { number, ..span });
-            self.span(kind, start, end, number, (continued, onward));
+            self.span(kind, start, end, number, (continued, onward), place);
         }
     }
 
@@ -550,11 +551,15 @@ impl<'a> Writer<'a> {
         end: Point,
         number: u8,
         (continued, onward): (bool, bool),
+        place: Option<Placement>,
     ) {
         let staff = self.staff_n(self.point_staff(start));
         match (kind, start, end) {
             (SpanKind::Slur, Point::Before(a), Point::After(b)) => {
-                let mut open = El::new("slur").attr("type", "start").attr("number", number);
+                let mut open = El::new("slur")
+                    .attr("type", "start")
+                    .attr("number", number)
+                    .attr_opt("placement", place.map(placement_word));
                 if continued {
                     open.set("id", self.mark_id("cont-span"));
                 }
@@ -602,7 +607,7 @@ impl<'a> Writer<'a> {
                         (
                             vec![El::new("wedge").attr("type", t).attr("number", number)],
                             vec![El::new("wedge").attr("type", "stop").attr("number", number)],
-                            "below",
+                            place.map_or("below", placement_word),
                         )
                     }
                     SpanKind::Ottava8va | SpanKind::Ottava8vb => {
@@ -2077,4 +2082,11 @@ pub(crate) fn tremolo_marks(tremolo: Tremolo, written: Option<Duration>) -> u32 
     };
     let own = written.map_or(4, |d| d.value().denominator().max(4));
     (v.denominator() / own).max(1).ilog2()
+}
+
+fn placement_word(p: Placement) -> &'static str {
+    match p {
+        Placement::Above => "above",
+        Placement::Below => "below",
+    }
 }

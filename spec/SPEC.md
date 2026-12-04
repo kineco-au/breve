@@ -1,6 +1,6 @@
 # Breve
 
-**Status:** draft 0.2, 2026-12-02. Everything here is changeable. Sections marked _Proposed_ are a first answer to a question that is still open; section 20 lists what is not specified at all. Appendix A is the formal grammar.
+**Status:** draft 0.3, 2026-12-04. Everything here is changeable. Sections marked _Proposed_ are a first answer to a question that is still open; section 20 lists what is not specified at all. Appendix A is the formal grammar.
 
 Breve is a plain-text notation for music, written and read a bar at a time. It is designed for agents and people to read and write fragments of a score: the content of an edit, the result of a query, the preview of a spoken command.
 
@@ -53,7 +53,7 @@ Consequences:
 _Proposed._ The header declares what the bar lines refer to. A fragment read from an existing score omits it.
 
 ```breve
-breve 0.2
+breve 0.3
 title "Sonatina"
 composer "A. Composer"
 
@@ -75,7 +75,7 @@ instrument Vc name="Cello"   clef=bass
 - `group` joins neighbouring instruments with a bracket, and `subgroup` joins instruments inside a group with a sub-bracket. They come after the instruments, list them in score order, and never overlap at one level. A multi-staff instrument's own staves get a brace without being grouped.
 
 ```breve
-breve 0.2
+breve 0.3
 
 instrument Fl name="Flute"      clef=treble
 instrument Ob name="Oboe"       clef=treble
@@ -90,7 +90,7 @@ subgroup Vn1 Vn2
 ```
 
 ```breve
-breve 0.2
+breve 0.3
 
 instrument Fl name="Flute"              clef=treble
 instrument Cl name="Clarinet in B♭"     clef=treble  sounds=-M2
@@ -107,7 +107,7 @@ Hn: F4/2 C4
 An `ext` line carries a setting that is not notation, such as the sound a part plays, so that it travels with the score. It names a namespace and a key, then its values.
 
 ```breve
-breve 0.2
+breve 0.3
 
 instrument Vn name="Violin" clef=treble
 instrument Pf name="Piano"  staves=R,L clef=treble,bass
@@ -147,7 +147,7 @@ Pf.L:    D3/2 B2
 A score in several movements starts each with a `movement` line, its number and an optional title. Bar numbers start again in each movement.
 
 ```breve
-breve 0.2
+breve 0.3
 title "Sonatina"
 
 instrument Vn name="Violin" clef=treble
@@ -206,7 +206,7 @@ The form of a piece is written on its bar lines, each feature as `name=value`:
 | `rehearsal=` | letters and digits | A boxed rehearsal mark at the bar's start |
 
 ```breve
-breve 0.2
+breve 0.3
 
 instrument Vn name="Violin" clef=treble
 
@@ -513,7 +513,8 @@ Vn: trem16{G4/2 B4/2} [G4 G5]/2!trem8
 - A span's name followed by `(` or `)`, with or without a space, is that span: `cresc (` is a crescendo. A `(` or `)` with no span name before it is a slur.
 - Slur parentheses may touch the notes they enclose or be spaced: `(F#5/8 E5 D5 C#5)`.
 - Pitches under an ottava are written at sounding pitch.
-- In a fragment, `...` before an open continues a span opened before the fragment: `...cresc(`, `...(F#5`. It is written before the voice's first event in the fragment, and its close is written as usual, or left out if the span runs past the fragment. On a `dyn:` or `tempo:` line it goes at `@1` of the first bar: `tempo: @1 ...rit( to=56`.
+- A slur or hairpin may be placed above or below the staff with `^` or `_` before its opening, as text is: `^(F#5/8 E5 D5)`, `_cresc(`, `^dim(`. Only the opening carries it; no other span takes one. Unplaced, a hairpin is drawn below the staff, and a slur on the side away from its notes' stems, or, when its notes are on two staves, curving toward the staff of its voice.
+- In a fragment, `...` before an open continues a span opened before the fragment: `...cresc(`, `...(F#5`, with its side after the dots: `...^cresc(`. It is written before the voice's first event in the fragment, and its close is written as usual, or left out if the span runs past the fragment. On a `dyn:` or `tempo:` line it goes at `@1` of the first bar: `tempo: @1 ...rit( to=56`.
 
 #### What is in force at a fragment's start
 
@@ -558,6 +559,14 @@ Vc: F4/2 G4
 ```breve
 bar 1 key=C meter=4/4
 Vc: <clef=bass> <pizz> C3/4 E3 G3 <breath> <arco> C4
+```
+
+A slur and hairpins placed above the right hand, where the left hand's notes cross into its staff, and a slur left to its default:
+
+```breve
+bar 1 key=Ab meter=3/2
+Pf.R: Ab4/2 ^cresc( ^(G4/4 Ab4 cresc) ^dim( C5/4. Bb4/8) dim)
+Pf.L: (D3/8 Ab3 <staff=Pf.R> Cb4 D4) <staff=Pf.L> (Db3 Ab3 <staff=Pf.R> Bb3 Db4) <staff=Pf.L> (Db3 G3 <staff=Pf.R> Db4 Eb4)
 ```
 
 ---
@@ -741,7 +750,7 @@ The Breve carried is a document like any other: a full score, or a fragment that
 ## 19. Complete example
 
 ```breve
-breve 0.2
+breve 0.3
 title "Example"
 
 instrument Vn name="Violin"  clef=treble
@@ -844,7 +853,7 @@ Every read prints Breve in one form only, so that output is deterministic and a 
 
 ### Tokens around an event
 
-- Attached forms are printed attached: `C5/4!stacc~`, `(F#5`, `C#5)`, `cresc(`, `cresc)`, `^"solo"`.
+- Attached forms are printed attached: `C5/4!stacc~`, `(F#5`, `^(F#5`, `C#5)`, `cresc(`, `_cresc(`, `cresc)`, `^"solo"`.
 - Clefs as `<clef=…>`, never the shorthand. A full score prints them in the header and in a line only where the clef changes; a fragment, and a range printed as one, starts each staff's first line with the clef in force.
 - Before an event, in order: a reminder (`...<f>`); span opens, continued (`...`) ones first, each in span-table order; then the dynamic; then text; then the slur opens touching the event, `...(` before `(`; then a leading `~` touching the event: `cresc( <p> (~F#5`.
 - After an event, in order: marks in mark-table order, then the connector, then a slur `)` touching the event, then span closes in span-table order.
@@ -868,7 +877,7 @@ Every read prints Breve in one form only, so that output is deterministic and a 
 Section 19's example in canonical form:
 
 ```
-breve 0.2
+breve 0.3
 title "Example"
 
 instrument Vn name="Violin" clef=treble
@@ -1001,19 +1010,20 @@ DynamicName   ::= 'pppp' | 'ppp' | 'pp' | 'p' | 'mp' | 'mf' | 'f' | 'ff' | 'fff'
                 | 'fp' | 'sf' | 'sfz' | 'fz' | 'rfz'
 Text          ::= ('^' | '_')? String
 SpanName      ::= 'cresc' | 'dim' | 'tr' | '8va' | '8vb' | 'ped'
-SpanOpen      ::= SpanName S? '('
+SpanOpen      ::= (Side S?)? SpanName S? '('    /* a Side only before 'cresc' or 'dim' */
+Side          ::= '^' | '_'
 SpanClose     ::= SpanName S? ')'
 Marker        ::= Dynamic | '<' MarkerBody '>'     /* sections 13 and 14; no spaces inside */
 MarkerBody    ::= 'clef=' Clef | Clef | 'pizz' | 'arco' | 'mute=on' | 'mute=off'
                 | 'breath' | 'caesura' | 'staff=' Name ('.' Name)?
-SlurOpen      ::= '('
+SlurOpen      ::= (Side S?)? '('
 SlurClose     ::= ')'
 ContinuedOpen ::= '...' S? (SpanOpen | SlurOpen)
 Reminder      ::= '...' S? Dynamic
 TieIn         ::= '~'                       /* with no event before it on the line */
 ```
 
-A `SpanOpen` or `SpanClose` is tried before a slur, so `cresc (` is a crescendo; `(` with no span name before it is a slur. A lowercase pitch has a letter, an optional accidental and a digit, which no lowercase word of a note line has, so `d4` is a note and `dim(` a span.
+A `^` or `_` followed by a string is text, and otherwise the side of the slur or hairpin it opens. A `SpanOpen` or `SpanClose` is tried before a slur, so `cresc (` is a crescendo; `(` with no span name before it is a slur. A lowercase pitch has a letter, an optional accidental and a digit, which no lowercase word of a note line has, so `d4` is a note and `dim(` a span.
 
 ### Beat-positioned lines (section 15)
 
@@ -1041,5 +1051,6 @@ DynLine       ::= StaffLabel S 'dyn' S? ':' (S? DynGroup (S DynGroup)*)?
 LyricsLine    ::= StaffLabel S 'lyrics' (S [1-9])? S? ':' (S? Syllable (S Syllable)*)?   /* section 6 */
 Syllable      ::= '_' | (String | [^ \t"]+) '-'?
 DynGroup      ::= Position (S? DynItem)*
-DynItem       ::= Dynamic | ('cresc' | 'dim') S? ('(' | ')') | '...' S? ('cresc' | 'dim') S? '('
+DynItem       ::= Dynamic | (Side S?)? ('cresc' | 'dim') S? '(' | ('cresc' | 'dim') S? ')'
+                | '...' S? (Side S?)? ('cresc' | 'dim') S? '('
 ```

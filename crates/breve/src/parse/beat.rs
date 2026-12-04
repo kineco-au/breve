@@ -233,6 +233,7 @@ pub(crate) fn dyn_line(c: &mut Cursor) -> Result<Vec<Group<DynItem>>, ParseError
         let col = c.col();
         if c.eat_str("...") {
             c.skip_ws();
+            let place = super::note::side(c);
             let kind = match c.take_while(|ch| ch.is_ascii_lowercase()).as_str() {
                 "cresc" => SpanKind::Cresc,
                 "dim" => SpanKind::Dim,
@@ -240,7 +241,7 @@ pub(crate) fn dyn_line(c: &mut Cursor) -> Result<Vec<Group<DynItem>>, ParseError
             };
             c.skip_ws();
             return if c.eat('(') {
-                Ok(DynItem::Continued(kind))
+                Ok(DynItem::Continued(kind, place))
             } else {
                 Err(continued_expected(c, col))
             };
@@ -255,18 +256,36 @@ pub(crate) fn dyn_line(c: &mut Cursor) -> Result<Vec<Group<DynItem>>, ParseError
                 )),
             };
         }
+        let place = super::note::side(c);
         let w = c.take_while(|ch| ch.is_ascii_lowercase());
+        let hairpin = match w.as_str() {
+            "cresc" => Some(SpanKind::Cresc),
+            "dim" => Some(SpanKind::Dim),
+            _ => None,
+        };
+        if let Some(kind) = hairpin {
+            let item = paren(c, DynItem::Open(kind, place), DynItem::Close(kind))?;
+            return match item {
+                DynItem::Close(_) if place.is_some() => Err(c.error_at(
+                    col,
+                    ErrorKind::Expected {
+                        expected: "a hairpin opening after '^' or '_'",
+                        found: format!("{w})"),
+                    },
+                )),
+                item => Ok(item),
+            };
+        }
+        if place.is_some() {
+            return Err(c.error_at(
+                col,
+                ErrorKind::Expected {
+                    expected: "a hairpin opening after '^' or '_'",
+                    found: w,
+                },
+            ));
+        }
         match w.as_str() {
-            "cresc" => paren(
-                c,
-                DynItem::Open(SpanKind::Cresc),
-                DynItem::Close(SpanKind::Cresc),
-            ),
-            "dim" => paren(
-                c,
-                DynItem::Open(SpanKind::Dim),
-                DynItem::Close(SpanKind::Dim),
-            ),
             _ if w.parse::<Dynamic>().is_ok() => Err(c.error_at(
                 col,
                 ErrorKind::BareDynamic {
@@ -292,6 +311,7 @@ pub(crate) fn dyn_line(c: &mut Cursor) -> Result<Vec<Group<DynItem>>, ParseError
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::model::Placement;
 
     fn f(n: i64, d: i64) -> Fraction {
         Fraction::new(n, d)
@@ -368,9 +388,15 @@ mod tests {
     fn dyn_lines() {
         let g = dyn_line(&mut Cursor::new("@1 <p> cresc(  @3 cresc) dim(", 1)).unwrap();
         assert!(matches!(g[0].items[0].0, DynItem::Dynamic(Dynamic::P)));
-        assert!(matches!(g[0].items[1].0, DynItem::Open(SpanKind::Cresc)));
+        assert!(matches!(
+            g[0].items[1].0,
+            DynItem::Open(SpanKind::Cresc, None)
+        ));
         assert!(matches!(g[1].items[0].0, DynItem::Close(SpanKind::Cresc)));
-        assert!(matches!(g[1].items[1].0, DynItem::Open(SpanKind::Dim)));
+        assert!(matches!(
+            g[1].items[1].0,
+            DynItem::Open(SpanKind::Dim, None)
+        ));
         assert!(dyn_line(&mut Cursor::new("@1 loud", 1)).is_err());
         assert!(dyn_line(&mut Cursor::new("@1 <loud>", 1)).is_err());
         assert!(matches!(
@@ -378,7 +404,10 @@ mod tests {
             ErrorKind::BareDynamic { ref write, .. } if write == "<p>"
         ));
         let g = dyn_line(&mut Cursor::new("@1 ...dim( <p>", 1)).unwrap();
-        assert!(matches!(g[0].items[0].0, DynItem::Continued(SpanKind::Dim)));
+        assert!(matches!(
+            g[0].items[0].0,
+            DynItem::Continued(SpanKind::Dim, None)
+        ));
         assert!(dyn_line(&mut Cursor::new("@1 ...dim)", 1)).is_err());
         let g = tempo(&mut Cursor::new("@1 ...rit( to=56 @3 rit)", 1)).unwrap();
         assert!(matches!(
@@ -390,5 +419,20 @@ mod tests {
             dyn_line(&mut Cursor::new("@1p", 1)).unwrap_err().kind,
             ErrorKind::NotSeparated
         ));
+    }
+
+    #[test]
+    fn a_side_before_a_dyn_line_hairpin() {
+        let g = dyn_line(&mut Cursor::new("@1 ^cresc( @3 cresc) _dim(", 1)).unwrap();
+        assert!(matches!(
+            g[0].items[0].0,
+            DynItem::Open(SpanKind::Cresc, Some(Placement::Above))
+        ));
+        assert!(matches!(
+            g[1].items[1].0,
+            DynItem::Open(SpanKind::Dim, Some(Placement::Below))
+        ));
+        assert!(dyn_line(&mut Cursor::new("@1 ^cresc)", 1)).is_err());
+        assert!(dyn_line(&mut Cursor::new("@1 ^<p>", 1)).is_err());
     }
 }

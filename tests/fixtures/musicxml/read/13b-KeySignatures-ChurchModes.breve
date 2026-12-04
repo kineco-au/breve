@@ -1,5 +1,5 @@
 % report: 7 × key change inside a measure (bars 1, 2, 3 on MusicXMLPart); 1 × phrygian mode; 1 × locrian mode
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

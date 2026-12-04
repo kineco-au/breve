@@ -1,13 +1,13 @@
 % report: 1 × dynamics (bar 85 on MusicXMLPart); 17 layout elements not kept
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" staves=R,L clef=treble,bass
 
 bar 84 key=C meter=6/8 barline=double
-MusicXMLPart.R v1: F4/8!stacc D4!stacc B3!stacc <clef=bass> (G3 F3/4)
+MusicXMLPart.R v1: F4/8!stacc D4!stacc B3!stacc <clef=bass> ^(G3 F3/4)
 MusicXMLPart.R v2: s/4. r/4 [B3 D4 F4]/8
-MusicXMLPart.L: r/8 G2!stacc G2!stacc (G2 A2/16 G2 F#2 G2)
+MusicXMLPart.L: r/8 G2!stacc G2!stacc _(G2 A2/16 G2 F#2 G2)
 
 bar 85
-MusicXMLPart.R: <clef=treble> E5/8!stacc C5!stacc G4!stacc (G4 E4/4)
+MusicXMLPart.R: <clef=treble> E5/8!stacc C5!stacc G4!stacc ^(G4 E4/4)
 MusicXMLPart.L: [C3 E3 G3 C4]/4 r/8 r/4 G3/8!stacc

@@ -210,7 +210,10 @@ struct NoteIn {
     tie_start: bool,
     tuplet_starts: Vec<(u8, Option<(u32, u32)>)>,
     tuplet_stops: usize,
-    slurs: Vec<(bool, u8)>,
+    /// Slur starts and stops, with a start's `placement`.
+    slurs: Vec<(bool, u8, Option<Placement>)>,
+    /// `<stem>` up (`true`) or down, which sets a slur's usual side.
+    stem_up: Option<bool>,
     marks: Vec<Mark>,
     gliss: Option<bool>,
     slide: Option<bool>,
@@ -390,6 +393,12 @@ struct Reader {
     onward_events: HashSet<(usize, &'static str)>,
     /// Spans closed by a direction marked `cont-`, by index in `spans`.
     onward_spans: HashSet<usize>,
+    /// Open slurs' sides as written, with their first note's stem and staff.
+    slur_sides: HashMap<(usize, u8), (Placement, Option<bool>, usize)>,
+    /// The sides kept, by index in `spans`: those unlike the usual one.
+    span_sides: HashMap<usize, Placement>,
+    /// Open hairpins written above, the side kept (below is the usual).
+    wedges_above: HashSet<(usize, u8)>,
     /// Spans continued from before a fragment, by where they start: voice,
     /// bar, position, kind, and whether on a `dyn:` line (whose hairpin may
     /// start where the voice's own does).
@@ -416,6 +425,15 @@ fn text_of(n: Node, name: &str) -> Option<String> {
 
 fn number_of<T: std::str::FromStr>(n: Node, name: &str) -> Option<T> {
     text_of(n, name).and_then(|t| t.parse().ok())
+}
+
+/// A `placement` attribute: above or below.
+fn placement(n: Node) -> Option<Placement> {
+    match n.attribute("placement") {
+        Some("above") => Some(Placement::Above),
+        Some("below") => Some(Placement::Below),
+        _ => None,
+    }
 }
 
 fn level(n: Node) -> u8 {
@@ -941,6 +959,11 @@ impl Reader {
             voice: text_of(n, "voice").unwrap_or_else(|| "1".into()),
             chord,
             grace,
+            stem_up: match text_of(n, "stem").as_deref() {
+                Some("up") => Some(true),
+                Some("down") => Some(false),
+                _ => None,
+            },
             ..NoteIn::default()
         };
         if let Some(p) = child(n, "pitch") {
@@ -1031,15 +1054,15 @@ impl Reader {
                 "slur" => match ty {
                     "stop" if c.attribute("id").is_some_and(|i| i.starts_with("cont-")) => {
                         out.onward.push("slur");
-                        out.slurs.push((false, level(c)))
+                        out.slurs.push((false, level(c), None))
                     }
                     "start" => {
                         if c.attribute("id").is_some_and(|i| i.starts_with("cont-")) {
                             out.continued.push(SpanKind::Slur);
                         }
-                        out.slurs.push((true, level(c)))
+                        out.slurs.push((true, level(c), placement(c)))
                     }
-                    "stop" => out.slurs.push((false, level(c))),
+                    "stop" => out.slurs.push((false, level(c), None)),
                     _ => {}
                 },
                 "tuplet" => match ty {
@@ -2346,6 +2369,11 @@ impl Reader {
                                         (p, "wedge", *n),
                                         (End::Beat(b, pos, Some(v)), kind),
                                     );
+                                    if d.placement == Some(Placement::Above) {
+                                        self.wedges_above.insert((p, *n));
+                                    } else {
+                                        self.wedges_above.remove(&(p, *n));
+                                    }
                                     if d.dyn_line {
                                         self.dyn_wedges.insert((p, *n));
                                     } else {
@@ -2357,6 +2385,8 @@ impl Reader {
                         }
                         "stop" => {
                             if let Some((start, kind)) = open.remove(&(p, "wedge", *n)) {
+                                let read = self.spans.len();
+                                let above = self.wedges_above.remove(&(p, *n));
                                 if self.dyn_wedges.remove(&(p, *n))
                                     && let End::Beat(sb, spos, Some(v)) = start
                                     && let Some(end) = self.beat_end(b, pos).or(Some((b, pos)))
@@ -2368,6 +2398,9 @@ impl Reader {
                                     ));
                                 } else {
                                     self.close(kind, start, b, pos, voice, &label);
+                                }
+                                if above && self.spans.len() > read {
+                                    self.span_sides.insert(read, Placement::Above);
                                 }
                             }
                         }
@@ -2688,8 +2721,20 @@ impl Reader {
             .collect();
         for r in refs {
             for n in &r.notes {
-                for (start, number) in &n.slurs {
-                    self.event_span(p, r.pid, *start, "slur", *number, SpanKind::Slur, open);
+                for &(start, number, place) in &n.slurs {
+                    if start && let Some(place) = place {
+                        self.slur_sides
+                            .insert((p, number), (place, n.stem_up, n.staff));
+                    }
+                    let read = self.spans.len();
+                    self.event_span(p, r.pid, start, "slur", number, SpanKind::Slur, open);
+                    if !start {
+                        if self.spans.len() > read {
+                            self.slur_side(p, number, n.staff);
+                        } else {
+                            self.slur_sides.remove(&(p, number));
+                        }
+                    }
                 }
                 for (start, number) in &n.wavy {
                     self.event_span(p, r.pid, *start, "wavy", *number, SpanKind::Trill, open);
@@ -2742,6 +2787,36 @@ impl Reader {
             return;
         }
         self.spans.push((kind, End::Event(a), End::Event(pid)));
+    }
+
+    /// Keeps a slur's side where it is not the one it is drawn on unmarked:
+    /// away from the stems, or across staves toward its voice's own staff.
+    fn slur_side(&mut self, p: usize, number: u8, to: usize) {
+        let Some((place, stem_up, from)) = self.slur_sides.remove(&(p, number)) else {
+            return;
+        };
+        let Some(&(SpanKind::Slur, End::Event(a), _)) = self.spans.last() else {
+            return;
+        };
+        let home = self.planned[a].voice.1 / 16;
+        let usual = if from != to {
+            Some(if home > from.min(to) {
+                Placement::Below
+            } else {
+                Placement::Above
+            })
+        } else {
+            stem_up.map(|up| {
+                if up {
+                    Placement::Below
+                } else {
+                    Placement::Above
+                }
+            })
+        };
+        if usual != Some(place) {
+            self.span_sides.insert(self.spans.len() - 1, place);
+        }
     }
 
     /// Ties and connectors need a note after them in the voice.
@@ -3020,6 +3095,7 @@ impl Reader {
             {
                 b.span(Span {
                     kind,
+                    place: self.span_sides.get(&i).copied(),
                     start: s,
                     end: last_anchor,
                 })

@@ -1,7 +1,7 @@
 % report: 5 × notehead slash (bars 1, 15 on MusicXMLPart); 5 × notehead triangle (bars 2, 15 on MusicXMLPart); 5 × notehead diamond (bars 3, 16 on MusicXMLPart); 5 × notehead square (bars 4, 16 on MusicXMLPart); 5 × notehead cross (bars 5, 17 on MusicXMLPart); 5 × notehead x (bars 6, 17 on MusicXMLPart); 5 × notehead circle-x (bars 7, 18 on MusicXMLPart); 5 × notehead inverted triangle (bars 8, 18 on MusicXMLPart); 3 × notehead arrow down (bars 9, 19 on MusicXMLPart); 3 × notehead arrow up (bars 9, 19 on MusicXMLPart); 5 × notehead slashed (bars 10, 20 on MusicXMLPart); 5 × notehead back slashed (bars 11, 20 on MusicXMLPart); 5 × notehead cluster (bars 13, 21 on MusicXMLPart); 4 × notehead none (bar 14 on MusicXMLPart); 8 × notehead do (bars 22, 29, 30, 31, 32 on MusicXMLPart); 6 × notehead re (bars 23, 29, 31 on MusicXMLPart); 6 × notehead mi (bars 24, 29, 31 on MusicXMLPart); 6 × notehead fa (bars 25, 29, 31 on MusicXMLPart); 6 × notehead so (bars 26, 30, 32 on MusicXMLPart); 6 × notehead la (bars 27, 30, 32 on MusicXMLPart); 6 × notehead ti (bars 28, 30, 32 on MusicXMLPart)
 % break: system before bar 15
 % break: system before bar 22
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

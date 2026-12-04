@@ -1,5 +1,5 @@
 % report: 7 × group-name; 7 × group-abbreviation; 2 × clef-octave-change (bars 1, 1 on Picc, CBn); 1 × instruments (bar 1 on Perc); 1 × percussion clef (bar 1 on Perc); 1 × unpitched note, read as a rest (bar 1 on Perc); 4 × part-group Breve cannot draw; 19 layout elements not kept
-breve 0.2
+breve 0.3
 
 instrument Picc name="Piccolo" abbr="Picc." clef=treble sounds=+P8
 instrument P2 name="1, 2" clef=treble

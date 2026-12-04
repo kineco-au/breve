@@ -1,7 +1,7 @@
 % skipped: text, bar 1
 % skipped: program change 23, bar 9, Chant
 % skipped: program change 23, bar 32, Chant
-breve 0.2
+breve 0.3
 
 instrument Chant name="chant" clef=treble
 instrument PianoUp name="pianoUp" staves=R,L clef=treble,bass

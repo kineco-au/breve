@@ -173,7 +173,7 @@ fn print_errors() {
 #[test]
 fn clefs_print_in_the_header_and_where_they_change() {
     let text = concat!(
-        "breve 0.2\n",
+        "breve 0.3\n",
         "\n",
         "instrument Vc name=\"Cello\" clef=bass\n",
         "instrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n",
@@ -200,7 +200,7 @@ fn clefs_print_in_the_header_and_where_they_change() {
 
 #[test]
 fn transposition_prints_after_the_clefs() {
-    let text = "breve 0.2\n\ninstrument Cl name=\"Clarinet\" clef=treble sounds=-M2\n\nbar 1 key=C meter=4/4\nCl: C5/1\n";
+    let text = "breve 0.3\n\ninstrument Cl name=\"Clarinet\" clef=treble sounds=-M2\n\nbar 1 key=C meter=4/4\nCl: C5/1\n";
     assert_eq!(print(&breve::parse(text).unwrap()).unwrap(), text);
 }
 
@@ -210,7 +210,7 @@ fn verses_print_after_their_note_line() {
     assert_eq!(print(&parse(text).unwrap()).unwrap(), text);
 }
 
-const CONTEXT: &str = "breve 0.2\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\nbar 1 key=C meter=4/4\ntempo: @1 tempo=72\nVn: <f> C5/4 <pizz> D5 E5 F5\nVc: <p> C3/1\n\nbar 2\nVn: G5/1\nVc: <mf> D3/1\n";
+const CONTEXT: &str = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\nbar 1 key=C meter=4/4\ntempo: @1 tempo=72\nVn: <f> C5/4 <pizz> D5 E5 F5\nVc: <p> C3/1\n\nbar 2\nVn: G5/1\nVc: <mf> D3/1\n";
 
 #[test]
 fn a_range_reminds_what_is_in_force() {
@@ -246,7 +246,7 @@ fn chosen_staves_keep_the_tempo_line() {
 
 #[test]
 fn reminders_belong_to_fragments_only() {
-    let full = "breve 0.2\ninstrument Vn name=\"Violin\"\nbar 1 key=C meter=4/4\nVn: ...<f> C5/1\n";
+    let full = "breve 0.3\ninstrument Vn name=\"Violin\"\nbar 1 key=C meter=4/4\nVn: ...<f> C5/1\n";
     let e = &breve::parse(full).unwrap_err()[0];
     assert!(
         e.kind
@@ -265,4 +265,13 @@ fn reminders_belong_to_fragments_only() {
     let tempo =
         breve::parse("bar 1 key=C meter=4/4\ntempo: @3 ...tempo=60\nVn: C5/1\n").unwrap_err();
     assert!(tempo[0].kind.to_string().contains("@1 of the first bar"));
+}
+
+#[test]
+fn a_slur_s_and_a_hairpin_s_side_prints_back() {
+    let text = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=C meter=4/4\nVn: ^cresc( _(C5/4 D5 cresc) E5) _dim( F5\nVn dyn: @1 ^dim( @4 dim)\n\nbar 2\nVn: G5/1 dim)\n";
+    let score = ok(text);
+    assert_eq!(breve::print(&score).unwrap(), text);
+    let fragment = breve::print_bars(&score, 2..=2).unwrap();
+    assert!(fragment.contains("..._dim( G5/1 dim)"), "{fragment}");
 }

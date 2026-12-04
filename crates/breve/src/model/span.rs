@@ -1,6 +1,6 @@
 //! Markings that cover a stretch of music (sections 14 and 15).
 
-use super::{EventId, Fraction, StaffId};
+use super::{EventId, Fraction, Placement, StaffId};
 
 #[derive(Clone, Copy, PartialEq, Eq, Hash, Debug)]
 pub enum SpanKind {
@@ -76,6 +76,9 @@ pub struct Span {
     pub kind: SpanKind,
     pub start: Anchor,
     pub end: Option<Anchor>,
+    /// The side of the staff a slur or hairpin is written on (`^(`,
+    /// `_cresc(`); `None` leaves it to the default.
+    pub place: Option<Placement>,
 }
 
 impl SpanKind {

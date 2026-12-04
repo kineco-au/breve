@@ -1,5 +1,5 @@
 % report: 2 × accidental-mark (bar 6 on MusicXMLPart); 2 × grouping (bar 18 on MusicXMLPart); 4 × technical (bars 20, 21 on MusicXMLPart); 2 × octave shift other than 8 (bar 9 on MusicXMLPart); 10 × bracket (bars 10, 11, 12, 13, 14 on MusicXMLPart); 1 × pedal change (bar 22 on MusicXMLPart); 2 layout elements not kept
-breve 0.2
+breve 0.3
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 
@@ -7,13 +7,13 @@ bar 1 key=C meter=3/4
 MusicXMLPart: 3{B4/4 B4 B4} r
 
 bar 2
-MusicXMLPart: (B4/4 B4 B4)
+MusicXMLPart: _(B4/4 B4 B4)
 
 bar 3
 MusicXMLPart: (B4/4 B4 B4)
 
 bar 4
-MusicXMLPart: cresc( B4/4 B4 cresc) B4
+MusicXMLPart: ^cresc( B4/4 B4 cresc) B4
 
 bar 5
 MusicXMLPart: dim( B4/4 B4 dim) B4

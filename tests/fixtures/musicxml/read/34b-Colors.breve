@@ -2,7 +2,7 @@
 % break: system before bar 5
 % break: system before bar 7
 % break: system before bar 9
-breve 0.2
+breve 0.3
 
 instrument P1 name="P1" clef=treble
 
@@ -26,7 +26,7 @@ bar 6
 P1: F4/8 r F4 F4 F4 F4 (F4 F4 F4) ped( F4 F4 ped) F4 8va( F5 F5 F5 8va)
 
 bar 7
-P1: F4/4.!tr F4!tr F4/8 F4 F4 B4/4~gliss F4/8 cresc( F4/4 F4/8 cresc)
+P1: F4/4.!tr F4!tr F4/8 F4 F4 B4/4~gliss F4/8 ^cresc( F4/4 F4/8 cresc)
 
 bar 8
 P1: [F4 A4]/4~ [F4 A4]/8 ^"cresc." F4/4. F4 ^"dim." F4 F4

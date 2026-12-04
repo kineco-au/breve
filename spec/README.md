@@ -13,7 +13,7 @@ repository.
 
 ## Versions
 
-A document states the version it is written in on its first line, `breve 0.2`.
+A document states the version it is written in on its first line, `breve 0.3`.
 The version changes when the language does, not when an implementation does:
 
 - **0.x** — the language is still being designed; any version may change what
