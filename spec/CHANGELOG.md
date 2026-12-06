@@ -5,7 +5,7 @@ listed here. Each heading gives the date a version was released, or
 `unreleased` for a version that may still change (see "Versions" in the
 [README](README.md)).
 
-## 0.3 — unreleased
+## 0.3 — 2026-12-06
 
 - A slur or hairpin takes a side with `^` or `_` before its opening, as text
   does: `^(`, `_cresc(`, `^dim(`, and `...^cresc(` in a fragment. Unplaced, a
