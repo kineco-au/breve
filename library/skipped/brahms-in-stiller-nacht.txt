@@ -1,0 +1,7 @@
+skipped slur across voices or on grace notes, bar 3, P2
+layout Scheme expression × 1
+layout \set midiInstrument × 2
+layout \autoBeamOff × 4
+layout \dynamicUp × 2
+layout \revert × 1
+layout \dynamicDown × 2

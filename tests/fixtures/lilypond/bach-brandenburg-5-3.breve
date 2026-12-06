@@ -1,0 +1,3250 @@
+% skipped: Scheme expression
+% skipped: \layout
+% skipped: \paper
+% skipped: Scheme expression
+% skipped: \layout
+% skipped: \paper
+% skipped: Scheme expression
+% skipped: \layout
+% skipped: \paper
+% skipped: Scheme expression
+% skipped: \layout
+% skipped: \paper
+% skipped: Scheme expression
+% skipped: \layout
+% skipped: \paper
+% skipped: Scheme expression
+% skipped: \layout
+% skipped: \paper
+% skipped: Scheme expression
+% skipped: \layout
+% skipped: \paper
+% skipped: Scheme expression
+% skipped: \layout
+% skipped: \paper
+% skipped: \figuremode
+% skipped: Scheme expression
+% skipped: \paper
+% skipped: \override
+% skipped: \omit
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \omit
+% skipped: \omit
+% skipped: \set suggestAccidentals
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \override
+% skipped: \override
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \override
+% skipped: \omit
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \omit
+% skipped: \omit
+% skipped: \set suggestAccidentals
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \override
+% skipped: \omit
+% skipped: \omit
+% skipped: \override
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \omit
+% skipped: \omit
+% skipped: \override
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \omit
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \omit
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \omit
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \omit
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \hide
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \hide
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \hide
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \hide
+% skipped: \noBeam
+% skipped: \omit
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \stemUp
+% skipped: \stemNeutral
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \omit
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \override
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \stemDown
+% skipped: \stemDown
+% skipped: \stemDown
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \override
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \stemDown
+% skipped: \stemDown
+% skipped: \stemDown
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \noBeam
+% skipped: \new FiguredBass
+% skipped: tie to no note of the same pitch
+% skipped: tie to no note of the same pitch
+% skipped: words "accomp." between notes, bar 29, Cembaloconce.R
+% skipped: words "accomp." between notes, bar 75, Cembaloconce.R
+% skipped: slur across voices or on grace notes, bar 149, Violadiripie
+% skipped: slur across voices or on grace notes, bar 151, Violadiripie
+% skipped: slur across voices or on grace notes, bar 153, Violadiripie
+% skipped: words "accomp." between notes, bar 222, Cembaloconce.R
+% skipped: words "accomp." between notes, bar 261, Cembaloconce.R
+% skipped: words "accomp." between notes, bar 307, Cembaloconce.R
+breve 0.3
+title "Brandenburg Concerto No. 5 in D Major"
+composer "Johann Sebastian Bach"
+
+instrument Flautotraver name="Flauto traverso." clef=treble
+instrument Violinoprinc name="Violino principate." clef=treble
+instrument Violinodirip name="Violino di ripieno." clef=treble
+instrument Violadiripie name="Viola di ripieno." clef=alto
+instrument Violoncello name="Violoncello." clef=bass
+instrument Violone name="Violone." clef=bass
+instrument Cembaloconce name="Cembalo concertato." staves=R,L clef=treble,bass
+group Flautotraver Violinoprinc
+group Violinodirip Violadiripie Violoncello Violone
+
+bar 1 key=D meter=2/4
+Flautotraver: ^"Allegro." R
+Violinoprinc: r/8 r/16 A4 D5/8. A4/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 2
+Flautotraver: R
+Violinoprinc: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 3
+Flautotraver: r/8 r/16 D5 A5/8. E5/16
+Violinoprinc: D4/8 r C#4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 4
+Flautotraver: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
+Violinoprinc: D4/8 r E4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 5
+Flautotraver: A4/8 r F#4 r
+Violinoprinc: 3{(F#4/8 A4) D5} 3{(D5 C#5) D5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 6
+Flautotraver: G4/8 r A4 r
+Violinoprinc: 3{(B4/8 E5) D5} 3{(C#5 F#5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 7
+Flautotraver: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
+Violinoprinc: D5/8 r A4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 8
+Flautotraver: 3{D5/8 G5 F#5} 3{E5 A5 G5}
+Violinoprinc: B4/8 r C#5 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 9
+Flautotraver: 3{(F#5/8 A5) G5} 3{(F#5 A5) G5}
+Violinoprinc: 3{(D5/8 F#5) E5} 3{(D5 F#5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: r/8 r/16 A3 D4/8. A3/16
+
+bar 10
+Flautotraver: F#5/8. B5/16 A5/8. G5/16
+Violinoprinc: D5/4~ D5/8. C#5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
+
+bar 11
+Flautotraver: F#5/8. A4/16 E5/8. A4/16
+Violinoprinc: 3{(D5/8 E5) F#5} 3{(E5 F#5) G5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: r/8 r/16 D5 A5/8. E5/16
+Cembaloconce.L: D3/8 r C#3 r
+
+bar 12
+Flautotraver: F#5/8 r G#5 r
+Violinoprinc: 3{(F#5/8 G5) F#5} 3{(E5 F#5) D5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#5/8 E5 D5 C#5 D5 E5}
+Cembaloconce.L: D3/8 r E3 r
+
+bar 13
+Flautotraver: A5/2~
+Violinoprinc: 3{(C#5/8 E5) D5} 3{(C#5 D5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 C#5 B4} 3{A4 B4 C#5}
+Cembaloconce.L: F#3/8 r C#3 r
+
+bar 14
+Flautotraver: A5/2~
+Violinoprinc: B4/8 r C#5 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 B4 A4} 3{G#4 C#5 B4}
+Cembaloconce.L: D3/8 r E3 r
+
+bar 15
+Flautotraver: A5/8 r G#5 r
+Violinoprinc: D5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/16 G#4 A4} 3{B4 C#5 D5} 3{E5 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: F#3/8 r E3 r
+
+bar 16
+Flautotraver: A5/8 r B5 r
+Violinoprinc: D5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/16 C#5 B4} 3{A4 G#4 F#4} 3{E4 F#4 E4} 3{D4 C#4 B3}
+Cembaloconce.L: F#3/8 r G#3 r
+
+bar 17
+Flautotraver: E5/8. E5/16 A5/8. E5/16
+Violinoprinc: 3{D5/8 E5 D5} 3{(C#5 D5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: <staff=Cembaloconce.L> A3/8 <staff=Cembaloconce.R> r A4 r
+Cembaloconce.L: 3{A3/8 C#4 B3} 3{A3 B3 C#4}
+
+bar 18
+Flautotraver: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
+Violinoprinc: A4/8. F#5/16 E5/8. D5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: A4/8 r G#4 r
+Cembaloconce.L: D4/8 r <staff=Cembaloconce.R> E4 r
+
+bar 19
+Flautotraver: 3{(A4/8 C#5) B4} 3{(A4 C#5) B4}
+Violinoprinc: 3{(C#5/8 E5) D5} 3{(C#5 E5) D5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: A4/2!tr~
+Cembaloconce.L: <staff=Cembaloconce.R> F#4/2!tr~
+
+bar 20
+Flautotraver: A4/2~
+Violinoprinc: C#5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 C#5 B4} 3{A4 G#4 F#4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> F#4/8 A4 G#4} 3{F#4 E4 D4}
+
+bar 21
+Flautotraver: 3{A4/8 C#5 B4} 3{(A4 C#5) B4}
+Violinoprinc: 3{C#5/8 E4 D4} 3{(C#4 E4) D4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: E4/2!tr~
+Cembaloconce.L: <staff=Cembaloconce.R> C#4/2!tr~
+
+bar 22
+Flautotraver: A4/2~
+Violinoprinc: C#4/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{E4/8 C#4 D4} 3{E4 D4 E4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> C#4/8 A3 B3} 3{C#4 B3 C#4}
+
+bar 23
+Flautotraver: A4/2~
+Violinoprinc: B3/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 A4 G#4} 3{F#4 A4 G#4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> D#4/8 F#4 E4} 3{D#4 F#4 E4}
+
+bar 24
+Flautotraver: A4/2
+Violinoprinc: F#5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 D#4 E4} 3{F#4 E4 F#4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> D#4/8 B3 C#4} 3{D#4 C#4 D#4}
+
+bar 25
+Flautotraver: 3{G#4/8 A4 B4} C#5/4~
+Violinoprinc: F#5/4 3{E5/8 F#5 G#5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: G#4/8 r [B4 C#5 E5] r
+Cembaloconce.L: 3{<staff=Cembaloconce.R> E4/16 Dn4 E4} 3{F#4 E4 D4} 3{C#4 D4 C#4} 3{<staff=Cembaloconce.L> B3 A3 G#3}
+
+bar 26
+Flautotraver: 3{C#5/8 F#5 E5} D5/4~
+Violinoprinc: A5/4~ 3{A5/8 B5 A5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: [A4 C#5 E5]/8 r [F#4 B4 D5] r
+Cembaloconce.L: 3{F#3/16 E3 F#3 G#3 A3 F#3 B3 C#4 B3 A3 G#3 F#3}
+
+bar 27
+Flautotraver: D5/8. B5/16 C#5/8. F#5/16
+Violinoprinc: 3{(G#5/8 F#5) E5} A5/4~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R v1: [G#4 B4 D5]/8 r C#5/8. D5/16
+Cembaloconce.R v2: s/4 A4~
+Cembaloconce.L: 3{E3/16 D3 E3} 3{F#3 G#3 E3} 3{F#3 A3 G#3} 3{F#3 E3 D3}
+
+bar 28
+Flautotraver: 3{E5/8 D5 C#5} 3{B4 C#5 D5}
+Violinoprinc: A5/4 G#5
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R v1: E5/8. F#5/16 B4/8. A4/16
+Cembaloconce.R v2: A4/4 s
+Cembaloconce.L: 3{C#3/8 B2 A2} E3/8. E2/16
+
+bar 29
+Flautotraver: 3{C#5/8 B4 A4} D5/4~
+Violinoprinc: A5/4~ 3{A5/8 Gn5 F#5}
+Violinodirip: R
+Violadiripie: r/8 r/16 A4 D5/8. A4/16
+Violoncello: r/4 F#2/8 r
+Violone: r/4 F#2/8 r
+Cembaloconce.R: A4/8 r s/4
+Cembaloconce.L: A2/8 r F#2 r
+
+bar 30
+Flautotraver: 3{D5/8 C#5 B4} A4/8. G4/16
+Violinoprinc: E5/4~ 3{E5/8 D5 C#5}
+Violinodirip: R
+Violadiripie: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violoncello: G2/8 r A2 r
+Violone: G2/8 r A2 r
+Cembaloconce.L: G2/8 r A2 r
+
+bar 31
+Flautotraver: 3{F#4/8 E4 D4} A4 r
+Violinoprinc: 3{(D5/8 C#5) B4} 3{(A4 E5) G5}
+Violinodirip: r/8 r/16 D5 A5/8. E5/16
+Violadiripie: D4/8 r E4 r
+Violoncello: B2/8 r C#3 r
+Violone: B2/8 r C#3 r
+Cembaloconce.L: B2/8 r C#3 r
+
+bar 32
+Flautotraver: R
+Violinoprinc: F#5/8 r G#5 r
+Violinodirip: 3{(F#5/8 E5) D5} 3{(C#5 D5) E5}
+Violadiripie: A3/8 r E4 r
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r E3 r
+Cembaloconce.L: D3/8 r E3 r
+
+bar 33
+Flautotraver: r/8 r/16 A5 D6/8. A5/16
+Violinoprinc: A5/8. A5/16 D6/8. A5/16
+Violinodirip: 3{(A4/8 B4) C#5} 3{(D5 E5) F#5}
+Violadiripie: 3{(C#4/8 D4) E4} 3{(F#4 G4) A4}
+Violoncello: F#3/8 r F#3 r
+Violone: F#3/8 r F#3 r
+Cembaloconce.L: F#3/8 r F#3 r
+
+bar 34
+Flautotraver: 3{B5/8 A5 G5} 3{F#5 G5 A5}
+Violinoprinc: 3{(B5/8 A5) G5} 3{(F#5 G5) A5}
+Violinodirip: B4/8 r C#5 r
+Violadiripie: D4/8 r A4 r
+Violoncello: G3/8 r A3 r
+Violone: G3/8 r A3 r
+Cembaloconce.L: G3/8 r A3 r
+
+bar 35
+Flautotraver: D5/8 r C#5 r
+Violinoprinc: D5/8 r C#5 r
+Violinodirip: 3{(B4/8 D5) F#5} 3{(F#5 E5) F#5}
+Violadiripie: F#4/8 r 3{(A4 G4) A4}
+Violoncello: B3/8 r A3 r
+Violone: B3/8 r A3 r
+Cembaloconce.L: B3/8 r A3 r
+
+bar 36
+Flautotraver: D5/8 r E5 r
+Violinoprinc: B4/8 r E5 r
+Violinodirip: 3{(D5/8 G5) F#5} 3{(E5 A5) G5}
+Violadiripie: 3{(F#4/8 E4) D4} A4 r
+Violoncello: B3/8 r C#4 r
+Violone: B3/8 r C#4 r
+Cembaloconce.L: B3/8 r C#4 r
+
+bar 37
+Flautotraver: 3{D5/8 F#5 A5} 3{A5 G5 A5}
+Violinoprinc: 3{(D5/8 F#5) A5} 3{(A5 G5) A5}
+Violinodirip: F#5/8 r E5 r
+Violadiripie: A4/8 r C#4 r
+Violoncello: D4/8 r r/4
+Violone: D4/8 r r/4
+Cembaloconce.L: D4/8 r r/4
+
+bar 38
+Flautotraver: 3{F#5/8 B5 A5} 3{G#5 C#6 B5}
+Violinoprinc: 3{(F#5/8 B5) A5} 3{(G#5 C#6) B5}
+Violinodirip: E5/8 r D5 r
+Violadiripie: D4/8 r E4 r
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 39
+Flautotraver: A5/4~ 3{A5/8 B5 C#6}
+Violinoprinc: A5/4~ 3{A5/8 B5 C#6}
+Violinodirip: 3{(C#5/8 D5) E5} 3{(F#5 G5) A5}
+Violadiripie: F#4/8. C#5/16 A4/8. G4/16
+Violoncello: r/8 r/16 A3 D4/8. A3/16
+Violone: r/8 r/16 A3 D4/8. A3/16
+Cembaloconce.R: R
+Cembaloconce.L: r/8 r/16 A3 D4/8. A3/16
+
+bar 40
+Flautotraver: 3{D6/8 C#6 B5} 3{A5 B5 G5}
+Violinoprinc: 3{(D6/8 C#6) B5} 3{(A5 B5) G5}
+Violinodirip: D5/4~ D5/8. C#5/16
+Violadiripie: F#4/8. G4/16 A4/8. A4/16
+Violoncello: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Violone: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Cembaloconce.R: r/8 r/16 D5 A5/8. E5/16
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
+
+bar 41
+Flautotraver: F#5/8 r G5 r
+Violinoprinc: F#5/8 r G5 r
+Violinodirip: D5/8 r C#5 r
+Violadiripie: A4/8 r G4 r
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r E3 r
+Cembaloconce.R: 3{F#5/8 E5 D5 C#5 D5 E5}
+Cembaloconce.L: D3/8 r E3 r
+
+bar 42
+Flautotraver: A5/8 r C5 r
+Violinoprinc: A5/8 r C5 r
+Violinodirip: D5/8 r A4 r
+Violadiripie: F#4/8 r D4 r
+Violoncello: F#3/8 r F#2 r
+Violone: F#3/8 r F#2 r
+Cembaloconce.R: 3{A4/16 F#4 G4} 3{A4 B4 C#5} 3{D5 E5 D5} 3{C#5 B4 A4}
+Cembaloconce.L: F#3/8 r F#2 r
+
+bar 43
+Flautotraver: B4/8 r C#5 r
+Violinoprinc: B4/8 r C#5 r
+Violinodirip: G4/8 r F#4 r
+Violadiripie: D4/8 r A4 r
+Violoncello: G2/8 r A2 r
+Violone: G2/8 r A2 r
+Cembaloconce.R: 3{B4/16 D5 C#5} 3{B4 A4 G4} 3{F#4 E4 F#4} 3{G4 A4 F#4}
+Cembaloconce.L: G2/8 r A2 r
+
+bar 44
+Flautotraver: D5/8 r 3{(A4 C#5 E5)}
+Violinoprinc: D5/8 r 3{(E4 A4 C#5)}
+Violinodirip: B4/8 r 3{(C#4 E4 A4)}
+Violadiripie: F#4/8 r 3{(E4 C#4 A3)}
+Violoncello: B2/8 r C#3 r
+Violone: B2/8 r C#3 r
+Cembaloconce.R: 3{D4/16 C#4 D4} 3{E4 F#4 G4} 3{A4 B4 A4} 3{G4 F#4 E4}
+Cembaloconce.L: B2/8 r C#3 r
+
+bar 45
+Flautotraver: 3{(A4/8 D5 F#5)} 3{(C#5 E5 G5)}
+Violinoprinc: 3{(F#4/8 A4 D5)} 3{(E4 A4 C#5)}
+Violinodirip: 3{(D4/8 F#4 A4)} 3{(A3 C#4 E4)}
+Violadiripie: 3{(F#4/8 D4 A3)} 3{(G4 E4 C#4)}
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r E3 r
+Cembaloconce.R: 3{F#4/16 A4 G4} 3{F#4 E4 D4} 3{C#4 B3 C#4} 3{D4 E4 C#4}
+Cembaloconce.L: D3/8 r E3 r
+
+bar 46
+Flautotraver: A5/8 r B5 r
+Violinoprinc: D5/8 r G5 r
+Violinodirip: D4/8 r D5 r
+Violadiripie: F#4/8 r D4 r
+Violoncello: F#3/8 r G3 r
+Violone: F#3/8 r G3 r
+Cembaloconce.R: 3{A3/16 D4 E4} 3{F#4 E4 D4} 3{B3 E4 F#4} 3{G4 F#4 E4}
+Cembaloconce.L: F#3/8 r G3 r
+
+bar 47
+Flautotraver: A5/8 r G5 r
+Violinoprinc: F#5/8 r D5 r
+Violinodirip: C#5/8 r B4 r
+Violadiripie: F#4/8 r F#4 r
+Violoncello: A3/8 r B3 r
+Violone: A3/8 r B3 r
+Cembaloconce.R: 3{C#4/16 F#4 G4 A4 G4 F#4 D4 G4 A4 B4 A4 G4}
+Cembaloconce.L: A3/8 r B3 r
+
+bar 48
+Flautotraver: G5/8 r 3{F#5 G5 A5}
+Violinoprinc: A4/8 r A4/8. G4/16
+Violinodirip: E5/8 r D5/8. C#5/16
+Violadiripie: E4/8 r F#4/8. E4/16
+Violoncello: C#4/8. A3/16 D4/8. A3/16
+Violone: C#4/8. A3/16 D4/8. A3/16
+Cembaloconce.R: 3{E4/16 G4 A4} 3{B4 A4 G4} 3{F#4 G4 A4} 3{B4 C#5 A4}
+Cembaloconce.L: C#4/8. A3/16 D4/8. A3/16
+
+bar 49
+Flautotraver: D5/4~ 3{D5/8 E5 C#5}
+Violinoprinc: F#4/8. G4/16 A4/4~
+Violinodirip: B4/8. D4/16 F#4/8. E4/16
+Violadiripie: D4/8. G4/16 E4/8. A3/16
+Violoncello: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Violone: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Cembaloconce.R: 3{D5/8 C#5 B4} 3{A4 B4 G4}
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
+
+bar 50
+Flautotraver: D5/8. A5/16 D6/8. A5/16
+Violinoprinc: 3{A4/8 A4 G4} 3{(F#4 G4) A4}
+Violinodirip: D4/8 r A4 r
+Violadiripie: A3/8 r D4 r
+Violoncello: 3{(D3/8 F#3) E3} 3{(D3 E3) F#3}
+Violone: 3{(D3/8 F#3) E3} 3{(D3 E3) F#3}
+Cembaloconce.R: F#4/8 r D5 r
+Cembaloconce.L: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
+
+bar 51
+Flautotraver: 3{B5/8 A5 G5} 3{F#5 G5 A5}
+Violinoprinc: D4/8. B4/16 A4/8. G4/16
+Violinodirip: G4/8 r C#4 r
+Violadiripie: D4/8 r F#4 r
+Violoncello: G3/8 r A3 r
+Violone: G3/8 r A3 r
+Cembaloconce.R: D5/8 r C#5 r
+Cembaloconce.L: G3/8 r A3 r
+
+bar 52
+Flautotraver: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
+Violinoprinc: 3{(F#4/8 A4) G4} 3{(F#4 A4) G4}
+Violinodirip: 3{(F#4/8 D4) E4} 3{(F#4 D4) E4}
+Violadiripie: B3/2~
+Violoncello: B3/8 r B2 r
+Violone: B3/8 r B2 r
+Cembaloconce.R: D5/2!tr~
+Cembaloconce.L: B3/2!tr~
+
+bar 53
+Flautotraver: D5/2~
+Violinoprinc: F#4/2~
+Violinodirip: F#4/2~
+Violadiripie: B3/2
+Violoncello: r/4 B3/8 r
+Violone: r/4 B3/8 r
+Cembaloconce.R: 3{D5/8 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: 3{B3/8 D4 C#4} 3{B3 A3 G3}
+
+bar 54
+Flautotraver: 3{D5/8 A5 G5} 3{F#5 A5 G5}
+Violinoprinc: 3{F#4/8 F#5 E5} 3{(D5 F#5) E5}
+Violinodirip: 3{F#4/8 D4 E4} 3{(F#4 D4) E4}
+Violadiripie: A3/2~
+Violoncello: F#3/8 r F#2 r
+Violone: F#3/8 r F#2 r
+Cembaloconce.R: A4/2!tr~
+Cembaloconce.L: F#3/2!tr~
+
+bar 55
+Flautotraver: F#5/2
+Violinoprinc: D5/2~
+Violinodirip: F#4/8. A4/16 3{(D5/8 C#5) D5}
+Violadiripie: A3/2
+Violoncello: r/4 F#3/8 r
+Violone: r/4 F#3/8 r
+Cembaloconce.R: 3{A4/8 F#4 G4} 3{A4 G4 A4}
+Cembaloconce.L: 3{F#3/8 D3 E3} 3{F#3 E3 F#3}
+
+bar 56
+Flautotraver: E5/2~
+Violinoprinc: D5/2~
+Violinodirip: B4/2~
+Violadiripie: E4/2~
+Violoncello: G#3/8 r G#2 r
+Violone: G#3/8 r G#2 r
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 D5 C#5}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 B3 A3}
+
+bar 57
+Flautotraver: E5/2~
+Violinoprinc: D5/2
+Violinodirip: B4/2
+Violadiripie: E4/2
+Violoncello: r/4 G#3/8 r
+Violone: r/4 G#3/8 r
+Cembaloconce.R: 3{B4/8 G#4 A4} 3{B4 A4 B4}
+Cembaloconce.L: 3{G#3/8 E3 F#3} 3{G#3 F#3 G#3}
+
+bar 58
+Flautotraver: E5/4~ 3{E5/8 F#5 E5}
+Violinoprinc: 3{(C#5/8 B4) A4} A5/4~
+Violinodirip: C#5/8 r C#5 r
+Violadiripie: E4/8 r F#4 r
+Violoncello: A3/8 r F#3 r
+Violone: A3/8 r r/4
+Cembaloconce.R: C#5/8 r 3{r/16 G5 F#5} 3{E5 D5 C#5}
+Cembaloconce.L: 3{A3/16 C#4 <staff=Cembaloconce.R> D4} 3{E4 F#4 Gn4} A4/8 r
+
+bar 59
+Flautotraver: D5/4~ 3{D5/8 E5 D5}
+Violinoprinc: 3{A5/8 B5 A5} G5/4~
+Violinodirip: B4/8 r B4 r
+Violadiripie: F#4/8 r E4 r
+Violoncello: B2/8 r E3 r
+Violone: R
+Cembaloconce.R: D5/8 r 3{r/16 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: 3{r/16 B3 C#4} 3{D4 <staff=Cembaloconce.R> E4 F#4} G4/8 r
+
+bar 60
+Flautotraver: C#5/4 3{C5/8 D5 C5}
+Violinoprinc: 3{G5/8 A5 G5} F#5/4~
+Violinodirip: A4/8 r A4 r
+Violadiripie: E4/8 r D4 r
+Violoncello: A2/8 r D3 r
+Violone: R
+Cembaloconce.R: C#5/8 r 3{r/16 E5 D5} 3{C5 B4 A4}
+Cembaloconce.L: 3{r/16 A3 B3} 3{C#4 D4 <staff=Cembaloconce.R> E4} F#4/8 r
+
+bar 61
+Flautotraver: B4/4 G5~
+Violinoprinc: 3{F#5/8 B4 D5} 3{(E5 F#5) G5}
+Violinodirip: B4/4 r
+Violadiripie: D4/4 r
+Violoncello: G2/4 r
+Violone: R
+Cembaloconce.R: 3{B4/16 C5 B4} 3{A4 G4 F#4} r/8 r/16 [E4 G4 B4]
+Cembaloconce.L: G3/8 r 3{<staff=Cembaloconce.R> E4/16 F#4 E4} 3{D4 C#4 <staff=Cembaloconce.L> B3}
+
+bar 62
+Flautotraver: 3{G5/8 C#5 E5} 3{F#5 G5 A5}
+Violinoprinc: 3{(C#5/8 E5) C#5} 3{(A4 B4) C#5}
+Violinodirip: r/8 r/16 C#5 D5/8. C#5/16
+Violadiripie: r/8 r/16 A4 F#4/8. E4/16
+Violoncello: r/8 r/16 A2 D3/8. A2/16
+Violone: r/8 r/16 A2 D3/8. A2/16
+Cembaloconce.R: [E4 G4 A4 C#5]/8 r [F#4 A4 D5] r
+Cembaloconce.L: 3{A3/16 B3 A3 G3 F#3 E3 D3 E3 D3 C#3 B2 A2}
+
+bar 63
+Flautotraver: D5/8. E5/16 C#5/8. D5/16
+Violinoprinc: F#4/8. G4/16 E4/8. D4/16
+Violinodirip: B4/8. B4/16 A4/8. A4/16
+Violadiripie: 3{(D4/8 C#4) B3} 3{(E4 F#4) G4}
+Violoncello: 3{(B2/8 A2) G2} A2/8. A2/16
+Violone: 3{(B2/8 A2) G2} A2/8. A2/16
+Cembaloconce.R: [F#4 B4 D5]/8. [E4 B4 D5]/16 [E4 A4 C#5]/8. [E4 G4 C#5]/16
+Cembaloconce.L: 3{B2/8 A2 G2} A2/8. A2/16
+
+bar 64
+Flautotraver: D5/4 C5
+Violinoprinc: D4/2~
+Violinodirip: A4/8 r r/4
+Violadiripie: F#4/8. A4/16 D5/8. A4/16
+Violoncello: D2/8 r F#2 r
+Violone: D2/8 r r/4
+Cembaloconce.R: [D4 F#4 A4 D5]/8 ^"accomp." r r/4
+Cembaloconce.L: D2/8 r F#2 r
+
+bar 65
+Flautotraver: B4/4 A4
+Violinoprinc: D4/2~
+Violinodirip: r/8 r/16 G4 D5/8. A4/16
+Violadiripie: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violoncello: G2/8 r C3 r
+Violone: R
+Cembaloconce.L: G2/8 r C3 r
+
+bar 66
+Flautotraver: 3{G4/8 A4 B4} 3{A4 B4 C5}
+Violinoprinc: D4/2~
+Violinodirip: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violadiripie: D4/8 r D4 r
+Violoncello: B2/8. G3/16 D4/8. A3/16
+Violone: r/8 r/16 G3 D4/8. A3/16
+Cembaloconce.L: B2/8. G3/16 D4/8. A3/16
+
+bar 67
+Flautotraver: F#4/4 D5~
+Violinoprinc: D4/4~ 3{D4/8 E4 F#4}
+Violinodirip: D4/8 r A4 r
+Violadiripie: 3{(D4/8 C4) B3} 3{(A3 B3) C#4}
+Violoncello: 3{(B3/8 A3) G3} 3{(F#3 G#3) A3}
+Violone: 3{(B3/8 A3) G3} 3{(F#3 G#3) A3}
+Cembaloconce.R: r/8 r/16 G4 D5/8. A4/16
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G#3 A3}
+
+bar 68
+Flautotraver: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
+Violinoprinc: E4/2~
+Violinodirip: E4/2~
+Violadiripie: 3{(B3/8 D4) C#4} 3{(B3 D4) C#4}
+Violoncello: G#3/8 r G#2 r
+Violone: G#3/8 r G#2 r
+Cembaloconce.R: B4/2!tr~
+Cembaloconce.L: G#3/2!tr~
+
+bar 69
+Flautotraver: D5/2~
+Violinoprinc: E4/2~
+Violinodirip: 3{E4/8 G#4 A4} 3{(B4 G#4) A4}
+Violadiripie: B3/2~
+Violoncello: r/4 G#3/8 r
+Violone: r/4 G#3/8 r
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 D5 C#5}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 B3 A3}
+
+bar 70
+Flautotraver: 3{D5/8 B4 C#5} 3{D5 B4 C#5}
+Violinoprinc: E4/2~
+Violinodirip: B4/2~
+Violadiripie: 3{B3/8 G#3 A3} 3{B3 G#3 A3}
+Violoncello: G#3/8 r G#2 r
+Violone: G#3/8 r G#2 r
+Cembaloconce.R: ^"( )" B4/2~
+Cembaloconce.L: ^"( )" G#3/2~
+
+bar 71
+Flautotraver: D5/4~ D5/8. E5/16
+Violinoprinc: E4/4 E5~
+Violinodirip: 3{B4/8 G#4 A4} B4/8. B4/16
+Violadiripie: B3/4~ B3/8. G#4/16
+Violoncello: r/4 G#3/8 r
+Violone: r/4 G#3/8 r
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 A4 G#4}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 F#3 E3}
+
+bar 72
+Flautotraver: C#5/2
+Violinoprinc: E5/4 F#5~
+Violinodirip: C#5/8 r r r/16 F#5
+Violadiripie: A4/8. E4/16 A4/8 r
+Violoncello: A3/8 r r r/16 F#3
+Violone: A3/8 r r r/16 F#3
+Cembaloconce.R: 3{C#5/8 E5 D5} 3{C#5 B4 A4}
+Cembaloconce.L: 3{A3/8 C#4 B3} 3{A3 Gn3 F#3}
+
+bar 73
+Flautotraver: D5/2
+Violinoprinc: F#5/4 G5~
+Violinodirip: D5/8 r r r/16 G5
+Violadiripie: r/8 r/16 F#4 B4/8 r
+Violoncello: B3/8 r r r/16 G3
+Violone: B3/8 r r r/16 G3
+Cembaloconce.R: 3{D5/8 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: 3{B3/8 D4 C#4} 3{B3 A3 G3}
+
+bar 74
+Flautotraver: E5/2
+Violinoprinc: G5/4 A5~
+Violinodirip: E5/8 r r r/16 A5
+Violadiripie: r/8 r/16 A4 C#5/8 r
+Violoncello: C#4/8 r r r/16 A3
+Violone: C#4/8 r r r/16 A3
+Cembaloconce.R: 3{E5/8 G5 F#5} 3{E5 D5 C#5}
+Cembaloconce.L: 3{C#4/8 E4 D4} 3{C#4 B3 A3}
+
+bar 75
+Flautotraver: F#5/8. A5/16 D6/8. A5/16
+Violinoprinc: A5/8. A5/16 D6/8. A5/16
+Violinodirip: F#5/8 r A5 r
+Violadiripie: r/4 D4/8 r
+Violoncello: D4/8 r F#3 r
+Violone: D4/8 r F#3 r
+Cembaloconce.R: F#5/8 r s/4
+Cembaloconce.L: D4/8 r F#3 r
+
+bar 76
+Flautotraver: 3{(B5/8 A5) G5} 3{(F#5 G5) A5}
+Violinoprinc: 3{(B5/8 A5) G5} 3{(F#5 G5) A5}
+Violinodirip: D5/8 r C#5 r
+Violadiripie: D4/8 r A4 r
+Violoncello: G3/8 r A3 r
+Violone: G3/8 r A3 r
+Cembaloconce.L: G3/8 r A3 r
+
+bar 77
+Flautotraver: D5/8. E5/16 C#5/8. D5/16
+Violinoprinc: D5/8. E5/16 C#5/8. D5/16
+Violinodirip: B4/8. B4/16 A4/8. A4/16
+Violadiripie: F#4/8. G4/16 E4/8. F#4/16
+Violoncello: 3{(B3/8 A3) G3} A3/8. A2/16
+Violone: 3{(B3/8 A3) G3} A3/8. A2/16
+Cembaloconce.L: 3{B3/8 A3 G3} A3/8. A2/16
+
+bar 78
+Flautotraver: D5/2
+Violinoprinc: D5/2
+Violinodirip: A4/2
+Violadiripie: F#4/2
+Violoncello: 3{(D3/8 F#3) E3} 3{(D3 E3 F#3)}
+Violone: 3{(D3/8 F#3) E3} 3{(D3 E3 F#3)}
+Cembaloconce.L: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
+
+bar 79
+Flautotraver: r/8 r/16 ^"(cantabile)" F#5 B5/8. F#5/16
+Violinoprinc: 3{^"piano" (B4/8 D5 F#5)} 3{(F#5 E5 F#5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: B2/8 r r/4
+Cembaloconce.R: 3{^"(piano)" (F#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Cembaloconce.L: B2/8 r r/4
+
+bar 80
+Flautotraver: G5/2~
+Violinoprinc: 3{(B4/8 D5 F#5)} 3{(F#5 E5 F#5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(F#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Cembaloconce.L: B2/8 r r/4
+
+bar 81
+Flautotraver: G5/8. G5/16 3{(A5/8 F#5) G5}
+Violinoprinc: 3{(B4/8 D#5 E5)} 3{(E5 D#5 E5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(Gn4/8 A#4 B4)} 3{(C#5 A#4 B4)}
+Cembaloconce.L: B2/8 r r/4
+
+bar 82
+Flautotraver: F#5/2~
+Violinoprinc: 3{(A#4/8 C#5 E5)} 3{(E5 Dn5 E5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(E4/8 A#4 C#5)} 3{(C#5 B4 C#5)}
+Cembaloconce.L: B2/8 r r/4
+
+bar 83
+Flautotraver: F#5/8. F#5/16 B5/8. G5/16
+Violinoprinc: 3{(B4/8 D5 F#5)} 3{(F#5 E5 F#5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(F#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Cembaloconce.L: B2/8 r r/4
+
+bar 84
+Flautotraver: E5/2~
+Violinoprinc: 3{(C#5/8 E5 G5)} 3{(G5 F#5 G5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(E4/8 G4 C#5)} 3{(C#5 A#4 B4)}
+Cembaloconce.L: B2/8 r r/4
+
+bar 85
+Flautotraver: 3{E5/8 F#5 G5} 3{F#5 G5 E5}
+Violinoprinc: 3{(A#4/8 F#4) E5} 3{(D5 E5) C#5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(C#5/8 A#4) (B4} 3{F#4 B4) A#4}
+Cembaloconce.L: B2/8 r r/4
+
+bar 86
+Flautotraver: 3{D5/8 B4 C#5} 3{D5 F#5 E5}
+Violinoprinc: B4/8 r F#4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: r/8 r/16 F#3 3{(B3/8 D4) C#4}
+Violone: R
+Cembaloconce.R: B4/8 r r/4
+Cembaloconce.L: B2/8. F#3/16 3{B3/8 D4 C#4}
+
+bar 87
+Flautotraver: 3{F#5/8 E5 D5} 3{C#5 D5 B4}
+Violinoprinc: B4/8 r 3{C#5 D5 E5}
+Violinodirip: r/8 r/16 B4 F#5/8. C#5/16
+Violadiripie: r/8 r/16 B4 F#4/8. C#5/16
+Violoncello: 3{(D4/8 C#4) B3} 3{(A#3 G3) C#4}
+Violone: R
+Cembaloconce.L: 3{D4/8 C#4 B3} 3{A#3 B3 C#4}
+
+bar 88
+Flautotraver: 3{A#4/8 C#5 F#5} 3{E5 D5 C#5}
+Violinoprinc: 3{(F#5/8 E5) D5} 3{(C#5 B4) A#4}
+Violinodirip: 3{(D5/8 C#5) B4} 3{(A#4 B4) C#5}
+Violadiripie: 3{(D5/8 C#5) B4} 3{(A#4 B4) C#5}
+Violoncello: F#3/4~ 3{F#3/8 G3 E3}
+Violone: R
+Cembaloconce.L: F#3/4~ 3{F#3/8 G3 E3}
+
+bar 89
+Flautotraver: 3{^"piano" (B4/8 D5 F#5)} 3{^"(cantabile)" (F#5 E5 F#5)}
+Violinoprinc: B4/8. ^"forte" F#5/16 B5/8. F#5/16
+Violinodirip: 3{^"pianissimo" ^"Solo" (F#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Violadiripie: A4/8 r r/4
+Violoncello: 3{(D3/8 C#3 B2)} r/4
+Violone: R
+Cembaloconce.R: 3{^"(piano)" (B4/8 F#5 B5)} 3{(B5 A#5 B5)}
+Cembaloconce.L: 3{D3/8 C#3 B2} r/4
+
+bar 90
+Flautotraver: 3{(B4/8 D5 F#5)} 3{(F#5 E5 F#5)}
+Violinoprinc: G5/2~
+Violinodirip: 3{(F#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(D5/8 F#5 B5)} 3{(B5 A#5 B5)}
+Cembaloconce.L: B2/8 r r/4
+
+bar 91
+Flautotraver: 3{(B4/8 D#5 E5)} 3{(E5 D#5 E5)}
+Violinoprinc: G5/8. G5/16 3{(A5/8 F#5) G5}
+Violinodirip: 3{(Gn4/8 A#4 B4)} 3{(C#5 A#4 B4)}
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(E5/8 F#5 G5)} 3{(E5 F#5 D5)}
+Cembaloconce.L: B2/8 r r/4
+
+bar 92
+Flautotraver: 3{(A#4/8 C#5 E5)} 3{(E5 Dn5 E5)}
+Violinoprinc: F#5/2~
+Violinodirip: 3{(E4/8 A#4 C#5)} 3{(C#5 B4 C#5)}
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(C#5/8 E5 A#5)} 3{(A#5 G#5 A#5)}
+Cembaloconce.L: B2/8 r r/4
+
+bar 93
+Flautotraver: 3{(B4/8 D5 F#5)} 3{(F#5 E5 F#5)}
+Violinoprinc: F#5/8. F#5/16 B5/8. G5/16
+Violinodirip: 3{(F#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(D5/8 F#5 B5)} 3{(B5 A#5 B5)}
+Cembaloconce.L: B2/8 r r/4
+
+bar 94
+Flautotraver: 3{(C#5/8 E5 G5)} 3{(G5 F#5 G5)}
+Violinoprinc: {F#5/16} E5/2~
+Violinodirip: 3{(E4/8 G4 C#5)} 3{(C#5 A#4) B4}
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(Gn5/8 E5 C#5)} 3{(A#4 C#5 B4)}
+Cembaloconce.L: B2/8 r r/4
+
+bar 95
+Flautotraver: 3{(A#4/8 F#4) E5} 3{(D5 E5) C#5}
+Violinoprinc: 3{E5/8 F#5 G5} 3{(F#5 G5) E5}
+Violinodirip: 3{(C#5/8 A#4) B4} 3{(F#4 B4) A#4}
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(A#4/8 C#5) B4} 3{(A#4 B4) C#5}
+Cembaloconce.L: B2/8 r r/4
+
+bar 96
+Flautotraver: B4/8 r B4 r
+Violinoprinc: 3{(D5/8 B4 C#5)} 3{(D5 F#5 E#5)}
+Violinodirip: B4/8 r r/4
+Violadiripie: R
+Violoncello: r/8 r/16 F#3 3{(B3/8 A3) G#3}
+Violone: R
+Cembaloconce.R: D5/8 r r/4
+Cembaloconce.L: B2/8. F#3/16 3{B3/8 A3 G#3}
+
+bar 97
+Flautotraver: C#5/8 r 3{(B4 A4) B4}
+Violinoprinc: 3{(F#5/8 G#5) A5} 3{(G#5 A5) F#5}
+Violinodirip: r/8 r/16 ^"forte" F#4 C#5/8. G#4/16
+Violadiripie: r/8 r/16 F#4 C#5/8. G#4/16
+Violoncello: 3{(A3/8 G#3) F#3} 3{(E#3 F#3) G#3}
+Violone: R
+Cembaloconce.L: 3{A3/8 G#3 F#3} 3{E#3 F#3 G#3}
+
+bar 98
+Flautotraver: 3{(C#5/8 B4) A4} 3{(G#4 F#4) E#4}
+Violinoprinc: 3{(E#5/8 G#5) C#6} 3{(B5 A5) G#5}
+Violinodirip: 3{(A4/8 G#4) F#4} 3{(E#4 F#4) G#4}
+Violadiripie: 3{(A4/8 G#4) F#4} 3{(E#4 F#4) G#4}
+Violoncello: C#3/4~ 3{C#3/8 D3 B2}
+Violone: R
+Cembaloconce.L: C#3/4~ 3{C#3/8 D3 B2}
+
+bar 99
+Flautotraver: 3{(F#4/8 C#5 F#5)} 3{(F#5 E5 F#5)}
+Violinoprinc: F#5/8. ^"piano" C#5/16 3{(C#5/8 B4 C#5)}
+Violinodirip: 3{^"pianissimo" ^"Solo" (C#4/8 F#4 A4)} 3{(A4 G#4 A4)}
+Violadiripie: C#4/8 r _"(pianissimo)" F#3 r
+Violoncello: 3{(A2/8 G#2 F#2)} r/4
+Violone: _"(pianissimo)" F#3/8 r r/4
+Cembaloconce.R: r/8 r/16 _"(cantabile)" C#5 F#5/8. C#5/16
+Cembaloconce.L: 3{A2/8 G#2 F#2} r/4
+
+bar 100
+Flautotraver: 3{(A4/8 C#5 F#5)} 3{(F#5 E#5 F#5)}
+Violinoprinc: 3{(F#4/8 A4 C#5)} 3{(C#5 B4 C#5)}
+Violinodirip: 3{(C#4/8 F#4 A4)} 3{(A4 G#4) A4}
+Violadiripie: r/4 F#3/8 r
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: D5/2~
+Cembaloconce.L: F#2/8 r r/4
+
+bar 101
+Flautotraver: 3{(B4/8 C#5 D5)} 3{(B4 C#5 A4)}
+Violinoprinc: 3{(F#4/8 A#4 B4)} 3{(B4 A#4 B4)}
+Violinodirip: 3{(Dn4/8 E#4 F#4)} 3{(G#4 E#4 F#4)}
+Violadiripie: r/4 F#3/8 r
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: D5/8. D5/16 3{(E5/8 C#5) D5}
+Cembaloconce.L: F#2/8 r r/4
+
+bar 102
+Flautotraver: 3{(G#4/8 B4 E#5)} 3{(E#5 D#5 E#5)}
+Violinoprinc: 3{(E#4/8 G#4 B4)} 3{(B4 A4 B4)}
+Violinodirip: 3{(B3/8 E#4 G#4)} 3{(G#4 F#4 G#4)}
+Violadiripie: r/4 F#3/8 r
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: C#5/2~
+Cembaloconce.L: F#2/8 r r/4
+
+bar 103
+Flautotraver: 3{(A4/8 C#5 F#5)} 3{(F#5 E#5 F#5)}
+Violinoprinc: 3{(F#4/8 A4 C#5)} 3{(C#5 B4 C#5)}
+Violinodirip: 3{(C#4/8 F#4 A4)} 3{(A4 G#4 A4)}
+Violadiripie: r/4 F#3/8 r
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: C#5/8. C#5/16 F#5/8. D5/16
+Cembaloconce.L: F#2/8 r r/4
+
+bar 104
+Flautotraver: 3{(Dn5/8 B4 G#4)} 3{(E#4 G#4 F#4)}
+Violinoprinc: 3{G#4/8 B4 D5} 3{D5 C#5 D5}
+Violinodirip: 3{(B3/8 D4 G#4)} 3{(G#4 E#4 F#4)}
+Violadiripie: r/4 F#3/8 r
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: B4/2!tr~
+Cembaloconce.L: F#2/8 r r/4
+
+bar 105
+Flautotraver: 3{(E#4/8 G#4) F#4} 3{(E#4 F#4) G#4}
+Violinoprinc: 3{E#4/8 C#4 B4} 3{A4 B4 G#4}
+Violinodirip: 3{(G#4/8 E#4 F#4)} 3{(C#4 F#4) E#4}
+Violadiripie: r/4 F#3/8 r
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: 3{B4/8 C#5 D5} 3{C#5 D5 B4}
+Cembaloconce.L: F#2/8 r r/4
+
+bar 106
+Flautotraver: A4/8 r r/4
+Violinoprinc: F#4/8 r r/4
+Violinodirip: F#4/8 r r/4
+Violadiripie: R
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: 3{A4/8 _"f orte" F#4 G#4} 3{A4 C#5 B4}
+Cembaloconce.L: F#2/8. C#3/16 3{F#3/8 A3 G#3}
+
+bar 107
+Flautotraver: 3{r/8 ^"forte" A4 B4} 3{C#5 E5 D5}
+Violinoprinc: 3{r/8 ^"forte" F#4 G#4} 3{A4 C#5 B4}
+Violinodirip: r/4 ^"forte" A4/8 r
+Violadiripie: r/4 _"(forte)" F#4/8 r
+Violoncello: R
+Violone: R
+Cembaloconce.R: C#5/8 r r/4
+Cembaloconce.L: A3/8 r r/4
+
+bar 108
+Flautotraver: E5/8 r r/4
+Violinoprinc: C#5/4 r
+Violinodirip: G#4/8 r r/4
+Violadiripie: C#4/8 r r/4
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{r/8 E4 F#4} 3{G#4 B4 A4}
+Cembaloconce.L: 3{r/8 C#3 D3} 3{E3 G#3 F#3}
+
+bar 109
+Flautotraver: 3{r/8 G#4 A4} 3{B4 D5 C#5}
+Violinoprinc: 3{r/8 E4 F#4} 3{G#4 B4 A4}
+Violinodirip: r/4 G#4/8 r
+Violadiripie: r/4 E4/8 r
+Violoncello: R
+Violone: R
+Cembaloconce.R: B4/8 r r/4
+Cembaloconce.L: G#3/8 r r/4
+
+bar 110
+Flautotraver: D5/2!tr
+Violinoprinc: B4/2!tr
+Violinodirip: F#4/8 r r/4
+Violadiripie: B3/8 r r/4
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{r/8 D4 E4} 3{F#4 A4 G#4}
+Cembaloconce.L: 3{r/8 B2 C#3} 3{D3 F#3 E#3}
+
+bar 111
+Flautotraver: C#5/2!tr
+Violinoprinc: A4/2!tr
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 C#4 D#4} 3{E#4 G#4 F#4}
+Cembaloconce.L: 3{F#3/8 A2 B2} 3{C#3 E#3 D#3}
+
+bar 112
+Flautotraver: B4/2~
+Violinoprinc: G#4/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G#4/8 B4 A4} 3{G#4 B4 A4}
+Cembaloconce.L: 3{E#3/8 G#3 F#3} 3{E#3 G#3 F#3}
+
+bar 113
+Flautotraver: 3{B4/8 G#4 A4} 3{(B4 G#4) A4}
+Violinoprinc: 3{G#4/8 E#4 F#4} 3{(G#4 E#4) F#4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: G#4/2!tr~
+Cembaloconce.L: E#3/2!tr~
+
+bar 114
+Flautotraver: B4/2
+Violinoprinc: G#4/4 G#5~
+Violinodirip: r/4 C#5/8 r
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G#4/8 E#4 F#4} 3{G#4 F#4 G#4}
+Cembaloconce.L: 3{E#3/8 C#3 D#3} 3{E#3 D#3 E#3}
+
+bar 115
+Flautotraver: A4/4 A5~
+Violinoprinc: G#5/4 F#5~
+Violinodirip: r/4 D5/8 r
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 F#4 G#4} 3{A4 G#4 A4}
+Cembaloconce.L: 3{F#3/8 Dn3 En3} 3{F#3 E3 F#3}
+
+bar 116
+Flautotraver: A5/4 G#5~
+Violinoprinc: F#5/4 B5~
+Violinodirip: r/4 E5/8 r
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{B4/8 G#4 A4} 3{B4 A#4 B4}
+Cembaloconce.L: 3{G#3/8 E3 F#3} 3{G#3 F#3 G#3}
+
+bar 117
+Flautotraver: G#5/4 C#6~
+Violinoprinc: B5/4 A5~
+Violinodirip: r/4 F#5/8 r
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{C#5/8 A4 B4} 3{C#5 B4 C#5}
+Cembaloconce.L: 3{A3/8 F#3 G#3} 3{A3 G#3 A3}
+
+bar 118
+Flautotraver: C#6/4 B5/8. A5/16
+Violinoprinc: A5/4 D6~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{D5/8 B4 C#5} 3{D5 C#5 D5}
+Cembaloconce.L: 3{B3/8 G#3 A3} 3{B3 A3 B3}
+
+bar 119
+Flautotraver: G#5/2~
+Violinoprinc: D6/4 C#6/8. B5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G#4/8 B4 A4} 3{G#4 F#4 G#4}
+Cembaloconce.L: 3{E#3/8 G#3 F#3} 3{E#3 D#3 E#3}
+
+bar 120
+Flautotraver: G#5/4 F#5/8. E5/16
+Violinoprinc: A5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 A3 B3} 3{C#4 B3 C#4}
+Cembaloconce.L: 3{F#3/8 F#2 G#2} 3{A2 G#2 A2}
+
+bar 121
+Flautotraver: D5/2~
+Violinoprinc: A5/4 G#5/8. F#5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{D4/8 B3 C#4} 3{D4 C#4 D4}
+Cembaloconce.L: 3{B2/8 G#2 A2} 3{B2 A2 B2}
+
+bar 122
+Flautotraver: D5/4 C#5/8. B4/16
+Violinoprinc: E#5/4 E5~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G#3/8 A3 B3} C#4/4~
+Cembaloconce.L: C#3/4~ 3{C#3/8 D3 E3}
+
+bar 123
+Flautotraver: A#4/4 r
+Violinoprinc: E5/8. C#5/16 F#5/8. C#5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{C#4/8 D4 E4} F#4/4~
+Cembaloconce.L: F#3/4~ 3{F#3/8 G#3 A#3}
+
+bar 124
+Flautotraver: r/8 r/16 F#5 C#6/8. G#5/16
+Violinoprinc: 3{(D5/8 C#5) B4} 3{(A4 B4) C#5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#4/8. F#4/16 3{E#4/8 F#4 G#4}
+Cembaloconce.L: 3{B3/8 C#4 D4} 3{C#4 D#4 E#4}
+
+bar 125
+Flautotraver: 3{(A5/8 G#5) F#5} 3{(E#5 F#5) G#5}
+Violinoprinc: F#4/4 B4~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: C#4/8. C#5/16 3{B4/8 C#5 D5}
+Cembaloconce.L: 3{F#3/8 G#3 A3} 3{G#3 A3 B3}
+
+bar 126
+Flautotraver: C#5/4 F#5~
+Violinoprinc: 3{B4/8 A4 G#4} 3{(A4 B4) C#5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: E#4/8.!tr D#4/32 E#4 3{F#4/8 G#4 A4}
+Cembaloconce.L: 3{A3/8 B3 C#4} D3 r
+
+bar 127
+Flautotraver: F#5/8. G#5/16 E#5/8. F#5/16
+Violinoprinc: 3{(D5/8 B4) A4} G#4/8. F#4/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{B4/8 C#5 D5} 3{C#5 D5 B4}
+Cembaloconce.L: B2/8 r C#3 r
+
+bar 128
+Flautotraver: F#5/2~
+Violinoprinc: F#4/2~
+Violinodirip: r/8 r/16 C#5 F#5/8. C#5/16
+Violadiripie: r/4 r/8 r/16 F#4
+Violoncello: r/4 _"(forte)" A2/8 r
+Violone: r/4 _"(forte)" A2/8 r
+Cembaloconce.R: 3{A4/8 G#4 F#4} ^"accomp" r/4
+Cembaloconce.L: F#2/8 r A2 r
+
+bar 129
+Flautotraver: F#5/2
+Violinoprinc: F#4/2
+Violinodirip: 3{(D5/8 C#5) B4} 3{(A#4 B4) C#5}
+Violadiripie: 3{F#4/8 E4 D4} E4/4~
+Violoncello: B2/8 r C#3 r
+Violone: B2/8 r C#3 r
+Cembaloconce.L: B2/8 r C#3 r
+
+bar 130
+Flautotraver: r/8 r/16 F#5 B5/8. F#5/16
+Violinoprinc: r/8 r/16 F#5 B5/8. F#5/16
+Violinodirip: 3{(F#4/8 B4) D5} 3{(F#5 E5) F#5}
+Violadiripie: 3{E4/8 D4 C#4} B3 r
+Violoncello: D3/8 r D#3 r
+Violone: D3/8 r D#3 r
+Cembaloconce.L: D3/8 r D#3 r
+
+bar 131
+Flautotraver: 3{(Gn5/8 F#5) E5} 3{(D#5 E5) F#5}
+Violinoprinc: 3{(Gn5/8 F#5) E5} 3{(D#5 E5) F#5}
+Violinodirip: 3{(B4/8 A4) G4} A4/4~
+Violadiripie: B3/8 r F#4/4~
+Violoncello: E3/8 r F#3 r
+Violone: E3/8 r F#3 r
+Cembaloconce.L: E3/8 r F#3 r
+
+bar 132
+Flautotraver: 3{(B4/8 E5) G5} 3{(B5 A5) B5}
+Violinoprinc: 3{(B4/8 E5) G5} 3{(B5 A5) B5}
+Violinodirip: 3{A4/8 G4 B4} E5/8. B4/16
+Violadiripie: 3{F#4/8 B3 E4} E4 r
+Violoncello: G3/8 r G#3 r
+Violone: G3/8 r G#3 r
+Cembaloconce.L: G3/8 r G#3 r
+
+bar 133
+Flautotraver: 3{(E5/8 D5) A4} D5/4~
+Violinoprinc: 3{(E5/8 D5) C#5} D5/4~
+Violinodirip: 3{(C#5/8 B4) A4} 3{(G#4 A4) B4}
+Violadiripie: E4/8 r B4/4~
+Violoncello: A3/8 r B3 r
+Violone: A3/8 r B3 r
+Cembaloconce.L: A3/8 r B3 r
+
+bar 134
+Flautotraver: 3{D5/8 C#5 E5} A5/8. E5/16
+Violinoprinc: 3{D5/8 C#5 E5} A5/8. E5/16
+Violinodirip: 3{(E4/8 A4) C#5} 3{(E5 D5) E5}
+Violadiripie: 3{B4/8 E4 A4} A4 r
+Violoncello: C#4/8 r C#3 r
+Violone: C#4/8 r C#3 r
+Cembaloconce.L: C#4/8 r C#3 r
+
+bar 135
+Flautotraver: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
+Violinoprinc: 3{(F#5/8 E5) D5} 3{C#5 D5 E5}
+Violinodirip: 3{(A4/8 G#4) F#4} G#4/4~
+Violadiripie: A4/8 r E4/4~
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r C#3 r
+Cembaloconce.L: D3/8 r E3 r
+
+bar 136
+Flautotraver: A4/8. G#4/16 3{F#4/8 A4 D5}
+Violinoprinc: A4/8. G#4/16 3{(F#4/8 A4) D5}
+Violinodirip: 3{G#4/8 F#4 A4} D5/8. A4/16
+Violadiripie: 3{E4/8 A3 D4} A4 r
+Violoncello: F#3/8 r F#2 r
+Violone: F#3/8 r F#2 r
+Cembaloconce.L: F#3/8 r F#2 r
+
+bar 137
+Flautotraver: D5/8. 3{C#5/32 B4 A4} 3{G#4/8 B4 E5}
+Violinoprinc: D5/8. 3{C#5/32 B4 A4} 3{G#4/8 B4 E5}
+Violinodirip: 3{(B4/8 G#4) B4} E5/8. B4/16
+Violadiripie: E4/8 r B4 r
+Violoncello: G#2/8 r G#3 r
+Violone: G#2/8 r G#3 r
+Cembaloconce.L: G#2/8 r G#3 r
+
+bar 138
+Flautotraver: E5/8. 3{D5/32 C#5 B4} 3{A4/8 C#5 F#5}
+Violinoprinc: E5/8. 3{D5/32 C#5 B4} 3{(A4/8 C#5) F#5}
+Violinodirip: 3{(C#5/8 A4) C#5} F#5/8. C#5/16
+Violadiripie: A4/8 r C#5 r
+Violoncello: A3/8 r A2 r
+Violone: A3/8 r A2 r
+Cembaloconce.L: A3/8 r A2 r
+
+bar 139
+Flautotraver: F#5/8. 3{E5/32 D5 C#5} 3{B4/8 D5 G#5}
+Violinoprinc: F#5/8. 3{E5/32 D5 C#5} 3{(B4/8 D5) G#5}
+Violinodirip: 3{(D5/8 B4) D5} G#5/8. D5/16
+Violadiripie: F#4/8 r D5 r
+Violoncello: B2/8 r B3 r
+Violone: B2/8 r B3 r
+Cembaloconce.L: B2/8 r B3 r
+
+bar 140
+Flautotraver: G#5/8. 3{F#5/32 E5 D5} 3{C#5/8 E5 A5}
+Violinoprinc: G#5/8. 3{F#5/32 E5 D5} 3{(C#5/8 E5) A5}
+Violinodirip: 3{(E5/8 C#5) E5} A5/8. E5/16
+Violadiripie: C#5/8 r E5 r
+Violoncello: C#4/8 r C#3 r
+Violone: C#4/8 r C#3 r
+Cembaloconce.L: C#4/8 r C#3 r
+
+bar 141
+Flautotraver: A5/8. 3{G#5/32 F#5 E5} 3{D5/8 F#5 B5}
+Violinoprinc: A5/8. 3{G5/32 F#5 E5} 3{D5/8 F#5 B5}
+Violinodirip: 3{F#5/8 D5 F#5} B5/8. F#5/16
+Violadiripie: A4/8 r F#4 r
+Violoncello: D3/8 r D4 r
+Violone: D3/8 r D4 r
+Cembaloconce.L: D3/8 r D4 r
+
+bar 142
+Flautotraver: 3{E5/8 F#5 G#5} A5/4~
+Violinoprinc: 3{(E5/8 F#5) G#5} A5/4~
+Violinodirip: 3{G#5/8 F#5 E5} A5/8. E5/16
+Violadiripie: B4/8 r A4 r
+Violoncello: D4/8 r C#4 r
+Violone: D4/8 r C#4 r
+Cembaloconce.L: D4/8 r C#4 r
+
+bar 143
+Flautotraver: A5/2~
+Violinoprinc: A5/2~
+Violinodirip: 3{(F#5/8 E5) D5} 3{(C#5 D5) E5}
+Violadiripie: D5/8 r G#4 r
+Violoncello: D4/8 r E4 r
+Violone: D4/8 r E4 r
+Cembaloconce.L: D4/8 r E4 r
+
+bar 144
+Flautotraver: A5/2~
+Violinoprinc: A5/2~
+Violinodirip: A4/8 r C#5 r
+Violadiripie: 3{(A4/8 G#4) F#4} 3{(E4 F#4) G#4}
+Violoncello: 3{(F#4/8 E4) D4} 3{(C#4 D#4) E4}
+Violone: 3{(F#4/8 E4) D4} 3{(C#4 D#4) E4}
+Cembaloconce.L: 3{F#4/8 E4 D4} 3{C#4 D#4 E4}
+
+bar 145
+Flautotraver: 3{A5/8 G#5 F#5} 3{B5 C#6 A5}
+Violinoprinc: 3{A5/8 G#5 F#5} 3{(B5 C#6) A5}
+Violinodirip: B4/8 r r D#5
+Violadiripie: F#4/4 r/8 B4
+Violoncello: D#4/4 r/8 B3
+Violone: D#4/4 r/8 B3
+Cembaloconce.L: D#4/4 r/8 B3
+
+bar 146
+Flautotraver: 3{(G#5/8 F#5 E5)} A5/8. D5/16
+Violinoprinc: 3{(G#5/8 F#5) E5} A5/8. D5/16
+Violinodirip: E5/8. B4/16 3{(E5/8 C#5) A4}
+Violadiripie: B4/8. G#4/16 A4/8. A3/16
+Violoncello: E4/8. Dn4/16 C#4/8. F#3/16
+Violone: E4/8. Dn4/16 C#4/8. F#3/16
+Cembaloconce.L: E4/8. Dn4/16 C#4/8. F#3/16
+
+bar 147
+Flautotraver: C#5/8 r B4!tr r
+Violinoprinc: C#5/8 r B4!tr r
+Violinodirip: A4/8 r G#4 r
+Violadiripie: E4/8 r E4 r
+Violoncello: E3/8. D3/16 E3/8. E2/16
+Violone: E3/8. D3/16 E3/8. E2/16
+Cembaloconce.L: E3/8. D3/16 E3/8. E2/16
+
+bar 148
+Flautotraver: 3{^"piano" (A4/8 C#5 E5)} 3{(E5 D5 E5)}
+Violinoprinc: ^"piano" A4/8. C#5/16 3{C#5/8 B4 C#5}
+Violinodirip: A4/8. _"cantabile" E4/16 A4/8. E4/16
+Violadiripie: E4/8. _"cantabile" E4/16 A4/8. E4/16
+Violoncello: _"(piano)" A2/8 r A3 r
+Violone: ^"(piano)" A2/8 r r/4
+Cembaloconce.R: 3{_"(piano)" (C#5/8 E5 A5)} 3{(A5 G#5 A5)}
+Cembaloconce.L: A2/8 r A3 r
+
+bar 149
+Flautotraver: 3{(A4/8 C#5 E5)} 3{(E5 D5 E5)}
+Violinoprinc: 3{(E4/8 A4 C#5)} 3{(C#5 B4 C#5)}
+Violinodirip: {E4/16} F#4/2~
+Violadiripie: {E4/16} F#4/2~
+Violoncello: A2/8 r A3 r
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{(C#5/8 E5 A5)} 3{(A5 G#5 A5)}
+Cembaloconce.L: A2/8 r A3 r
+
+bar 150
+Flautotraver: 3{(A4/8 C#5 D5)} 3{(D5 C#5 D5)}
+Violinoprinc: 3{(F#4/8 Gn4 A4)} 3{(B4 C#5 A4)}
+Violinodirip: F#4/8. F#4/16 3{(Gn4/8 E4) F#4}
+Violadiripie: F#4/8. F#4/16 3{(Gn4/8 E4) F#4}
+Violoncello: A2/8 r A3 r
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{(D5/8 E5 F#5)} 3{(D5 E5 C#5)}
+Cembaloconce.L: A2/8 r A3 r
+
+bar 151
+Flautotraver: 3{(G#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Violinoprinc: 3{(D4/8 G#4 B4)} 3{(B4 A4 B4)}
+Violinodirip: {F#4/16} E4/2~
+Violadiripie: {F#4/16} E4/2~
+Violoncello: A2/8 r A3 r
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{(B4/8 D5 G#5)} 3{(G#5 F#5 G#5)}
+Cembaloconce.L: A2/8 r A3 r
+
+bar 152
+Flautotraver: 3{(A4/8 C#5 E5)} 3{(E5 D5 E5)}
+Violinoprinc: 3{(E4/8 A4 C#5)} 3{(C#5 B4 C#5)}
+Violinodirip: E4/8. E4/16 A4/8. F#4/16
+Violadiripie: E4/8. E4/16 A4/8. F#4/16
+Violoncello: A2/8 r A3 r
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{(C#5/8 E5 A5)} 3{(A5 G#5 A5)}
+Cembaloconce.L: A2/8 r A3 r
+
+bar 153
+Flautotraver: 3{(B4/8 D5 F#5)} 3{(F#5 E5 F#5)}
+Violinoprinc: 3{(D4/8 F#4 B4)} 3{(B4 G#4 A4)}
+Violinodirip: {E4/16} D4/2~
+Violadiripie: {E4/16} D4/2~
+Violoncello: A2/8 r A3 r
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{(F#5/8 D5 B4)} 3{(G#4 B4 A4)}
+Cembaloconce.L: A2/8 r A3 r
+
+bar 154
+Flautotraver: 3{(G#4/8 E4) D5} 3{(C#5 D5) B4}
+Violinoprinc: 3{(B4/8 G#4) A4} 3{(E4 A4) G#4}
+Violinodirip: 3{D4/8 E4 F#4} 3{(E4 F#4) D4}
+Violadiripie: 3{D4/8 E4 F#4} 3{(E4 F#4) D4}
+Violoncello: A2/8 r A3 r
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{(G#4/8 B4) A4} 3{(G#4 A4) B4}
+Cembaloconce.L: A2/8 r A3 r
+
+bar 155
+Flautotraver: A4/8 r r/4
+Violinoprinc: A4/8 r r/4
+Violinodirip: C#4/8 r r/4
+Violadiripie: C#4/8 r r/4
+Violoncello: A2/8 r r/4
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{C#5/8 _"f orte" A4 B4} 3{C#5 E5 D5}
+Cembaloconce.L: 3{A2/8 C#3 E3} 3{A3 C#4 B3}
+
+bar 156
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{E5/8 C#5 D5} 3{E5 G5 F#5}
+Cembaloconce.L: 3{C#4/8 A3 B3} 3{C#4 E4 D#4}
+
+bar 157
+Flautotraver: r/8 r/16 ^"(piano)" B4 E5/8. B4/16
+Violinoprinc: r/8 r/16 ^"piano" B4 E5/8. B4/16
+Violinodirip: r/8 r/16 _"piano" B4 E5/8. B4/16
+Violadiripie: r/8 r/16 _"piano" B4 E5/8. B4/16
+Violoncello: R
+Violone: R
+Cembaloconce.R: G5/2!tr~
+Cembaloconce.L: E4/2!tr~
+
+bar 158
+Flautotraver: 3{C5/8 B4 A4} 3{G4 A4 B4}
+Violinoprinc: 3{(C5/8 B4) A4} 3{G4 A4 B4}
+Violinodirip: 3{(C5/8 B4) A4} 3{(G4 A4) B4}
+Violadiripie: 3{(C5/8 B4) A4} 3{(G4 A4) B4}
+Violoncello: R
+Violone: R
+Cembaloconce.R: G5/2
+Cembaloconce.L: E4/2~
+
+bar 159
+Flautotraver: E4/8 r r/4
+Violinoprinc: E4/4 r
+Violinodirip: E4/8 r r/4
+Violadiripie: E4/8 r r/4
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G5/8 G4 A4} 3{B4 D5 C#5}
+Cembaloconce.L: 3{E4/8 E3 F#3} 3{G3 B3 A3}
+
+bar 160
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{D5/8 B4 C#5} 3{D5 F#5 E5}
+Cembaloconce.L: 3{B3/8 G3 A3} 3{B3 D4 C#4}
+
+bar 161
+Flautotraver: r/8 r/16 F#4 B4/8. F#4/16
+Violinoprinc: r/8 r/16 F#4 B4/8. F#4/16
+Violinodirip: r/8 r/16 F#4 B4/8. F#4/16
+Violadiripie: r/8 r/16 F#4 B4/8. F#4/16
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#5/2!tr~
+Cembaloconce.L: D4/2!tr~
+
+bar 162
+Flautotraver: 3{(G4/8 F#4) E4} 3{(D4 E4) F#4}
+Violinoprinc: 3{(G4/8 F#4) E4} 3{(D4 E4) F#4}
+Violinodirip: 3{(G4/8 F#4) E4} 3{(D4 E4) F#4}
+Violadiripie: 3{(G4/8 F#4) E4} 3{(D4 E4) F#4}
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#5/2~
+Cembaloconce.L: D4/2~
+
+bar 163
+Flautotraver: B4/8 r r/4
+Violinoprinc: B3/4 r
+Violinodirip: B3/8 r r/4
+Violadiripie: B3/8 r r/4
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#5/8. F#5/16 B5/8. F#5/16
+Cembaloconce.L: D4/8 r r/4
+
+bar 164
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G5/8 F#5 E5} 3{D5 E5 F#5}
+Cembaloconce.L: <staff=Cembaloconce.R> r/8 r/16 F#4 B4/8. F#4/16
+
+bar 165
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: B4/8. F#4/16 3{B4/8 D5 C#5}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> G4/8 F#4 E4} 3{D4 E4 F#4}
+
+bar 166
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{D5/8 B4 C#5} 3{D5 F#5 E5}
+Cembaloconce.L: B3/8. F#3/16 3{B3/8 D4 C#4}
+
+bar 167
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#5/8. B4/16 F#5/8. C#5/16
+Cembaloconce.L: 3{D4/8 B3 C#4} 3{D4 F#4 E4}
+
+bar 168
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{D5/8 C#5 B4} 3{A#4 B4 C#5}
+Cembaloconce.L: F#4/8. B3/16 F#4/8. C#4/16
+
+bar 169
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#4/4 E5~
+Cembaloconce.L: 3{D4/8 C#4 B3} 3{A#3 B3 C#4}
+
+bar 170
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{E5/8 D5 C#5} 3{B4 C#5 A#4}
+Cembaloconce.L: F#3/4 E4~
+
+bar 171
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G5/8 F#5 E5} 3{D5 E5 C#5}
+Cembaloconce.L: 3{E4/8 D4 C#4} 3{B3 C#4 A#3}
+
+bar 172
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: B4/8. F#4/16 B4/8. F#4/16
+Cembaloconce.L: 3{G4/8 F#4 E4} 3{D4 E4 C#4}
+
+bar 173
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G4/8 F#4 E4} 3{D4 E4 F#4}
+Cembaloconce.L: B3/8. F#3/16 B3/8. F#3/16
+
+bar 174
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: B3/8. F#3/16 3{B3/8 D4 C#4}
+Cembaloconce.L: 3{G3/8 F#3 E3} 3{D3 E3 F#3}
+
+bar 175
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{D4/8 B3 C#4} 3{D4 F#4 E4}
+Cembaloconce.L: B2/8. F#2/16 3{B2/8 D3 C#3}
+
+bar 176
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 D4 E4} 3{F#4 A4 G#4}
+Cembaloconce.L: 3{D3/8 B2 C#3} 3{D3 F#3 E#3}
+
+bar 177
+Flautotraver: r/8 r/16 C#5 F#5/8. C#5/16
+Violinoprinc: r/8 r/16 A4 C#5/8. A4/16
+Violinodirip: r/8 r/16 F#4 A4/8. F#4/16
+Violadiripie: r/4 F#3
+Violoncello: R
+Violone: R
+Cembaloconce.R: A4/2!tr~
+Cembaloconce.L: F#3/2!tr~
+
+bar 178
+Flautotraver: D#5/4 r
+Violinoprinc: F#4/4 r
+Violinodirip: B3/4 r
+Violadiripie: B3/4 r
+Violoncello: r/4 B2
+Violone: r/4 B2
+Cembaloconce.R: 3{A4/8 C5 B4} 3{A4 G4 F#4}
+Cembaloconce.L: 3{F#3/8 A3 G3} 3{F#3 E3 D#3}
+
+bar 179
+Flautotraver: r/8 r/16 B4 E5/8. B4/16
+Violinoprinc: r/8 r/16 G4 B4/8. G4/16
+Violinodirip: r/8 r/16 E4 G4/8. E4/16
+Violadiripie: r/4 E3
+Violoncello: E2/4 r
+Violone: E2/4 r
+Cembaloconce.R: G4/2!tr~
+Cembaloconce.L: E3/2!tr~
+
+bar 180
+Flautotraver: C#5/4 r
+Violinoprinc: E4/4 r
+Violinodirip: A3/4 r
+Violadiripie: A3/4 r
+Violoncello: r/4 A2
+Violone: r/4 A2
+Cembaloconce.R: 3{G4/8 B4 A4} 3{G4 F#4 E4}
+Cembaloconce.L: 3{E3/8 G3 F#3} 3{E3 D3 C#3}
+
+bar 181
+Flautotraver: r/8 r/16 A4 D5/8. A4/16
+Violinoprinc: r/8 r/16 A4 D5/8. A4/16
+Violinodirip: r/8 r/16 A4 D5/8. A4/16
+Violadiripie: r/8 r/16 A4 D5/8. A4/16
+Violoncello: D2/4 r
+Violone: D3/4 r
+Cembaloconce.R: ^"( )" F#4/2~
+Cembaloconce.L: ^"( )" D3/2~
+
+bar 182
+Flautotraver: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violinoprinc: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violinodirip: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violadiripie: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#4/2
+Cembaloconce.L: D3/2~
+
+bar 183
+Flautotraver: D4/4 r
+Violinoprinc: D4/4 r
+Violinodirip: D4/4 r
+Violadiripie: D4/4 r
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 D4 E4} 3{F#4 A4 G4}
+Cembaloconce.L: 3{D3/8 F#2 A2} 3{D3 F#3 E3}
+
+bar 184
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 F#4 G4} 3{A4 C#5 B4}
+Cembaloconce.L: 3{F#3/8 D3 E3} 3{F#3 A3 G#3}
+
+bar 185
+Flautotraver: R
+Violinoprinc: r/8 r/16 E4 A4/8. E4/16
+Violinodirip: r/8 r/16 E4 A4/8. E4/16
+Violadiripie: r/8 r/16 E4 A4/8. E4/16
+Violoncello: R
+Violone: R
+Cembaloconce.R: C#5/2!tr~
+Cembaloconce.L: ^"( )" A3/2~
+
+bar 186
+Flautotraver: R
+Violinoprinc: 3{(F#4/8 E4) D4} 3{(C#4 D4) E4}
+Violinodirip: 3{(F#4/8 E4) D4} 3{(C#4 D4) E4}
+Violadiripie: 3{(F#4/8 E4) D4} 3{(C#4 D4) E4}
+Violoncello: R
+Violone: R
+Cembaloconce.R: C#5/2~
+Cembaloconce.L: A3/2~
+
+bar 187
+Flautotraver: R
+Violinoprinc: A3/4 r
+Violinodirip: A3/4 r
+Violadiripie: A3/4 r
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{C#5/8 A4 B4} 3{C#5 E5 D5}
+Cembaloconce.L: 3{A3/8 C#3 E3} 3{A3 C#4 B3}
+
+bar 188
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{E5/8 C#5 D5} 3{E5 G5 F#5}
+Cembaloconce.L: 3{C#4/8 A3 B3} 3{C#4 E4 D4}
+
+bar 189
+Flautotraver: 3{^"piano" (E5/8 C#5) D5} 3{(E5 C#5) D5}
+Violinoprinc: 3{^"piano" (C#5/8 A4) B4} 3{(C#5 A4) B4}
+Violinodirip: r/8 r/16 E4 A4/8. E4/16
+Violadiripie: r/8 r/16 E4 A4/8. E4/16
+Violoncello: R
+Violone: R
+Cembaloconce.R: G5/2!tr~
+Cembaloconce.L: E4/2!tr~
+
+bar 190
+Flautotraver: E5/2~
+Violinoprinc: C#5/2~
+Violinodirip: C#4/2~
+Violadiripie: C#4/2~
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G5/8 E5 F#5} 3{G5 E5 F#5}
+Cembaloconce.L: 3{E4/8 C#4 D4} 3{E4 C#4 D4}
+
+bar 191
+Flautotraver: 3{E5/8 G5 F#5} 3{(E5 G5) F#5}
+Violinoprinc: 3{C#5/8 E5 D5} 3{(C#5 E5) D5}
+Violinodirip: 3{C#4/8 C#4 D4} 3{(E4 C#4) D4}
+Violadiripie: 3{C#4/8 C#4 D4} 3{(E4 C#4) D4}
+Violoncello: R
+Violone: R
+Cembaloconce.R: G5/2!tr~
+Cembaloconce.L: E4/2!tr~
+
+bar 192
+Flautotraver: E5/8 r r/4
+Violinoprinc: C#5/4 r
+Violinodirip: A3/8 r r/4
+Violadiripie: A3/8 r r/4
+Violoncello: r/4 r/8 A2
+Violone: R
+Cembaloconce.R: 3{G5/8 B5 A5} 3{G5 F#5 E5}
+Cembaloconce.L: 3{E4/8 G4 F#4} 3{E4 D4 C#4}
+
+bar 193
+Flautotraver: r/8 r/16 F#5 B5/4~
+Violinoprinc: r/4 r/8 r/16 B4
+Violinodirip: R
+Violadiripie: R
+Violoncello: D3/8 r r/4
+Violone: R
+Cembaloconce.R: 3{F#5/8 A5 G5} 3{F#5 E5 D5}
+Cembaloconce.L: 3{D4/8 F#4 E4} 3{D4 C#4 B3}
+
+bar 194
+Flautotraver: B5/8. E5/16 A5/4~
+Violinoprinc: E5/4~ E5/8. A4/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: C#3/8 r r/4
+Violone: R
+Cembaloconce.R: 3{E5/8 G5 F#5} 3{E5 D5 C#5}
+Cembaloconce.L: 3{C#4/8 E4 D4} 3{C#4 B3 A3}
+
+bar 195
+Flautotraver: A5/8. B5/16 G#5/4~
+Violinoprinc: D5/4~ D5/8. E5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{D5/8 F#5 E5 D5 C#5 B4}
+Cembaloconce.L: 3{B3/8 D4 C#4} 3{B3 A3 G#3}
+
+bar 196
+Flautotraver: G#5/8. A5/16 F#5/8. G#5/16
+Violinoprinc: C#5/4~ C#5/8. C#5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: A2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{C#5/8 E5 D5} 3{C#5 D5 C#5}
+Cembaloconce.L: 3{A3/8 C#4 B3} 3{A3 B3 A3}
+
+bar 197
+Flautotraver: E#5/8. F#5/16 F#5/8.!tr E#5/32 F#5
+Violinoprinc: 3{(D5/8 C#5) B4} 3{(A4 G#4) F#4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: G#2/8 r F#2 r
+Violone: R
+Cembaloconce.R: 3{B4/8 A4 B4} 3{C#5 D5/16 C#5 B4 A4}
+Cembaloconce.L: 3{G#3/8 A3 G#3} 3{F#3 E#3 F#3}
+
+bar 198
+Flautotraver: G#5/4~ G#5/8. C#5/16
+Violinoprinc: E4/8. C#5/16 G#5/4~
+Violinodirip: B4/8 r r/4
+Violadiripie: E#4/8 r r/4
+Violoncello: C#3/8 r r/4
+Violone: C#3/2~
+Cembaloconce.R: G#4/8. F#4/16 3{E#4/8 G#4 B4}
+Cembaloconce.L: 3{C#3/8 E#3 D#3} 3{C#3 D#3 E#3}
+
+bar 199
+Flautotraver: A5/2~
+Violinoprinc: 3{G#5/8 F#5 E#5} 3{(F#5 G#5) A5}
+Violinodirip: A4/8 r r/4
+Violadiripie: C#4/8 r r/4
+Violoncello: C#3/8 r r/4
+Violone: C#3/2~
+Cembaloconce.R: 3{A4/8 C#5 B4} 3{A4 C#5 F#5}
+Cembaloconce.L: 3{F#3/8 A3 G#3} 3{F#3 E#3 F#3}
+
+bar 200
+Flautotraver: 3{A5/8 G#5 F#5} 3{G#5 A5 B5}
+Violinoprinc: B5/2~
+Violinodirip: E#5/8 r r/4
+Violadiripie: B4/8 r r/4
+Violoncello: C#3/8 r r/4
+Violone: C#3/2~
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 F#5 E#5}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 F#3 G#3}
+
+bar 201
+Flautotraver: C#6/2~
+Violinoprinc: 3{B5/8 A5 G#5} 3{A5 B5 C#6}
+Violinodirip: F#5/8 r r/4
+Violadiripie: A4/8 r r/4
+Violoncello: C#3/8 r r/4
+Violone: C#3/2~
+Cembaloconce.R: 3{F#5/8 A4 B4} 3{C#5 D5 E5}
+Cembaloconce.L: 3{A3/8 C#4 B3} 3{A3 G#3 F#3}
+
+bar 202
+Flautotraver: 3{C#6/8 B5 A5} 3{B5 C#6 D6}
+Violinoprinc: D6/2~
+Violinodirip: F#5/8 r r/4
+Violadiripie: F#4/8 r r/4
+Violoncello: C#3/8 r r/4
+Violone: C#3/2~
+Cembaloconce.R: 3{D5/8 F#5 E5} 3{D5 F#5 B5}
+Cembaloconce.L: 3{B3/8 D4 C#4} 3{B3 A3 G#3}
+
+bar 203
+Flautotraver: E#5/4 E5~
+Violinoprinc: 3{D6/8 C#6 B5} 3{(C#6 D6) E6}
+Violinodirip: G#5/8 r r/4
+Violadiripie: C#4/8 r r/4
+Violoncello: C#4/8 r C#3 r
+Violone: C#3/8 r r/4
+Cembaloconce.R: 3{G#5/8 E#5 F#5} G5/4~
+Cembaloconce.L: C#4/8 r C#3 r
+
+bar 204
+Flautotraver: 3{E5/8 D5 C#5} 3{D5 E5 F#5}
+Violinoprinc: A#5/4 B5~
+Violinodirip: R
+Violadiripie: R
+Violoncello: F#3/8 r r/4
+Violone: R
+Cembaloconce.R: 3{G5/8 F#5 En5} 3{D5 C#5 B4}
+Cembaloconce.L: F#3/8 r r/4
+
+bar 205
+Flautotraver: C#5/4 C5~
+Violinoprinc: 3{B5/8 An5 G#5} 3{A5 B5 C6}
+Violinodirip: R
+Violadiripie: R
+Violoncello: F#3/8 r F#2 r
+Violone: R
+Cembaloconce.R: 3{C#5/8 F#5 E5} 3{D#5 E5 F#5}
+Cembaloconce.L: F#3/8 r F#2 r
+
+bar 206
+Flautotraver: 3{C5/8 B4 A4} 3{G4 F#4 E4}
+Violinoprinc: D#5/4 E5~
+Violinodirip: R
+Violadiripie: R
+Violoncello: G2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{B4/8 E5 F#5} 3{G5 A5 B5}
+Cembaloconce.L: G2/8 r r/4
+
+bar 207
+Flautotraver: F#4/2~
+Violinoprinc: 3{E5/8 F#5 E5} 3{D#5 C#5 B4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: A2/8 r B2 r
+Violone: R
+Cembaloconce.R: 3{Cn6/8 D#5 E5} 3{B4 E5 D#5}
+Cembaloconce.L: A2/8 r B2 r
+
+bar 208
+Flautotraver: 3{F#4/8 E4 F#4} 3{G4 A4 B4}
+Violinoprinc: G5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: E2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{E5/8 B4 A4} 3{G4 F#4 G4}
+Cembaloconce.L: E2/8 r r/4
+
+bar 209
+Flautotraver: C5/2~
+Violinoprinc: 3{G5/8 F#4 G4} 3{A4 B4 C5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: A2/8 r D3 r
+Violone: R
+Cembaloconce.R: 3{E4/8 A4 G4} 3{F#4 G4 A4}
+Cembaloconce.L: A2/8 r D3 r
+
+bar 210
+Flautotraver: 3{C5/8 B4 C5} 3{D5 E5 F#5}
+Violinoprinc: D5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r G2 r
+Violone: R
+Cembaloconce.R: 3{D4/8 G4 A4} 3{B4 C5 A4}
+Cembaloconce.L: B2/8 r G2 r
+
+bar 211
+Flautotraver: G5/4~ 3{G5/8 A5 G5}
+Violinoprinc: 3{D5/8 C5 B4} C5/4~
+Violinodirip: R
+Violadiripie: R
+Violoncello: E2/8 r A2 r
+Violone: R
+Cembaloconce.R: 3{G4/8 A4 B4} E4/8. E5/16
+Cembaloconce.L: 3{E2/8 F#2 G2} 3{A2 B2 C3}
+
+bar 212
+Flautotraver: F#5/4 G5~
+Violinoprinc: 3{C5/8 B4 A4} 3{(B4 C5) A4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: D2/8 r G2 r
+Violone: R
+Cembaloconce.R: 3{A5/8 D5 C5} 3{B4 A4 G4}
+Cembaloconce.L: D2/8 r G2 r
+
+bar 213
+Flautotraver: 3{G5/8 F#5 E5} 3{F#5 G5 E5}
+Violinoprinc: A4/4 A5~
+Violinodirip: R
+Violadiripie: R
+Violoncello: D3/8 r C3 r
+Violone: R
+Cembaloconce.R: A4/4~ 3{A4/16 G4 F#4} 3{E4 D#4 E4}
+Cembaloconce.L: D3/8 r C3 r
+
+bar 214
+Flautotraver: D#5/4 E5~
+Violinoprinc: 3{A5/8 G5 F#5} 3{(G5 A5) G5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/2~
+Violone: R
+Cembaloconce.R: 3{F#4/8 B4 A4} 3{G4 F#4 E4}
+Cembaloconce.L: B2/2~
+
+bar 215
+Flautotraver: 3{E5/8 Dn5 C#5} 3{D5 E5 C#5}
+Violinoprinc: F#5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8. F#3/16 B3/8. F#3/16
+Violone: R
+Cembaloconce.R: 3{F#4/8 B4 A#4} 3{B4 F#5 A#4}
+Cembaloconce.L: B2/8. F#3/16 B3/8. F#3/16
+
+bar 216
+Flautotraver: B4/4~ 3{B4/8 C#5 B4}
+Violinoprinc: 3{F#5/8 E5 D5} E5/4~
+Violinodirip: R
+Violadiripie: R
+Violoncello: G3/8. F#3/16 G3/8. E3/16
+Violone: R
+Cembaloconce.R: B4/8 r r/4
+Cembaloconce.L: G3/8. F#3/16 G3/8. E3/16
+
+bar 217
+Flautotraver: 3{(A#4/8 G#4) A#4} 3{B4 C#5 D5}
+Violinoprinc: 3{E5/8 F#5 E5} 3{(D5 C#5) B4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: F#3/2~
+Violone: F#2/2~
+Cembaloconce.R: r/8 r/16 C#5 3{(F#5/8 A#4) B4}
+Cembaloconce.L: [F#2 F#3]/2~
+
+bar 218
+Flautotraver: 3{(E5/8 F#5 E5)} 3{(D5 C#5 B4)}
+Violinoprinc: 3{(A#4/8 G#4 A#4)} 3{(B4 C#5 D5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: F#3/2~
+Violone: F#2/2~
+Cembaloconce.R: C#5/8. F#4/16 3{B4/8 G#4 E#4}
+Cembaloconce.L: [F#1 F#2]/2~
+
+bar 219
+Flautotraver: 3{(A#4/8 G#4 A#4)} 3{(B4 C#5 D5)}
+Violinoprinc: 3{(E5/8 F#5 E5)} 3{(D5 C#5 B4)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: F#3/2~
+Violone: F#2/2~
+Cembaloconce.R: F#4/8. C#4/16 3{D4/8 <staff=Cembaloconce.L> A#3 B3}
+Cembaloconce.L: [F#0 F#1]/2
+
+bar 220
+Flautotraver: C#5/4~ 3{(C#5/8 D5 E5)}
+Violinoprinc: A#4/4~ 3{A#4/8 B4 C#5}
+Violinodirip: r/8 r/16 C#5 F#5/8. C#5/16
+Violadiripie: R
+Violoncello: F#3/2~
+Violone: F#2/2~
+Cembaloconce.L: ^"tasto solo" [F#0 F#1]/2~
+
+bar 221
+Flautotraver: 3{(D5/8 E5 F#5)} E5/4~
+Violinoprinc: 3{(B4/8 C#5 D5)} 3{(C#5 D5 E5)}
+Violinodirip: 3{(D5/8 C#5) B4} 3{(A#4 B4) C#5}
+Violadiripie: r/8 r/16 B3 F#4/8. C#4/16
+Violoncello: F#3/2~
+Violone: F#2/2~
+Cembaloconce.L: [F#0 F#1]/2~
+
+bar 222
+Flautotraver: E5/8. D5/16 C#5/4~
+Violinoprinc: A#4/8. B4/16 3{(C#5/8 D5 E5)}
+Violinodirip: F#4/4~ F#4/8. E4/16
+Violadiripie: 3{(D4/8 C#4) B3} 3{(A#3 B3) C#4}
+Violoncello: F#3/8. B2/16 F#3/8. A2/16
+Violone: F#2/8. B2/16 F#3/8. A2/16
+Cembaloconce.L: [F#0 F#1]/8. B0/16 F#1/8. A0/16
+
+bar 223
+Flautotraver: 3{C#5/8 A#4 B4} F#5/8. C#5/16
+Violinoprinc: 3{(F#5/8 A#4) B4} F#5/8. C#5/16
+Violinodirip: D4/8. D5/16 3{(C#5/8 D5) B4}
+Violadiripie: A3/8. F#4/16 3{(F#4/8 D4) E4}
+Violoncello: 3{(B2/8 A2) G2} 3{(A#2 B2) C#3}
+Violone: 3{(B2/8 A2) G2} 3{(A#2 B2) C#3}
+Cembaloconce.L: 3{B0/8 A0 G0} 3{A#0 B0 C#1}
+
+bar 224
+Flautotraver: 3{(D5/8 C#5) B4} 3{(A#4 B4) C#5}
+Violinoprinc: 3{(D5/8 C#5) B4} 3{(A#4 B4) C#5}
+Violinodirip: A#4/8. B4/16 3{(C#5/8 D5) E5}
+Violadiripie: 3{(F#4/8 E4) D4} 3{(E4 D4) C#4}
+Violoncello: F#2/4~ 3{F#2/8 F#3 E3}
+Violone: F#2/4~ F#2/8. E2/16
+Cembaloconce.L: F#0/4~ 3{F#0/8 F#1 E1}
+
+bar 225
+Flautotraver: F#4/4 B4~
+Violinoprinc: F#4/2
+Violinodirip: F#5/8 r r/4
+Violadiripie: B3/8 r r/4
+Violoncello: D3/8 r r/4
+Violone: D2/8 r r/4
+Cembaloconce.R: 3{r/8 D4 E4} 3{F#4 G#4 A4}
+Cembaloconce.L: 3{D1/8 B0 C#1} 3{D1 E1 F#1}
+
+bar 226
+Flautotraver: B4/4 C#5~
+Violinoprinc: G#4/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G#4/8 E4 F#4} 3{G#4 A#4 B4}
+Cembaloconce.L: 3{E1/8 C#1 D1} 3{E1 F#1 G1}
+
+bar 227
+Flautotraver: C#5/4 D5~
+Violinoprinc: A#4/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A#4/8 F#4 G#4} 3{A#4 B4 C#5}
+Cembaloconce.L: 3{F#1/8 D1 E1} 3{F#1 G1 A1}
+
+bar 228
+Flautotraver: D5/4 E5~
+Violinoprinc: B4/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{B4/8 G#4 An4} 3{B4 C#5 D5}
+Cembaloconce.L: 3{G1/8 E1 F#1} 3{G#1 A1 B1}
+
+bar 229
+Flautotraver: E5/8. G5/16 F#5/8. E5/16
+Violinoprinc: C#5/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{C#5/8 A#4 B4} 3{C#5 D5 E5}
+Cembaloconce.L: 3{A1/8 F#1 G#1} 3{A#1 B1 C#2}
+
+bar 230
+Flautotraver: F#5/8. E5/16 F#5/8. G5/16
+Violinoprinc: D5/8. E5/16 F#5/8. G5/16
+Violinodirip: r/8 r/16 B4 B4/8. B4/16
+Violadiripie: r/8 r/16 G4 F#4/8. E4/16
+Violoncello: r/8 r/16 G3 D3/8. E3/16
+Violone: r/8 r/16 G3 D3/8. E3/16
+Cembaloconce.R: 3{(F#5/8 D5) B4} 3{(F#5 D5) B4}
+Cembaloconce.L: B1/8. Gn1/16 D1/8. E1/16
+
+bar 231
+Flautotraver: D5/8 r C#5!tr r
+Violinoprinc: D5/8 r D5!tr r
+Violinodirip: B4/8 r A#4 r
+Violadiripie: D4/8 r F#4 r
+Violoncello: F#3/8. E3/16 F#3/8. F#2/16
+Violone: F#3/8. E3/16 F#3/8. F#2/16
+Cembaloconce.R: 3{(F#5/8 D5) B4} 3{(F#4 B4 A#4)}
+Cembaloconce.L: F#1/8. E1/16 F#1/8. F#0/16
+
+bar 232
+Flautotraver: B4/4 r
+Violinoprinc: B4/4 r
+Violinodirip: F#4/4 r
+Violadiripie: D4/4 r
+Violoncello: B2/4 r
+Violone: B2/4 r
+Cembaloconce.R: B4/4 r
+Cembaloconce.L: B0/4 r
+
+bar 233
+Flautotraver: R
+Violinoprinc: r/8 r/16 A4 D5/8. A4/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: D3/4 r
+Violone: D3/4 r
+Cembaloconce.R v1: D5/4 r
+Cembaloconce.R v3: [D4 F#4 A4]/4 s
+Cembaloconce.L v1: A1/4 r
+Cembaloconce.L v2: F#1/4 s
+Cembaloconce.L v3: D1/4 s
+
+bar 234
+Flautotraver: R
+Violinoprinc: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 235
+Flautotraver: r/8 r/16 D5 A5/8. E5/16
+Violinoprinc: D4/8 r C#4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 236
+Flautotraver: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
+Violinoprinc: D4/8 r E4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 237
+Flautotraver: A4/8 r F#4 r
+Violinoprinc: 3{(F#4/8 A4) D5} 3{(D5 C#5) D5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 238
+Flautotraver: G4/8 r A4 r
+Violinoprinc: 3{(B4/8 E5) D5} 3{(C#5 F#5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 239
+Flautotraver: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
+Violinoprinc: D5/8 r A4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 240
+Flautotraver: 3{D5/8 G5 F#5} 3{E5 A5 G5}
+Violinoprinc: B4/8 r C#5 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 241
+Flautotraver: 3{(F#5/8 A5) G5} 3{(F#5 A5) G5}
+Violinoprinc: 3{(D5/8 F#5) E5} 3{(D5 F#5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: r/8 r/16 A3 D4/8. A3/16
+
+bar 242
+Flautotraver: F#5/8. B5/16 A5/8. G5/16
+Violinoprinc: D5/4~ D5/8. C#5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
+
+bar 243
+Flautotraver: F#5/8. A4/16 E5/8. A4/16
+Violinoprinc: 3{(D5/8 E5) F#5} 3{(E5 F#5) G5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: r/8 r/16 D5 A5/8. E5/16
+Cembaloconce.L: D3/8 r C#3 r
+
+bar 244
+Flautotraver: F#5/8 r G#5 r
+Violinoprinc: 3{(F#5/8 G5) F#5} 3{(E5 F#5) D5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#5/8 E5 D5 C#5 D5 E5}
+Cembaloconce.L: D3/8 r E3 r
+
+bar 245
+Flautotraver: A5/2~
+Violinoprinc: 3{(C#5/8 E5) D5} 3{(C#5 D5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 C#5 B4} 3{A4 B4 C#5}
+Cembaloconce.L: F#3/8 r C#3 r
+
+bar 246
+Flautotraver: A5/2~
+Violinoprinc: B4/8 r C#5 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 B4 A4} 3{G#4 C#5 B4}
+Cembaloconce.L: D3/8 r E3 r
+
+bar 247
+Flautotraver: A5/8 r G#5 r
+Violinoprinc: D5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/16 G#4 A4} 3{B4 C#5 D5} 3{E5 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: F#3/8 r E3 r
+
+bar 248
+Flautotraver: A5/8 r B5 r
+Violinoprinc: D5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/16 C#5 B4} 3{A4 G#4 F#4} 3{E4 F#4 E4} 3{D4 C#4 B3}
+Cembaloconce.L: F#3/8 r G#3 r
+
+bar 249
+Flautotraver: E5/8. E5/16 A5/8. E5/16
+Violinoprinc: 3{D5/8 E5 D5} 3{(C#5 D5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: <staff=Cembaloconce.L> A3/8 <staff=Cembaloconce.R> r A4 r
+Cembaloconce.L: 3{A3/8 C#4 B3} 3{A3 B3 C#4}
+
+bar 250
+Flautotraver: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
+Violinoprinc: A4/8. F#5/16 E5/8. D5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: A4/8 r G#4 r
+Cembaloconce.L: D4/8 r <staff=Cembaloconce.R> E4 r
+
+bar 251
+Flautotraver: 3{(A4/8 C#5) B4} 3{(A4 C#5) B4}
+Violinoprinc: 3{(C#5/8 E5) D5} 3{(C#5 E5) D5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: A4/2!tr~
+Cembaloconce.L: <staff=Cembaloconce.R> F#4/2!tr~
+
+bar 252
+Flautotraver: A4/2~
+Violinoprinc: C#5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 C#5 B4} 3{A4 G#4 F#4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> F#4/8 A4 G#4} 3{F#4 E4 D4}
+
+bar 253
+Flautotraver: 3{A4/8 C#5 B4} 3{(A4 C#5) B4}
+Violinoprinc: 3{C#5/8 E4 D4} 3{(C#4 E4) D4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: E4/2!tr~
+Cembaloconce.L: <staff=Cembaloconce.R> C#4/2!tr~
+
+bar 254
+Flautotraver: A4/2~
+Violinoprinc: C#4/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{E4/8 C#4 D4} 3{E4 D4 E4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> C#4/8 A3 B3} 3{C#4 B3 C#4}
+
+bar 255
+Flautotraver: A4/2~
+Violinoprinc: B3/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 A4 G#4} 3{F#4 A4 G#4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> D#4/8 F#4 E4} 3{D#4 F#4 E4}
+
+bar 256
+Flautotraver: A4/2
+Violinoprinc: F#5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 D#4 E4} 3{F#4 E4 F#4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> D#4/8 B3 C#4} 3{D#4 C#4 D#4}
+
+bar 257
+Flautotraver: 3{G#4/8 A4 B4} C#5/4~
+Violinoprinc: F#5/4 3{E5/8 F#5 G#5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: G#4/8 r [B4 C#5 E5] r
+Cembaloconce.L: 3{<staff=Cembaloconce.R> E4/16 Dn4 E4} 3{F#4 E4 D4} 3{C#4 D4 C#4} 3{<staff=Cembaloconce.L> B3 A3 G#3}
+
+bar 258
+Flautotraver: 3{C#5/8 F#5 E5} D5/4~
+Violinoprinc: A5/4~ 3{A5/8 B5 A5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: [A4 C#5 E5]/8 r [F#4 B4 D5] r
+Cembaloconce.L: 3{F#3/16 E3 F#3 G#3 A3 F#3 B3 C#4 B3 A3 G#3 F#3}
+
+bar 259
+Flautotraver: D5/8. B5/16 C#5/8. F#5/16
+Violinoprinc: 3{(G#5/8 F#5) E5} A5/4~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R v1: [G#4 B4 D5]/8 r C#5/8. D5/16
+Cembaloconce.R v2: s/4 A4~
+Cembaloconce.L: 3{E3/16 D3 E3} 3{F#3 G#3 E3} 3{F#3 A3 G#3} 3{F#3 E3 D3}
+
+bar 260
+Flautotraver: 3{E5/8 D5 C#5} 3{B4 C#5 D5}
+Violinoprinc: A5/4 G#5
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R v1: E5/8. F#5/16 B4/8. A4/16
+Cembaloconce.R v2: A4/4 s
+Cembaloconce.L: 3{C#3/8 B2 A2} E3/8. E2/16
+
+bar 261
+Flautotraver: 3{C#5/8 B4 A4} D5/4~
+Violinoprinc: A5/4~ 3{A5/8 Gn5 F#5}
+Violinodirip: R
+Violadiripie: r/8 r/16 A4 D5/8. A4/16
+Violoncello: r/4 F#2/8 r
+Violone: r/4 F#2/8 r
+Cembaloconce.R: A4/8 r s/4
+Cembaloconce.L: A2/8 r F#2 r
+
+bar 262
+Flautotraver: 3{D5/8 C#5 B4} A4/8. G4/16
+Violinoprinc: E5/4~ 3{E5/8 D5 C#5}
+Violinodirip: R
+Violadiripie: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violoncello: G2/8 r A2 r
+Violone: G2/8 r A2 r
+Cembaloconce.L: G2/8 r A2 r
+
+bar 263
+Flautotraver: 3{F#4/8 E4 D4} A4 r
+Violinoprinc: 3{(D5/8 C#5) B4} 3{(A4 E5) G5}
+Violinodirip: r/8 r/16 D5 A5/8. E5/16
+Violadiripie: D4/8 r E4 r
+Violoncello: B2/8 r C#3 r
+Violone: B2/8 r C#3 r
+Cembaloconce.L: B2/8 r C#3 r
+
+bar 264
+Flautotraver: R
+Violinoprinc: F#5/8 r G#5 r
+Violinodirip: 3{(F#5/8 E5) D5} 3{(C#5 D5) E5}
+Violadiripie: A3/8 r E4 r
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r E3 r
+Cembaloconce.L: D3/8 r E3 r
+
+bar 265
+Flautotraver: r/8 r/16 A5 D6/8. A5/16
+Violinoprinc: A5/8. A5/16 D6/8. A5/16
+Violinodirip: 3{(A4/8 B4) C#5} 3{(D5 E5) F#5}
+Violadiripie: 3{(C#4/8 D4) E4} 3{(F#4 G4) A4}
+Violoncello: F#3/8 r F#3 r
+Violone: F#3/8 r F#3 r
+Cembaloconce.L: F#3/8 r F#3 r
+
+bar 266
+Flautotraver: 3{B5/8 A5 G5} 3{F#5 G5 A5}
+Violinoprinc: 3{(B5/8 A5) G5} 3{(F#5 G5) A5}
+Violinodirip: B4/8 r C#5 r
+Violadiripie: D4/8 r A4 r
+Violoncello: G3/8 r A3 r
+Violone: G3/8 r A3 r
+Cembaloconce.L: G3/8 r A3 r
+
+bar 267
+Flautotraver: D5/8 r C#5 r
+Violinoprinc: D5/8 r C#5 r
+Violinodirip: 3{(B4/8 D5) F#5} 3{(F#5 E5) F#5}
+Violadiripie: F#4/8 r 3{(A4 G4) A4}
+Violoncello: B3/8 r A3 r
+Violone: B3/8 r A3 r
+Cembaloconce.L: B3/8 r A3 r
+
+bar 268
+Flautotraver: D5/8 r E5 r
+Violinoprinc: B4/8 r E5 r
+Violinodirip: 3{(D5/8 G5) F#5} 3{(E5 A5) G5}
+Violadiripie: 3{(F#4/8 E4) D4} A4 r
+Violoncello: B3/8 r C#4 r
+Violone: B3/8 r C#4 r
+Cembaloconce.L: B3/8 r C#4 r
+
+bar 269
+Flautotraver: 3{D5/8 F#5 A5} 3{A5 G5 A5}
+Violinoprinc: 3{(D5/8 F#5) A5} 3{(A5 G5) A5}
+Violinodirip: F#5/8 r E5 r
+Violadiripie: A4/8 r C#4 r
+Violoncello: D4/8 r r/4
+Violone: D4/8 r r/4
+Cembaloconce.L: D4/8 r r/4
+
+bar 270
+Flautotraver: 3{F#5/8 B5 A5} 3{G#5 C#6 B5}
+Violinoprinc: 3{(F#5/8 B5) A5} 3{(G#5 C#6) B5}
+Violinodirip: E5/8 r D5 r
+Violadiripie: D4/8 r E4 r
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
+
+bar 271
+Flautotraver: A5/4~ 3{A5/8 B5 C#6}
+Violinoprinc: A5/4~ 3{A5/8 B5 C#6}
+Violinodirip: 3{(C#5/8 D5) E5} 3{(F#5 G5) A5}
+Violadiripie: F#4/8. C#5/16 A4/8. G4/16
+Violoncello: r/8 r/16 A3 D4/8. A3/16
+Violone: r/8 r/16 A3 D4/8. A3/16
+Cembaloconce.R: R
+Cembaloconce.L: r/8 r/16 A3 D4/8. A3/16
+
+bar 272
+Flautotraver: 3{D6/8 C#6 B5} 3{A5 B5 G5}
+Violinoprinc: 3{(D6/8 C#6) B5} 3{(A5 B5) G5}
+Violinodirip: D5/4~ D5/8. C#5/16
+Violadiripie: F#4/8. G4/16 A4/8. A4/16
+Violoncello: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Violone: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Cembaloconce.R: r/8 r/16 D5 A5/8. E5/16
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
+
+bar 273
+Flautotraver: F#5/8 r G5 r
+Violinoprinc: F#5/8 r G5 r
+Violinodirip: D5/8 r C#5 r
+Violadiripie: A4/8 r G4 r
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r E3 r
+Cembaloconce.R: 3{F#5/8 E5 D5 C#5 D5 E5}
+Cembaloconce.L: D3/8 r E3 r
+
+bar 274
+Flautotraver: A5/8 r C5 r
+Violinoprinc: A5/8 r C5 r
+Violinodirip: D5/8 r A4 r
+Violadiripie: F#4/8 r D4 r
+Violoncello: F#3/8 r F#2 r
+Violone: F#3/8 r F#2 r
+Cembaloconce.R: 3{A4/16 F#4 G4} 3{A4 B4 C#5} 3{D5 E5 D5} 3{C#5 B4 A4}
+Cembaloconce.L: F#3/8 r F#2 r
+
+bar 275
+Flautotraver: B4/8 r C#5 r
+Violinoprinc: B4/8 r C#5 r
+Violinodirip: G4/8 r F#4 r
+Violadiripie: D4/8 r A4 r
+Violoncello: G2/8 r A2 r
+Violone: G2/8 r A2 r
+Cembaloconce.R: 3{B4/16 D5 C#5} 3{B4 A4 G4} 3{F#4 E4 F#4} 3{G4 A4 F#4}
+Cembaloconce.L: G2/8 r A2 r
+
+bar 276
+Flautotraver: D5/8 r 3{(A4 C#5 E5)}
+Violinoprinc: D5/8 r 3{(E4 A4 C#5)}
+Violinodirip: B4/8 r 3{(C#4 E4 A4)}
+Violadiripie: F#4/8 r 3{(E4 C#4 A3)}
+Violoncello: B2/8 r C#3 r
+Violone: B2/8 r C#3 r
+Cembaloconce.R: 3{D4/16 C#4 D4} 3{E4 F#4 G4} 3{A4 B4 A4} 3{G4 F#4 E4}
+Cembaloconce.L: B2/8 r C#3 r
+
+bar 277
+Flautotraver: 3{(A4/8 D5 F#5)} 3{(C#5 E5 G5)}
+Violinoprinc: 3{(F#4/8 A4 D5)} 3{(E4 A4 C#5)}
+Violinodirip: 3{(D4/8 F#4 A4)} 3{(A3 C#4 E4)}
+Violadiripie: 3{(F#4/8 D4 A3)} 3{(G4 E4 C#4)}
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r E3 r
+Cembaloconce.R: 3{F#4/16 A4 G4} 3{F#4 E4 D4} 3{C#4 B3 C#4} 3{D4 E4 C#4}
+Cembaloconce.L: D3/8 r E3 r
+
+bar 278
+Flautotraver: A5/8 r B5 r
+Violinoprinc: D5/8 r G5 r
+Violinodirip: D4/8 r D5 r
+Violadiripie: F#4/8 r D4 r
+Violoncello: F#3/8 r G3 r
+Violone: F#3/8 r G3 r
+Cembaloconce.R: 3{A3/16 D4 E4} 3{F#4 E4 D4} 3{B3 E4 F#4} 3{G4 F#4 E4}
+Cembaloconce.L: F#3/8 r G3 r
+
+bar 279
+Flautotraver: A5/8 r G5 r
+Violinoprinc: F#5/8 r D5 r
+Violinodirip: C#5/8 r B4 r
+Violadiripie: F#4/8 r F#4 r
+Violoncello: A3/8 r B3 r
+Violone: A3/8 r B3 r
+Cembaloconce.R: 3{C#4/16 F#4 G4 A4 G4 F#4 D4 G4 A4 B4 A4 G4}
+Cembaloconce.L: A3/8 r B3 r
+
+bar 280
+Flautotraver: G5/8 r 3{F#5 G5 A5}
+Violinoprinc: A4/8 r A4/8. G4/16
+Violinodirip: E5/8 r D5/8. C#5/16
+Violadiripie: E4/8 r F#4/8. E4/16
+Violoncello: C#4/8. A3/16 D4/8. A3/16
+Violone: C#4/8. A3/16 D4/8. A3/16
+Cembaloconce.R: 3{E4/16 G4 A4} 3{B4 A4 G4} 3{F#4 G4 A4} 3{B4 C#5 A4}
+Cembaloconce.L: C#4/8. A3/16 D4/8. A3/16
+
+bar 281
+Flautotraver: D5/4~ 3{D5/8 E5 C#5}
+Violinoprinc: F#4/8. G4/16 A4/4~
+Violinodirip: B4/8. D4/16 F#4/8. E4/16
+Violadiripie: D4/8. G4/16 E4/8. A3/16
+Violoncello: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Violone: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Cembaloconce.R: 3{D5/8 C#5 B4} 3{A4 B4 G4}
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
+
+bar 282
+Flautotraver: D5/8. A5/16 D6/8. A5/16
+Violinoprinc: 3{A4/8 A4 G4} 3{(F#4 G4) A4}
+Violinodirip: D4/8 r A4 r
+Violadiripie: A3/8 r D4 r
+Violoncello: 3{(D3/8 F#3) E3} 3{(D3 E3) F#3}
+Violone: 3{(D3/8 F#3) E3} 3{(D3 E3) F#3}
+Cembaloconce.R: F#4/8 r D5 r
+Cembaloconce.L: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
+
+bar 283
+Flautotraver: 3{B5/8 A5 G5} 3{F#5 G5 A5}
+Violinoprinc: D4/8. B4/16 A4/8. G4/16
+Violinodirip: G4/8 r C#4 r
+Violadiripie: D4/8 r F#4 r
+Violoncello: G3/8 r A3 r
+Violone: G3/8 r A3 r
+Cembaloconce.R: D5/8 r C#5 r
+Cembaloconce.L: G3/8 r A3 r
+
+bar 284
+Flautotraver: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
+Violinoprinc: 3{(F#4/8 A4) G4} 3{(F#4 A4) G4}
+Violinodirip: 3{(F#4/8 D4) E4} 3{(F#4 D4) E4}
+Violadiripie: B3/2~
+Violoncello: B3/8 r B2 r
+Violone: B3/8 r B2 r
+Cembaloconce.R: D5/2!tr~
+Cembaloconce.L: B3/2!tr~
+
+bar 285
+Flautotraver: D5/2~
+Violinoprinc: F#4/2~
+Violinodirip: F#4/2~
+Violadiripie: B3/2
+Violoncello: r/4 B3/8 r
+Violone: r/4 B3/8 r
+Cembaloconce.R: 3{D5/8 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: 3{B3/8 D4 C#4} 3{B3 A3 G3}
+
+bar 286
+Flautotraver: 3{D5/8 A5 G5} 3{F#5 A5 G5}
+Violinoprinc: 3{F#4/8 F#5 E5} 3{(D5 F#5) E5}
+Violinodirip: 3{F#4/8 D4 E4} 3{(F#4 D4) E4}
+Violadiripie: A3/2~
+Violoncello: F#3/8 r F#2 r
+Violone: F#3/8 r F#2 r
+Cembaloconce.R: A4/2!tr~
+Cembaloconce.L: F#3/2!tr~
+
+bar 287
+Flautotraver: F#5/2
+Violinoprinc: D5/2~
+Violinodirip: F#4/8. A4/16 3{(D5/8 C#5) D5}
+Violadiripie: A3/2
+Violoncello: r/4 F#3/8 r
+Violone: r/4 F#3/8 r
+Cembaloconce.R: 3{A4/8 F#4 G4} 3{A4 G4 A4}
+Cembaloconce.L: 3{F#3/8 D3 E3} 3{F#3 E3 F#3}
+
+bar 288
+Flautotraver: E5/2~
+Violinoprinc: D5/2~
+Violinodirip: B4/2~
+Violadiripie: E4/2~
+Violoncello: G#3/8 r G#2 r
+Violone: G#3/8 r G#2 r
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 D5 C#5}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 B3 A3}
+
+bar 289
+Flautotraver: E5/2~
+Violinoprinc: D5/2
+Violinodirip: B4/2
+Violadiripie: E4/2
+Violoncello: r/4 G#3/8 r
+Violone: r/4 G#3/8 r
+Cembaloconce.R: 3{B4/8 G#4 A4} 3{B4 A4 B4}
+Cembaloconce.L: 3{G#3/8 E3 F#3} 3{G#3 F#3 G#3}
+
+bar 290
+Flautotraver: E5/4~ 3{E5/8 F#5 E5}
+Violinoprinc: 3{(C#5/8 B4) A4} A5/4~
+Violinodirip: C#5/8 r C#5 r
+Violadiripie: E4/8 r F#4 r
+Violoncello: A3/8 r F#3 r
+Violone: A3/8 r r/4
+Cembaloconce.R: C#5/8 r 3{r/16 G5 F#5} 3{E5 D5 C#5}
+Cembaloconce.L: 3{A3/16 C#4 <staff=Cembaloconce.R> D4} 3{E4 F#4 Gn4} A4/8 r
+
+bar 291
+Flautotraver: D5/4~ 3{D5/8 E5 D5}
+Violinoprinc: 3{A5/8 B5 A5} G5/4~
+Violinodirip: B4/8 r B4 r
+Violadiripie: F#4/8 r E4 r
+Violoncello: B2/8 r E3 r
+Violone: R
+Cembaloconce.R: D5/8 r 3{r/16 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: 3{r/16 B3 C#4} 3{D4 <staff=Cembaloconce.R> E4 F#4} G4/8 r
+
+bar 292
+Flautotraver: C#5/4 3{C5/8 D5 C5}
+Violinoprinc: 3{G5/8 A5 G5} F#5/4~
+Violinodirip: A4/8 r A4 r
+Violadiripie: E4/8 r D4 r
+Violoncello: A2/8 r D3 r
+Violone: R
+Cembaloconce.R: C#5/8 r 3{r/16 E5 D5} 3{C5 B4 A4}
+Cembaloconce.L: 3{r/16 A3 B3} 3{C#4 D4 <staff=Cembaloconce.R> E4} F#4/8 r
+
+bar 293
+Flautotraver: B4/4 G5~
+Violinoprinc: 3{F#5/8 B4 D5} 3{(E5 F#5) G5}
+Violinodirip: B4/4 r
+Violadiripie: D4/4 r
+Violoncello: G2/4 r
+Violone: R
+Cembaloconce.R: 3{B4/16 C5 B4} 3{A4 G4 F#4} r/8 r/16 [E4 G4 B4]
+Cembaloconce.L: G3/8 r 3{<staff=Cembaloconce.R> E4/16 F#4 E4} 3{D4 C#4 <staff=Cembaloconce.L> B3}
+
+bar 294
+Flautotraver: 3{G5/8 C#5 E5} 3{F#5 G5 A5}
+Violinoprinc: 3{(C#5/8 E5) C#5} 3{(A4 B4) C#5}
+Violinodirip: r/8 r/16 C#5 D5/8. C#5/16
+Violadiripie: r/8 r/16 A4 F#4/8. E4/16
+Violoncello: r/8 r/16 A2 D3/8. A2/16
+Violone: r/8 r/16 A2 D3/8. A2/16
+Cembaloconce.R: [E4 G4 A4 C#5]/8 r [F#4 A4 D5] r
+Cembaloconce.L: 3{A3/16 B3 A3 G3 F#3 E3 D3 E3 D3 C#3 B2 A2}
+
+bar 295
+Flautotraver: D5/8. E5/16 C#5/8. D5/16
+Violinoprinc: F#4/8. G4/16 E4/8. D4/16
+Violinodirip: B4/8. B4/16 A4/8. A4/16
+Violadiripie: 3{(D4/8 C#4) B3} 3{(E4 F#4) G4}
+Violoncello: 3{(B2/8 A2) G2} A2/8. A2/16
+Violone: 3{(B2/8 A2) G2} A2/8. A2/16
+Cembaloconce.R: [F#4 B4 D5]/8. [E4 B4 D5]/16 [E4 A4 C#5]/8. [E4 G4 C#5]/16
+Cembaloconce.L: 3{B2/8 A2 G2} A2/8. A2/16
+
+bar 296
+Flautotraver: D5/4 C5
+Violinoprinc: D4/2~
+Violinodirip: A4/8 r r/4
+Violadiripie: F#4/8. A4/16 D5/8. A4/16
+Violoncello: D2/8 r F#2 r
+Violone: D2/8 r r/4
+Cembaloconce.R: [D4 F#4 A4 D5]/8 ^"accomp." r r/4
+Cembaloconce.L: D2/8 r F#2 r
+
+bar 297
+Flautotraver: B4/4 A4
+Violinoprinc: D4/2~
+Violinodirip: r/8 r/16 G4 D5/8. A4/16
+Violadiripie: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violoncello: G2/8 r C3 r
+Violone: R
+Cembaloconce.L: G2/8 r C3 r
+
+bar 298
+Flautotraver: 3{G4/8 A4 B4} 3{A4 B4 C5}
+Violinoprinc: D4/2~
+Violinodirip: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violadiripie: D4/8 r D4 r
+Violoncello: B2/8. G3/16 D4/8. A3/16
+Violone: r/8 r/16 G3 D4/8. A3/16
+Cembaloconce.L: B2/8. G3/16 D4/8. A3/16
+
+bar 299
+Flautotraver: F#4/4 D5~
+Violinoprinc: D4/4~ 3{D4/8 E4 F#4}
+Violinodirip: D4/8 r A4 r
+Violadiripie: 3{(D4/8 C4) B3} 3{(A3 B3) C#4}
+Violoncello: 3{(B3/8 A3) G3} 3{(F#3 G#3) A3}
+Violone: 3{(B3/8 A3) G3} 3{(F#3 G#3) A3}
+Cembaloconce.R: r/8 r/16 G4 D5/8. A4/16
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G#3 A3}
+
+bar 300
+Flautotraver: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
+Violinoprinc: E4/2~
+Violinodirip: E4/2~
+Violadiripie: 3{(B3/8 D4) C#4} 3{(B3 D4) C#4}
+Violoncello: G#3/8 r G#2 r
+Violone: G#3/8 r G#2 r
+Cembaloconce.R: B4/2!tr~
+Cembaloconce.L: G#3/2!tr~
+
+bar 301
+Flautotraver: D5/2~
+Violinoprinc: E4/2~
+Violinodirip: 3{E4/8 G#4 A4} 3{(B4 G#4) A4}
+Violadiripie: B3/2~
+Violoncello: r/4 G#3/8 r
+Violone: r/4 G#3/8 r
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 D5 C#5}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 B3 A3}
+
+bar 302
+Flautotraver: 3{D5/8 B4 C#5} 3{D5 B4 C#5}
+Violinoprinc: E4/2~
+Violinodirip: B4/2~
+Violadiripie: 3{B3/8 G#3 A3} 3{B3 G#3 A3}
+Violoncello: G#3/8 r G#2 r
+Violone: G#3/8 r G#2 r
+Cembaloconce.R: ^"( )" B4/2~
+Cembaloconce.L: ^"( )" G#3/2~
+
+bar 303
+Flautotraver: D5/4~ D5/8. E5/16
+Violinoprinc: E4/4 E5~
+Violinodirip: 3{B4/8 G#4 A4} B4/8. B4/16
+Violadiripie: B3/4~ B3/8. G#4/16
+Violoncello: r/4 G#3/8 r
+Violone: r/4 G#3/8 r
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 A4 G#4}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 F#3 E3}
+
+bar 304
+Flautotraver: C#5/2
+Violinoprinc: E5/4 F#5~
+Violinodirip: C#5/8 r r r/16 F#5
+Violadiripie: A4/8. E4/16 A4/8 r
+Violoncello: A3/8 r r r/16 F#3
+Violone: A3/8 r r r/16 F#3
+Cembaloconce.R: 3{C#5/8 E5 D5} 3{C#5 B4 A4}
+Cembaloconce.L: 3{A3/8 C#4 B3} 3{A3 Gn3 F#3}
+
+bar 305
+Flautotraver: D5/2
+Violinoprinc: F#5/4 G5~
+Violinodirip: D5/8 r r r/16 G5
+Violadiripie: r/8 r/16 F#4 B4/8 r
+Violoncello: B3/8 r r r/16 G3
+Violone: B3/8 r r r/16 G3
+Cembaloconce.R: 3{D5/8 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: 3{B3/8 D4 C#4} 3{B3 A3 G3}
+
+bar 306
+Flautotraver: E5/2
+Violinoprinc: G5/4 A5~
+Violinodirip: E5/8 r r r/16 A5
+Violadiripie: r/8 r/16 A4 C#5/8 r
+Violoncello: C#4/8 r r r/16 A3
+Violone: C#4/8 r r r/16 A3
+Cembaloconce.R: 3{E5/8 G5 F#5} 3{E5 D5 C#5}
+Cembaloconce.L: 3{C#4/8 E4 D4} 3{C#4 B3 A3}
+
+bar 307
+Flautotraver: F#5/8. A5/16 D6/8. A5/16
+Violinoprinc: A5/8. A5/16 D6/8. A5/16
+Violinodirip: F#5/8 r A5 r
+Violadiripie: r/4 D4/8 r
+Violoncello: D4/8 r F#3 r
+Violone: D4/8 r F#3 r
+Cembaloconce.R: F#5/8 r s/4
+Cembaloconce.L: D4/8 r F#3 r
+
+bar 308
+Flautotraver: 3{(B5/8 A5) G5} 3{(F#5 G5) A5}
+Violinoprinc: 3{(B5/8 A5) G5} 3{(F#5 G5) A5}
+Violinodirip: D5/8 r C#5 r
+Violadiripie: D4/8 r A4 r
+Violoncello: G3/8 r A3 r
+Violone: G3/8 r A3 r
+Cembaloconce.L: G3/8 r A3 r
+
+bar 309
+Flautotraver: D5/8. E5/16 C#5/8. D5/16
+Violinoprinc: D5/8. E5/16 C#5/8. D5/16
+Violinodirip: B4/8. B4/16 A4/8. A4/16
+Violadiripie: F#4/8. G4/16 E4/8. F#4/16
+Violoncello: 3{(B3/8 A3) G3} A3/8. A2/16
+Violone: 3{(B3/8 A3) G3} A3/8. A2/16
+Cembaloconce.L: 3{B3/8 A3 G3} A3/8. A2/16
+
+bar 310 barline=final
+Flautotraver: D5/2!ferm
+Violinoprinc: D5/2!ferm
+Violinodirip: A4/2!ferm
+Violadiripie: F#4/2!ferm
+Violoncello: D3/2!ferm
+Violone: D3/2!ferm
+Cembaloconce.L: D0/2!ferm

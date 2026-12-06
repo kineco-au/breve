@@ -1,0 +1,8 @@
+skipped tie or glissando to no matching note, bar 25
+layout \paper × 1
+layout \set midiInstrument × 4
+layout \break × 4
+layout \override × 4
+layout \stemUp × 3
+layout Scheme expression #(set-octavation 1) × 1
+layout Scheme expression #(set-octavation 0) × 1

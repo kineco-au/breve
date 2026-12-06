@@ -1,0 +1,4 @@
+skipped G_8 clef, read without its octave
+skipped G_8 clef, read without its octave
+layout Scheme expression #(set-accidental-style 'modern-c… × 5
+layout \set midiInstrument × 5

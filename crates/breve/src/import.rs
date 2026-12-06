@@ -167,17 +167,56 @@ pub enum Format {
     /// Compressed MusicXML.
     Mxl,
     Midi,
+    LilyPond,
 }
 
 impl Format {
+    pub const ALL: [Format; 5] = [
+        Format::Breve,
+        Format::MusicXml,
+        Format::Mxl,
+        Format::Midi,
+        Format::LilyPond,
+    ];
+
+    /// By name, as `--from` takes it: `breve`, `musicxml`, `mxl`, `midi`,
+    /// `lilypond`.
+    pub fn from_name(name: &str) -> Option<Format> {
+        Format::ALL
+            .into_iter()
+            .find(|f| f.name() == name.to_ascii_lowercase())
+    }
+
+    pub fn name(self) -> &'static str {
+        match self {
+            Format::Breve => "breve",
+            Format::MusicXml => "musicxml",
+            Format::Mxl => "mxl",
+            Format::Midi => "midi",
+            Format::LilyPond => "lilypond",
+        }
+    }
+
+    /// The writer for it, if the library writes it.
+    pub fn writer(self) -> Option<crate::export::Format> {
+        match self {
+            Format::Breve => Some(crate::export::Format::Breve),
+            Format::MusicXml => Some(crate::export::Format::MusicXml),
+            Format::Mxl => Some(crate::export::Format::Mxl),
+            Format::Midi => Some(crate::export::Format::Midi),
+            Format::LilyPond => None,
+        }
+    }
+
     /// By a file's extension: `.breve`; `.musicxml`, `.xml`; `.mxl`; `.mid`,
-    /// `.midi`.
+    /// `.midi`; `.ly`.
     pub fn from_extension(ext: &str) -> Option<Format> {
         match ext.to_ascii_lowercase().as_str() {
             "breve" => Some(Format::Breve),
             "musicxml" | "xml" => Some(Format::MusicXml),
             "mxl" => Some(Format::Mxl),
             "mid" | "midi" => Some(Format::Midi),
+            "ly" => Some(Format::LilyPond),
             _ => None,
         }
     }
@@ -189,6 +228,7 @@ pub enum ImportError {
     Breve(Vec<crate::ParseError>),
     MusicXml(crate::musicxml::ReadError),
     Midi(crate::midi::ReadError),
+    LilyPond(crate::lilypond::ReadError),
     /// Text formats must be UTF-8.
     NotText,
 }
@@ -202,6 +242,7 @@ impl std::fmt::Display for ImportError {
             }
             ImportError::MusicXml(e) => write!(f, "{e}"),
             ImportError::Midi(e) => write!(f, "{e}"),
+            ImportError::LilyPond(e) => write!(f, "{e}"),
             ImportError::NotText => f.write_str("the file is not UTF-8 text"),
         }
     }
@@ -212,6 +253,16 @@ impl std::error::Error for ImportError {}
 /// A file's bytes read as a score; Breve reads with nothing skipped. Zipped
 /// bytes given as MusicXML are read as `.mxl`.
 pub fn read(bytes: &[u8], format: Format) -> Result<Import, ImportError> {
+    read_with(bytes, format, &|_| None)
+}
+
+/// As [`read`], with the files a LilyPond file includes read by name through
+/// `includes`.
+pub fn read_with(
+    bytes: &[u8],
+    format: Format,
+    includes: &dyn Fn(&str) -> Option<String>,
+) -> Result<Import, ImportError> {
     let text = || std::str::from_utf8(bytes).map_err(|_| ImportError::NotText);
     match format {
         Format::Breve => crate::parse(text()?)
@@ -222,6 +273,9 @@ pub fn read(bytes: &[u8], format: Format) -> Result<Import, ImportError> {
             })
             .map_err(ImportError::Breve),
         Format::MusicXml if crate::musicxml::mxl::is_zip(bytes) => read(bytes, Format::Mxl),
+        Format::LilyPond => {
+            crate::lilypond::read_with(text()?, includes).map_err(ImportError::LilyPond)
+        }
         Format::MusicXml => crate::musicxml::read(text()?).map_err(ImportError::MusicXml),
         Format::Mxl => crate::musicxml::mxl::read(bytes).map_err(ImportError::MusicXml),
         Format::Midi => crate::midi::read(bytes, &crate::midi::ReadOptions::default())

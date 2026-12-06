@@ -1,1 +1,7 @@
-skipped text, bar 1
+skipped slur across voices or on grace notes, bar 52, Piano.R
+skipped slur across voices or on grace notes, bar 53, Piano.L
+skipped slur across voices or on grace notes, bar 96, Piano.R
+skipped slur across voices or on grace notes, bar 97, Piano.L
+layout \paper × 1
+layout \override × 17
+layout \set ottavation × 1

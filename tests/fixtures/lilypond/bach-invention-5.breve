@@ -1,0 +1,153 @@
+% skipped: \set midiInstrument
+% skipped: \prall
+% skipped: \prall
+% skipped: \prall
+% skipped: \prall
+% skipped: \prall
+% skipped: \stemDown
+% skipped: \prall
+% skipped: \stemNeutral
+% skipped: \prall
+% skipped: \override
+% skipped: \override
+% skipped: \set tupletNumberFormatFunction
+% skipped: \override
+% skipped: \revert
+% skipped: \revert
+% skipped: \downmordent
+% skipped: \set midiInstrument
+% skipped: \prall
+% skipped: \prall
+breve 0.3
+title "Invention 5, BWV 776"
+composer "Johann Sebastian Bach (1685-1750)"
+
+instrument Harpsichord name="Harpsichord" staves=R,L clef=treble,bass
+
+bar 1 key=Eb meter=4/4
+Harpsichord.R: r/8 Eb4/16 D4 Eb4/8!mord F4 G4/4!mord Ab4
+Harpsichord.L: Eb3/4!mord Eb2 r/16 Eb4 D4 Eb4 C4 D4 Bb3 C4
+
+bar 2
+Harpsichord.R: r/8 F4/16 Eb4 F4/8!mord G4 Ab4/4!mord Bb4
+Harpsichord.L: Ab3/16 C4 Bb3 C4 Ab3 Bb3 G3 Ab3 F3 Eb4 D4 C4 D4 Eb4 C4 D4
+
+bar 3
+Harpsichord.R: G4/8 C5 Bb4 Ab4 G4/16 Ab4 Bb4 Ab4 G4/8 F4
+Harpsichord.L: Eb3/16 Eb4 D4 C4 D4 Eb4 C4 D4 Bb3 Eb4 D4 C4 Bb3 C4 Ab3 Bb3
+
+bar 4
+Harpsichord.R: Eb4/8 G4 Bb4 Eb5~ Eb5/16 C5 D5 Eb5 F5/8 Eb5
+Harpsichord.L: G3/16 C4 Bb3 Ab3 G3 Ab3 F3 G3 C3 Bb3 A3 G3 A3 Bb3 G3 A3
+
+bar 5
+Harpsichord.R: D5/16 Eb5 D5 C5 D5 Eb5 C5 D5 Bb4 Bb5 A5 Bb5 G5 A5 F5 G5
+Harpsichord.L: Bb3/8 Bb2/16 A2 Bb2/8 C3 D3/4!mord Eb3
+
+bar 6
+Harpsichord.R: Eb5/16 G5 F5 G5 Eb5 F5 D5 Eb5 C5 Bb5 A5 G5 A5 Bb5 G5 A5
+Harpsichord.L: r/8 C3/16 Bb2 C3/8 D3 Eb3/4!mord F3
+
+bar 7
+Harpsichord.R: Bb4/16 Bb5 A5 G5 A5 Bb5 G5 A5 F5 Bb5 Ab5 G5 F5 G5 Eb5 F5
+Harpsichord.L: D3/8 G3 F3 Eb3 D3/16 Eb3 F3 Eb3 D3/8 C3
+
+bar 8
+Harpsichord.R: D5/16 G5 F5 Eb5 D5 Eb5 C5 D5 F4 Eb5 D5 C5 D5 Eb5 C5 D5
+Harpsichord.L: Bb2/8 D3 F3 Ab3~ Ab3/16 F3 G3 Ab3 Bb3/8 Ab3
+
+bar 9
+Harpsichord.R: Eb5/8 Bb4/16 Ab4 Bb4/8!mord C5 Db5/4!mord Eb5
+Harpsichord.L: G3/16 Ab3 G3 F3 G3 Ab3 F3 G3 Eb3 Eb4 Db4 Eb4 C4 Db4 Bb3 C4
+
+bar 10
+Harpsichord.R: r/8 C5/16 Bb4 C5/8!mord Dn5 Eb5/4!mord F5
+Harpsichord.L: Ab3/16 Bb3 Ab3 G3 Ab3 Bb3 G3 Ab3 F3 F4 Eb4 F4 D4 Eb4 C4 D4
+
+bar 11
+Harpsichord.R: r/8 D5/16 C5 D5/8!mord Eb5 F5/4!mord G5
+Harpsichord.L: Bb3/16 C4 Bb3 A3 Bb3 C4 Ab3 Bb3 G3 Ab3 F3 G3 Eb3 F3 D3 Eb3
+
+bar 12
+Harpsichord.R: Eb5/16 F5 Eb5 D5 Eb5 F5 D5 Eb5 C5 C6 Bb5 C6 Ab5 Bb5 G5 Ab5
+Harpsichord.L: C3/8 C3/16 B2 C3/8 D3 Eb3/4!mord F3
+
+bar 13
+Harpsichord.R: F5/16 Ab5 G5 Ab5 F5 G5 Eb5 F5 D5 C6 B5 A5 B5 C6 A5 B5
+Harpsichord.L: r/8 D3/16 C3 D3/8 Eb3 F3/4!mord G3
+
+bar 14
+Harpsichord.R: C5/16 C6 Bb5 Ab5 Bb5 C6 Ab5 Bb5 G5 C6 Bb5 Ab5 G5 Ab5 F5 G5
+Harpsichord.L: Eb3/8 Ab3 G3 F3 E3/16 F3 G3 F3 E3/8 D3
+
+bar 15
+Harpsichord.R: E5/16 Ab5 G5 F5 E5 F5 D5 E5 G4 F5 E5 D5 E5 F5 D5 E5
+Harpsichord.L: C3/8 E3 G3 Bb3~ Bb3/16 G3 Ab3 Bb3 C4/8 Bb3
+
+bar 16
+Harpsichord.R: F5/8 F4/16 E4 F4/8!mord G4 Ab4/4!mord Bb4
+Harpsichord.L: Ab3/16 Bb3 Ab3 G3 Ab3 Bb3 G3 Ab3 F3 F4 Eb4 F4 Db4 Eb4 C4 Db4
+
+bar 17
+Harpsichord.R: r/8 G4/16 F4 G4/8!mord Ab4 Bb4/4!mord C5
+Harpsichord.L: Bb3/16 Db4 C4 Bb3 Bb3 C4 Ab3 Bb3 G3 F4 E4 D4 E4 F4 D4 E4
+
+bar 18
+Harpsichord.R: Ab4/8 Db5 C5 Bb4 A4/16 Bb4 C5 Bb4 A4/8 G4
+Harpsichord.L: F3/16 F4 Eb4 Db4 Eb4 F4 Db4 Eb4 C4 F4 Eb4 Db4 C4 Db4 Bb3 C4
+
+bar 19
+Harpsichord.R: F4/8 A4 C5 Eb5~ Eb5/16 C5 Db5 Eb5 F5/8 Eb5
+Harpsichord.L: A3/16 Db4 C4 Bb3 A3 Bb3 G3 A3 C3 Bb3 A3 G3 A3 Bb3 G3 A3
+
+bar 20
+Harpsichord.R: Db5/16 Eb5 Db5 C5 Db5 Eb5 C5 Db5 Bb4 Ab5 G5 F5 G5 Ab5 F5 G5
+Harpsichord.L: Bb3/8 Bb2/16 A2 Bb2/8 C3 Db3/4!mord Eb3
+
+bar 21
+Harpsichord.R: Ab5/16 Db5 C5 Bb4 C5 Db5 Bb4 C5 Ab4 G5 F5 E5 F5 G5 E5 F5
+Harpsichord.L: r/8 Ab2/16 G2 Ab2/8 Bb2 C3/4!mord Db3
+
+bar 22
+Harpsichord.R: G5/16 C5 Bb4 Ab4 Bb4 C5 Ab4 Bb4 G4 F5 E5 D5 E5 F5 D5 E5
+Harpsichord.L: r/8 G2/16 F2 G2/8 Ab2 Bb2/4!mord C3
+
+bar 23
+Harpsichord.R: F5/8 Ab4/16 G4 Ab4/8!mord Bb4 C5/4!mord Db5
+Harpsichord.L: F2/16 C4 Bb3 C4 Ab3 Bb3 G3 Ab3 F3 Ab3 G3 Ab3 F3 G3 Eb3 F3
+
+bar 24
+Harpsichord.R: r/8 Bb4/16 Ab4 Bb4/8!mord C5 Db5/4!mord Eb5
+Harpsichord.L: Db3/16 F3 Eb3 F3 Db3 Eb3 C3 Db3 Bb2 Ab3 G3 F3 G3 Ab3 F3 G3
+
+bar 25
+Harpsichord.R: C5/16 Ab5 G5 Ab5 F5 G5 Eb5 F5 Db5 Bb5 Ab5 Bb5 C5 Db5 Bb4 C5
+Harpsichord.L: Ab3/8 Eb3/16 Dn3 Eb3/8 F3 G3/4!mord Ab3
+
+bar 26
+Harpsichord.R: Ab4/16 C5 Bb4 C5 Ab4 Bb4 G4 Ab4 F4 Eb5 D5 C5 D5 Eb5 C5 D5
+Harpsichord.L: r/8 F3/16 Eb3 F3/8 G3 Ab3/4!mord Bb3
+
+bar 27
+Harpsichord.R: Eb5/8 Eb4/16 D4 Eb4/8!mord F4 G4/4!mord Ab4
+Harpsichord.L: G3/16 Ab3 G3 F3 G3 Ab3 F3 G3 Eb3 Eb4 D4 Eb4 C4 D4 Bb3 C4
+
+bar 28
+Harpsichord.R: r/8 F4/16 Eb4 F4/8!mord G4 Ab4/4!mord Bb4
+Harpsichord.L: Ab3/16 C4 Bb3 C4 Ab3 Bb3 G3 Ab3 F3 Eb4 D4 C4 D4 Eb4 C4 D4
+
+bar 29
+Harpsichord.R: G4/8 C5 Bb4 Ab4 G4/16 Ab4 Bb4 Ab4 G4/8 F4
+Harpsichord.L: Eb3/16 Eb4 D4 C4 D4 Eb4 C4 D4 Bb3 Eb4 D4 C4 Bb3 C4 Ab3 Bb3
+
+bar 30
+Harpsichord.R: Eb4/8 F5 Eb5 Db5 C5/16 Db5 Eb5 Db5 C5/8 Bb4
+Harpsichord.L: G3/16 C4 Bb3 Ab3 G3 Ab3 F3 G3 Eb3 Ab3 G3 F3 Eb3 F3 Db3 Eb3
+
+bar 31
+Harpsichord.R: Ab4/8 C5 Eb5 Ab5~ Ab5/16 F5 G5 Ab5 Bb5/8 Ab5
+Harpsichord.L: C3/16 F3 Eb3 Db3 C3 Db3 Bb2 C3 F2 Eb3 D3 C3 D3 Eb3 C3 D3
+
+bar 32 barline=final
+Harpsichord.R: {Ab5/8} G5/8. 3{F5/32 Eb5 F5} F5/4 Eb5/2!ferm
+Harpsichord.L: Eb3/8 G2 Ab2 Bb2 Eb2/2!ferm

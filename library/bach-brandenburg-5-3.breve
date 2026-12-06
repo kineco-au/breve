@@ -2,3150 +2,3065 @@ breve 0.3
 title "Brandenburg Concerto No. 5, BWV 1050: III. Allegro"
 composer "Johann Sebastian Bach"
 
-instrument Flute name="Flute" clef=treble
-instrument Violin name="Violin" clef=treble
-instrument Violin2 name="Violin" clef=treble
-instrument Viola name="Viola" clef=treble
-instrument Cello name="Cello" clef=bass
-instrument Contrabass name="Contrabass" clef=bass
-instrument Harpsichord name="Harpsichord" staves=R,L clef=treble,bass
+instrument Flautotraver name="Flauto traverso." clef=treble
+instrument Violinoprinc name="Violino principate." clef=treble
+instrument Violinodirip name="Violino di ripieno." clef=treble
+instrument Violadiripie name="Viola di ripieno." clef=alto
+instrument Violoncello name="Violoncello." clef=bass
+instrument Violone name="Violone." clef=bass
+instrument Cembaloconce name="Cembalo concertato." staves=R,L clef=treble,bass
+group Flautotraver Violinoprinc
+group Violinodirip Violadiripie Violoncello Violone
 
 bar 1 key=D meter=2/4
-tempo: @1 tempo=120
-Flute: R
-Violin: r/8 r/16 <f> A4 D5/8. A4/16
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: ^"Allegro." R
+Violinoprinc: r/8 r/16 A4 D5/8. A4/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 2
-Flute: R
-Violin: 3{B4/8 A4 G4} 3{F#4 G4 A4}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: R
+Violinoprinc: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 3
-Flute: r/8 r/16 <mp> D5 A5/8. E5/16
-Violin: D4/8 r C#4 r
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: r/8 r/16 D5 A5/8. E5/16
+Violinoprinc: D4/8 r C#4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 4
-Flute: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
-Violin: D4/8 r E4 r
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
+Violinoprinc: D4/8 r E4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 5
-Flute: A4/8 r F#4 r
-Violin: 3{F#4/8 A4 D5} 3{D5 C#5 D5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: A4/8 r F#4 r
+Violinoprinc: 3{(F#4/8 A4) D5} 3{(D5 C#5) D5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 6
-Flute: G4/8 r A4 r
-Violin: 3{B4/8 E5 D5} 3{C#5 F#5 E5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: G4/8 r A4 r
+Violinoprinc: 3{(B4/8 E5) D5} 3{(C#5 F#5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 7
-Flute: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
-Violin: D5/8 r A4 r
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
+Violinoprinc: D5/8 r A4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 8
-Flute: 3{D5/8 G5 F#5} 3{E5 A5 G5}
-Violin: B4/8 r C#5 r
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: 3{D5/8 G5 F#5} 3{E5 A5 G5}
+Violinoprinc: B4/8 r C#5 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 9
-Flute: 3{F#5/8 A5 G5} 3{F#5 A5 G5}
-Violin: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: r/8 r/16 <f> A3 D4/8. A3/16
+Flautotraver: 3{(F#5/8 A5) G5} 3{(F#5 A5) G5}
+Violinoprinc: 3{(D5/8 F#5) E5} 3{(D5 F#5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: r/8 r/16 A3 D4/8. A3/16
 
 bar 10
-Flute: F#5/8. B5/16 A5/8. G5/16
-Violin: D5/4.~ D5/16 C#5
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
+Flautotraver: F#5/8. B5/16 A5/8. G5/16
+Violinoprinc: D5/4~ D5/8. C#5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
 
 bar 11
-Flute: F#5/8. A4/16 E5/8. A4/16
-Violin: 3{D5/8 E5 F#5} 3{E5 F#5 G5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: r/8 r/16 <f> D5 A5/8. E5/16
-Harpsichord.L: D3/8 r C#3 r
+Flautotraver: F#5/8. A4/16 E5/8. A4/16
+Violinoprinc: 3{(D5/8 E5) F#5} 3{(E5 F#5) G5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: r/8 r/16 D5 A5/8. E5/16
+Cembaloconce.L: D3/8 r C#3 r
 
 bar 12
-Flute: F#5/8 r G#5 r
-Violin: 3{F#5/8 G5 F#5} 3{E5 F#5 D5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
-Harpsichord.L: D3/8 r E3 r
+Flautotraver: F#5/8 r G#5 r
+Violinoprinc: 3{(F#5/8 G5) F#5} 3{(E5 F#5) D5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#5/8 E5 D5 C#5 D5 E5}
+Cembaloconce.L: D3/8 r E3 r
 
 bar 13
-Flute: A5/2~
-Violin: 3{C#5/8 E5 D5} 3{C#5 D5 E5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{A4/8 C#5 B4} 3{A4 B4 C#5}
-Harpsichord.L: F#3/8 r C#3 r
+Flautotraver: A5/2~
+Violinoprinc: 3{(C#5/8 E5) D5} 3{(C#5 D5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 C#5 B4} 3{A4 B4 C#5}
+Cembaloconce.L: F#3/8 r C#3 r
 
 bar 14
-Flute: A5/2~
-Violin: B4/8 r C#5 r
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{F#4/8 B4 A4} 3{Ab4 C#5 B4}
-Harpsichord.L: D3/8 r E3 r
+Flautotraver: A5/2~
+Violinoprinc: B4/8 r C#5 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 B4 A4} 3{G#4 C#5 B4}
+Cembaloconce.L: D3/8 r E3 r
 
 bar 15
-Flute: A5/4 Ab5/8 r
-Violin: D5/2~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{A4/16 Ab4 A4 B4 C#5 D5} 3{E5 F#5 E5 D5 C#5 B4}
-Harpsichord.L: F#3/8 r E3 r
+Flautotraver: A5/8 r G#5 r
+Violinoprinc: D5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/16 G#4 A4} 3{B4 C#5 D5} 3{E5 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: F#3/8 r E3 r
 
 bar 16
-Flute: A5/8 r B5 r
-Violin: D5/2~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{A4/16 C#5 B4 A4 Ab4 F#4} 3{E4 F#4 E4 D4 C#4 B3}
-Harpsichord.L: F#3/8 r G#3 r
+Flautotraver: A5/8 r B5 r
+Violinoprinc: D5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/16 C#5 B4} 3{A4 G#4 F#4} 3{E4 F#4 E4} 3{D4 C#4 B3}
+Cembaloconce.L: F#3/8 r G#3 r
 
 bar 17
-Flute: E5/8. E5/16 A5/8. E5/16
-Violin: 3{D5/8 E5 D5} 3{C#5 D5 E5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: r/4 A4/8 r
-Harpsichord.L: 3{A3/8 C#4 B3} 3{A3 B3 C#4}
+Flautotraver: E5/8. E5/16 A5/8. E5/16
+Violinoprinc: 3{D5/8 E5 D5} 3{(C#5 D5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: <staff=Cembaloconce.L> A3/8 <staff=Cembaloconce.R> r A4 r
+Cembaloconce.L: 3{A3/8 C#4 B3} 3{A3 B3 C#4}
 
 bar 18
-Flute: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
-Violin: A4/8. F#5/16 E5/8. D5/16
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: A4/8 r [E4 Ab4] r
-Harpsichord.L: D4/8 r r/4
+Flautotraver: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
+Violinoprinc: A4/8. F#5/16 E5/8. D5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: A4/8 r G#4 r
+Cembaloconce.L: D4/8 r <staff=Cembaloconce.R> E4 r
 
 bar 19
-Flute: 3{A4/8 C#5 B4} 3{A4 C#5 B4}
-Violin: 3{C#5/8 E5 D5} 3{C#5 E5 D5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: [F#4 A4]/2~
-Harpsichord.L: R
+Flautotraver: 3{(A4/8 C#5) B4} 3{(A4 C#5) B4}
+Violinoprinc: 3{(C#5/8 E5) D5} 3{(C#5 E5) D5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: A4/2!tr~
+Cembaloconce.L: <staff=Cembaloconce.R> F#4/2!tr~
 
 bar 20
-Flute: A4/2~
-Violin: C#5/2~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{[F#4 A4]/8 [A4 C#5] [Ab4 B4]} 3{[F#4 A4] [E4 Ab4] [D4 F#4]}
-Harpsichord.L: R
+Flautotraver: A4/2~
+Violinoprinc: C#5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 C#5 B4} 3{A4 G#4 F#4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> F#4/8 A4 G#4} 3{F#4 E4 D4}
 
 bar 21
-Flute: 3{A4/8 C#5 B4} 3{A4 C#5 B4}
-Violin: 3{C#5/8 E4 D4} 3{C#4 E4 D4}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: [C#4 E4]/2~
-Harpsichord.L: R
+Flautotraver: 3{A4/8 C#5 B4} 3{(A4 C#5) B4}
+Violinoprinc: 3{C#5/8 E4 D4} 3{(C#4 E4) D4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: E4/2!tr~
+Cembaloconce.L: <staff=Cembaloconce.R> C#4/2!tr~
 
 bar 22
-Flute: A4/2~
-Violin: C#4/2
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{[C#4 E4]/8 [A3 C#4] [B3 D4]} 3{[C#4 E4] [B3 D4] [C#4 E4]}
-Harpsichord.L: R
+Flautotraver: A4/2~
+Violinoprinc: C#4/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{E4/8 C#4 D4} 3{E4 D4 E4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> C#4/8 A3 B3} 3{C#4 B3 C#4}
 
 bar 23
-Flute: A4/2~
-Violin: B3/2
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{[Eb4 F#4]/8 [F#4 A4] [E4 Ab4]} 3{[Eb4 F#4] [F#4 A4] [E4 Ab4]}
-Harpsichord.L: R
+Flautotraver: A4/2~
+Violinoprinc: B3/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 A4 G#4} 3{F#4 A4 G#4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> D#4/8 F#4 E4} 3{D#4 F#4 E4}
 
 bar 24
-Flute: A4/2
-Violin: F#5/2~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{[Eb4 F#4]/8 [B3 Eb4] [C#4 E4]} 3{[Eb4 F#4] [C#4 E4] [Eb4 F#4]}
-Harpsichord.L: R
+Flautotraver: A4/2
+Violinoprinc: F#5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 D#4 E4} 3{F#4 E4 F#4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> D#4/8 B3 C#4} 3{D#4 C#4 D#4}
 
 bar 25
-Flute: 3{Ab4/8 A4 B4} C#5/4~
-Violin: F#5/4 3{E5/8 F#5 G#5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R v1: 3{G#4/8. F#4/16 E4 D4} 3{[B4 C#5 E5]/8. r}
-Harpsichord.R v2: 3{<f> E4/16 D4 E4 r/8.} 3{C#4/16 D4 C#4 r/8.}
-Harpsichord.L: r/4 3{r/8. B3/16 A3 Ab3}
+Flautotraver: 3{G#4/8 A4 B4} C#5/4~
+Violinoprinc: F#5/4 3{E5/8 F#5 G#5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: G#4/8 r [B4 C#5 E5] r
+Cembaloconce.L: 3{<staff=Cembaloconce.R> E4/16 Dn4 E4} 3{F#4 E4 D4} 3{C#4 D4 C#4} 3{<staff=Cembaloconce.L> B3 A3 G#3}
 
 bar 26
-Flute: 3{C#5/8 F#5 E5} D5/4~
-Violin: A5/4~ 3{A5/8 B5 A5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: [A4 C#5 E5]/8 r [F#4 B4 D5] r
-Harpsichord.L: 3{F#3/16 E3 F#3 G#3 A3 F#3} 3{B3 C#4 B3 A3 Ab3 F#3}
+Flautotraver: 3{C#5/8 F#5 E5} D5/4~
+Violinoprinc: A5/4~ 3{A5/8 B5 A5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: [A4 C#5 E5]/8 r [F#4 B4 D5] r
+Cembaloconce.L: 3{F#3/16 E3 F#3 G#3 A3 F#3 B3 C#4 B3 A3 G#3 F#3}
 
 bar 27
-Flute: D5/8. B5/16 C#5/8. F#5/16
-Violin: 3{Ab5/8 F#5 E5} A5/4~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R v1: [Ab4 B4 D5]/8 r C#5/8. D5/16
-Harpsichord.R v2: r/4 A4~
-Harpsichord.L: 3{E3/16 D3 E3 F#3 G#3 E3} 3{F#3 A3 Ab3 F#3 E3 D3}
+Flautotraver: D5/8. B5/16 C#5/8. F#5/16
+Violinoprinc: 3{(G#5/8 F#5) E5} A5/4~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R v1: [G#4 B4 D5]/8 r C#5/8. D5/16
+Cembaloconce.R v2: s/4 A4~
+Cembaloconce.L: 3{E3/16 D3 E3} 3{F#3 G#3 E3} 3{F#3 A3 G#3} 3{F#3 E3 D3}
 
 bar 28
-Flute: 3{E5/8 D5 C#5} 3{B4 C#5 D5}
-Violin: A5/4 Ab5
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R v1: E5/8. F#5/16 B4/8. A4/16
-Harpsichord.R v2: A4/4 r
-Harpsichord.L: 3{C#3/8 B2 A2} E3/8. E2/16
+Flautotraver: 3{E5/8 D5 C#5} 3{B4 C#5 D5}
+Violinoprinc: A5/4 G#5
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R v1: E5/8. F#5/16 B4/8. A4/16
+Cembaloconce.R v2: A4/4 s
+Cembaloconce.L: 3{C#3/8 B2 A2} E3/8. E2/16
 
 bar 29
-Flute: 3{C#5/8 B4 A4} D5/4~
-Violin: A5/4~ 3{A5/8 G5 F#5}
-Violin2: R
-Viola: r/8 r/16 <mp> A4 D5/8. A4/16
-Cello: r/4 <mf> F#2/8 r
-Contrabass: r/4 <mf> F#2/8 r
-Harpsichord.R: A4/8 r r/4
-Harpsichord.L: A2/8 r F#2 r
+Flautotraver: 3{C#5/8 B4 A4} D5/4~
+Violinoprinc: A5/4~ 3{A5/8 Gn5 F#5}
+Violinodirip: R
+Violadiripie: r/8 r/16 A4 D5/8. A4/16
+Violoncello: r/4 F#2/8 r
+Violone: r/4 F#2/8 r
+Cembaloconce.R: A4/8 r s/4
+Cembaloconce.L: A2/8 r F#2 r
 
 bar 30
-Flute: 3{D5/8 C#5 B4} A4/8. G4/16
-Violin: E5/4~ 3{E5/8 D5 C#5}
-Violin2: R
-Viola: 3{B4/8 A4 G4} 3{F#4 G4 A4}
-Cello: G2/8 r A2 r
-Contrabass: G2/8 r A2 r
-Harpsichord.R: R
-Harpsichord.L: G2/8 r A2 r
+Flautotraver: 3{D5/8 C#5 B4} A4/8. G4/16
+Violinoprinc: E5/4~ 3{E5/8 D5 C#5}
+Violinodirip: R
+Violadiripie: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violoncello: G2/8 r A2 r
+Violone: G2/8 r A2 r
+Cembaloconce.L: G2/8 r A2 r
 
 bar 31
-Flute: 3{F#4/8 E4 D4} A4 r
-Violin: 3{D5/8 C#5 B4} 3{A4 E5 G5}
-Violin2: r/8 r/16 <f> D5 A5/8. E5/16
-Viola: D4/8 r E4 r
-Cello: B2/8 r C#3 r
-Contrabass: B2/8 r C#3 r
-Harpsichord.R: R
-Harpsichord.L: B2/8 r C#3 r
+Flautotraver: 3{F#4/8 E4 D4} A4 r
+Violinoprinc: 3{(D5/8 C#5) B4} 3{(A4 E5) G5}
+Violinodirip: r/8 r/16 D5 A5/8. E5/16
+Violadiripie: D4/8 r E4 r
+Violoncello: B2/8 r C#3 r
+Violone: B2/8 r C#3 r
+Cembaloconce.L: B2/8 r C#3 r
 
 bar 32
-Flute: R
-Violin: F#5/8 r G#5 r
-Violin2: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
-Viola: A3/8 r E4 r
-Cello: D3/8 r E3 r
-Contrabass: D3/8 r E3 r
-Harpsichord.R: R
-Harpsichord.L: D3/8 r E3 r
+Flautotraver: R
+Violinoprinc: F#5/8 r G#5 r
+Violinodirip: 3{(F#5/8 E5) D5} 3{(C#5 D5) E5}
+Violadiripie: A3/8 r E4 r
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r E3 r
+Cembaloconce.L: D3/8 r E3 r
 
 bar 33
-Flute: r/8 r/16 A5 D6/8. A5/16
-Violin: A5/8. A5/16 D6/8. A5/16
-Violin2: 3{A4/8 B4 C#5} 3{D5 E5 F#5}
-Viola: 3{C#4/8 D4 E4} 3{F#4 G4 A4}
-Cello: F#3/8 r F#3 r
-Contrabass: F#3/8 r F#3 r
-Harpsichord.R: R
-Harpsichord.L: F#3/8 r F#3 r
+Flautotraver: r/8 r/16 A5 D6/8. A5/16
+Violinoprinc: A5/8. A5/16 D6/8. A5/16
+Violinodirip: 3{(A4/8 B4) C#5} 3{(D5 E5) F#5}
+Violadiripie: 3{(C#4/8 D4) E4} 3{(F#4 G4) A4}
+Violoncello: F#3/8 r F#3 r
+Violone: F#3/8 r F#3 r
+Cembaloconce.L: F#3/8 r F#3 r
 
 bar 34
-Flute: 3{B5/8 A5 G5} 3{F#5 G5 A5}
-Violin: 3{B5/8 A5 G5} 3{F#5 G5 A5}
-Violin2: B4/8 r C#5 r
-Viola: D4/8 r A4 r
-Cello: G3/8 r A3 r
-Contrabass: G3/8 r A3 r
-Harpsichord.R: R
-Harpsichord.L: G3/8 r A3 r
+Flautotraver: 3{B5/8 A5 G5} 3{F#5 G5 A5}
+Violinoprinc: 3{(B5/8 A5) G5} 3{(F#5 G5) A5}
+Violinodirip: B4/8 r C#5 r
+Violadiripie: D4/8 r A4 r
+Violoncello: G3/8 r A3 r
+Violone: G3/8 r A3 r
+Cembaloconce.L: G3/8 r A3 r
 
 bar 35
-Flute: D5/8 r C#5 r
-Violin: D5/8 r C#5 r
-Violin2: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
-Viola: F#4/8 r 3{A4 G4 A4}
-Cello: B3/8 r A3 r
-Contrabass: B3/8 r A3 r
-Harpsichord.R: R
-Harpsichord.L: B3/8 r A3 r
+Flautotraver: D5/8 r C#5 r
+Violinoprinc: D5/8 r C#5 r
+Violinodirip: 3{(B4/8 D5) F#5} 3{(F#5 E5) F#5}
+Violadiripie: F#4/8 r 3{(A4 G4) A4}
+Violoncello: B3/8 r A3 r
+Violone: B3/8 r A3 r
+Cembaloconce.L: B3/8 r A3 r
 
 bar 36
-Flute: D5/8 r E5 r
-Violin: B4/8 r E5 r
-Violin2: 3{D5/8 G5 F#5} 3{E5 A5 G5}
-Viola: 3{F#4/8 E4 D4} A4 r
-Cello: B3/8 r C#4 r
-Contrabass: B3/8 r C#4 r
-Harpsichord.R: R
-Harpsichord.L: B3/8 r C#4 r
+Flautotraver: D5/8 r E5 r
+Violinoprinc: B4/8 r E5 r
+Violinodirip: 3{(D5/8 G5) F#5} 3{(E5 A5) G5}
+Violadiripie: 3{(F#4/8 E4) D4} A4 r
+Violoncello: B3/8 r C#4 r
+Violone: B3/8 r C#4 r
+Cembaloconce.L: B3/8 r C#4 r
 
 bar 37
-Flute: 3{D5/8 F#5 A5} 3{A5 G5 A5}
-Violin: 3{D5/8 F#5 A5} 3{A5 G5 A5}
-Violin2: F#5/8 r E5 r
-Viola: A4/8 r C#4 r
-Cello: D4/8 r r/4
-Contrabass: D4/8 r r/4
-Harpsichord.R: R
-Harpsichord.L: D4/8 r r/4
+Flautotraver: 3{D5/8 F#5 A5} 3{A5 G5 A5}
+Violinoprinc: 3{(D5/8 F#5) A5} 3{(A5 G5) A5}
+Violinodirip: F#5/8 r E5 r
+Violadiripie: A4/8 r C#4 r
+Violoncello: D4/8 r r/4
+Violone: D4/8 r r/4
+Cembaloconce.L: D4/8 r r/4
 
 bar 38
-Flute: 3{F#5/8 B5 A5} 3{Ab5 C#6 B5}
-Violin: 3{F#5/8 B5 A5} 3{Ab5 C#6 B5}
-Violin2: E5/8 r D5 r
-Viola: D4/8 r E4 r
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: 3{F#5/8 B5 A5} 3{G#5 C#6 B5}
+Violinoprinc: 3{(F#5/8 B5) A5} 3{(G#5 C#6) B5}
+Violinodirip: E5/8 r D5 r
+Violadiripie: D4/8 r E4 r
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 39
-Flute: A5/4~ 3{A5/8 B5 C#6}
-Violin: A5/4~ 3{A5/8 B5 C#6}
-Violin2: 3{C#5/8 D5 E5} 3{F#5 G5 A5}
-Viola: F#4/8. C#5/16 A4/8. G4/16
-Cello: r/8 r/16 A3 D4/8. A3/16
-Contrabass: r/8 r/16 A3 D4/8. A3/16
-Harpsichord.R: R
-Harpsichord.L: r/8 r/16 A3 D4/8. A3/16
+Flautotraver: A5/4~ 3{A5/8 B5 C#6}
+Violinoprinc: A5/4~ 3{A5/8 B5 C#6}
+Violinodirip: 3{(C#5/8 D5) E5} 3{(F#5 G5) A5}
+Violadiripie: F#4/8. C#5/16 A4/8. G4/16
+Violoncello: r/8 r/16 A3 D4/8. A3/16
+Violone: r/8 r/16 A3 D4/8. A3/16
+Cembaloconce.R: R
+Cembaloconce.L: r/8 r/16 A3 D4/8. A3/16
 
 bar 40
-Flute: 3{D6/8 C#6 B5} 3{A5 B5 G5}
-Violin: 3{D6/8 C#6 B5} 3{A5 B5 G5}
-Violin2: D5/4.~ D5/16 C#5
-Viola: F#4/8. G4/16 A4/8. A4/16
-Cello: 3{B3/8 A3 G3} 3{F#3 G3 A3}
-Contrabass: 3{B3/8 A3 G3} 3{F#3 G3 A3}
-Harpsichord.R: r/8 r/16 D5 A5/8. E5/16
-Harpsichord.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
+Flautotraver: 3{D6/8 C#6 B5} 3{A5 B5 G5}
+Violinoprinc: 3{(D6/8 C#6) B5} 3{(A5 B5) G5}
+Violinodirip: D5/4~ D5/8. C#5/16
+Violadiripie: F#4/8. G4/16 A4/8. A4/16
+Violoncello: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Violone: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Cembaloconce.R: r/8 r/16 D5 A5/8. E5/16
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
 
 bar 41
-Flute: F#5/8 r G5 r
-Violin: F#5/8 r G5 r
-Violin2: D5/8 r C#5 r
-Viola: A4/8 r G4 r
-Cello: D3/8 r E3 r
-Contrabass: D3/8 r E3 r
-Harpsichord.R: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
-Harpsichord.L: D3/8 r E3 r
+Flautotraver: F#5/8 r G5 r
+Violinoprinc: F#5/8 r G5 r
+Violinodirip: D5/8 r C#5 r
+Violadiripie: A4/8 r G4 r
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r E3 r
+Cembaloconce.R: 3{F#5/8 E5 D5 C#5 D5 E5}
+Cembaloconce.L: D3/8 r E3 r
 
 bar 42
-Flute: A5/8 r C5 r
-Violin: A5/8 r C5 r
-Violin2: D5/8 r A4 r
-Viola: F#4/8 r D4 r
-Cello: F#3/8 r F#2 r
-Contrabass: F#3/8 r F#2 r
-Harpsichord.R: 3{A4/16 F#4 G4 A4 B4 C#5} 3{D5 E5 D5 C#5 B4 A4}
-Harpsichord.L: F#3/8 r F#2 r
+Flautotraver: A5/8 r C5 r
+Violinoprinc: A5/8 r C5 r
+Violinodirip: D5/8 r A4 r
+Violadiripie: F#4/8 r D4 r
+Violoncello: F#3/8 r F#2 r
+Violone: F#3/8 r F#2 r
+Cembaloconce.R: 3{A4/16 F#4 G4} 3{A4 B4 C#5} 3{D5 E5 D5} 3{C#5 B4 A4}
+Cembaloconce.L: F#3/8 r F#2 r
 
 bar 43
-Flute: B4/8 r C#5 r
-Violin: B4/8 r C#5 r
-Violin2: G4/8 r F#4 r
-Viola: D4/8 r A4 r
-Cello: G2/8 r A2 r
-Contrabass: G2/8 r A2 r
-Harpsichord.R: 3{B4/16 D5 C#5 B4 A4 G4} 3{F#4 E4 F#4 G4 A4 F#4}
-Harpsichord.L: G2/8 r A2 r
+Flautotraver: B4/8 r C#5 r
+Violinoprinc: B4/8 r C#5 r
+Violinodirip: G4/8 r F#4 r
+Violadiripie: D4/8 r A4 r
+Violoncello: G2/8 r A2 r
+Violone: G2/8 r A2 r
+Cembaloconce.R: 3{B4/16 D5 C#5} 3{B4 A4 G4} 3{F#4 E4 F#4} 3{G4 A4 F#4}
+Cembaloconce.L: G2/8 r A2 r
 
 bar 44
-Flute: D5/8 r 3{A4 C#5 E5}
-Violin: D5/8 r 3{E4 A4 C#5}
-Violin2: B4/8 r 3{C#4 E4 A4}
-Viola: F#4/8 r 3{E4 C#4 A3}
-Cello: B2/8 r C#3 r
-Contrabass: B2/8 r C#3 r
-Harpsichord.R: 3{D4/16 C#4 D4 E4 F#4 G4} 3{A4 B4 A4 G4 F#4 E4}
-Harpsichord.L: B2/8 r C#3 r
+Flautotraver: D5/8 r 3{(A4 C#5 E5)}
+Violinoprinc: D5/8 r 3{(E4 A4 C#5)}
+Violinodirip: B4/8 r 3{(C#4 E4 A4)}
+Violadiripie: F#4/8 r 3{(E4 C#4 A3)}
+Violoncello: B2/8 r C#3 r
+Violone: B2/8 r C#3 r
+Cembaloconce.R: 3{D4/16 C#4 D4} 3{E4 F#4 G4} 3{A4 B4 A4} 3{G4 F#4 E4}
+Cembaloconce.L: B2/8 r C#3 r
 
 bar 45
-Flute: 3{A4/8 D5 F#5} 3{C#5 E5 G5}
-Violin: 3{F#4/8 A4 D5} 3{E4 A4 C#5}
-Violin2: 3{D4/8 F#4 A4} 3{A3 C#4 E4}
-Viola: 3{F#4/8 D4 A3} 3{G4 E4 C#4}
-Cello: D3/8 r E3 r
-Contrabass: D3/8 r E3 r
-Harpsichord.R: 3{F#4/16 A4 G4 F#4 E4 D4} 3{C#4 B3 C#4 D4 E4 C#4}
-Harpsichord.L: D3/8 r E3 r
+Flautotraver: 3{(A4/8 D5 F#5)} 3{(C#5 E5 G5)}
+Violinoprinc: 3{(F#4/8 A4 D5)} 3{(E4 A4 C#5)}
+Violinodirip: 3{(D4/8 F#4 A4)} 3{(A3 C#4 E4)}
+Violadiripie: 3{(F#4/8 D4 A3)} 3{(G4 E4 C#4)}
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r E3 r
+Cembaloconce.R: 3{F#4/16 A4 G4} 3{F#4 E4 D4} 3{C#4 B3 C#4} 3{D4 E4 C#4}
+Cembaloconce.L: D3/8 r E3 r
 
 bar 46
-Flute: A5/8 r B5 r
-Violin: D5/8 r G5 r
-Violin2: D4/8 r D5 r
-Viola: F#4/8 r D4 r
-Cello: F#3/8 r G3 r
-Contrabass: F#3/8 r G3 r
-Harpsichord.R: 3{A3/16 D4 E4 F#4 E4 D4} 3{B3 E4 F#4 G4 F#4 E4}
-Harpsichord.L: F#3/8 r G3 r
+Flautotraver: A5/8 r B5 r
+Violinoprinc: D5/8 r G5 r
+Violinodirip: D4/8 r D5 r
+Violadiripie: F#4/8 r D4 r
+Violoncello: F#3/8 r G3 r
+Violone: F#3/8 r G3 r
+Cembaloconce.R: 3{A3/16 D4 E4} 3{F#4 E4 D4} 3{B3 E4 F#4} 3{G4 F#4 E4}
+Cembaloconce.L: F#3/8 r G3 r
 
 bar 47
-Flute: A5/8 r G5 r
-Violin: F#5/8 r D5 r
-Violin2: C#5/8 r B4 r
-Viola: F#4/8 r F#4 r
-Cello: A3/8 r B3 r
-Contrabass: A3/8 r B3 r
-Harpsichord.R: 3{C#4/16 F#4 G4 A4 G4 F#4} 3{D4 G4 A4 B4 A4 G4}
-Harpsichord.L: A3/8 r B3 r
+Flautotraver: A5/8 r G5 r
+Violinoprinc: F#5/8 r D5 r
+Violinodirip: C#5/8 r B4 r
+Violadiripie: F#4/8 r F#4 r
+Violoncello: A3/8 r B3 r
+Violone: A3/8 r B3 r
+Cembaloconce.R: 3{C#4/16 F#4 G4 A4 G4 F#4 D4 G4 A4 B4 A4 G4}
+Cembaloconce.L: A3/8 r B3 r
 
 bar 48
-Flute: G5/8 r 3{F#5 G5 A5}
-Violin: A4/8 r A4/8. G4/16
-Violin2: E5/8 r D5/8. C#5/16
-Viola: E4/8 r F#4/8. E4/16
-Cello: C#4/8. A3/16 D4/8. A3/16
-Contrabass: C#4/8. A3/16 D4/8. A3/16
-Harpsichord.R: 3{E4/16 G4 A4 B4 A4 G4} 3{F#4 G4 A4 B4 C#5 A4}
-Harpsichord.L: C#4/8. A3/16 D4/8. A3/16
+Flautotraver: G5/8 r 3{F#5 G5 A5}
+Violinoprinc: A4/8 r A4/8. G4/16
+Violinodirip: E5/8 r D5/8. C#5/16
+Violadiripie: E4/8 r F#4/8. E4/16
+Violoncello: C#4/8. A3/16 D4/8. A3/16
+Violone: C#4/8. A3/16 D4/8. A3/16
+Cembaloconce.R: 3{E4/16 G4 A4} 3{B4 A4 G4} 3{F#4 G4 A4} 3{B4 C#5 A4}
+Cembaloconce.L: C#4/8. A3/16 D4/8. A3/16
 
 bar 49
-Flute: D5/4~ 3{D5/8 E5 C#5}
-Violin: F#4/8. G4/16 A4/4~
-Violin2: B4/8. D4/16 F#4/8. E4/16
-Viola: D4/8. G4/16 E4/8. A3/16
-Cello: 3{B3/8 A3 G3} 3{F#3 G3 A3}
-Contrabass: 3{B3/8 A3 G3} 3{F#3 G3 A3}
-Harpsichord.R: 3{D5/8 C#5 B4} 3{A4 B4 G4}
-Harpsichord.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
+Flautotraver: D5/4~ 3{D5/8 E5 C#5}
+Violinoprinc: F#4/8. G4/16 A4/4~
+Violinodirip: B4/8. D4/16 F#4/8. E4/16
+Violadiripie: D4/8. G4/16 E4/8. A3/16
+Violoncello: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Violone: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Cembaloconce.R: 3{D5/8 C#5 B4} 3{A4 B4 G4}
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
 
 bar 50
-Flute: D5/8. A5/16 D6/8. A5/16
-Violin: 3{A4/8 A4 G4} 3{F#4 G4 A4}
-Violin2: D4/8 r A4 r
-Viola: A3/8 r D4 r
-Cello: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
-Contrabass: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
-Harpsichord.R: F#4/8 r D5 r
-Harpsichord.L: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
+Flautotraver: D5/8. A5/16 D6/8. A5/16
+Violinoprinc: 3{A4/8 A4 G4} 3{(F#4 G4) A4}
+Violinodirip: D4/8 r A4 r
+Violadiripie: A3/8 r D4 r
+Violoncello: 3{(D3/8 F#3) E3} 3{(D3 E3) F#3}
+Violone: 3{(D3/8 F#3) E3} 3{(D3 E3) F#3}
+Cembaloconce.R: F#4/8 r D5 r
+Cembaloconce.L: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
 
 bar 51
-Flute: 3{B5/8 A5 G5} 3{F#5 G5 A5}
-Violin: D4/8. B4/16 A4/8. G4/16
-Violin2: G4/8 r C#4 r
-Viola: D4/8 r F#4 r
-Cello: G3/8 r A3 r
-Contrabass: G3/8 r A3 r
-Harpsichord.R: D5/8 r C#5 r
-Harpsichord.L: G3/8 r A3 r
+Flautotraver: 3{B5/8 A5 G5} 3{F#5 G5 A5}
+Violinoprinc: D4/8. B4/16 A4/8. G4/16
+Violinodirip: G4/8 r C#4 r
+Violadiripie: D4/8 r F#4 r
+Violoncello: G3/8 r A3 r
+Violone: G3/8 r A3 r
+Cembaloconce.R: D5/8 r C#5 r
+Cembaloconce.L: G3/8 r A3 r
 
 bar 52
-Flute: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
-Violin: 3{F#4/8 A4 G4} 3{F#4 A4 G4}
-Violin2: 3{F#4/8 D4 E4} 3{F#4 D4 E4}
-Viola: B3/2~
-Cello: B3/8 r B2 r
-Contrabass: B3/8 r B2 r
-Harpsichord.R: D5/2~
-Harpsichord.L: B3/2~
+Flautotraver: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
+Violinoprinc: 3{(F#4/8 A4) G4} 3{(F#4 A4) G4}
+Violinodirip: 3{(F#4/8 D4) E4} 3{(F#4 D4) E4}
+Violadiripie: B3/2~
+Violoncello: B3/8 r B2 r
+Violone: B3/8 r B2 r
+Cembaloconce.R: D5/2!tr~
+Cembaloconce.L: B3/2!tr~
 
 bar 53
-Flute: D5/2~
-Violin: F#4/2~
-Violin2: F#4/2~
-Viola: B3/2
-Cello: r/4 B3/8 r
-Contrabass: r/4 B3/8 r
-Harpsichord.R: 3{D5/8 F#5 E5} 3{D5 C#5 B4}
-Harpsichord.L: 3{B3/8 D4 C#4} 3{B3 A3 G3}
+Flautotraver: D5/2~
+Violinoprinc: F#4/2~
+Violinodirip: F#4/2~
+Violadiripie: B3/2
+Violoncello: r/4 B3/8 r
+Violone: r/4 B3/8 r
+Cembaloconce.R: 3{D5/8 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: 3{B3/8 D4 C#4} 3{B3 A3 G3}
 
 bar 54
-Flute: 3{D5/8 A5 G5} 3{F#5 A5 G5}
-Violin: 3{F#4/8 F#5 E5} 3{D5 F#5 E5}
-Violin2: 3{F#4/8 D4 E4} 3{F#4 D4 E4}
-Viola: A3/2~
-Cello: F#3/8 r F#2 r
-Contrabass: F#3/8 r F#2 r
-Harpsichord.R: A4/2~
-Harpsichord.L: F#3/2~
+Flautotraver: 3{D5/8 A5 G5} 3{F#5 A5 G5}
+Violinoprinc: 3{F#4/8 F#5 E5} 3{(D5 F#5) E5}
+Violinodirip: 3{F#4/8 D4 E4} 3{(F#4 D4) E4}
+Violadiripie: A3/2~
+Violoncello: F#3/8 r F#2 r
+Violone: F#3/8 r F#2 r
+Cembaloconce.R: A4/2!tr~
+Cembaloconce.L: F#3/2!tr~
 
 bar 55
-Flute: F#5/2
-Violin: D5/2~
-Violin2: F#4/8. A4/16 3{D5/8 C#5 D5}
-Viola: A3/2
-Cello: r/4 F#3/8 r
-Contrabass: r/4 F#3/8 r
-Harpsichord.R: 3{A4/8 F#4 G4} 3{A4 G4 A4}
-Harpsichord.L: 3{F#3/8 D3 E3} 3{F#3 E3 F#3}
+Flautotraver: F#5/2
+Violinoprinc: D5/2~
+Violinodirip: F#4/8. A4/16 3{(D5/8 C#5) D5}
+Violadiripie: A3/2
+Violoncello: r/4 F#3/8 r
+Violone: r/4 F#3/8 r
+Cembaloconce.R: 3{A4/8 F#4 G4} 3{A4 G4 A4}
+Cembaloconce.L: 3{F#3/8 D3 E3} 3{F#3 E3 F#3}
 
 bar 56
-Flute: E5/2~
-Violin: D5/2~
-Violin2: B4/2~
-Viola: E4/2~
-Cello: G#3/8 r Ab2 r
-Contrabass: G#3/8 r Ab2 r
-Harpsichord.R: 3{B4/8 D5 C#5} 3{B4 D5 C#5}
-Harpsichord.L: 3{G#3/8 B3 A3} 3{Ab3 B3 A3}
+Flautotraver: E5/2~
+Violinoprinc: D5/2~
+Violinodirip: B4/2~
+Violadiripie: E4/2~
+Violoncello: G#3/8 r G#2 r
+Violone: G#3/8 r G#2 r
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 D5 C#5}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 B3 A3}
 
 bar 57
-Flute: E5/2~
-Violin: D5/2
-Violin2: B4/2
-Viola: E4/2
-Cello: r/4 G#3/8 r
-Contrabass: r/4 G#3/8 r
-Harpsichord.R: 3{B4/8 Ab4 A4} 3{B4 A4 B4}
-Harpsichord.L: 3{Ab3/8 E3 F#3} 3{G#3 F#3 G#3}
+Flautotraver: E5/2~
+Violinoprinc: D5/2
+Violinodirip: B4/2
+Violadiripie: E4/2
+Violoncello: r/4 G#3/8 r
+Violone: r/4 G#3/8 r
+Cembaloconce.R: 3{B4/8 G#4 A4} 3{B4 A4 B4}
+Cembaloconce.L: 3{G#3/8 E3 F#3} 3{G#3 F#3 G#3}
 
 bar 58
-Flute: E5/4~ 3{E5/8 F#5 E5}
-Violin: 3{C#5/8 B4 A4} A5/4~
-Violin2: C#5/8 r C#5 r
-Viola: E4/8 r F#4 r
-Cello: A3/8 r F#3 r
-Contrabass: A3/8 r r/4
-Harpsichord.R v1: 3{C#5/8 D4/16 E4 F#4 G4} 3{A4/8. E5/16 D5 C#5}
-Harpsichord.R v2: r/4 3{r/16 G5 F#5 r/8.}
-Harpsichord.L: 3{A3/16 C#4 r/4} r
+Flautotraver: E5/4~ 3{E5/8 F#5 E5}
+Violinoprinc: 3{(C#5/8 B4) A4} A5/4~
+Violinodirip: C#5/8 r C#5 r
+Violadiripie: E4/8 r F#4 r
+Violoncello: A3/8 r F#3 r
+Violone: A3/8 r r/4
+Cembaloconce.R: C#5/8 r 3{r/16 G5 F#5} 3{E5 D5 C#5}
+Cembaloconce.L: 3{A3/16 C#4 <staff=Cembaloconce.R> D4} 3{E4 F#4 Gn4} A4/8 r
 
 bar 59
-Flute: D5/4~ 3{D5/8 E5 D5}
-Violin: 3{A5/8 B5 A5} G5/4~
-Violin2: B4/8 r B4 r
-Viola: F#4/8 r E4 r
-Cello: B2/8 r E3 r
-Contrabass: R
-Harpsichord.R v1: 3{D5/8. r/16 E4 F#4} 3{G4/8. D5/16 C#5 B4}
-Harpsichord.R v2: r/4 3{r/16 F#5 E5 r/8.}
-Harpsichord.L: 3{r/16 B3 C#4 D4 r/8} r/4
+Flautotraver: D5/4~ 3{D5/8 E5 D5}
+Violinoprinc: 3{A5/8 B5 A5} G5/4~
+Violinodirip: B4/8 r B4 r
+Violadiripie: F#4/8 r E4 r
+Violoncello: B2/8 r E3 r
+Violone: R
+Cembaloconce.R: D5/8 r 3{r/16 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: 3{r/16 B3 C#4} 3{D4 <staff=Cembaloconce.R> E4 F#4} G4/8 r
 
 bar 60
-Flute: C#5/4 3{C5/8 D5 C5}
-Violin: 3{G5/8 A5 G5} F#5/4~
-Violin2: A4/8 r A4 r
-Viola: E4/8 r D4 r
-Cello: A2/8 r D3 r
-Contrabass: R
-Harpsichord.R v1: 3{C#5/8. r/8 E4/16} 3{F#4/8. B#4/16 B4 A4}
-Harpsichord.R v2: r/4 3{r/16 E5 D5 r/8.}
-Harpsichord.L: 3{r/16 A3 B3 C#4 D4 r} r/4
+Flautotraver: C#5/4 3{C5/8 D5 C5}
+Violinoprinc: 3{G5/8 A5 G5} F#5/4~
+Violinodirip: A4/8 r A4 r
+Violadiripie: E4/8 r D4 r
+Violoncello: A2/8 r D3 r
+Violone: R
+Cembaloconce.R: C#5/8 r 3{r/16 E5 D5} 3{C5 B4 A4}
+Cembaloconce.L: 3{r/16 A3 B3} 3{C#4 D4 <staff=Cembaloconce.R> E4} F#4/8 r
 
 bar 61
-Flute: B4/4 G5~
-Violin: 3{F#5/8 B4 D5} 3{E5 F#5 G5}
-Violin2: B4/4 r
-Viola: D4/4 r
-Cello: G2/4 r
-Contrabass: R
-Harpsichord.R: 3{B4/16 B#4 B4 A4 G4 F#4} E4 [E4 F#4] D4 [C#4 E4 G4 B4]
-Harpsichord.L: G3/8 r 3{r/4 r/16 B3}
+Flautotraver: B4/4 G5~
+Violinoprinc: 3{F#5/8 B4 D5} 3{(E5 F#5) G5}
+Violinodirip: B4/4 r
+Violadiripie: D4/4 r
+Violoncello: G2/4 r
+Violone: R
+Cembaloconce.R: 3{B4/16 C5 B4} 3{A4 G4 F#4} r/8 r/16 [E4 G4 B4]
+Cembaloconce.L: G3/8 r 3{<staff=Cembaloconce.R> E4/16 F#4 E4} 3{D4 C#4 <staff=Cembaloconce.L> B3}
 
 bar 62
-Flute: 3{G5/8 C#5 E5} 3{F#5 G5 A5}
-Violin: 3{C#5/8 E5 C#5} 3{A4 B4 C#5}
-Violin2: r/8 r/16 C#5 D5/8. C#5/16
-Viola: r/8 r/16 A4 F#4/8. E4/16
-Cello: r/8 r/16 A2 D3/8. A2/16
-Contrabass: r/8 r/16 A2 D3/8. A2/16
-Harpsichord.R: [E4 G4 A4 C#5]/8 r [F#4 A4 D5] r
-Harpsichord.L: 3{A3/16 B3 A3 G3 F#3 E3} 3{D3 E3 D3 C#3 B2 A2}
+Flautotraver: 3{G5/8 C#5 E5} 3{F#5 G5 A5}
+Violinoprinc: 3{(C#5/8 E5) C#5} 3{(A4 B4) C#5}
+Violinodirip: r/8 r/16 C#5 D5/8. C#5/16
+Violadiripie: r/8 r/16 A4 F#4/8. E4/16
+Violoncello: r/8 r/16 A2 D3/8. A2/16
+Violone: r/8 r/16 A2 D3/8. A2/16
+Cembaloconce.R: [E4 G4 A4 C#5]/8 r [F#4 A4 D5] r
+Cembaloconce.L: 3{A3/16 B3 A3 G3 F#3 E3 D3 E3 D3 C#3 B2 A2}
 
 bar 63
-Flute: D5/8. E5/16 C#5/8. D5/16
-Violin: F#4/8. G4/16 E4/8. D4/16
-Violin2: B4/8. B4/16 A4/8. A4/16
-Viola: 3{D4/8 C#4 B3} 3{E4 F#4 G4}
-Cello: 3{B2/8 A2 G2} A2/8. A2/16
-Contrabass: 3{B2/8 A2 G2} A2/8. A2/16
-Harpsichord.R: [F#4 B4 D5]/8. [E4 B4 D5]/16 [E4 A4 C#5]/8. [E4 G4 C#5]/16
-Harpsichord.L: 3{B2/8 A2 G2} A2/8. A2/16
+Flautotraver: D5/8. E5/16 C#5/8. D5/16
+Violinoprinc: F#4/8. G4/16 E4/8. D4/16
+Violinodirip: B4/8. B4/16 A4/8. A4/16
+Violadiripie: 3{(D4/8 C#4) B3} 3{(E4 F#4) G4}
+Violoncello: 3{(B2/8 A2) G2} A2/8. A2/16
+Violone: 3{(B2/8 A2) G2} A2/8. A2/16
+Cembaloconce.R: [F#4 B4 D5]/8. [E4 B4 D5]/16 [E4 A4 C#5]/8. [E4 G4 C#5]/16
+Cembaloconce.L: 3{B2/8 A2 G2} A2/8. A2/16
 
 bar 64
-Flute: D5/4 C5
-Violin: D4/2~
-Violin2: A4/8 r r/4
-Viola: F#4/8. A4/16 D5/8. A4/16
-Cello: D2/8 r F#2 r
-Contrabass: D2/8 r r/4
-Harpsichord.R: [D4 F#4 A4 D5]/8 r r/4
-Harpsichord.L: D2/8 r F#2 r
+Flautotraver: D5/4 C5
+Violinoprinc: D4/2~
+Violinodirip: A4/8 r r/4
+Violadiripie: F#4/8. A4/16 D5/8. A4/16
+Violoncello: D2/8 r F#2 r
+Violone: D2/8 r r/4
+Cembaloconce.R: [D4 F#4 A4 D5]/8 ^"accomp." r r/4
+Cembaloconce.L: D2/8 r F#2 r
 
 bar 65
-Flute: B4/4 A4
-Violin: D4/2~
-Violin2: r/8 r/16 G4 D5/8. A4/16
-Viola: 3{B4/8 A4 G4} 3{F#4 G4 A4}
-Cello: G2/8 r B#2 r
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: G2/8 r B#2 r
+Flautotraver: B4/4 A4
+Violinoprinc: D4/2~
+Violinodirip: r/8 r/16 G4 D5/8. A4/16
+Violadiripie: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violoncello: G2/8 r C3 r
+Violone: R
+Cembaloconce.L: G2/8 r C3 r
 
 bar 66
-Flute: 3{G4/8 A4 B4} 3{A4 B4 B#4}
-Violin: D4/2~
-Violin2: 3{B4/8 A4 G4} 3{F#4 G4 A4}
-Viola: D4/8 r D4 r
-Cello: B2/8. G3/16 D4/8. A3/16
-Contrabass: r/8 r/16 G3 D4/8. A3/16
-Harpsichord.R: R
-Harpsichord.L: B2/8. G3/16 D4/8. A3/16
+Flautotraver: 3{G4/8 A4 B4} 3{A4 B4 C5}
+Violinoprinc: D4/2~
+Violinodirip: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violadiripie: D4/8 r D4 r
+Violoncello: B2/8. G3/16 D4/8. A3/16
+Violone: r/8 r/16 G3 D4/8. A3/16
+Cembaloconce.L: B2/8. G3/16 D4/8. A3/16
 
 bar 67
-Flute: F#4/4 D5~
-Violin: D4/4~ 3{D4/8 E4 F#4}
-Violin2: D4/8 r A4 r
-Viola: 3{D4/8 C4 B3} 3{A3 B3 C#4}
-Cello: 3{B3/8 A3 G3} 3{F#3 G#3 A3}
-Contrabass: 3{B3/8 A3 G3} 3{F#3 G#3 A3}
-Harpsichord.R: r/8 r/16 G4 D5/8. A4/16
-Harpsichord.L: 3{B3/8 A3 G3} 3{F#3 G#3 A3}
+Flautotraver: F#4/4 D5~
+Violinoprinc: D4/4~ 3{D4/8 E4 F#4}
+Violinodirip: D4/8 r A4 r
+Violadiripie: 3{(D4/8 C4) B3} 3{(A3 B3) C#4}
+Violoncello: 3{(B3/8 A3) G3} 3{(F#3 G#3) A3}
+Violone: 3{(B3/8 A3) G3} 3{(F#3 G#3) A3}
+Cembaloconce.R: r/8 r/16 G4 D5/8. A4/16
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G#3 A3}
 
 bar 68
-Flute: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
-Violin: E4/2~
-Violin2: E4/2~
-Viola: 3{B3/8 D4 C#4} 3{B3 D4 C#4}
-Cello: Ab3/8 r Ab2 r
-Contrabass: Ab3/8 r Ab2 r
-Harpsichord.R: B4/2~
-Harpsichord.L: Ab3/2~
+Flautotraver: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
+Violinoprinc: E4/2~
+Violinodirip: E4/2~
+Violadiripie: 3{(B3/8 D4) C#4} 3{(B3 D4) C#4}
+Violoncello: G#3/8 r G#2 r
+Violone: G#3/8 r G#2 r
+Cembaloconce.R: B4/2!tr~
+Cembaloconce.L: G#3/2!tr~
 
 bar 69
-Flute: D5/2~
-Violin: E4/2~
-Violin2: 3{E4/8 G#4 A4} 3{B4 Ab4 A4}
-Viola: B3/2~
-Cello: r/4 G#3/8 r
-Contrabass: r/4 G#3/8 r
-Harpsichord.R: 3{B4/8 D5 C#5} 3{B4 D5 C#5}
-Harpsichord.L: 3{Ab3/8 B3 A3} 3{Ab3 B3 A3}
+Flautotraver: D5/2~
+Violinoprinc: E4/2~
+Violinodirip: 3{E4/8 G#4 A4} 3{(B4 G#4) A4}
+Violadiripie: B3/2~
+Violoncello: r/4 G#3/8 r
+Violone: r/4 G#3/8 r
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 D5 C#5}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 B3 A3}
 
 bar 70
-Flute: 3{D5/8 B4 C#5} 3{D5 B4 C#5}
-Violin: E4/2~
-Violin2: B4/2~
-Viola: 3{B3/8 Ab3 A3} 3{B3 Ab3 A3}
-Cello: Ab3/8 r Ab2 r
-Contrabass: Ab3/8 r Ab2 r
-Harpsichord.R: B4/2~
-Harpsichord.L: Ab3/2~
+Flautotraver: 3{D5/8 B4 C#5} 3{D5 B4 C#5}
+Violinoprinc: E4/2~
+Violinodirip: B4/2~
+Violadiripie: 3{B3/8 G#3 A3} 3{B3 G#3 A3}
+Violoncello: G#3/8 r G#2 r
+Violone: G#3/8 r G#2 r
+Cembaloconce.R: ^"( )" B4/2~
+Cembaloconce.L: ^"( )" G#3/2~
 
 bar 71
-Flute: D5/4.~ D5/16 E5
-Violin: E4/4 E5~
-Violin2: 3{B4/8 Ab4 A4} B4/8. B4/16
-Viola: B3/4.~ B3/16 G#4
-Cello: r/4 G#3/8 r
-Contrabass: r/4 G#3/8 r
-Harpsichord.R: 3{B4/8 D5 C#5} 3{B4 A4 Ab4}
-Harpsichord.L: 3{Ab3/8 B3 A3} 3{Ab3 F#3 E3}
+Flautotraver: D5/4~ D5/8. E5/16
+Violinoprinc: E4/4 E5~
+Violinodirip: 3{B4/8 G#4 A4} B4/8. B4/16
+Violadiripie: B3/4~ B3/8. G#4/16
+Violoncello: r/4 G#3/8 r
+Violone: r/4 G#3/8 r
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 A4 G#4}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 F#3 E3}
 
 bar 72
-Flute: C#5/2
-Violin: E5/4 F#5~
-Violin2: C#5/8 r r r/16 F#5
-Viola: A4/8. E4/16 A4/8 r
-Cello: A3/8 r r r/16 F#3
-Contrabass: A3/8 r r r/16 F#3
-Harpsichord.R: 3{C#5/8 E5 D5} 3{C#5 B4 A4}
-Harpsichord.L: 3{A3/8 C#4 B3} 3{A3 G3 F#3}
+Flautotraver: C#5/2
+Violinoprinc: E5/4 F#5~
+Violinodirip: C#5/8 r r r/16 F#5
+Violadiripie: A4/8. E4/16 A4/8 r
+Violoncello: A3/8 r r r/16 F#3
+Violone: A3/8 r r r/16 F#3
+Cembaloconce.R: 3{C#5/8 E5 D5} 3{C#5 B4 A4}
+Cembaloconce.L: 3{A3/8 C#4 B3} 3{A3 Gn3 F#3}
 
 bar 73
-Flute: D5/2
-Violin: F#5/4 G5~
-Violin2: D5/8 r r r/16 G5
-Viola: r/8 r/16 F#4 B4/8 r
-Cello: B3/8 r r r/16 G3
-Contrabass: B3/8 r r r/16 G3
-Harpsichord.R: 3{D5/8 F#5 E5} 3{D5 C#5 B4}
-Harpsichord.L: 3{B3/8 D4 C#4} 3{B3 A3 G3}
+Flautotraver: D5/2
+Violinoprinc: F#5/4 G5~
+Violinodirip: D5/8 r r r/16 G5
+Violadiripie: r/8 r/16 F#4 B4/8 r
+Violoncello: B3/8 r r r/16 G3
+Violone: B3/8 r r r/16 G3
+Cembaloconce.R: 3{D5/8 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: 3{B3/8 D4 C#4} 3{B3 A3 G3}
 
 bar 74
-Flute: E5/2
-Violin: G5/4 A5~
-Violin2: E5/8 r r r/16 A5
-Viola: r/8 r/16 A4 C#5/8 r
-Cello: C#4/8 r r r/16 A3
-Contrabass: C#4/8 r r r/16 A3
-Harpsichord.R: 3{E5/8 G5 F#5} 3{E5 D5 C#5}
-Harpsichord.L: 3{C#4/8 E4 D4} 3{C#4 B3 A3}
+Flautotraver: E5/2
+Violinoprinc: G5/4 A5~
+Violinodirip: E5/8 r r r/16 A5
+Violadiripie: r/8 r/16 A4 C#5/8 r
+Violoncello: C#4/8 r r r/16 A3
+Violone: C#4/8 r r r/16 A3
+Cembaloconce.R: 3{E5/8 G5 F#5} 3{E5 D5 C#5}
+Cembaloconce.L: 3{C#4/8 E4 D4} 3{C#4 B3 A3}
 
 bar 75
-Flute: F#5/8. A5/16 D6/8. A5/16
-Violin: A5/8. A5/16 D6/8. A5/16
-Violin2: F#5/8 r A5 r
-Viola: r/4 D4/8 r
-Cello: D4/8 r F#3 r
-Contrabass: D4/8 r F#3 r
-Harpsichord.R: F#5/8 r r/4
-Harpsichord.L: D4/8 r F#3 r
+Flautotraver: F#5/8. A5/16 D6/8. A5/16
+Violinoprinc: A5/8. A5/16 D6/8. A5/16
+Violinodirip: F#5/8 r A5 r
+Violadiripie: r/4 D4/8 r
+Violoncello: D4/8 r F#3 r
+Violone: D4/8 r F#3 r
+Cembaloconce.R: F#5/8 r s/4
+Cembaloconce.L: D4/8 r F#3 r
 
 bar 76
-Flute: 3{B5/8 A5 G5} 3{F#5 G5 A5}
-Violin: 3{B5/8 A5 G5} 3{F#5 G5 A5}
-Violin2: D5/8 r C#5 r
-Viola: D4/8 r A4 r
-Cello: G3/8 r A3 r
-Contrabass: G3/8 r A3 r
-Harpsichord.R: R
-Harpsichord.L: G3/8 r A3 r
+Flautotraver: 3{(B5/8 A5) G5} 3{(F#5 G5) A5}
+Violinoprinc: 3{(B5/8 A5) G5} 3{(F#5 G5) A5}
+Violinodirip: D5/8 r C#5 r
+Violadiripie: D4/8 r A4 r
+Violoncello: G3/8 r A3 r
+Violone: G3/8 r A3 r
+Cembaloconce.L: G3/8 r A3 r
 
 bar 77
-Flute: D5/8. E5/16 C#5/8. D5/16
-Violin: D5/8. E5/16 C#5/8. D5/16
-Violin2: B4/8. B4/16 A4/8. A4/16
-Viola: F#4/8. G4/16 E4/8. F#4/16
-Cello: 3{B3/8 A3 G3} A3/8. A2/16
-Contrabass: 3{B3/8 A3 G3} A3/8. A2/16
-Harpsichord.R: R
-Harpsichord.L: 3{B3/8 A3 G3} A3/8. A2/16
+Flautotraver: D5/8. E5/16 C#5/8. D5/16
+Violinoprinc: D5/8. E5/16 C#5/8. D5/16
+Violinodirip: B4/8. B4/16 A4/8. A4/16
+Violadiripie: F#4/8. G4/16 E4/8. F#4/16
+Violoncello: 3{(B3/8 A3) G3} A3/8. A2/16
+Violone: 3{(B3/8 A3) G3} A3/8. A2/16
+Cembaloconce.L: 3{B3/8 A3 G3} A3/8. A2/16
 
 bar 78
-Flute: D5/2
-Violin: D5/2
-Violin2: A4/2
-Viola: F#4/2
-Cello: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
-Contrabass: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
-Harpsichord.R: R
-Harpsichord.L: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
+Flautotraver: D5/2
+Violinoprinc: D5/2
+Violinodirip: A4/2
+Violadiripie: F#4/2
+Violoncello: 3{(D3/8 F#3) E3} 3{(D3 E3 F#3)}
+Violone: 3{(D3/8 F#3) E3} 3{(D3 E3 F#3)}
+Cembaloconce.L: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
 
 bar 79
-Flute: r/8 r/16 F#5 B5/8. F#5/16
-Violin: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
-Violin2: R
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: B2/8 r r/4
-Harpsichord.R: 3{F#4/8 B4 D5} 3{D5 C#5 D5}
-Harpsichord.L: B2/8 r r/4
+Flautotraver: r/8 r/16 ^"(cantabile)" F#5 B5/8. F#5/16
+Violinoprinc: 3{^"piano" (B4/8 D5 F#5)} 3{(F#5 E5 F#5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: B2/8 r r/4
+Cembaloconce.R: 3{^"(piano)" (F#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Cembaloconce.L: B2/8 r r/4
 
 bar 80
-Flute: G5/2~
-Violin: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
-Violin2: R
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{F#4/8 B4 D5} 3{D5 C#5 D5}
-Harpsichord.L: B2/8 r r/4
+Flautotraver: G5/2~
+Violinoprinc: 3{(B4/8 D5 F#5)} 3{(F#5 E5 F#5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(F#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Cembaloconce.L: B2/8 r r/4
 
 bar 81
-Flute: G5/8. G5/16 3{A5/8 F#5 G5}
-Violin: 3{B4/8 D#5 E5} 3{E5 Eb5 E5}
-Violin2: R
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{G4/8 A#4 B4} 3{C#5 Bb4 B4}
-Harpsichord.L: B2/8 r r/4
+Flautotraver: G5/8. G5/16 3{(A5/8 F#5) G5}
+Violinoprinc: 3{(B4/8 D#5 E5)} 3{(E5 D#5 E5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(Gn4/8 A#4 B4)} 3{(C#5 A#4 B4)}
+Cembaloconce.L: B2/8 r r/4
 
 bar 82
-Flute: F#5/2~
-Violin: 3{Bb4/8 C#5 E5} 3{E5 D5 E5}
-Violin2: R
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{E4/8 A#4 C#5} 3{C#5 B4 C#5}
-Harpsichord.L: B2/8 r r/4
+Flautotraver: F#5/2~
+Violinoprinc: 3{(A#4/8 C#5 E5)} 3{(E5 Dn5 E5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(E4/8 A#4 C#5)} 3{(C#5 B4 C#5)}
+Cembaloconce.L: B2/8 r r/4
 
 bar 83
-Flute: F#5/8. F#5/16 B5/8. G5/16
-Violin: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
-Violin2: R
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{F#4/8 B4 D5} 3{D5 C#5 D5}
-Harpsichord.L: B2/8 r r/4
+Flautotraver: F#5/8. F#5/16 B5/8. G5/16
+Violinoprinc: 3{(B4/8 D5 F#5)} 3{(F#5 E5 F#5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(F#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Cembaloconce.L: B2/8 r r/4
 
 bar 84
-Flute: E5/2~
-Violin: 3{C#5/8 E5 G5} 3{G5 F#5 G5}
-Violin2: R
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{E4/8 G4 C#5} 3{C#5 Bb4 B4}
-Harpsichord.L: B2/8 r r/4
+Flautotraver: E5/2~
+Violinoprinc: 3{(C#5/8 E5 G5)} 3{(G5 F#5 G5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(E4/8 G4 C#5)} 3{(C#5 A#4 B4)}
+Cembaloconce.L: B2/8 r r/4
 
 bar 85
-Flute: 3{E5/8 F#5 G5} 3{F#5 G5 E5}
-Violin: 3{Bb4/8 F#4 E5} 3{D5 E5 C#5}
-Violin2: R
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{C#5/8 Bb4 B4} 3{F#4 B4 Bb4}
-Harpsichord.L: B2/8 r r/4
+Flautotraver: 3{E5/8 F#5 G5} 3{F#5 G5 E5}
+Violinoprinc: 3{(A#4/8 F#4) E5} 3{(D5 E5) C#5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(C#5/8 A#4) (B4} 3{F#4 B4) A#4}
+Cembaloconce.L: B2/8 r r/4
 
 bar 86
-Flute: 3{D5/8 B4 C#5} 3{D5 F#5 E5}
-Violin: B4/8 r F#4 r
-Violin2: R
-Viola: R
-Cello: r/8 r/16 F#3 3{B3/8 D4 C#4}
-Contrabass: R
-Harpsichord.R: B4/8 r r/4
-Harpsichord.L: B2/8. F#3/16 3{B3/8 D4 C#4}
+Flautotraver: 3{D5/8 B4 C#5} 3{D5 F#5 E5}
+Violinoprinc: B4/8 r F#4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: r/8 r/16 F#3 3{(B3/8 D4) C#4}
+Violone: R
+Cembaloconce.R: B4/8 r r/4
+Cembaloconce.L: B2/8. F#3/16 3{B3/8 D4 C#4}
 
 bar 87
-Flute: 3{F#5/8 E5 D5} 3{C#5 D5 B4}
-Violin: B4/8 r 3{C#5 D5 E5}
-Violin2: r/8 r/16 B4 F#5/8. C#5/16
-Viola: r/8 r/16 B4 F#4/8. C#5/16
-Cello: 3{D4/8 C#4 B3} 3{Bb3 G3 C#4}
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: 3{D4/8 C#4 B3} 3{Bb3 B3 C#4}
+Flautotraver: 3{F#5/8 E5 D5} 3{C#5 D5 B4}
+Violinoprinc: B4/8 r 3{C#5 D5 E5}
+Violinodirip: r/8 r/16 B4 F#5/8. C#5/16
+Violadiripie: r/8 r/16 B4 F#4/8. C#5/16
+Violoncello: 3{(D4/8 C#4) B3} 3{(A#3 G3) C#4}
+Violone: R
+Cembaloconce.L: 3{D4/8 C#4 B3} 3{A#3 B3 C#4}
 
 bar 88
-Flute: 3{Bb4/8 C#5 F#5} 3{E5 D5 C#5}
-Violin: 3{F#5/8 E5 D5} 3{C#5 B4 Bb4}
-Violin2: 3{D5/8 C#5 B4} 3{Bb4 B4 C#5}
-Viola: 3{D5/8 C#5 B4} 3{Bb4 B4 C#5}
-Cello: F#3/4~ 3{F#3/8 G3 E3}
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: F#3/4~ 3{F#3/8 G3 E3}
+Flautotraver: 3{A#4/8 C#5 F#5} 3{E5 D5 C#5}
+Violinoprinc: 3{(F#5/8 E5) D5} 3{(C#5 B4) A#4}
+Violinodirip: 3{(D5/8 C#5) B4} 3{(A#4 B4) C#5}
+Violadiripie: 3{(D5/8 C#5) B4} 3{(A#4 B4) C#5}
+Violoncello: F#3/4~ 3{F#3/8 G3 E3}
+Violone: R
+Cembaloconce.L: F#3/4~ 3{F#3/8 G3 E3}
 
 bar 89
-Flute: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
-Violin: B4/8. F#5/16 B5/8. F#5/16
-Violin2: 3{F#4/8 B4 D5} 3{D5 C#5 D5}
-Viola: A4/8 r r/4
-Cello: 3{D3/8 C#3 B2} r/4
-Contrabass: R
-Harpsichord.R: 3{B4/8 F#5 B5} 3{B5 Bb5 B5}
-Harpsichord.L: 3{D3/8 C#3 B2} r/4
+Flautotraver: 3{^"piano" (B4/8 D5 F#5)} 3{^"(cantabile)" (F#5 E5 F#5)}
+Violinoprinc: B4/8. ^"forte" F#5/16 B5/8. F#5/16
+Violinodirip: 3{^"pianissimo" ^"Solo" (F#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Violadiripie: A4/8 r r/4
+Violoncello: 3{(D3/8 C#3 B2)} r/4
+Violone: R
+Cembaloconce.R: 3{^"(piano)" (B4/8 F#5 B5)} 3{(B5 A#5 B5)}
+Cembaloconce.L: 3{D3/8 C#3 B2} r/4
 
 bar 90
-Flute: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
-Violin: G5/2~
-Violin2: 3{F#4/8 B4 D5} 3{D5 C#5 D5}
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{D5/8 F#5 B5} 3{B5 Bb5 B5}
-Harpsichord.L: B2/8 r r/4
+Flautotraver: 3{(B4/8 D5 F#5)} 3{(F#5 E5 F#5)}
+Violinoprinc: G5/2~
+Violinodirip: 3{(F#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(D5/8 F#5 B5)} 3{(B5 A#5 B5)}
+Cembaloconce.L: B2/8 r r/4
 
 bar 91
-Flute: 3{B4/8 D#5 E5} 3{E5 Eb5 E5}
-Violin: G5/8. G5/16 3{A5/8 F#5 G5}
-Violin2: 3{G4/8 A#4 B4} 3{C#5 Bb4 B4}
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{E5/8 F#5 G5} 3{E5 F#5 D5}
-Harpsichord.L: B2/8 r r/4
+Flautotraver: 3{(B4/8 D#5 E5)} 3{(E5 D#5 E5)}
+Violinoprinc: G5/8. G5/16 3{(A5/8 F#5) G5}
+Violinodirip: 3{(Gn4/8 A#4 B4)} 3{(C#5 A#4 B4)}
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(E5/8 F#5 G5)} 3{(E5 F#5 D5)}
+Cembaloconce.L: B2/8 r r/4
 
 bar 92
-Flute: 3{Bb4/8 C#5 E5} 3{E5 D5 E5}
-Violin: F#5/2~
-Violin2: 3{E4/8 A#4 C#5} 3{C#5 B4 C#5}
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{C#5/8 E5 A#5} 3{Bb5 Ab5 A#5}
-Harpsichord.L: B2/8 r r/4
+Flautotraver: 3{(A#4/8 C#5 E5)} 3{(E5 Dn5 E5)}
+Violinoprinc: F#5/2~
+Violinodirip: 3{(E4/8 A#4 C#5)} 3{(C#5 B4 C#5)}
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(C#5/8 E5 A#5)} 3{(A#5 G#5 A#5)}
+Cembaloconce.L: B2/8 r r/4
 
 bar 93
-Flute: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
-Violin: F#5/8. F#5/16 B5/8. G5/16
-Violin2: 3{F#4/8 B4 D5} 3{D5 C#5 D5}
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{D5/8 F#5 B5} 3{B5 Bb5 B5}
-Harpsichord.L: B2/8 r r/4
+Flautotraver: 3{(B4/8 D5 F#5)} 3{(F#5 E5 F#5)}
+Violinoprinc: F#5/8. F#5/16 B5/8. G5/16
+Violinodirip: 3{(F#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(D5/8 F#5 B5)} 3{(B5 A#5 B5)}
+Cembaloconce.L: B2/8 r r/4
 
 bar 94
-Flute: 3{C#5/8 E5 G5} 3{G5 F#5 G5}
-Violin v1: F#5/16 r r/8 r/4
-Violin v2: <f> E5/2~
-Violin2: 3{E4/8 G4 C#5} 3{C#5 Bb4 B4}
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{G5/8 E5 C#5} 3{Bb4 C#5 B4}
-Harpsichord.L: B2/8 r r/4
+Flautotraver: 3{(C#5/8 E5 G5)} 3{(G5 F#5 G5)}
+Violinoprinc: {F#5/16} E5/2~
+Violinodirip: 3{(E4/8 G4 C#5)} 3{(C#5 A#4) B4}
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(Gn5/8 E5 C#5)} 3{(A#4 C#5 B4)}
+Cembaloconce.L: B2/8 r r/4
 
 bar 95
-Flute: 3{Bb4/8 F#4 E5} 3{D5 E5 C#5}
-Violin v1: 3{r/8 F#5 G5} 3{F#5 G5 E5}
-Violin v2: 3{E5/8 r/4} r
-Violin2: 3{C#5/8 Bb4 B4} 3{F#4 B4 Bb4}
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{Bb4/8 C#5 B4} 3{Bb4 B4 C#5}
-Harpsichord.L: B2/8 r r/4
+Flautotraver: 3{(A#4/8 F#4) E5} 3{(D5 E5) C#5}
+Violinoprinc: 3{E5/8 F#5 G5} 3{(F#5 G5) E5}
+Violinodirip: 3{(C#5/8 A#4) B4} 3{(F#4 B4) A#4}
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{(A#4/8 C#5) B4} 3{(A#4 B4) C#5}
+Cembaloconce.L: B2/8 r r/4
 
 bar 96
-Flute: B4/8 r B4 r
-Violin: 3{D5/8 B4 C#5} 3{D5 F#5 F5}
-Violin2: B4/8 r r/4
-Viola: R
-Cello: r/8 r/16 F#3 3{B3/8 A3 Ab3}
-Contrabass: R
-Harpsichord.R: D5/8 r r/4
-Harpsichord.L: B2/8. F#3/16 3{B3/8 A3 Ab3}
+Flautotraver: B4/8 r B4 r
+Violinoprinc: 3{(D5/8 B4 C#5)} 3{(D5 F#5 E#5)}
+Violinodirip: B4/8 r r/4
+Violadiripie: R
+Violoncello: r/8 r/16 F#3 3{(B3/8 A3) G#3}
+Violone: R
+Cembaloconce.R: D5/8 r r/4
+Cembaloconce.L: B2/8. F#3/16 3{B3/8 A3 G#3}
 
 bar 97
-Flute: C#5/8 r 3{B4 A4 B4}
-Violin: 3{F#5/8 G#5 A5} 3{Ab5 A5 F#5}
-Violin2: r/8 r/16 F#4 C#5/8. Ab4/16
-Viola: r/8 r/16 F#4 C#5/8. Ab4/16
-Cello: 3{A3/8 Ab3 F#3} 3{F3 F#3 G#3}
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: 3{A3/8 Ab3 F#3} 3{F3 F#3 G#3}
+Flautotraver: C#5/8 r 3{(B4 A4) B4}
+Violinoprinc: 3{(F#5/8 G#5) A5} 3{(G#5 A5) F#5}
+Violinodirip: r/8 r/16 ^"forte" F#4 C#5/8. G#4/16
+Violadiripie: r/8 r/16 F#4 C#5/8. G#4/16
+Violoncello: 3{(A3/8 G#3) F#3} 3{(E#3 F#3) G#3}
+Violone: R
+Cembaloconce.L: 3{A3/8 G#3 F#3} 3{E#3 F#3 G#3}
 
 bar 98
-Flute: 3{C#5/8 B4 A4} 3{Ab4 F#4 F4}
-Violin: 3{F5/8 G#5 C#6} 3{B5 A5 Ab5}
-Violin2: 3{A4/8 Ab4 F#4} 3{F4 F#4 G#4}
-Viola: 3{A4/8 Ab4 F#4} 3{F4 F#4 G#4}
-Cello: C#3/4~ 3{C#3/8 D3 B2}
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: C#3/4~ 3{C#3/8 D3 B2}
+Flautotraver: 3{(C#5/8 B4) A4} 3{(G#4 F#4) E#4}
+Violinoprinc: 3{(E#5/8 G#5) C#6} 3{(B5 A5) G#5}
+Violinodirip: 3{(A4/8 G#4) F#4} 3{(E#4 F#4) G#4}
+Violadiripie: 3{(A4/8 G#4) F#4} 3{(E#4 F#4) G#4}
+Violoncello: C#3/4~ 3{C#3/8 D3 B2}
+Violone: R
+Cembaloconce.L: C#3/4~ 3{C#3/8 D3 B2}
 
 bar 99
-Flute: 3{F#4/8 C#5 F#5} 3{F#5 E5 F#5}
-Violin: F#5/8. C#5/16 3{C#5/8 B4 C#5}
-Violin2: 3{C#4/8 F#4 A4} 3{A4 Ab4 A4}
-Viola: C#4/8 r F#3 r
-Cello: 3{A2/8 Ab2 F#2} r/4
-Contrabass: F#3/8 r r/4
-Harpsichord.R: r/8 r/16 C#5 F#5/8. C#5/16
-Harpsichord.L: 3{A2/8 Ab2 F#2} r/4
+Flautotraver: 3{(F#4/8 C#5 F#5)} 3{(F#5 E5 F#5)}
+Violinoprinc: F#5/8. ^"piano" C#5/16 3{(C#5/8 B4 C#5)}
+Violinodirip: 3{^"pianissimo" ^"Solo" (C#4/8 F#4 A4)} 3{(A4 G#4 A4)}
+Violadiripie: C#4/8 r _"(pianissimo)" F#3 r
+Violoncello: 3{(A2/8 G#2 F#2)} r/4
+Violone: _"(pianissimo)" F#3/8 r r/4
+Cembaloconce.R: r/8 r/16 _"(cantabile)" C#5 F#5/8. C#5/16
+Cembaloconce.L: 3{A2/8 G#2 F#2} r/4
 
 bar 100
-Flute: 3{A4/8 C#5 F#5} 3{F#5 F5 F#5}
-Violin: 3{F#4/8 A4 C#5} 3{C#5 B4 C#5}
-Violin2: 3{C#4/8 F#4 A4} 3{A4 Ab4 A4}
-Viola: r/4 F#3/8 r
-Cello: F#2/8 r r/4
-Contrabass: F#2/8 r r/4
-Harpsichord.R: D5/2~
-Harpsichord.L: F#2/8 r r/4
+Flautotraver: 3{(A4/8 C#5 F#5)} 3{(F#5 E#5 F#5)}
+Violinoprinc: 3{(F#4/8 A4 C#5)} 3{(C#5 B4 C#5)}
+Violinodirip: 3{(C#4/8 F#4 A4)} 3{(A4 G#4) A4}
+Violadiripie: r/4 F#3/8 r
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: D5/2~
+Cembaloconce.L: F#2/8 r r/4
 
 bar 101
-Flute: 3{B4/8 C#5 D5} 3{B4 C#5 A4}
-Violin: 3{F#4/8 A#4 B4} 3{B4 Bb4 B4}
-Violin2: 3{D4/8 E#4 F#4} 3{G#4 F4 F#4}
-Viola: r/4 F#3/8 r
-Cello: F#2/8 r r/4
-Contrabass: F#2/8 r r/4
-Harpsichord.R: D5/8. D5/16 3{E5/8 C#5 D5}
-Harpsichord.L: F#2/8 r r/4
+Flautotraver: 3{(B4/8 C#5 D5)} 3{(B4 C#5 A4)}
+Violinoprinc: 3{(F#4/8 A#4 B4)} 3{(B4 A#4 B4)}
+Violinodirip: 3{(Dn4/8 E#4 F#4)} 3{(G#4 E#4 F#4)}
+Violadiripie: r/4 F#3/8 r
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: D5/8. D5/16 3{(E5/8 C#5) D5}
+Cembaloconce.L: F#2/8 r r/4
 
 bar 102
-Flute: 3{Ab4/8 B4 E#5} 3{F5 Eb5 E#5}
-Violin: 3{F4/8 G#4 B4} 3{B4 A4 B4}
-Violin2: 3{B3/8 E#4 G#4} 3{Ab4 F#4 G#4}
-Viola: r/4 F#3/8 r
-Cello: F#2/8 r r/4
-Contrabass: F#2/8 r r/4
-Harpsichord.R: C#5/2~
-Harpsichord.L: F#2/8 r r/4
+Flautotraver: 3{(G#4/8 B4 E#5)} 3{(E#5 D#5 E#5)}
+Violinoprinc: 3{(E#4/8 G#4 B4)} 3{(B4 A4 B4)}
+Violinodirip: 3{(B3/8 E#4 G#4)} 3{(G#4 F#4 G#4)}
+Violadiripie: r/4 F#3/8 r
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: C#5/2~
+Cembaloconce.L: F#2/8 r r/4
 
 bar 103
-Flute: 3{A4/8 C#5 F#5} 3{F#5 F5 F#5}
-Violin: 3{F#4/8 A4 C#5} 3{C#5 B4 C#5}
-Violin2: 3{C#4/8 F#4 A4} 3{A4 Ab4 A4}
-Viola: r/4 F#3/8 r
-Cello: F#2/8 r r/4
-Contrabass: F#2/8 r r/4
-Harpsichord.R: C#5/8. C#5/16 F#5/8. D5/16
-Harpsichord.L: F#2/8 r r/4
+Flautotraver: 3{(A4/8 C#5 F#5)} 3{(F#5 E#5 F#5)}
+Violinoprinc: 3{(F#4/8 A4 C#5)} 3{(C#5 B4 C#5)}
+Violinodirip: 3{(C#4/8 F#4 A4)} 3{(A4 G#4 A4)}
+Violadiripie: r/4 F#3/8 r
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: C#5/8. C#5/16 F#5/8. D5/16
+Cembaloconce.L: F#2/8 r r/4
 
 bar 104
-Flute: 3{D5/8 B4 Ab4} 3{F4 G#4 F#4}
-Violin: 3{Ab4/8 B4 D5} 3{D5 C#5 D5}
-Violin2: 3{B3/8 D4 G#4} 3{Ab4 F4 F#4}
-Viola: r/4 F#3/8 r
-Cello: F#2/8 r r/4
-Contrabass: F#2/8 r r/4
-Harpsichord.R: B4/2~
-Harpsichord.L: F#2/8 r r/4
+Flautotraver: 3{(Dn5/8 B4 G#4)} 3{(E#4 G#4 F#4)}
+Violinoprinc: 3{G#4/8 B4 D5} 3{D5 C#5 D5}
+Violinodirip: 3{(B3/8 D4 G#4)} 3{(G#4 E#4 F#4)}
+Violadiripie: r/4 F#3/8 r
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: B4/2!tr~
+Cembaloconce.L: F#2/8 r r/4
 
 bar 105
-Flute: 3{F4/8 G#4 F#4} 3{F4 F#4 G#4}
-Violin: 3{F4/8 C#4 B4} 3{A4 B4 Ab4}
-Violin2: 3{G#4/8 F4 F#4} 3{C#4 F#4 F4}
-Viola: r/4 F#3/8 r
-Cello: F#2/8 r r/4
-Contrabass: F#2/8 r r/4
-Harpsichord.R: 3{B4/8 C#5 D5} 3{C#5 D5 B4}
-Harpsichord.L: F#2/8 r r/4
+Flautotraver: 3{(E#4/8 G#4) F#4} 3{(E#4 F#4) G#4}
+Violinoprinc: 3{E#4/8 C#4 B4} 3{A4 B4 G#4}
+Violinodirip: 3{(G#4/8 E#4 F#4)} 3{(C#4 F#4) E#4}
+Violadiripie: r/4 F#3/8 r
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: 3{B4/8 C#5 D5} 3{C#5 D5 B4}
+Cembaloconce.L: F#2/8 r r/4
 
 bar 106
-Flute: A4/8 r r/4
-Violin: F#4/8 r r/4
-Violin2: F#4/8 r r/4
-Viola: R
-Cello: F#2/8 r r/4
-Contrabass: F#2/8 r r/4
-Harpsichord.R: 3{A4/8 F#4 G#4} 3{A4 C#5 B4}
-Harpsichord.L: F#2/8. C#3/16 3{F#3/8 A3 Ab3}
+Flautotraver: A4/8 r r/4
+Violinoprinc: F#4/8 r r/4
+Violinodirip: F#4/8 r r/4
+Violadiripie: R
+Violoncello: F#2/8 r r/4
+Violone: F#2/8 r r/4
+Cembaloconce.R: 3{A4/8 _"f orte" F#4 G#4} 3{A4 C#5 B4}
+Cembaloconce.L: F#2/8. C#3/16 3{F#3/8 A3 G#3}
 
 bar 107
-Flute: 3{r/8 A4 B4} 3{C#5 E5 D5}
-Violin: 3{r/8 F#4 G#4} 3{A4 C#5 B4}
-Violin2: r/4 A4/8 r
-Viola: r/4 F#4/8 r
-Cello: R
-Contrabass: R
-Harpsichord.R: C#5/8 r r/4
-Harpsichord.L: A3/8 r r/4
+Flautotraver: 3{r/8 ^"forte" A4 B4} 3{C#5 E5 D5}
+Violinoprinc: 3{r/8 ^"forte" F#4 G#4} 3{A4 C#5 B4}
+Violinodirip: r/4 ^"forte" A4/8 r
+Violadiripie: r/4 _"(forte)" F#4/8 r
+Violoncello: R
+Violone: R
+Cembaloconce.R: C#5/8 r r/4
+Cembaloconce.L: A3/8 r r/4
 
 bar 108
-Flute: E5/8 r r/4
-Violin: C#5/4 r
-Violin2: Ab4/8 r r/4
-Viola: C#4/8 r r/4
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{r/8 E4 F#4} 3{G#4 B4 A4}
-Harpsichord.L: 3{r/8 C#3 D3} 3{E3 G#3 F#3}
+Flautotraver: E5/8 r r/4
+Violinoprinc: C#5/4 r
+Violinodirip: G#4/8 r r/4
+Violadiripie: C#4/8 r r/4
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{r/8 E4 F#4} 3{G#4 B4 A4}
+Cembaloconce.L: 3{r/8 C#3 D3} 3{E3 G#3 F#3}
 
 bar 109
-Flute: 3{r/8 Ab4 A4} 3{B4 D5 C#5}
-Violin: 3{r/8 E4 F#4} 3{G#4 B4 A4}
-Violin2: r/4 Ab4/8 r
-Viola: r/4 E4/8 r
-Cello: R
-Contrabass: R
-Harpsichord.R: B4/8 r r/4
-Harpsichord.L: G#3/8 r r/4
+Flautotraver: 3{r/8 G#4 A4} 3{B4 D5 C#5}
+Violinoprinc: 3{r/8 E4 F#4} 3{G#4 B4 A4}
+Violinodirip: r/4 G#4/8 r
+Violadiripie: r/4 E4/8 r
+Violoncello: R
+Violone: R
+Cembaloconce.R: B4/8 r r/4
+Cembaloconce.L: G#3/8 r r/4
 
 bar 110
-Flute: D5/2
-Violin: B4/2
-Violin2: F#4/8 r r/4
-Viola: B3/8 r r/4
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{r/8 D4 E4} 3{F#4 A4 Ab4}
-Harpsichord.L: 3{r/8 B2 C#3} 3{D3 F#3 F3}
+Flautotraver: D5/2!tr
+Violinoprinc: B4/2!tr
+Violinodirip: F#4/8 r r/4
+Violadiripie: B3/8 r r/4
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{r/8 D4 E4} 3{F#4 A4 G#4}
+Cembaloconce.L: 3{r/8 B2 C#3} 3{D3 F#3 E#3}
 
 bar 111
-Flute: C#5/2
-Violin: A4/2
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{A4/8 C#4 D#4} 3{E#4 G#4 F#4}
-Harpsichord.L: 3{F#3/8 A2 B2} 3{C#3 E#3 Eb3}
+Flautotraver: C#5/2!tr
+Violinoprinc: A4/2!tr
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 C#4 D#4} 3{E#4 G#4 F#4}
+Cembaloconce.L: 3{F#3/8 A2 B2} 3{C#3 E#3 D#3}
 
 bar 112
-Flute: B4/2~
-Violin: Ab4/2~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{G#4/8 B4 A4} 3{Ab4 B4 A4}
-Harpsichord.L: 3{E#3/8 G#3 F#3} 3{F3 G#3 F#3}
+Flautotraver: B4/2~
+Violinoprinc: G#4/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G#4/8 B4 A4} 3{G#4 B4 A4}
+Cembaloconce.L: 3{E#3/8 G#3 F#3} 3{E#3 G#3 F#3}
 
 bar 113
-Flute: 3{B4/8 Ab4 A4} 3{B4 Ab4 A4}
-Violin: 3{Ab4/8 F4 F#4} 3{G#4 F4 F#4}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: Ab4/2~
-Harpsichord.L: F3/2~
+Flautotraver: 3{B4/8 G#4 A4} 3{(B4 G#4) A4}
+Violinoprinc: 3{G#4/8 E#4 F#4} 3{(G#4 E#4) F#4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: G#4/2!tr~
+Cembaloconce.L: E#3/2!tr~
 
 bar 114
-Flute: B4/2
-Violin: G#4/4 G#5~
-Violin2: r/4 C#5/8 r
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{Ab4/8 F4 F#4} 3{G#4 F#4 G#4}
-Harpsichord.L: 3{F3/8 C#3 D#3} 3{E#3 Eb3 E#3}
+Flautotraver: B4/2
+Violinoprinc: G#4/4 G#5~
+Violinodirip: r/4 C#5/8 r
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G#4/8 E#4 F#4} 3{G#4 F#4 G#4}
+Cembaloconce.L: 3{E#3/8 C#3 D#3} 3{E#3 D#3 E#3}
 
 bar 115
-Flute: A4/4 A5~
-Violin: G#5/4 F#5~
-Violin2: r/4 D5/8 r
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{A4/8 F#4 G#4} 3{A4 Ab4 A4}
-Harpsichord.L: 3{F#3/8 D3 E3} 3{F#3 E3 F#3}
+Flautotraver: A4/4 A5~
+Violinoprinc: G#5/4 F#5~
+Violinodirip: r/4 D5/8 r
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 F#4 G#4} 3{A4 G#4 A4}
+Cembaloconce.L: 3{F#3/8 Dn3 En3} 3{F#3 E3 F#3}
 
 bar 116
-Flute: A5/4 Ab5~
-Violin: F#5/4 B5~
-Violin2: r/4 E5/8 r
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{B4/8 Ab4 A4} 3{B4 Bb4 B4}
-Harpsichord.L: 3{G#3/8 E3 F#3} 3{G#3 F#3 G#3}
+Flautotraver: A5/4 G#5~
+Violinoprinc: F#5/4 B5~
+Violinodirip: r/4 E5/8 r
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{B4/8 G#4 A4} 3{B4 A#4 B4}
+Cembaloconce.L: 3{G#3/8 E3 F#3} 3{G#3 F#3 G#3}
 
 bar 117
-Flute: Ab5/4 C#6~
-Violin: B5/4 A5~
-Violin2: r/4 F#5/8 r
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{C#5/8 A4 B4} 3{C#5 B4 C#5}
-Harpsichord.L: 3{A3/8 F#3 G#3} 3{A3 Ab3 A3}
+Flautotraver: G#5/4 C#6~
+Violinoprinc: B5/4 A5~
+Violinodirip: r/4 F#5/8 r
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{C#5/8 A4 B4} 3{C#5 B4 C#5}
+Cembaloconce.L: 3{A3/8 F#3 G#3} 3{A3 G#3 A3}
 
 bar 118
-Flute: C#6/4 B5/8. A5/16
-Violin: A5/4 D6~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{D5/8 B4 C#5} 3{D5 C#5 D5}
-Harpsichord.L: 3{B3/8 Ab3 A3} 3{B3 A3 B3}
+Flautotraver: C#6/4 B5/8. A5/16
+Violinoprinc: A5/4 D6~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{D5/8 B4 C#5} 3{D5 C#5 D5}
+Cembaloconce.L: 3{B3/8 G#3 A3} 3{B3 A3 B3}
 
 bar 119
-Flute: Ab5/2~
-Violin: D6/4 C#6/8. B5/16
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{Ab4/8 B4 A4} 3{Ab4 F#4 G#4}
-Harpsichord.L: 3{F3/8 G#3 F#3} 3{F3 Eb3 E#3}
+Flautotraver: G#5/2~
+Violinoprinc: D6/4 C#6/8. B5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G#4/8 B4 A4} 3{G#4 F#4 G#4}
+Cembaloconce.L: 3{E#3/8 G#3 F#3} 3{E#3 D#3 E#3}
 
 bar 120
-Flute: Ab5/4 F#5/8. E5/16
-Violin: A5/2~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{A4/8 A3 B3} 3{C#4 B3 C#4}
-Harpsichord.L: 3{F#3/8 F#2 G#2} 3{A2 Ab2 A2}
+Flautotraver: G#5/4 F#5/8. E5/16
+Violinoprinc: A5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 A3 B3} 3{C#4 B3 C#4}
+Cembaloconce.L: 3{F#3/8 F#2 G#2} 3{A2 G#2 A2}
 
 bar 121
-Flute: D5/2~
-Violin: A5/4 Ab5/8. F#5/16
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{D4/8 B3 C#4} 3{D4 C#4 D4}
-Harpsichord.L: 3{B2/8 Ab2 A2} 3{B2 A2 B2}
+Flautotraver: D5/2~
+Violinoprinc: A5/4 G#5/8. F#5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{D4/8 B3 C#4} 3{D4 C#4 D4}
+Cembaloconce.L: 3{B2/8 G#2 A2} 3{B2 A2 B2}
 
 bar 122
-Flute: D5/4 C#5/8. B4/16
-Violin: F5/4 E5~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{Ab3/8 A3 B3} C#4/4~
-Harpsichord.L: C#3/4~ 3{C#3/8 D3 E3}
+Flautotraver: D5/4 C#5/8. B4/16
+Violinoprinc: E#5/4 E5~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G#3/8 A3 B3} C#4/4~
+Cembaloconce.L: C#3/4~ 3{C#3/8 D3 E3}
 
 bar 123
-Flute: Bb4/4 r
-Violin: E5/8. C#5/16 F#5/8. C#5/16
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{C#4/8 D4 E4} F#4/4~
-Harpsichord.L: F#3/4~ 3{F#3/8 G#3 A#3}
+Flautotraver: A#4/4 r
+Violinoprinc: E5/8. C#5/16 F#5/8. C#5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{C#4/8 D4 E4} F#4/4~
+Cembaloconce.L: F#3/4~ 3{F#3/8 G#3 A#3}
 
 bar 124
-Flute: r/8 r/16 F#5 C#6/8. Ab5/16
-Violin: 3{D5/8 C#5 B4} 3{A4 B4 C#5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: F#4/8. F#4/16 3{F4/8 F#4 G#4}
-Harpsichord.L: 3{B3/8 C#4 D4} 3{C#4 D#4 E#4}
+Flautotraver: r/8 r/16 F#5 C#6/8. G#5/16
+Violinoprinc: 3{(D5/8 C#5) B4} 3{(A4 B4) C#5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#4/8. F#4/16 3{E#4/8 F#4 G#4}
+Cembaloconce.L: 3{B3/8 C#4 D4} 3{C#4 D#4 E#4}
 
 bar 125
-Flute: 3{A5/8 Ab5 F#5} 3{F5 F#5 G#5}
-Violin: F#4/4 B4~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: C#4/8. C#5/16 3{B4/8 C#5 D5}
-Harpsichord.L: 3{F#3/8 G#3 A3} 3{Ab3 A3 B3}
+Flautotraver: 3{(A5/8 G#5) F#5} 3{(E#5 F#5) G#5}
+Violinoprinc: F#4/4 B4~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: C#4/8. C#5/16 3{B4/8 C#5 D5}
+Cembaloconce.L: 3{F#3/8 G#3 A3} 3{G#3 A3 B3}
 
 bar 126
-Flute: C#5/4 F#5~
-Violin: 3{B4/8 A4 Ab4} 3{A4 B4 C#5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R v1: F4/8. Eb4/16 3{F#4/8 G#4 A4}
-Harpsichord.R v2: r/4 3{F4/16 r/4 r/16}
-Harpsichord.L: 3{A3/8 B3 C#4} D3 r
+Flautotraver: C#5/4 F#5~
+Violinoprinc: 3{B4/8 A4 G#4} 3{(A4 B4) C#5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: E#4/8.!tr D#4/32 E#4 3{F#4/8 G#4 A4}
+Cembaloconce.L: 3{A3/8 B3 C#4} D3 r
 
 bar 127
-Flute: F#5/8. G#5/16 F5/8. F#5/16
-Violin: 3{D5/8 B4 A4} Ab4/8. F#4/16
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{B4/8 C#5 D5} 3{C#5 D5 B4}
-Harpsichord.L: B2/8 r C#3 r
+Flautotraver: F#5/8. G#5/16 E#5/8. F#5/16
+Violinoprinc: 3{(D5/8 B4) A4} G#4/8. F#4/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{B4/8 C#5 D5} 3{C#5 D5 B4}
+Cembaloconce.L: B2/8 r C#3 r
 
 bar 128
-Flute: F#5/2~
-Violin: F#4/2~
-Violin2: r/8 r/16 C#5 F#5/8. C#5/16
-Viola: r/4 r/8 r/16 F#4
-Cello: r/4 A2/8 r
-Contrabass: r/4 A2/8 r
-Harpsichord.R: 3{A4/8 Ab4 F#4} r/4
-Harpsichord.L: F#2/8 r A2 r
+Flautotraver: F#5/2~
+Violinoprinc: F#4/2~
+Violinodirip: r/8 r/16 C#5 F#5/8. C#5/16
+Violadiripie: r/4 r/8 r/16 F#4
+Violoncello: r/4 _"(forte)" A2/8 r
+Violone: r/4 _"(forte)" A2/8 r
+Cembaloconce.R: 3{A4/8 G#4 F#4} ^"accomp" r/4
+Cembaloconce.L: F#2/8 r A2 r
 
 bar 129
-Flute: F#5/2
-Violin: F#4/2
-Violin2: 3{D5/8 C#5 B4} 3{Bb4 B4 C#5}
-Viola: 3{F#4/8 E4 D4} E4/4~
-Cello: B2/8 r C#3 r
-Contrabass: B2/8 r C#3 r
-Harpsichord.R: R
-Harpsichord.L: B2/8 r C#3 r
+Flautotraver: F#5/2
+Violinoprinc: F#4/2
+Violinodirip: 3{(D5/8 C#5) B4} 3{(A#4 B4) C#5}
+Violadiripie: 3{F#4/8 E4 D4} E4/4~
+Violoncello: B2/8 r C#3 r
+Violone: B2/8 r C#3 r
+Cembaloconce.L: B2/8 r C#3 r
 
 bar 130
-Flute: r/8 r/16 F#5 B5/8. F#5/16
-Violin: r/8 r/16 F#5 B5/8. F#5/16
-Violin2: 3{F#4/8 B4 D5} 3{F#5 E5 F#5}
-Viola: 3{E4/8 D4 C#4} B3 r
-Cello: D3/8 r D#3 r
-Contrabass: D3/8 r D#3 r
-Harpsichord.R: R
-Harpsichord.L: D3/8 r D#3 r
+Flautotraver: r/8 r/16 F#5 B5/8. F#5/16
+Violinoprinc: r/8 r/16 F#5 B5/8. F#5/16
+Violinodirip: 3{(F#4/8 B4) D5} 3{(F#5 E5) F#5}
+Violadiripie: 3{E4/8 D4 C#4} B3 r
+Violoncello: D3/8 r D#3 r
+Violone: D3/8 r D#3 r
+Cembaloconce.L: D3/8 r D#3 r
 
 bar 131
-Flute: 3{G5/8 F#5 E5} 3{Eb5 E5 F#5}
-Violin: 3{G5/8 F#5 E5} 3{Eb5 E5 F#5}
-Violin2: 3{B4/8 A4 G4} A4/4~
-Viola: B3/8 r F#4/4~
-Cello: E3/8 r F#3 r
-Contrabass: E3/8 r F#3 r
-Harpsichord.R: R
-Harpsichord.L: E3/8 r F#3 r
+Flautotraver: 3{(Gn5/8 F#5) E5} 3{(D#5 E5) F#5}
+Violinoprinc: 3{(Gn5/8 F#5) E5} 3{(D#5 E5) F#5}
+Violinodirip: 3{(B4/8 A4) G4} A4/4~
+Violadiripie: B3/8 r F#4/4~
+Violoncello: E3/8 r F#3 r
+Violone: E3/8 r F#3 r
+Cembaloconce.L: E3/8 r F#3 r
 
 bar 132
-Flute: 3{B4/8 E5 G5} 3{B5 A5 B5}
-Violin: 3{B4/8 E5 G5} 3{B5 A5 B5}
-Violin2: 3{A4/8 G4 B4} E5/8. B4/16
-Viola: 3{F#4/8 B3 E4} E4 r
-Cello: G3/8 r G#3 r
-Contrabass: G3/8 r G#3 r
-Harpsichord.R: R
-Harpsichord.L: G3/8 r G#3 r
+Flautotraver: 3{(B4/8 E5) G5} 3{(B5 A5) B5}
+Violinoprinc: 3{(B4/8 E5) G5} 3{(B5 A5) B5}
+Violinodirip: 3{A4/8 G4 B4} E5/8. B4/16
+Violadiripie: 3{F#4/8 B3 E4} E4 r
+Violoncello: G3/8 r G#3 r
+Violone: G3/8 r G#3 r
+Cembaloconce.L: G3/8 r G#3 r
 
 bar 133
-Flute: 3{E5/8 D5 A4} D5/4~
-Violin: 3{E5/8 D5 C#5} D5/4~
-Violin2: 3{C#5/8 B4 A4} 3{Ab4 A4 B4}
-Viola: E4/8 r B4/4~
-Cello: A3/8 r B3 r
-Contrabass: A3/8 r B3 r
-Harpsichord.R: R
-Harpsichord.L: A3/8 r B3 r
+Flautotraver: 3{(E5/8 D5) A4} D5/4~
+Violinoprinc: 3{(E5/8 D5) C#5} D5/4~
+Violinodirip: 3{(C#5/8 B4) A4} 3{(G#4 A4) B4}
+Violadiripie: E4/8 r B4/4~
+Violoncello: A3/8 r B3 r
+Violone: A3/8 r B3 r
+Cembaloconce.L: A3/8 r B3 r
 
 bar 134
-Flute: 3{D5/8 C#5 E5} A5/8. E5/16
-Violin: 3{D5/8 C#5 E5} A5/8. E5/16
-Violin2: 3{E4/8 A4 C#5} 3{E5 D5 E5}
-Viola: 3{B4/8 E4 A4} A4 r
-Cello: C#4/8 r C#3 r
-Contrabass: C#4/8 r C#3 r
-Harpsichord.R: R
-Harpsichord.L: C#4/8 r C#3 r
+Flautotraver: 3{D5/8 C#5 E5} A5/8. E5/16
+Violinoprinc: 3{D5/8 C#5 E5} A5/8. E5/16
+Violinodirip: 3{(E4/8 A4) C#5} 3{(E5 D5) E5}
+Violadiripie: 3{B4/8 E4 A4} A4 r
+Violoncello: C#4/8 r C#3 r
+Violone: C#4/8 r C#3 r
+Cembaloconce.L: C#4/8 r C#3 r
 
 bar 135
-Flute: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
-Violin: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
-Violin2: 3{A4/8 Ab4 F#4} G#4/4~
-Viola: A4/8 r E4/4~
-Cello: D3/8 r E3 r
-Contrabass: D3/8 r C#3 r
-Harpsichord.R: R
-Harpsichord.L: D3/8 r E3 r
+Flautotraver: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
+Violinoprinc: 3{(F#5/8 E5) D5} 3{C#5 D5 E5}
+Violinodirip: 3{(A4/8 G#4) F#4} G#4/4~
+Violadiripie: A4/8 r E4/4~
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r C#3 r
+Cembaloconce.L: D3/8 r E3 r
 
 bar 136
-Flute: A4/8. Ab4/16 3{F#4/8 A4 D5}
-Violin: A4/8. Ab4/16 3{F#4/8 A4 D5}
-Violin2: 3{G#4/8 F#4 A4} D5/8. A4/16
-Viola: 3{E4/8 A3 D4} A4 r
-Cello: F#3/8 r F#2 r
-Contrabass: F#3/8 r F#2 r
-Harpsichord.R: R
-Harpsichord.L: F#3/8 r F#2 r
+Flautotraver: A4/8. G#4/16 3{F#4/8 A4 D5}
+Violinoprinc: A4/8. G#4/16 3{(F#4/8 A4) D5}
+Violinodirip: 3{G#4/8 F#4 A4} D5/8. A4/16
+Violadiripie: 3{E4/8 A3 D4} A4 r
+Violoncello: F#3/8 r F#2 r
+Violone: F#3/8 r F#2 r
+Cembaloconce.L: F#3/8 r F#2 r
 
 bar 137
-Flute v1: D5/8. [B4 C#5]/16 3{A4 r B4/8 E5}
-Flute v2: r/4 3{<mp> G#4/8 r/4}
-Violin v1: D5/8. [B4 C#5]/16 3{A4 r B4/8 E5}
-Violin v2: r/4 3{Ab4/8 r/4}
-Violin2: 3{B4/8 Ab4 B4} E5/8. B4/16
-Viola: E4/8 r B4 r
-Cello: G#2/8 r G#3 r
-Contrabass: G#2/8 r G#3 r
-Harpsichord.R: R
-Harpsichord.L: G#2/8 r G#3 r
+Flautotraver: D5/8. 3{C#5/32 B4 A4} 3{G#4/8 B4 E5}
+Violinoprinc: D5/8. 3{C#5/32 B4 A4} 3{G#4/8 B4 E5}
+Violinodirip: 3{(B4/8 G#4) B4} E5/8. B4/16
+Violadiripie: E4/8 r B4 r
+Violoncello: G#2/8 r G#3 r
+Violone: G#2/8 r G#3 r
+Cembaloconce.L: G#2/8 r G#3 r
 
 bar 138
-Flute v1: E5/8. [C#5 D5]/16 3{B4 r C#5/8 F#5}
-Flute v2: r/4 3{A4/8 r/4}
-Violin v1: E5/8. [C#5 D5]/16 3{B4 r C#5/8 F#5}
-Violin v2: r/4 3{A4/8 r/4}
-Violin2: 3{C#5/8 A4 C#5} F#5/8. C#5/16
-Viola: A4/8 r C#5 r
-Cello: A3/8 r A2 r
-Contrabass: A3/8 r A2 r
-Harpsichord.R: R
-Harpsichord.L: A3/8 r A2 r
+Flautotraver: E5/8. 3{D5/32 C#5 B4} 3{A4/8 C#5 F#5}
+Violinoprinc: E5/8. 3{D5/32 C#5 B4} 3{(A4/8 C#5) F#5}
+Violinodirip: 3{(C#5/8 A4) C#5} F#5/8. C#5/16
+Violadiripie: A4/8 r C#5 r
+Violoncello: A3/8 r A2 r
+Violone: A3/8 r A2 r
+Cembaloconce.L: A3/8 r A2 r
 
 bar 139
-Flute v1: F#5/8. [D5 E5]/16 3{C#5 r D5/8 G#5}
-Flute v2: r/4 3{B4/8 r/4}
-Violin v1: F#5/8. [D5 E5]/16 3{C#5 r D5/8 G#5}
-Violin v2: r/4 3{B4/8 r/4}
-Violin2: 3{D5/8 B4 D5} G#5/8. D5/16
-Viola: F#4/8 r D5 r
-Cello: B2/8 r B3 r
-Contrabass: B2/8 r B3 r
-Harpsichord.R: R
-Harpsichord.L: B2/8 r B3 r
+Flautotraver: F#5/8. 3{E5/32 D5 C#5} 3{B4/8 D5 G#5}
+Violinoprinc: F#5/8. 3{E5/32 D5 C#5} 3{(B4/8 D5) G#5}
+Violinodirip: 3{(D5/8 B4) D5} G#5/8. D5/16
+Violadiripie: F#4/8 r D5 r
+Violoncello: B2/8 r B3 r
+Violone: B2/8 r B3 r
+Cembaloconce.L: B2/8 r B3 r
 
 bar 140
-Flute v1: Ab5/8. [E5 F#5]/16 3{D5 r E5/8 A5}
-Flute v2: r/4 3{C#5/8 r/4}
-Violin v1: Ab5/8. [E5 F#5]/16 3{D5 r E5/8 A5}
-Violin v2: r/4 3{C#5/8 r/4}
-Violin2: 3{E5/8 C#5 E5} A5/8. E5/16
-Viola: C#5/8 r E5 r
-Cello: C#4/8 r C#3 r
-Contrabass: C#4/8 r C#3 r
-Harpsichord.R: R
-Harpsichord.L: C#4/8 r C#3 r
+Flautotraver: G#5/8. 3{F#5/32 E5 D5} 3{C#5/8 E5 A5}
+Violinoprinc: G#5/8. 3{F#5/32 E5 D5} 3{(C#5/8 E5) A5}
+Violinodirip: 3{(E5/8 C#5) E5} A5/8. E5/16
+Violadiripie: C#5/8 r E5 r
+Violoncello: C#4/8 r C#3 r
+Violone: C#4/8 r C#3 r
+Cembaloconce.L: C#4/8 r C#3 r
 
 bar 141
-Flute v1: A5/8. [F#5 Ab5]/16 3{E5 r F#5/8 B5}
-Flute v2: r/4 3{D5/8 r/4}
-Violin v1: A5/8. [F#5 G5]/16 3{E5 r F#5/8 B5}
-Violin v2: r/4 3{D5/8 r/4}
-Violin2: 3{F#5/8 D5 F#5} B5/8. F#5/16
-Viola: A4/8 r F#4 r
-Cello: D3/8 r D4 r
-Contrabass: D3/8 r D4 r
-Harpsichord.R: R
-Harpsichord.L: D3/8 r D4 r
+Flautotraver: A5/8. 3{G#5/32 F#5 E5} 3{D5/8 F#5 B5}
+Violinoprinc: A5/8. 3{G5/32 F#5 E5} 3{D5/8 F#5 B5}
+Violinodirip: 3{F#5/8 D5 F#5} B5/8. F#5/16
+Violadiripie: A4/8 r F#4 r
+Violoncello: D3/8 r D4 r
+Violone: D3/8 r D4 r
+Cembaloconce.L: D3/8 r D4 r
 
 bar 142
-Flute: 3{E5/8 F#5 G#5} A5/4~
-Violin: 3{E5/8 F#5 G#5} A5/4~
-Violin2: 3{G#5/8 F#5 E5} A5/8. E5/16
-Viola: B4/8 r A4 r
-Cello: D4/8 r C#4 r
-Contrabass: D4/8 r C#4 r
-Harpsichord.R: R
-Harpsichord.L: D4/8 r C#4 r
+Flautotraver: 3{E5/8 F#5 G#5} A5/4~
+Violinoprinc: 3{(E5/8 F#5) G#5} A5/4~
+Violinodirip: 3{G#5/8 F#5 E5} A5/8. E5/16
+Violadiripie: B4/8 r A4 r
+Violoncello: D4/8 r C#4 r
+Violone: D4/8 r C#4 r
+Cembaloconce.L: D4/8 r C#4 r
 
 bar 143
-Flute: A5/2~
-Violin: A5/2~
-Violin2: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
-Viola: D5/8 r Ab4 r
-Cello: D4/8 r E4 r
-Contrabass: D4/8 r E4 r
-Harpsichord.R: R
-Harpsichord.L: D4/8 r E4 r
+Flautotraver: A5/2~
+Violinoprinc: A5/2~
+Violinodirip: 3{(F#5/8 E5) D5} 3{(C#5 D5) E5}
+Violadiripie: D5/8 r G#4 r
+Violoncello: D4/8 r E4 r
+Violone: D4/8 r E4 r
+Cembaloconce.L: D4/8 r E4 r
 
 bar 144
-Flute: A5/2~
-Violin: A5/2~
-Violin2: A4/8 r C#5 r
-Viola: 3{A4/8 Ab4 F#4} 3{E4 F#4 G#4}
-Cello: 3{F#4/8 E4 D4} 3{C#4 D#4 E4}
-Contrabass: 3{F#4/8 E4 D4} 3{C#4 D#4 E4}
-Harpsichord.R: R
-Harpsichord.L: 3{F#4/8 E4 D4} 3{C#4 D#4 E4}
+Flautotraver: A5/2~
+Violinoprinc: A5/2~
+Violinodirip: A4/8 r C#5 r
+Violadiripie: 3{(A4/8 G#4) F#4} 3{(E4 F#4) G#4}
+Violoncello: 3{(F#4/8 E4) D4} 3{(C#4 D#4) E4}
+Violone: 3{(F#4/8 E4) D4} 3{(C#4 D#4) E4}
+Cembaloconce.L: 3{F#4/8 E4 D4} 3{C#4 D#4 E4}
 
 bar 145
-Flute: 3{A5/8 Ab5 F#5} 3{B5 C#6 A5}
-Violin: 3{A5/8 Ab5 F#5} 3{B5 C#6 A5}
-Violin2: B4/8 r r D#5
-Viola: F#4/4 r/8 B4
-Cello: Eb4/4 r/8 B3
-Contrabass: Eb4/4 r/8 B3
-Harpsichord.R: R
-Harpsichord.L: Eb4/4 r/8 B3
+Flautotraver: 3{A5/8 G#5 F#5} 3{B5 C#6 A5}
+Violinoprinc: 3{A5/8 G#5 F#5} 3{(B5 C#6) A5}
+Violinodirip: B4/8 r r D#5
+Violadiripie: F#4/4 r/8 B4
+Violoncello: D#4/4 r/8 B3
+Violone: D#4/4 r/8 B3
+Cembaloconce.L: D#4/4 r/8 B3
 
 bar 146
-Flute: 3{Ab5/8 F#5 E5} A5/8. D5/16
-Violin: 3{Ab5/8 F#5 E5} A5/8. D5/16
-Violin2: E5/8. B4/16 3{E5/8 C#5 A4}
-Viola: B4/8. Ab4/16 A4/8. A3/16
-Cello: E4/8. D4/16 C#4/8. F#3/16
-Contrabass: E4/8. D4/16 C#4/8. F#3/16
-Harpsichord.R: R
-Harpsichord.L: E4/8. D4/16 C#4/8. F#3/16
+Flautotraver: 3{(G#5/8 F#5 E5)} A5/8. D5/16
+Violinoprinc: 3{(G#5/8 F#5) E5} A5/8. D5/16
+Violinodirip: E5/8. B4/16 3{(E5/8 C#5) A4}
+Violadiripie: B4/8. G#4/16 A4/8. A3/16
+Violoncello: E4/8. Dn4/16 C#4/8. F#3/16
+Violone: E4/8. Dn4/16 C#4/8. F#3/16
+Cembaloconce.L: E4/8. Dn4/16 C#4/8. F#3/16
 
 bar 147
-Flute: C#5/8 r B4 r
-Violin: C#5/8 r B4 r
-Violin2: A4/8 r Ab4 r
-Viola: E4/8 r E4 r
-Cello: E3/8. D3/16 E3/8. E2/16
-Contrabass: E3/8. D3/16 E3/8. E2/16
-Harpsichord.R: R
-Harpsichord.L: E3/8. D3/16 E3/8. E2/16
+Flautotraver: C#5/8 r B4!tr r
+Violinoprinc: C#5/8 r B4!tr r
+Violinodirip: A4/8 r G#4 r
+Violadiripie: E4/8 r E4 r
+Violoncello: E3/8. D3/16 E3/8. E2/16
+Violone: E3/8. D3/16 E3/8. E2/16
+Cembaloconce.L: E3/8. D3/16 E3/8. E2/16
 
 bar 148
-Flute: 3{A4/8 C#5 E5} 3{E5 D5 E5}
-Violin: A4/8. C#5/16 3{C#5/8 B4 C#5}
-Violin2: A4/8. E4/16 A4/8. E4/16
-Viola: E4/8. E4/16 A4/8. E4/16
-Cello: A2/8 r A3 r
-Contrabass: A2/8 r r/4
-Harpsichord.R: 3{C#5/8 E5 A5} 3{A5 Ab5 A5}
-Harpsichord.L: A2/8 r A3 r
+Flautotraver: 3{^"piano" (A4/8 C#5 E5)} 3{(E5 D5 E5)}
+Violinoprinc: ^"piano" A4/8. C#5/16 3{C#5/8 B4 C#5}
+Violinodirip: A4/8. _"cantabile" E4/16 A4/8. E4/16
+Violadiripie: E4/8. _"cantabile" E4/16 A4/8. E4/16
+Violoncello: _"(piano)" A2/8 r A3 r
+Violone: ^"(piano)" A2/8 r r/4
+Cembaloconce.R: 3{_"(piano)" (C#5/8 E5 A5)} 3{(A5 G#5 A5)}
+Cembaloconce.L: A2/8 r A3 r
 
 bar 149
-Flute: 3{A4/8 C#5 E5} 3{E5 D5 E5}
-Violin: 3{E4/8 A4 C#5} 3{C#5 B4 C#5}
-Violin2 v1: F#4/2~
-Violin2 v2: <f> E4/16 r r/8 r/4
-Viola v1: F#4/2~
-Viola v2: <mp> E4/16 r r/8 r/4
-Cello: A2/8 r A3 r
-Contrabass: A2/8 r r/4
-Harpsichord.R: 3{C#5/8 E5 A5} 3{A5 Ab5 A5}
-Harpsichord.L: A2/8 r A3 r
+Flautotraver: 3{(A4/8 C#5 E5)} 3{(E5 D5 E5)}
+Violinoprinc: 3{(E4/8 A4 C#5)} 3{(C#5 B4 C#5)}
+Violinodirip: {E4/16} F#4/2~
+Violadiripie: {E4/16} F#4/2~
+Violoncello: A2/8 r A3 r
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{(C#5/8 E5 A5)} 3{(A5 G#5 A5)}
+Cembaloconce.L: A2/8 r A3 r
 
 bar 150
-Flute: 3{A4/8 C#5 D5} 3{D5 C#5 D5}
-Violin: 3{F#4/8 G4 A4} 3{B4 C#5 A4}
-Violin2: F#4/8. F#4/16 3{G4/8 E4 F#4}
-Viola: F#4/8. F#4/16 3{G4/8 E4 F#4}
-Cello: A2/8 r A3 r
-Contrabass: A2/8 r r/4
-Harpsichord.R: 3{D5/8 E5 F#5} 3{D5 E5 C#5}
-Harpsichord.L: A2/8 r A3 r
+Flautotraver: 3{(A4/8 C#5 D5)} 3{(D5 C#5 D5)}
+Violinoprinc: 3{(F#4/8 Gn4 A4)} 3{(B4 C#5 A4)}
+Violinodirip: F#4/8. F#4/16 3{(Gn4/8 E4) F#4}
+Violadiripie: F#4/8. F#4/16 3{(Gn4/8 E4) F#4}
+Violoncello: A2/8 r A3 r
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{(D5/8 E5 F#5)} 3{(D5 E5 C#5)}
+Cembaloconce.L: A2/8 r A3 r
 
 bar 151
-Flute: 3{Ab4/8 B4 D5} 3{D5 C#5 D5}
-Violin: 3{D4/8 G#4 B4} 3{B4 A4 B4}
-Violin2 v1: F#4/16 r r/8 r/4
-Violin2 v2: E4/2~
-Viola v1: F#4/16 r r/8 r/4
-Viola v2: E4/2~
-Cello: A2/8 r A3 r
-Contrabass: A2/8 r r/4
-Harpsichord.R: 3{B4/8 D5 G#5} 3{Ab5 F#5 G#5}
-Harpsichord.L: A2/8 r A3 r
+Flautotraver: 3{(G#4/8 B4 D5)} 3{(D5 C#5 D5)}
+Violinoprinc: 3{(D4/8 G#4 B4)} 3{(B4 A4 B4)}
+Violinodirip: {F#4/16} E4/2~
+Violadiripie: {F#4/16} E4/2~
+Violoncello: A2/8 r A3 r
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{(B4/8 D5 G#5)} 3{(G#5 F#5 G#5)}
+Cembaloconce.L: A2/8 r A3 r
 
 bar 152
-Flute: 3{A4/8 C#5 E5} 3{E5 D5 E5}
-Violin: 3{E4/8 A4 C#5} 3{C#5 B4 C#5}
-Violin2 v1: r/8 r/16 E4 A4/8. F#4/16
-Violin2 v2: E4/8. r/16 r/4
-Viola v1: r/8 r/16 E4 A4/8. F#4/16
-Viola v2: E4/8. r/16 r/4
-Cello: A2/8 r A3 r
-Contrabass: A2/8 r r/4
-Harpsichord.R: 3{C#5/8 E5 A5} 3{A5 Ab5 A5}
-Harpsichord.L: A2/8 r A3 r
+Flautotraver: 3{(A4/8 C#5 E5)} 3{(E5 D5 E5)}
+Violinoprinc: 3{(E4/8 A4 C#5)} 3{(C#5 B4 C#5)}
+Violinodirip: E4/8. E4/16 A4/8. F#4/16
+Violadiripie: E4/8. E4/16 A4/8. F#4/16
+Violoncello: A2/8 r A3 r
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{(C#5/8 E5 A5)} 3{(A5 G#5 A5)}
+Cembaloconce.L: A2/8 r A3 r
 
 bar 153
-Flute: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
-Violin: 3{D4/8 F#4 B4} 3{B4 Ab4 A4}
-Violin2 v1: E4/16 r r/8 r/4
-Violin2 v2: D4/2~
-Viola v1: E4/16 r r/8 r/4
-Viola v2: D4/2~
-Cello: A2/8 r A3 r
-Contrabass: A2/8 r r/4
-Harpsichord.R: 3{F#5/8 D5 B4} 3{Ab4 B4 A4}
-Harpsichord.L: A2/8 r A3 r
+Flautotraver: 3{(B4/8 D5 F#5)} 3{(F#5 E5 F#5)}
+Violinoprinc: 3{(D4/8 F#4 B4)} 3{(B4 G#4 A4)}
+Violinodirip: {E4/16} D4/2~
+Violadiripie: {E4/16} D4/2~
+Violoncello: A2/8 r A3 r
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{(F#5/8 D5 B4)} 3{(G#4 B4 A4)}
+Cembaloconce.L: A2/8 r A3 r
 
 bar 154
-Flute: 3{Ab4/8 E4 D5} 3{C#5 D5 B4}
-Violin: 3{B4/8 Ab4 A4} 3{E4 A4 Ab4}
-Violin2 v1: 3{r/8 E4 F#4} 3{E4 F#4 D4}
-Violin2 v2: 3{D4/8 r/4} r
-Viola v1: 3{r/8 E4 F#4} 3{E4 F#4 D4}
-Viola v2: 3{D4/8 r/4} r
-Cello: A2/8 r A3 r
-Contrabass: A2/8 r r/4
-Harpsichord.R: 3{Ab4/8 B4 A4} 3{Ab4 A4 B4}
-Harpsichord.L: A2/8 r A3 r
+Flautotraver: 3{(G#4/8 E4) D5} 3{(C#5 D5) B4}
+Violinoprinc: 3{(B4/8 G#4) A4} 3{(E4 A4) G#4}
+Violinodirip: 3{D4/8 E4 F#4} 3{(E4 F#4) D4}
+Violadiripie: 3{D4/8 E4 F#4} 3{(E4 F#4) D4}
+Violoncello: A2/8 r A3 r
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{(G#4/8 B4) A4} 3{(G#4 A4) B4}
+Cembaloconce.L: A2/8 r A3 r
 
 bar 155
-Flute: A4/8 r r/4
-Violin: A4/8 r r/4
-Violin2: C#4/8 r r/4
-Viola: C#4/8 r r/4
-Cello: A2/8 r r/4
-Contrabass: A2/8 r r/4
-Harpsichord.R: 3{C#5/8 A4 B4} 3{C#5 E5 D5}
-Harpsichord.L: 3{A2/8 C#3 E3} 3{A3 C#4 B3}
+Flautotraver: A4/8 r r/4
+Violinoprinc: A4/8 r r/4
+Violinodirip: C#4/8 r r/4
+Violadiripie: C#4/8 r r/4
+Violoncello: A2/8 r r/4
+Violone: A2/8 r r/4
+Cembaloconce.R: 3{C#5/8 _"f orte" A4 B4} 3{C#5 E5 D5}
+Cembaloconce.L: 3{A2/8 C#3 E3} 3{A3 C#4 B3}
 
 bar 156
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{E5/8 C#5 D5} 3{E5 G5 F#5}
-Harpsichord.L: 3{C#4/8 A3 B3} 3{C#4 E4 Eb4}
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{E5/8 C#5 D5} 3{E5 G5 F#5}
+Cembaloconce.L: 3{C#4/8 A3 B3} 3{C#4 E4 D#4}
 
 bar 157
-Flute: r/8 r/16 B4 E5/8. B4/16
-Violin: r/8 r/16 B4 E5/8. B4/16
-Violin2: r/8 r/16 B4 E5/8. B4/16
-Viola: r/8 r/16 B4 E5/8. B4/16
-Cello: R
-Contrabass: R
-Harpsichord.R: G5/2~
-Harpsichord.L: E4/2~
+Flautotraver: r/8 r/16 ^"(piano)" B4 E5/8. B4/16
+Violinoprinc: r/8 r/16 ^"piano" B4 E5/8. B4/16
+Violinodirip: r/8 r/16 _"piano" B4 E5/8. B4/16
+Violadiripie: r/8 r/16 _"piano" B4 E5/8. B4/16
+Violoncello: R
+Violone: R
+Cembaloconce.R: G5/2!tr~
+Cembaloconce.L: E4/2!tr~
 
 bar 158
-Flute: 3{B#4/8 B4 A4} 3{G4 A4 B4}
-Violin: 3{B#4/8 B4 A4} 3{G4 A4 B4}
-Violin2: 3{B#4/8 B4 A4} 3{G4 A4 B4}
-Viola: 3{B#4/8 B4 A4} 3{G4 A4 B4}
-Cello: R
-Contrabass: R
-Harpsichord.R: G5/2
-Harpsichord.L: E4/2~
+Flautotraver: 3{C5/8 B4 A4} 3{G4 A4 B4}
+Violinoprinc: 3{(C5/8 B4) A4} 3{G4 A4 B4}
+Violinodirip: 3{(C5/8 B4) A4} 3{(G4 A4) B4}
+Violadiripie: 3{(C5/8 B4) A4} 3{(G4 A4) B4}
+Violoncello: R
+Violone: R
+Cembaloconce.R: G5/2
+Cembaloconce.L: E4/2~
 
 bar 159
-Flute: E4/8 r r/4
-Violin: E4/4 r
-Violin2: E4/8 r r/4
-Viola: E4/8 r r/4
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{G5/8 G4 A4} 3{B4 D5 C#5}
-Harpsichord.L: 3{E4/8 E3 F#3} 3{G3 B3 A3}
+Flautotraver: E4/8 r r/4
+Violinoprinc: E4/4 r
+Violinodirip: E4/8 r r/4
+Violadiripie: E4/8 r r/4
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G5/8 G4 A4} 3{B4 D5 C#5}
+Cembaloconce.L: 3{E4/8 E3 F#3} 3{G3 B3 A3}
 
 bar 160
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{D5/8 B4 C#5} 3{D5 F#5 E5}
-Harpsichord.L: 3{B3/8 G3 A3} 3{B3 D4 C#4}
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{D5/8 B4 C#5} 3{D5 F#5 E5}
+Cembaloconce.L: 3{B3/8 G3 A3} 3{B3 D4 C#4}
 
 bar 161
-Flute: r/8 r/16 F#4 B4/8. F#4/16
-Violin: r/8 r/16 F#4 B4/8. F#4/16
-Violin2: r/8 r/16 F#4 B4/8. F#4/16
-Viola: r/8 r/16 F#4 B4/8. F#4/16
-Cello: R
-Contrabass: R
-Harpsichord.R: F#5/2~
-Harpsichord.L: D4/2~
+Flautotraver: r/8 r/16 F#4 B4/8. F#4/16
+Violinoprinc: r/8 r/16 F#4 B4/8. F#4/16
+Violinodirip: r/8 r/16 F#4 B4/8. F#4/16
+Violadiripie: r/8 r/16 F#4 B4/8. F#4/16
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#5/2!tr~
+Cembaloconce.L: D4/2!tr~
 
 bar 162
-Flute: 3{G4/8 F#4 E4} 3{D4 E4 F#4}
-Violin: 3{G4/8 F#4 E4} 3{D4 E4 F#4}
-Violin2: 3{G4/8 F#4 E4} 3{D4 E4 F#4}
-Viola: 3{G4/8 F#4 E4} 3{D4 E4 F#4}
-Cello: R
-Contrabass: R
-Harpsichord.R: F#5/2~
-Harpsichord.L: D4/2~
+Flautotraver: 3{(G4/8 F#4) E4} 3{(D4 E4) F#4}
+Violinoprinc: 3{(G4/8 F#4) E4} 3{(D4 E4) F#4}
+Violinodirip: 3{(G4/8 F#4) E4} 3{(D4 E4) F#4}
+Violadiripie: 3{(G4/8 F#4) E4} 3{(D4 E4) F#4}
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#5/2~
+Cembaloconce.L: D4/2~
 
 bar 163
-Flute: B4/8 r r/4
-Violin: B3/4 r
-Violin2: B3/8 r r/4
-Viola: B3/8 r r/4
-Cello: R
-Contrabass: R
-Harpsichord.R: F#5/8. F#5/16 B5/8. F#5/16
-Harpsichord.L: D4/4 r
+Flautotraver: B4/8 r r/4
+Violinoprinc: B3/4 r
+Violinodirip: B3/8 r r/4
+Violadiripie: B3/8 r r/4
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#5/8. F#5/16 B5/8. F#5/16
+Cembaloconce.L: D4/8 r r/4
 
 bar 164
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R v1: G5/16 F#5~ F#5 [F#4 E5] D5 E5~ E5 [F#4 F#5]
-Harpsichord.R v2: r/4 B4/8. r/16
-Harpsichord.L: R
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G5/8 F#5 E5} 3{D5 E5 F#5}
+Cembaloconce.L: <staff=Cembaloconce.R> r/8 r/16 F#4 B4/8. F#4/16
 
 bar 165
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R v1: B4/8. [E4 F#4]/16 3{[D4 B4]/8 [E4 D5] [F#4 C#5]}
-Harpsichord.R v2: G4/16 F#4~ F#4 r r/4
-Harpsichord.L: R
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: B4/8. F#4/16 3{B4/8 D5 C#5}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> G4/8 F#4 E4} 3{D4 E4 F#4}
 
 bar 166
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{D5/8 B4 C#5} 3{D5 F#5 E5}
-Harpsichord.L: B3/8. F#3/16 3{B3/8 D4 C#4}
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{D5/8 B4 C#5} 3{D5 F#5 E5}
+Cembaloconce.L: B3/8. F#3/16 3{B3/8 D4 C#4}
 
 bar 167
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: F#5/8. B4/16 F#5/8. C#5/16
-Harpsichord.L: 3{D4/8 B3 C#4} 3{D4 F#4 E4}
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#5/8. B4/16 F#5/8. C#5/16
+Cembaloconce.L: 3{D4/8 B3 C#4} 3{D4 F#4 E4}
 
 bar 168
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{D5/8 C#5 B4} 3{Bb4 B4 C#5}
-Harpsichord.L: F#4/8. B3/16 F#4/8. C#4/16
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{D5/8 C#5 B4} 3{A#4 B4 C#5}
+Cembaloconce.L: F#4/8. B3/16 F#4/8. C#4/16
 
 bar 169
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: F#4/4 E5~
-Harpsichord.L: 3{D4/8 C#4 B3} 3{Bb3 B3 C#4}
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#4/4 E5~
+Cembaloconce.L: 3{D4/8 C#4 B3} 3{A#3 B3 C#4}
 
 bar 170
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{E5/8 D5 C#5} 3{B4 C#5 Bb4}
-Harpsichord.L: F#3/4 E4~
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{E5/8 D5 C#5} 3{B4 C#5 A#4}
+Cembaloconce.L: F#3/4 E4~
 
 bar 171
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{G5/8 F#5 E5} 3{D5 E5 C#5}
-Harpsichord.L: 3{E4/8 D4 C#4} 3{B3 C#4 Bb3}
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G5/8 F#5 E5} 3{D5 E5 C#5}
+Cembaloconce.L: 3{E4/8 D4 C#4} 3{B3 C#4 A#3}
 
 bar 172
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: B4/8. F#4/16 B4/8. F#4/16
-Harpsichord.L: 3{G4/8 F#4 E4} 3{D4 E4 C#4}
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: B4/8. F#4/16 B4/8. F#4/16
+Cembaloconce.L: 3{G4/8 F#4 E4} 3{D4 E4 C#4}
 
 bar 173
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{G4/8 F#4 E4} 3{D4 E4 F#4}
-Harpsichord.L: B3/8. F#3/16 B3/8. F#3/16
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G4/8 F#4 E4} 3{D4 E4 F#4}
+Cembaloconce.L: B3/8. F#3/16 B3/8. F#3/16
 
 bar 174
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: B3/8. F#3/16 3{B3/8 D4 C#4}
-Harpsichord.L: 3{G3/8 F#3 E3} 3{D3 E3 F#3}
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: B3/8. F#3/16 3{B3/8 D4 C#4}
+Cembaloconce.L: 3{G3/8 F#3 E3} 3{D3 E3 F#3}
 
 bar 175
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{D4/8 B3 C#4} 3{D4 F#4 E4}
-Harpsichord.L: B2/8. F#2/16 3{B2/8 D3 C#3}
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{D4/8 B3 C#4} 3{D4 F#4 E4}
+Cembaloconce.L: B2/8. F#2/16 3{B2/8 D3 C#3}
 
 bar 176
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{F#4/8 D4 E4} 3{F#4 A4 Ab4}
-Harpsichord.L: 3{D3/8 B2 C#3} 3{D3 F#3 F3}
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 D4 E4} 3{F#4 A4 G#4}
+Cembaloconce.L: 3{D3/8 B2 C#3} 3{D3 F#3 E#3}
 
 bar 177
-Flute: r/8 r/16 C#5 F#5/8. C#5/16
-Violin: r/8 r/16 A4 C#5/8. A4/16
-Violin2: r/8 r/16 F#4 A4/8. F#4/16
-Viola: r/4 F#3
-Cello: R
-Contrabass: R
-Harpsichord.R: A4/2~
-Harpsichord.L: F#3/2~
+Flautotraver: r/8 r/16 C#5 F#5/8. C#5/16
+Violinoprinc: r/8 r/16 A4 C#5/8. A4/16
+Violinodirip: r/8 r/16 F#4 A4/8. F#4/16
+Violadiripie: r/4 F#3
+Violoncello: R
+Violone: R
+Cembaloconce.R: A4/2!tr~
+Cembaloconce.L: F#3/2!tr~
 
 bar 178
-Flute: D#5/4 r
-Violin: F#4/4 r
-Violin2: B3/4 r
-Viola: B3/4 r
-Cello: r/4 B2
-Contrabass: r/4 B2
-Harpsichord.R: 3{A4/8 B#4 B4} 3{A4 G4 F#4}
-Harpsichord.L: 3{F#3/8 A3 G3} 3{F#3 E3 Eb3}
+Flautotraver: D#5/4 r
+Violinoprinc: F#4/4 r
+Violinodirip: B3/4 r
+Violadiripie: B3/4 r
+Violoncello: r/4 B2
+Violone: r/4 B2
+Cembaloconce.R: 3{A4/8 C5 B4} 3{A4 G4 F#4}
+Cembaloconce.L: 3{F#3/8 A3 G3} 3{F#3 E3 D#3}
 
 bar 179
-Flute: r/8 r/16 B4 E5/8. B4/16
-Violin: r/8 r/16 G4 B4/8. G4/16
-Violin2: r/8 r/16 E4 G4/8. E4/16
-Viola: r/4 E3
-Cello: E2/4 r
-Contrabass: E2/4 r
-Harpsichord.R: G4/2~
-Harpsichord.L: E3/2~
+Flautotraver: r/8 r/16 B4 E5/8. B4/16
+Violinoprinc: r/8 r/16 G4 B4/8. G4/16
+Violinodirip: r/8 r/16 E4 G4/8. E4/16
+Violadiripie: r/4 E3
+Violoncello: E2/4 r
+Violone: E2/4 r
+Cembaloconce.R: G4/2!tr~
+Cembaloconce.L: E3/2!tr~
 
 bar 180
-Flute: C#5/4 r
-Violin: E4/4 r
-Violin2: A3/4 r
-Viola: A3/4 r
-Cello: r/4 A2
-Contrabass: r/4 A2
-Harpsichord.R: 3{G4/8 B4 A4} 3{G4 F#4 E4}
-Harpsichord.L: 3{E3/8 G3 F#3} 3{E3 D3 C#3}
+Flautotraver: C#5/4 r
+Violinoprinc: E4/4 r
+Violinodirip: A3/4 r
+Violadiripie: A3/4 r
+Violoncello: r/4 A2
+Violone: r/4 A2
+Cembaloconce.R: 3{G4/8 B4 A4} 3{G4 F#4 E4}
+Cembaloconce.L: 3{E3/8 G3 F#3} 3{E3 D3 C#3}
 
 bar 181
-Flute: r/8 r/16 A4 D5/8. A4/16
-Violin: r/8 r/16 A4 D5/8. A4/16
-Violin2: r/8 r/16 A4 D5/8. A4/16
-Viola: r/8 r/16 A4 D5/8. A4/16
-Cello: D2/4 r
-Contrabass: D3/4 r
-Harpsichord.R: F#4/2~
-Harpsichord.L: D3/2~
+Flautotraver: r/8 r/16 A4 D5/8. A4/16
+Violinoprinc: r/8 r/16 A4 D5/8. A4/16
+Violinodirip: r/8 r/16 A4 D5/8. A4/16
+Violadiripie: r/8 r/16 A4 D5/8. A4/16
+Violoncello: D2/4 r
+Violone: D3/4 r
+Cembaloconce.R: ^"( )" F#4/2~
+Cembaloconce.L: ^"( )" D3/2~
 
 bar 182
-Flute: 3{B4/8 A4 G4} 3{F#4 G4 A4}
-Violin: 3{B4/8 A4 G4} 3{F#4 G4 A4}
-Violin2: 3{B4/8 A4 G4} 3{F#4 G4 A4}
-Viola: 3{B4/8 A4 G4} 3{F#4 G4 A4}
-Cello: R
-Contrabass: R
-Harpsichord.R: F#4/2
-Harpsichord.L: D3/2~
+Flautotraver: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violinoprinc: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violinodirip: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violadiripie: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violoncello: R
+Violone: R
+Cembaloconce.R: F#4/2
+Cembaloconce.L: D3/2~
 
 bar 183
-Flute: D4/4 r
-Violin: D4/4 r
-Violin2: D4/4 r
-Viola: D4/4 r
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{F#4/8 D4 E4} 3{F#4 A4 G4}
-Harpsichord.L: 3{D3/8 F#2 A2} 3{D3 F#3 E3}
+Flautotraver: D4/4 r
+Violinoprinc: D4/4 r
+Violinodirip: D4/4 r
+Violadiripie: D4/4 r
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 D4 E4} 3{F#4 A4 G4}
+Cembaloconce.L: 3{D3/8 F#2 A2} 3{D3 F#3 E3}
 
 bar 184
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{A4/8 F#4 G4} 3{A4 C#5 B4}
-Harpsichord.L: 3{F#3/8 D3 E3} 3{F#3 A3 Ab3}
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 F#4 G4} 3{A4 C#5 B4}
+Cembaloconce.L: 3{F#3/8 D3 E3} 3{F#3 A3 G#3}
 
 bar 185
-Flute: R
-Violin: r/8 r/16 E4 A4/8. E4/16
-Violin2: r/8 r/16 E4 A4/8. E4/16
-Viola: r/8 r/16 E4 A4/8. E4/16
-Cello: R
-Contrabass: R
-Harpsichord.R: C#5/2~
-Harpsichord.L: A3/2~
+Flautotraver: R
+Violinoprinc: r/8 r/16 E4 A4/8. E4/16
+Violinodirip: r/8 r/16 E4 A4/8. E4/16
+Violadiripie: r/8 r/16 E4 A4/8. E4/16
+Violoncello: R
+Violone: R
+Cembaloconce.R: C#5/2!tr~
+Cembaloconce.L: ^"( )" A3/2~
 
 bar 186
-Flute: R
-Violin: 3{F#4/8 E4 D4} 3{C#4 D4 E4}
-Violin2: 3{F#4/8 E4 D4} 3{C#4 D4 E4}
-Viola: 3{F#4/8 E4 D4} 3{C#4 D4 E4}
-Cello: R
-Contrabass: R
-Harpsichord.R: C#5/2~
-Harpsichord.L: A3/2~
+Flautotraver: R
+Violinoprinc: 3{(F#4/8 E4) D4} 3{(C#4 D4) E4}
+Violinodirip: 3{(F#4/8 E4) D4} 3{(C#4 D4) E4}
+Violadiripie: 3{(F#4/8 E4) D4} 3{(C#4 D4) E4}
+Violoncello: R
+Violone: R
+Cembaloconce.R: C#5/2~
+Cembaloconce.L: A3/2~
 
 bar 187
-Flute: R
-Violin: A3/4 r
-Violin2: A3/4 r
-Viola: A3/4 r
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{C#5/8 A4 B4} 3{C#5 E5 D5}
-Harpsichord.L: 3{A3/8 C#3 E3} 3{A3 C#4 B3}
+Flautotraver: R
+Violinoprinc: A3/4 r
+Violinodirip: A3/4 r
+Violadiripie: A3/4 r
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{C#5/8 A4 B4} 3{C#5 E5 D5}
+Cembaloconce.L: 3{A3/8 C#3 E3} 3{A3 C#4 B3}
 
 bar 188
-Flute: R
-Violin: R
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{E5/8 C#5 D5} 3{E5 G5 F#5}
-Harpsichord.L: 3{C#4/8 A3 B3} 3{C#4 E4 D4}
+Flautotraver: R
+Violinoprinc: R
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{E5/8 C#5 D5} 3{E5 G5 F#5}
+Cembaloconce.L: 3{C#4/8 A3 B3} 3{C#4 E4 D4}
 
 bar 189
-Flute: 3{E5/8 C#5 D5} 3{E5 C#5 D5}
-Violin: 3{C#5/8 A4 B4} 3{C#5 A4 B4}
-Violin2: r/8 r/16 E4 A4/8. E4/16
-Viola: r/8 r/16 E4 A4/8. E4/16
-Cello: R
-Contrabass: R
-Harpsichord.R: G5/2~
-Harpsichord.L: E4/2~
+Flautotraver: 3{^"piano" (E5/8 C#5) D5} 3{(E5 C#5) D5}
+Violinoprinc: 3{^"piano" (C#5/8 A4) B4} 3{(C#5 A4) B4}
+Violinodirip: r/8 r/16 E4 A4/8. E4/16
+Violadiripie: r/8 r/16 E4 A4/8. E4/16
+Violoncello: R
+Violone: R
+Cembaloconce.R: G5/2!tr~
+Cembaloconce.L: E4/2!tr~
 
 bar 190
-Flute: E5/2~
-Violin: C#5/2~
-Violin2: C#4/2~
-Viola: C#4/2~
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{G5/8 E5 F#5} 3{G5 E5 F#5}
-Harpsichord.L: 3{E4/8 C#4 D4} 3{E4 C#4 D4}
+Flautotraver: E5/2~
+Violinoprinc: C#5/2~
+Violinodirip: C#4/2~
+Violadiripie: C#4/2~
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G5/8 E5 F#5} 3{G5 E5 F#5}
+Cembaloconce.L: 3{E4/8 C#4 D4} 3{E4 C#4 D4}
 
 bar 191
-Flute: 3{E5/8 G5 F#5} 3{E5 G5 F#5}
-Violin: 3{C#5/8 E5 D5} 3{C#5 E5 D5}
-Violin2: 3{C#4/8 C#4 D4} 3{E4 C#4 D4}
-Viola: 3{C#4/8 C#4 D4} 3{E4 C#4 D4}
-Cello: R
-Contrabass: R
-Harpsichord.R: G5/2~
-Harpsichord.L: E4/2~
+Flautotraver: 3{E5/8 G5 F#5} 3{(E5 G5) F#5}
+Violinoprinc: 3{C#5/8 E5 D5} 3{(C#5 E5) D5}
+Violinodirip: 3{C#4/8 C#4 D4} 3{(E4 C#4) D4}
+Violadiripie: 3{C#4/8 C#4 D4} 3{(E4 C#4) D4}
+Violoncello: R
+Violone: R
+Cembaloconce.R: G5/2!tr~
+Cembaloconce.L: E4/2!tr~
 
 bar 192
-Flute: E5/8 r r/4
-Violin: C#5/4 r
-Violin2: A3/8 r r/4
-Viola: A3/8 r r/4
-Cello: r/4 r/8 A2
-Contrabass: R
-Harpsichord.R: 3{G5/8 B5 A5} 3{G5 F#5 E5}
-Harpsichord.L: 3{E4/8 G4 F#4} 3{E4 D4 C#4}
+Flautotraver: E5/8 r r/4
+Violinoprinc: C#5/4 r
+Violinodirip: A3/8 r r/4
+Violadiripie: A3/8 r r/4
+Violoncello: r/4 r/8 A2
+Violone: R
+Cembaloconce.R: 3{G5/8 B5 A5} 3{G5 F#5 E5}
+Cembaloconce.L: 3{E4/8 G4 F#4} 3{E4 D4 C#4}
 
 bar 193
-Flute: r/8 r/16 F#5 B5/4~
-Violin: r/4 r/8 r/16 B4
-Violin2: R
-Viola: R
-Cello: D3/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{F#5/8 A5 G5} 3{F#5 E5 D5}
-Harpsichord.L: 3{D4/8 F#4 E4} 3{D4 C#4 B3}
+Flautotraver: r/8 r/16 F#5 B5/4~
+Violinoprinc: r/4 r/8 r/16 B4
+Violinodirip: R
+Violadiripie: R
+Violoncello: D3/8 r r/4
+Violone: R
+Cembaloconce.R: 3{F#5/8 A5 G5} 3{F#5 E5 D5}
+Cembaloconce.L: 3{D4/8 F#4 E4} 3{D4 C#4 B3}
 
 bar 194
-Flute: B5/8. E5/16 A5/4~
-Violin: E5/4.~ E5/16 A4
-Violin2: R
-Viola: R
-Cello: C#3/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{E5/8 G5 F#5} 3{E5 D5 C#5}
-Harpsichord.L: 3{C#4/8 E4 D4} 3{C#4 B3 A3}
+Flautotraver: B5/8. E5/16 A5/4~
+Violinoprinc: E5/4~ E5/8. A4/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: C#3/8 r r/4
+Violone: R
+Cembaloconce.R: 3{E5/8 G5 F#5} 3{E5 D5 C#5}
+Cembaloconce.L: 3{C#4/8 E4 D4} 3{C#4 B3 A3}
 
 bar 195
-Flute: A5/8. B5/16 Ab5/4~
-Violin: D5/4.~ D5/16 E5
-Violin2: R
-Viola: R
-Cello: B2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{D5/8 F#5 E5} 3{D5 C#5 B4}
-Harpsichord.L: 3{B3/8 D4 C#4} 3{B3 A3 Ab3}
+Flautotraver: A5/8. B5/16 G#5/4~
+Violinoprinc: D5/4~ D5/8. E5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{D5/8 F#5 E5 D5 C#5 B4}
+Cembaloconce.L: 3{B3/8 D4 C#4} 3{B3 A3 G#3}
 
 bar 196
-Flute: Ab5/8. A5/16 F#5/8. G#5/16
-Violin: C#5/4.~ C#5/16 C#5
-Violin2: R
-Viola: R
-Cello: A2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{C#5/8 E5 D5} 3{C#5 D5 C#5}
-Harpsichord.L: 3{A3/8 C#4 B3} 3{A3 B3 A3}
+Flautotraver: G#5/8. A5/16 F#5/8. G#5/16
+Violinoprinc: C#5/4~ C#5/8. C#5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: A2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{C#5/8 E5 D5} 3{C#5 D5 C#5}
+Cembaloconce.L: 3{A3/8 C#4 B3} 3{A3 B3 A3}
 
 bar 197
-Flute: F5/8. F#5/16 F#5/8. F5/16
-Violin: 3{D5/8 C#5 B4} 3{A4 Ab4 F#4}
-Violin2: R
-Viola: R
-Cello: Ab2/8 r F#2 r
-Contrabass: R
-Harpsichord.R: 3{B4/8 A4 B4} 3{C#5 D5/16 C#5 B4 A4}
-Harpsichord.L: 3{Ab3/8 A3 Ab3} 3{F#3 F3 F#3}
+Flautotraver: E#5/8. F#5/16 F#5/8.!tr E#5/32 F#5
+Violinoprinc: 3{(D5/8 C#5) B4} 3{(A4 G#4) F#4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: G#2/8 r F#2 r
+Violone: R
+Cembaloconce.R: 3{B4/8 A4 B4} 3{C#5 D5/16 C#5 B4 A4}
+Cembaloconce.L: 3{G#3/8 A3 G#3} 3{F#3 E#3 F#3}
 
 bar 198
-Flute v1: G#5/4.~ G#5/16 C#5
-Flute v2: F#5/16 r r/8 r/4
-Violin: E4/8. C#5/16 G#5/4~
-Violin2: B4/8 r r/4
-Viola: E#4/8 r r/4
-Cello: C#3/8 r r/4
-Contrabass: C#3/2~
-Harpsichord.R: Ab4/8. F#4/16 3{F4/8 G#4 B4}
-Harpsichord.L: 3{C#3/8 E#3 Eb3} 3{C#3 D#3 E#3}
+Flautotraver: G#5/4~ G#5/8. C#5/16
+Violinoprinc: E4/8. C#5/16 G#5/4~
+Violinodirip: B4/8 r r/4
+Violadiripie: E#4/8 r r/4
+Violoncello: C#3/8 r r/4
+Violone: C#3/2~
+Cembaloconce.R: G#4/8. F#4/16 3{E#4/8 G#4 B4}
+Cembaloconce.L: 3{C#3/8 E#3 D#3} 3{C#3 D#3 E#3}
 
 bar 199
-Flute: A5/2~
-Violin: 3{G#5/8 F#5 F5} 3{F#5 G#5 A5}
-Violin2: A4/8 r r/4
-Viola: C#4/8 r r/4
-Cello: C#3/8 r r/4
-Contrabass: C#3/2~
-Harpsichord.R: 3{A4/8 C#5 B4} 3{A4 C#5 F#5}
-Harpsichord.L: 3{F#3/8 A3 Ab3} 3{F#3 F3 F#3}
+Flautotraver: A5/2~
+Violinoprinc: 3{G#5/8 F#5 E#5} 3{(F#5 G#5) A5}
+Violinodirip: A4/8 r r/4
+Violadiripie: C#4/8 r r/4
+Violoncello: C#3/8 r r/4
+Violone: C#3/2~
+Cembaloconce.R: 3{A4/8 C#5 B4} 3{A4 C#5 F#5}
+Cembaloconce.L: 3{F#3/8 A3 G#3} 3{F#3 E#3 F#3}
 
 bar 200
-Flute: 3{A5/8 Ab5 F#5} 3{G#5 A5 B5}
-Violin: B5/2~
-Violin2: E#5/8 r r/4
-Viola: B4/8 r r/4
-Cello: C#3/8 r r/4
-Contrabass: C#3/2~
-Harpsichord.R: 3{B4/8 D5 C#5} 3{B4 F#5 F5}
-Harpsichord.L: 3{G#3/8 B3 A3} 3{Ab3 F#3 G#3}
+Flautotraver: 3{A5/8 G#5 F#5} 3{G#5 A5 B5}
+Violinoprinc: B5/2~
+Violinodirip: E#5/8 r r/4
+Violadiripie: B4/8 r r/4
+Violoncello: C#3/8 r r/4
+Violone: C#3/2~
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 F#5 E#5}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 F#3 G#3}
 
 bar 201
-Flute: C#6/2~
-Violin: 3{B5/8 A5 Ab5} 3{A5 B5 C#6}
-Violin2: F#5/8 r r/4
-Viola: A4/8 r r/4
-Cello: C#3/8 r r/4
-Contrabass: C#3/2~
-Harpsichord.R: 3{F#5/8 A4 B4} 3{C#5 D5 E5}
-Harpsichord.L: 3{A3/8 C#4 B3} 3{A3 Ab3 F#3}
+Flautotraver: C#6/2~
+Violinoprinc: 3{B5/8 A5 G#5} 3{A5 B5 C#6}
+Violinodirip: F#5/8 r r/4
+Violadiripie: A4/8 r r/4
+Violoncello: C#3/8 r r/4
+Violone: C#3/2~
+Cembaloconce.R: 3{F#5/8 A4 B4} 3{C#5 D5 E5}
+Cembaloconce.L: 3{A3/8 C#4 B3} 3{A3 G#3 F#3}
 
 bar 202
-Flute: 3{C#6/8 B5 A5} 3{B5 C#6 D6}
-Violin: D6/2~
-Violin2: F#5/8 r r/4
-Viola: F#4/8 r r/4
-Cello: C#3/8 r r/4
-Contrabass: C#3/2~
-Harpsichord.R: 3{D5/8 F#5 E5} 3{D5 F#5 B5}
-Harpsichord.L: 3{B3/8 D4 C#4} 3{B3 A3 Ab3}
+Flautotraver: 3{C#6/8 B5 A5} 3{B5 C#6 D6}
+Violinoprinc: D6/2~
+Violinodirip: F#5/8 r r/4
+Violadiripie: F#4/8 r r/4
+Violoncello: C#3/8 r r/4
+Violone: C#3/2~
+Cembaloconce.R: 3{D5/8 F#5 E5} 3{D5 F#5 B5}
+Cembaloconce.L: 3{B3/8 D4 C#4} 3{B3 A3 G#3}
 
 bar 203
-Flute: F5/4 E5~
-Violin: 3{D6/8 C#6 B5} 3{C#6 D6 E6}
-Violin2: G#5/8 r r/4
-Viola: C#4/8 r r/4
-Cello: C#4/8 r C#3 r
-Contrabass: C#3/4 r
-Harpsichord.R: 3{Ab5/8 F5 F#5} G5/4~
-Harpsichord.L: C#4/8 r C#3 r
+Flautotraver: E#5/4 E5~
+Violinoprinc: 3{D6/8 C#6 B5} 3{(C#6 D6) E6}
+Violinodirip: G#5/8 r r/4
+Violadiripie: C#4/8 r r/4
+Violoncello: C#4/8 r C#3 r
+Violone: C#3/8 r r/4
+Cembaloconce.R: 3{G#5/8 E#5 F#5} G5/4~
+Cembaloconce.L: C#4/8 r C#3 r
 
 bar 204
-Flute: 3{E5/8 D5 C#5} 3{D5 E5 F#5}
-Violin: Bb5/4 B5~
-Violin2: R
-Viola: R
-Cello: F#3/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{G5/8 F#5 E5} 3{D5 C#5 B4}
-Harpsichord.L: F#3/8 r r/4
+Flautotraver: 3{E5/8 D5 C#5} 3{D5 E5 F#5}
+Violinoprinc: A#5/4 B5~
+Violinodirip: R
+Violadiripie: R
+Violoncello: F#3/8 r r/4
+Violone: R
+Cembaloconce.R: 3{G5/8 F#5 En5} 3{D5 C#5 B4}
+Cembaloconce.L: F#3/8 r r/4
 
 bar 205
-Flute: C#5/4 C5~
-Violin: 3{B5/8 A5 Ab5} 3{A5 B5 B#5}
-Violin2: R
-Viola: R
-Cello: F#3/8 r F#2 r
-Contrabass: R
-Harpsichord.R: 3{C#5/8 F#5 E5} 3{Eb5 E5 F#5}
-Harpsichord.L: F#3/8 r F#2 r
+Flautotraver: C#5/4 C5~
+Violinoprinc: 3{B5/8 An5 G#5} 3{A5 B5 C6}
+Violinodirip: R
+Violadiripie: R
+Violoncello: F#3/8 r F#2 r
+Violone: R
+Cembaloconce.R: 3{C#5/8 F#5 E5} 3{D#5 E5 F#5}
+Cembaloconce.L: F#3/8 r F#2 r
 
 bar 206
-Flute: 3{C5/8 B4 A4} 3{G4 F#4 E4}
-Violin: Eb5/4 E5~
-Violin2: R
-Viola: R
-Cello: G2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{B4/8 E5 F#5} 3{G5 A5 B5}
-Harpsichord.L: G2/8 r r/4
+Flautotraver: 3{C5/8 B4 A4} 3{G4 F#4 E4}
+Violinoprinc: D#5/4 E5~
+Violinodirip: R
+Violadiripie: R
+Violoncello: G2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{B4/8 E5 F#5} 3{G5 A5 B5}
+Cembaloconce.L: G2/8 r r/4
 
 bar 207
-Flute: F#4/2~
-Violin: 3{E5/8 F#5 E5} 3{Eb5 C#5 B4}
-Violin2: R
-Viola: R
-Cello: A2/8 r B2 r
-Contrabass: R
-Harpsichord.R: 3{B#5/8 Eb5 E5} 3{B4 E5 Eb5}
-Harpsichord.L: A2/8 r B2 r
+Flautotraver: F#4/2~
+Violinoprinc: 3{E5/8 F#5 E5} 3{D#5 C#5 B4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: A2/8 r B2 r
+Violone: R
+Cembaloconce.R: 3{Cn6/8 D#5 E5} 3{B4 E5 D#5}
+Cembaloconce.L: A2/8 r B2 r
 
 bar 208
-Flute: 3{F#4/8 E4 F#4} 3{G4 A4 B4}
-Violin: G5/2~
-Violin2: R
-Viola: R
-Cello: E2/8 r r/4
-Contrabass: R
-Harpsichord.R: 3{E5/8 B4 A4} 3{G4 F#4 G4}
-Harpsichord.L: E2/8 r r/4
+Flautotraver: 3{F#4/8 E4 F#4} 3{G4 A4 B4}
+Violinoprinc: G5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: E2/8 r r/4
+Violone: R
+Cembaloconce.R: 3{E5/8 B4 A4} 3{G4 F#4 G4}
+Cembaloconce.L: E2/8 r r/4
 
 bar 209
-Flute: B#4/2~
-Violin: 3{G5/8 F#4 G4} 3{A4 B4 B#4}
-Violin2: R
-Viola: R
-Cello: A2/8 r D3 r
-Contrabass: R
-Harpsichord.R: 3{E4/8 A4 G4} 3{F#4 G4 A4}
-Harpsichord.L: A2/8 r D3 r
+Flautotraver: C5/2~
+Violinoprinc: 3{G5/8 F#4 G4} 3{A4 B4 C5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: A2/8 r D3 r
+Violone: R
+Cembaloconce.R: 3{E4/8 A4 G4} 3{F#4 G4 A4}
+Cembaloconce.L: A2/8 r D3 r
 
 bar 210
-Flute: 3{B#4/8 B4 B#4} 3{D5 E5 F#5}
-Violin: D5/2~
-Violin2: R
-Viola: R
-Cello: B2/8 r G2 r
-Contrabass: R
-Harpsichord.R: 3{D4/8 G4 A4} 3{B4 B#4 A4}
-Harpsichord.L: B2/8 r G2 r
+Flautotraver: 3{C5/8 B4 C5} 3{D5 E5 F#5}
+Violinoprinc: D5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8 r G2 r
+Violone: R
+Cembaloconce.R: 3{D4/8 G4 A4} 3{B4 C5 A4}
+Cembaloconce.L: B2/8 r G2 r
 
 bar 211
-Flute: G5/4~ 3{G5/8 A5 G5}
-Violin: 3{D5/8 C5 B4} B#4/4~
-Violin2: R
-Viola: R
-Cello: E2/8 r A2 r
-Contrabass: R
-Harpsichord.R: 3{G4/8 A4 B4} E4/8. E5/16
-Harpsichord.L: 3{E2/8 F#2 G2} 3{A2 B2 B#2}
+Flautotraver: G5/4~ 3{G5/8 A5 G5}
+Violinoprinc: 3{D5/8 C5 B4} C5/4~
+Violinodirip: R
+Violadiripie: R
+Violoncello: E2/8 r A2 r
+Violone: R
+Cembaloconce.R: 3{G4/8 A4 B4} E4/8. E5/16
+Cembaloconce.L: 3{E2/8 F#2 G2} 3{A2 B2 C3}
 
 bar 212
-Flute: F#5/4 G5~
-Violin: 3{B#4/8 B4 A4} 3{B4 B#4 A4}
-Violin2: R
-Viola: R
-Cello: D2/8 r G2 r
-Contrabass: R
-Harpsichord.R: 3{A5/8 D5 C5} 3{B4 A4 G4}
-Harpsichord.L: D2/8 r G2 r
+Flautotraver: F#5/4 G5~
+Violinoprinc: 3{C5/8 B4 A4} 3{(B4 C5) A4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: D2/8 r G2 r
+Violone: R
+Cembaloconce.R: 3{A5/8 D5 C5} 3{B4 A4 G4}
+Cembaloconce.L: D2/8 r G2 r
 
 bar 213
-Flute: 3{G5/8 F#5 E5} 3{F#5 G5 E5}
-Violin: A4/4 A5~
-Violin2: R
-Viola: R
-Cello: D3/8 r C3 r
-Contrabass: R
-Harpsichord.R: A4/4~ 3{A4/16 G4 F#4 E4 Eb4 E4}
-Harpsichord.L: D3/8 r C3 r
+Flautotraver: 3{G5/8 F#5 E5} 3{F#5 G5 E5}
+Violinoprinc: A4/4 A5~
+Violinodirip: R
+Violadiripie: R
+Violoncello: D3/8 r C3 r
+Violone: R
+Cembaloconce.R: A4/4~ 3{A4/16 G4 F#4} 3{E4 D#4 E4}
+Cembaloconce.L: D3/8 r C3 r
 
 bar 214
-Flute: Eb5/4 E5~
-Violin: 3{A5/8 G5 F#5} 3{G5 A5 G5}
-Violin2: R
-Viola: R
-Cello: B2/2~
-Contrabass: R
-Harpsichord.R: 3{F#4/8 B4 A4} 3{G4 F#4 E4}
-Harpsichord.L: B2/2~
+Flautotraver: D#5/4 E5~
+Violinoprinc: 3{A5/8 G5 F#5} 3{(G5 A5) G5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/2~
+Violone: R
+Cembaloconce.R: 3{F#4/8 B4 A4} 3{G4 F#4 E4}
+Cembaloconce.L: B2/2~
 
 bar 215
-Flute: 3{E5/8 D5 C#5} 3{D5 E5 C#5}
-Violin: F#5/2~
-Violin2: R
-Viola: R
-Cello: B2/8. F#3/16 B3/8. F#3/16
-Contrabass: R
-Harpsichord.R: 3{F#4/8 B4 Bb4} 3{B4 F#5 Bb4}
-Harpsichord.L: B2/8. F#3/16 B3/8. F#3/16
+Flautotraver: 3{E5/8 Dn5 C#5} 3{D5 E5 C#5}
+Violinoprinc: F#5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: B2/8. F#3/16 B3/8. F#3/16
+Violone: R
+Cembaloconce.R: 3{F#4/8 B4 A#4} 3{B4 F#5 A#4}
+Cembaloconce.L: B2/8. F#3/16 B3/8. F#3/16
 
 bar 216
-Flute: B4/4~ 3{B4/8 C#5 B4}
-Violin: 3{F#5/8 E5 D5} E5/4~
-Violin2: R
-Viola: R
-Cello: G3/8. F#3/16 G3/8. E3/16
-Contrabass: R
-Harpsichord.R: B4/8 r r/4
-Harpsichord.L: G3/8. F#3/16 G3/8. E3/16
+Flautotraver: B4/4~ 3{B4/8 C#5 B4}
+Violinoprinc: 3{F#5/8 E5 D5} E5/4~
+Violinodirip: R
+Violadiripie: R
+Violoncello: G3/8. F#3/16 G3/8. E3/16
+Violone: R
+Cembaloconce.R: B4/8 r r/4
+Cembaloconce.L: G3/8. F#3/16 G3/8. E3/16
 
 bar 217
-Flute: 3{Bb4/8 Ab4 A#4} 3{B4 C#5 D5}
-Violin: 3{E5/8 F#5 E5} 3{D5 C#5 B4}
-Violin2: R
-Viola: R
-Cello: F#3/2~
-Contrabass: F#2/2~
-Harpsichord.R: r/8 r/16 C#5 3{F#5/8 Bb4 B4}
-Harpsichord.L: [F#2 F#3]/2~
+Flautotraver: 3{(A#4/8 G#4) A#4} 3{B4 C#5 D5}
+Violinoprinc: 3{E5/8 F#5 E5} 3{(D5 C#5) B4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: F#3/2~
+Violone: F#2/2~
+Cembaloconce.R: r/8 r/16 C#5 3{(F#5/8 A#4) B4}
+Cembaloconce.L: [F#2 F#3]/2~
 
 bar 218
-Flute: 3{E5/8 F#5 E5} 3{D5 C#5 B4}
-Violin: 3{Bb4/8 Ab4 A#4} 3{B4 C#5 D5}
-Violin2: R
-Viola: R
-Cello: F#3/2~
-Contrabass: F#2/2~
-Harpsichord.R: C#5/8. F#4/16 3{B4/8 Ab4 F4}
-Harpsichord.L: [F#2 F#3]/2~
+Flautotraver: 3{(E5/8 F#5 E5)} 3{(D5 C#5 B4)}
+Violinoprinc: 3{(A#4/8 G#4 A#4)} 3{(B4 C#5 D5)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: F#3/2~
+Violone: F#2/2~
+Cembaloconce.R: C#5/8. F#4/16 3{B4/8 G#4 E#4}
+Cembaloconce.L: [F#1 F#2]/2~
 
 bar 219
-Flute: 3{Bb4/8 Ab4 A#4} 3{B4 C#5 D5}
-Violin: 3{E5/8 F#5 E5} 3{D5 C#5 B4}
-Violin2: R
-Viola: R
-Cello: F#3/2~
-Contrabass: F#2/2~
-Harpsichord.R: F#4/8. C#4/16 D4 r r/8
-Harpsichord.L v1: [F#2 F#3]/4~ 3{[F#2 F#3]/4.}
-Harpsichord.L v2: r/4 3{r/8 <f> A#3 B3}
+Flautotraver: 3{(A#4/8 G#4 A#4)} 3{(B4 C#5 D5)}
+Violinoprinc: 3{(E5/8 F#5 E5)} 3{(D5 C#5 B4)}
+Violinodirip: R
+Violadiripie: R
+Violoncello: F#3/2~
+Violone: F#2/2~
+Cembaloconce.R: F#4/8. C#4/16 3{D4/8 <staff=Cembaloconce.L> A#3 B3}
+Cembaloconce.L: [F#0 F#1]/2
 
 bar 220
-Flute: C#5/4~ 3{C#5/8 D5 E5}
-Violin: Bb4/4~ 3{Bb4/8 B4 C#5}
-Violin2: r/8 r/16 C#5 F#5/8. C#5/16
-Viola: R
-Cello: F#3/2~
-Contrabass: F#2/2~
-Harpsichord.R: R
-Harpsichord.L: [F#2 F#3]/2~
+Flautotraver: C#5/4~ 3{(C#5/8 D5 E5)}
+Violinoprinc: A#4/4~ 3{A#4/8 B4 C#5}
+Violinodirip: r/8 r/16 C#5 F#5/8. C#5/16
+Violadiripie: R
+Violoncello: F#3/2~
+Violone: F#2/2~
+Cembaloconce.L: ^"tasto solo" [F#0 F#1]/2~
 
 bar 221
-Flute: 3{D5/8 E5 F#5} E5/4~
-Violin: 3{B4/8 C#5 D5} 3{C#5 D5 E5}
-Violin2: 3{D5/8 C#5 B4} 3{Bb4 B4 C#5}
-Viola: r/8 r/16 B3 F#4/8. C#4/16
-Cello: F#3/2~
-Contrabass: F#2/2~
-Harpsichord.R: R
-Harpsichord.L: [F#2 F#3]/2~
+Flautotraver: 3{(D5/8 E5 F#5)} E5/4~
+Violinoprinc: 3{(B4/8 C#5 D5)} 3{(C#5 D5 E5)}
+Violinodirip: 3{(D5/8 C#5) B4} 3{(A#4 B4) C#5}
+Violadiripie: r/8 r/16 B3 F#4/8. C#4/16
+Violoncello: F#3/2~
+Violone: F#2/2~
+Cembaloconce.L: [F#0 F#1]/2~
 
 bar 222
-Flute: E5/8. D5/16 C#5/4~
-Violin: Bb4/8. B4/16 3{C#5/8 D5 E5}
-Violin2: F#4/4.~ F#4/16 E4
-Viola: 3{D4/8 C#4 B3} 3{Bb3 B3 C#4}
-Cello: F#3/8. B2/16 F#3/8. A2/16
-Contrabass: F#2/8. B2/16 F#3/8. A2/16
-Harpsichord.R: R
-Harpsichord.L: [F#2 F#3]/8. B2/16 F#3/8. A2/16
+Flautotraver: E5/8. D5/16 C#5/4~
+Violinoprinc: A#4/8. B4/16 3{(C#5/8 D5 E5)}
+Violinodirip: F#4/4~ F#4/8. E4/16
+Violadiripie: 3{(D4/8 C#4) B3} 3{(A#3 B3) C#4}
+Violoncello: F#3/8. B2/16 F#3/8. A2/16
+Violone: F#2/8. B2/16 F#3/8. A2/16
+Cembaloconce.L: [F#0 F#1]/8. B0/16 F#1/8. A0/16
 
 bar 223
-Flute: 3{C#5/8 Bb4 B4} F#5/8. C#5/16
-Violin: 3{F#5/8 Bb4 B4} F#5/8. C#5/16
-Violin2: D4/8. D5/16 3{C#5/8 D5 B4}
-Viola: A3/8. F#4/16 3{F#4/8 D4 E4}
-Cello: 3{B2/8 A2 G2} 3{A#2 B2 C#3}
-Contrabass: 3{B2/8 A2 G2} 3{A#2 B2 C#3}
-Harpsichord.R: R
-Harpsichord.L: 3{B2/8 A2 G2} 3{A#2 B2 C#3}
+Flautotraver: 3{C#5/8 A#4 B4} F#5/8. C#5/16
+Violinoprinc: 3{(F#5/8 A#4) B4} F#5/8. C#5/16
+Violinodirip: D4/8. D5/16 3{(C#5/8 D5) B4}
+Violadiripie: A3/8. F#4/16 3{(F#4/8 D4) E4}
+Violoncello: 3{(B2/8 A2) G2} 3{(A#2 B2) C#3}
+Violone: 3{(B2/8 A2) G2} 3{(A#2 B2) C#3}
+Cembaloconce.L: 3{B0/8 A0 G0} 3{A#0 B0 C#1}
 
 bar 224
-Flute: 3{D5/8 C#5 B4} 3{Bb4 B4 C#5}
-Violin: 3{D5/8 C#5 B4} 3{Bb4 B4 C#5}
-Violin2: Bb4/8. B4/16 3{C#5/8 D5 E5}
-Viola: 3{F#4/8 E4 D4} 3{E4 D4 C#4}
-Cello: F#2/4~ 3{F#2/8 F#3 E3}
-Contrabass: F#2/4.~ F#2/16 E2
-Harpsichord.R: R
-Harpsichord.L: F#2/4~ 3{F#2/8 F#3 E3}
+Flautotraver: 3{(D5/8 C#5) B4} 3{(A#4 B4) C#5}
+Violinoprinc: 3{(D5/8 C#5) B4} 3{(A#4 B4) C#5}
+Violinodirip: A#4/8. B4/16 3{(C#5/8 D5) E5}
+Violadiripie: 3{(F#4/8 E4) D4} 3{(E4 D4) C#4}
+Violoncello: F#2/4~ 3{F#2/8 F#3 E3}
+Violone: F#2/4~ F#2/8. E2/16
+Cembaloconce.L: F#0/4~ 3{F#0/8 F#1 E1}
 
 bar 225
-Flute: F#4/4 B4~
-Violin: F#4/2
-Violin2: F#5/8 r r/4
-Viola: B3/8 r r/4
-Cello: D3/8 r r/4
-Contrabass: D2/8 r r/4
-Harpsichord.R: 3{r/8 D4 E4} 3{F#4 G#4 A4}
-Harpsichord.L: 3{D3/8 B2 C#3} 3{D3 E3 F#3}
+Flautotraver: F#4/4 B4~
+Violinoprinc: F#4/2
+Violinodirip: F#5/8 r r/4
+Violadiripie: B3/8 r r/4
+Violoncello: D3/8 r r/4
+Violone: D2/8 r r/4
+Cembaloconce.R: 3{r/8 D4 E4} 3{F#4 G#4 A4}
+Cembaloconce.L: 3{D1/8 B0 C#1} 3{D1 E1 F#1}
 
 bar 226
-Flute: B4/4 C#5~
-Violin: G#4/2
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{Ab4/8 E4 F#4} 3{G#4 A#4 B4}
-Harpsichord.L: 3{E3/8 C#3 D3} 3{E3 F#3 G3}
+Flautotraver: B4/4 C#5~
+Violinoprinc: G#4/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{G#4/8 E4 F#4} 3{G#4 A#4 B4}
+Cembaloconce.L: 3{E1/8 C#1 D1} 3{E1 F#1 G1}
 
 bar 227
-Flute: C#5/4 D5~
-Violin: A#4/2
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{Bb4/8 F#4 G#4} 3{A#4 B4 C#5}
-Harpsichord.L: 3{F#3/8 D3 E3} 3{F#3 G3 A3}
+Flautotraver: C#5/4 D5~
+Violinoprinc: A#4/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A#4/8 F#4 G#4} 3{A#4 B4 C#5}
+Cembaloconce.L: 3{F#1/8 D1 E1} 3{F#1 G1 A1}
 
 bar 228
-Flute: D5/4 E5~
-Violin: B4/2
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{B4/8 Ab4 A4} 3{B4 C#5 D5}
-Harpsichord.L: 3{G3/8 E3 F#3} 3{G#3 A3 B3}
+Flautotraver: D5/4 E5~
+Violinoprinc: B4/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{B4/8 G#4 An4} 3{B4 C#5 D5}
+Cembaloconce.L: 3{G1/8 E1 F#1} 3{G#1 A1 B1}
 
 bar 229
-Flute: E5/8. G5/16 F#5/8. E5/16
-Violin: C#5/2
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{C#5/8 Bb4 B4} 3{C#5 D5 E5}
-Harpsichord.L: 3{A3/8 F#3 G#3} 3{A#3 B3 C#4}
+Flautotraver: E5/8. G5/16 F#5/8. E5/16
+Violinoprinc: C#5/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{C#5/8 A#4 B4} 3{C#5 D5 E5}
+Cembaloconce.L: 3{A1/8 F#1 G#1} 3{A#1 B1 C#2}
 
 bar 230
-Flute: F#5/8. E5/16 F#5/8. G5/16
-Violin: D5/8. E5/16 F#5/8. G5/16
-Violin2: r/8 r/16 B4 B4/8. B4/16
-Viola: r/8 r/16 G4 F#4/8. E4/16
-Cello: r/8 r/16 G3 D3/8. E3/16
-Contrabass: r/8 r/16 G3 D3/8. E3/16
-Harpsichord.R: 3{F#5/8 D5 B4} 3{F#5 D5 B4}
-Harpsichord.L: B3/8. G3/16 D3/8. E3/16
+Flautotraver: F#5/8. E5/16 F#5/8. G5/16
+Violinoprinc: D5/8. E5/16 F#5/8. G5/16
+Violinodirip: r/8 r/16 B4 B4/8. B4/16
+Violadiripie: r/8 r/16 G4 F#4/8. E4/16
+Violoncello: r/8 r/16 G3 D3/8. E3/16
+Violone: r/8 r/16 G3 D3/8. E3/16
+Cembaloconce.R: 3{(F#5/8 D5) B4} 3{(F#5 D5) B4}
+Cembaloconce.L: B1/8. Gn1/16 D1/8. E1/16
 
 bar 231
-Flute: D5/8 r C#5 r
-Violin: D5/8 r D5 r
-Violin2: B4/8 r Bb4 r
-Viola: D4/8 r F#4 r
-Cello: F#3/8. E3/16 F#3/8. F#2/16
-Contrabass: F#3/8. E3/16 F#3/8. F#2/16
-Harpsichord.R: 3{F#5/8 D5 B4} 3{F#4 B4 Bb4}
-Harpsichord.L: F#3/8. E3/16 F#3/8. F#2/16
+Flautotraver: D5/8 r C#5!tr r
+Violinoprinc: D5/8 r D5!tr r
+Violinodirip: B4/8 r A#4 r
+Violadiripie: D4/8 r F#4 r
+Violoncello: F#3/8. E3/16 F#3/8. F#2/16
+Violone: F#3/8. E3/16 F#3/8. F#2/16
+Cembaloconce.R: 3{(F#5/8 D5) B4} 3{(F#4 B4 A#4)}
+Cembaloconce.L: F#1/8. E1/16 F#1/8. F#0/16
 
 bar 232
-Flute: B4/4 r
-Violin: B4/4 r
-Violin2: F#4/4 r
-Viola: D4/4 r
-Cello: B2/4 r
-Contrabass: B2/4 r
-Harpsichord.R: B4/4 r
-Harpsichord.L: B2/4 r
+Flautotraver: B4/4 r
+Violinoprinc: B4/4 r
+Violinodirip: F#4/4 r
+Violadiripie: D4/4 r
+Violoncello: B2/4 r
+Violone: B2/4 r
+Cembaloconce.R: B4/4 r
+Cembaloconce.L: B0/4 r
 
 bar 233
-Flute: R
-Violin: r/8 r/16 A4 D5/8. A4/16
-Violin2: R
-Viola: R
-Cello: D3/4 r
-Contrabass: D3/4 r
-Harpsichord.R: [D4 F#4 A4 D5]/4 r
-Harpsichord.L: [D3 F#3 A3]/4 r
+Flautotraver: R
+Violinoprinc: r/8 r/16 A4 D5/8. A4/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: D3/4 r
+Violone: D3/4 r
+Cembaloconce.R v1: D5/4 r
+Cembaloconce.R v3: [D4 F#4 A4]/4 s
+Cembaloconce.L v1: A1/4 r
+Cembaloconce.L v2: F#1/4 s
+Cembaloconce.L v3: D1/4 s
 
 bar 234
-Flute: R
-Violin: 3{B4/8 A4 G4} 3{F#4 G4 A4}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: R
+Violinoprinc: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 235
-Flute: r/8 r/16 D5 A5/8. E5/16
-Violin: D4/8 r C#4 r
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: r/8 r/16 D5 A5/8. E5/16
+Violinoprinc: D4/8 r C#4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 236
-Flute: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
-Violin: D4/8 r E4 r
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
+Violinoprinc: D4/8 r E4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 237
-Flute: A4/8 r F#4 r
-Violin: 3{F#4/8 A4 D5} 3{D5 C#5 D5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: A4/8 r F#4 r
+Violinoprinc: 3{(F#4/8 A4) D5} 3{(D5 C#5) D5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 238
-Flute: G4/8 r A4 r
-Violin: 3{B4/8 E5 D5} 3{C#5 F#5 E5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: G4/8 r A4 r
+Violinoprinc: 3{(B4/8 E5) D5} 3{(C#5 F#5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 239
-Flute: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
-Violin: D5/8 r A4 r
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
+Violinoprinc: D5/8 r A4 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 240
-Flute: 3{D5/8 G5 F#5} 3{E5 A5 G5}
-Violin: B4/8 r C#5 r
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: 3{D5/8 G5 F#5} 3{E5 A5 G5}
+Violinoprinc: B4/8 r C#5 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 241
-Flute: 3{F#5/8 A5 G5} 3{F#5 A5 G5}
-Violin: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: r/8 r/16 A3 D4/8. A3/16
+Flautotraver: 3{(F#5/8 A5) G5} 3{(F#5 A5) G5}
+Violinoprinc: 3{(D5/8 F#5) E5} 3{(D5 F#5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: r/8 r/16 A3 D4/8. A3/16
 
 bar 242
-Flute: F#5/8. B5/16 A5/8. G5/16
-Violin: D5/4.~ D5/16 C#5
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
+Flautotraver: F#5/8. B5/16 A5/8. G5/16
+Violinoprinc: D5/4~ D5/8. C#5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
 
 bar 243
-Flute: F#5/8. A4/16 E5/8. A4/16
-Violin: 3{D5/8 E5 F#5} 3{E5 F#5 G5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: r/8 r/16 D5 A5/8. E5/16
-Harpsichord.L: D3/8 r C#3 r
+Flautotraver: F#5/8. A4/16 E5/8. A4/16
+Violinoprinc: 3{(D5/8 E5) F#5} 3{(E5 F#5) G5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: r/8 r/16 D5 A5/8. E5/16
+Cembaloconce.L: D3/8 r C#3 r
 
 bar 244
-Flute: F#5/8 r G#5 r
-Violin: 3{F#5/8 G5 F#5} 3{E5 F#5 D5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
-Harpsichord.L: D3/8 r E3 r
+Flautotraver: F#5/8 r G#5 r
+Violinoprinc: 3{(F#5/8 G5) F#5} 3{(E5 F#5) D5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#5/8 E5 D5 C#5 D5 E5}
+Cembaloconce.L: D3/8 r E3 r
 
 bar 245
-Flute: A5/2~
-Violin: 3{C#5/8 E5 D5} 3{C#5 D5 E5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{A4/8 C#5 B4} 3{A4 B4 C#5}
-Harpsichord.L: F#3/8 r C#3 r
+Flautotraver: A5/2~
+Violinoprinc: 3{(C#5/8 E5) D5} 3{(C#5 D5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 C#5 B4} 3{A4 B4 C#5}
+Cembaloconce.L: F#3/8 r C#3 r
 
 bar 246
-Flute: A5/2~
-Violin: B4/8 r C#5 r
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{F#4/8 B4 A4} 3{Ab4 C#5 B4}
-Harpsichord.L: D3/8 r E3 r
+Flautotraver: A5/2~
+Violinoprinc: B4/8 r C#5 r
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 B4 A4} 3{G#4 C#5 B4}
+Cembaloconce.L: D3/8 r E3 r
 
 bar 247
-Flute: A5/4 Ab5/8 r
-Violin: D5/2~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{A4/16 Ab4 A4 B4 C#5 D5} 3{E5 F#5 E5 D5 C#5 B4}
-Harpsichord.L: F#3/8 r E3 r
+Flautotraver: A5/8 r G#5 r
+Violinoprinc: D5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/16 G#4 A4} 3{B4 C#5 D5} 3{E5 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: F#3/8 r E3 r
 
 bar 248
-Flute: A5/8 r B5 r
-Violin: D5/2~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{A4/16 C#5 B4 A4 Ab4 F#4} 3{E4 F#4 E4 D4 C#4 B3}
-Harpsichord.L: F#3/8 r G#3 r
+Flautotraver: A5/8 r B5 r
+Violinoprinc: D5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/16 C#5 B4} 3{A4 G#4 F#4} 3{E4 F#4 E4} 3{D4 C#4 B3}
+Cembaloconce.L: F#3/8 r G#3 r
 
 bar 249
-Flute: E5/8. E5/16 A5/8. E5/16
-Violin: 3{D5/8 E5 D5} 3{C#5 D5 E5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: r/4 A4/8 r
-Harpsichord.L: 3{A3/8 C#4 B3} 3{A3 B3 C#4}
+Flautotraver: E5/8. E5/16 A5/8. E5/16
+Violinoprinc: 3{D5/8 E5 D5} 3{(C#5 D5) E5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: <staff=Cembaloconce.L> A3/8 <staff=Cembaloconce.R> r A4 r
+Cembaloconce.L: 3{A3/8 C#4 B3} 3{A3 B3 C#4}
 
 bar 250
-Flute: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
-Violin: A4/8. F#5/16 E5/8. D5/16
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: A4/8 r [E4 Ab4] r
-Harpsichord.L: D4/8 r r/4
+Flautotraver: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
+Violinoprinc: A4/8. F#5/16 E5/8. D5/16
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: A4/8 r G#4 r
+Cembaloconce.L: D4/8 r <staff=Cembaloconce.R> E4 r
 
 bar 251
-Flute: 3{A4/8 C#5 B4} 3{A4 C#5 B4}
-Violin: 3{C#5/8 E5 D5} 3{C#5 E5 D5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: [F#4 A4]/2~
-Harpsichord.L: R
+Flautotraver: 3{(A4/8 C#5) B4} 3{(A4 C#5) B4}
+Violinoprinc: 3{(C#5/8 E5) D5} 3{(C#5 E5) D5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: A4/2!tr~
+Cembaloconce.L: <staff=Cembaloconce.R> F#4/2!tr~
 
 bar 252
-Flute: A4/2~
-Violin: C#5/2~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{[F#4 A4]/8 [A4 C#5] [Ab4 B4]} 3{[F#4 A4] [E4 Ab4] [D4 F#4]}
-Harpsichord.L: R
+Flautotraver: A4/2~
+Violinoprinc: C#5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{A4/8 C#5 B4} 3{A4 G#4 F#4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> F#4/8 A4 G#4} 3{F#4 E4 D4}
 
 bar 253
-Flute: 3{A4/8 C#5 B4} 3{A4 C#5 B4}
-Violin: 3{C#5/8 E4 D4} 3{C#4 E4 D4}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: [C#4 E4]/2~
-Harpsichord.L: R
+Flautotraver: 3{A4/8 C#5 B4} 3{(A4 C#5) B4}
+Violinoprinc: 3{C#5/8 E4 D4} 3{(C#4 E4) D4}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: E4/2!tr~
+Cembaloconce.L: <staff=Cembaloconce.R> C#4/2!tr~
 
 bar 254
-Flute: A4/2~
-Violin: C#4/2
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{[C#4 E4]/8 [A3 C#4] [B3 D4]} 3{[C#4 E4] [B3 D4] [C#4 E4]}
-Harpsichord.L: R
+Flautotraver: A4/2~
+Violinoprinc: C#4/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{E4/8 C#4 D4} 3{E4 D4 E4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> C#4/8 A3 B3} 3{C#4 B3 C#4}
 
 bar 255
-Flute: A4/2~
-Violin: B3/2
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{[Eb4 F#4]/8 [F#4 A4] [E4 Ab4]} 3{[Eb4 F#4] [F#4 A4] [E4 Ab4]}
-Harpsichord.L: R
+Flautotraver: A4/2~
+Violinoprinc: B3/2
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 A4 G#4} 3{F#4 A4 G#4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> D#4/8 F#4 E4} 3{D#4 F#4 E4}
 
 bar 256
-Flute: A4/2
-Violin: F#5/2~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: 3{[Eb4 F#4]/8 [B3 Eb4] [C#4 E4]} 3{[Eb4 F#4] [C#4 E4] [Eb4 F#4]}
-Harpsichord.L: R
+Flautotraver: A4/2
+Violinoprinc: F#5/2~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: 3{F#4/8 D#4 E4} 3{F#4 E4 F#4}
+Cembaloconce.L: 3{<staff=Cembaloconce.R> D#4/8 B3 C#4} 3{D#4 C#4 D#4}
 
 bar 257
-Flute: 3{Ab4/8 A4 B4} C#5/4~
-Violin: F#5/4 3{E5/8 F#5 G#5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R v1: 3{G#4/8. F#4/16 E4 D4} 3{[B4 C#5 E5]/8. r}
-Harpsichord.R v2: 3{E4/16 D4 E4 r/8.} 3{C#4/16 D4 C#4 r/8.}
-Harpsichord.L: r/4 3{r/8. B3/16 A3 Ab3}
+Flautotraver: 3{G#4/8 A4 B4} C#5/4~
+Violinoprinc: F#5/4 3{E5/8 F#5 G#5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: G#4/8 r [B4 C#5 E5] r
+Cembaloconce.L: 3{<staff=Cembaloconce.R> E4/16 Dn4 E4} 3{F#4 E4 D4} 3{C#4 D4 C#4} 3{<staff=Cembaloconce.L> B3 A3 G#3}
 
 bar 258
-Flute: 3{C#5/8 F#5 E5} D5/4~
-Violin: A5/4~ 3{A5/8 B5 A5}
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R: [A4 C#5 E5]/8 r [F#4 B4 D5] r
-Harpsichord.L: 3{F#3/16 E3 F#3 G#3 A3 F#3} 3{B3 C#4 B3 A3 Ab3 F#3}
+Flautotraver: 3{C#5/8 F#5 E5} D5/4~
+Violinoprinc: A5/4~ 3{A5/8 B5 A5}
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R: [A4 C#5 E5]/8 r [F#4 B4 D5] r
+Cembaloconce.L: 3{F#3/16 E3 F#3 G#3 A3 F#3 B3 C#4 B3 A3 G#3 F#3}
 
 bar 259
-Flute: D5/8. B5/16 C#5/8. F#5/16
-Violin: 3{Ab5/8 F#5 E5} A5/4~
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R v1: [Ab4 B4 D5]/8 r C#5/8. D5/16
-Harpsichord.R v2: r/4 A4~
-Harpsichord.L: 3{E3/16 D3 E3 F#3 G#3 E3} 3{F#3 A3 Ab3 F#3 E3 D3}
+Flautotraver: D5/8. B5/16 C#5/8. F#5/16
+Violinoprinc: 3{(G#5/8 F#5) E5} A5/4~
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R v1: [G#4 B4 D5]/8 r C#5/8. D5/16
+Cembaloconce.R v2: s/4 A4~
+Cembaloconce.L: 3{E3/16 D3 E3} 3{F#3 G#3 E3} 3{F#3 A3 G#3} 3{F#3 E3 D3}
 
 bar 260
-Flute: 3{E5/8 D5 C#5} 3{B4 C#5 D5}
-Violin: A5/4 Ab5
-Violin2: R
-Viola: R
-Cello: R
-Contrabass: R
-Harpsichord.R v1: E5/8. F#5/16 B4/8. A4/16
-Harpsichord.R v2: A4/4 r
-Harpsichord.L: 3{C#3/8 B2 A2} E3/8. E2/16
+Flautotraver: 3{E5/8 D5 C#5} 3{B4 C#5 D5}
+Violinoprinc: A5/4 G#5
+Violinodirip: R
+Violadiripie: R
+Violoncello: R
+Violone: R
+Cembaloconce.R v1: E5/8. F#5/16 B4/8. A4/16
+Cembaloconce.R v2: A4/4 s
+Cembaloconce.L: 3{C#3/8 B2 A2} E3/8. E2/16
 
 bar 261
-Flute: 3{C#5/8 B4 A4} D5/4~
-Violin: A5/4~ 3{A5/8 G5 F#5}
-Violin2: R
-Viola: r/8 r/16 A4 D5/8. A4/16
-Cello: r/4 F#2/8 r
-Contrabass: r/4 F#2/8 r
-Harpsichord.R: A4/8 r r/4
-Harpsichord.L: A2/8 r F#2 r
+Flautotraver: 3{C#5/8 B4 A4} D5/4~
+Violinoprinc: A5/4~ 3{A5/8 Gn5 F#5}
+Violinodirip: R
+Violadiripie: r/8 r/16 A4 D5/8. A4/16
+Violoncello: r/4 F#2/8 r
+Violone: r/4 F#2/8 r
+Cembaloconce.R: A4/8 r s/4
+Cembaloconce.L: A2/8 r F#2 r
 
 bar 262
-Flute: 3{D5/8 C#5 B4} A4/8. G4/16
-Violin: E5/4~ 3{E5/8 D5 C#5}
-Violin2: R
-Viola: 3{B4/8 A4 G4} 3{F#4 G4 A4}
-Cello: G2/8 r A2 r
-Contrabass: G2/8 r A2 r
-Harpsichord.R: R
-Harpsichord.L: G2/8 r A2 r
+Flautotraver: 3{D5/8 C#5 B4} A4/8. G4/16
+Violinoprinc: E5/4~ 3{E5/8 D5 C#5}
+Violinodirip: R
+Violadiripie: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violoncello: G2/8 r A2 r
+Violone: G2/8 r A2 r
+Cembaloconce.L: G2/8 r A2 r
 
 bar 263
-Flute: 3{F#4/8 E4 D4} A4 r
-Violin: 3{D5/8 C#5 B4} 3{A4 E5 G5}
-Violin2: r/8 r/16 D5 A5/8. E5/16
-Viola: D4/8 r E4 r
-Cello: B2/8 r C#3 r
-Contrabass: B2/8 r C#3 r
-Harpsichord.R: R
-Harpsichord.L: B2/8 r C#3 r
+Flautotraver: 3{F#4/8 E4 D4} A4 r
+Violinoprinc: 3{(D5/8 C#5) B4} 3{(A4 E5) G5}
+Violinodirip: r/8 r/16 D5 A5/8. E5/16
+Violadiripie: D4/8 r E4 r
+Violoncello: B2/8 r C#3 r
+Violone: B2/8 r C#3 r
+Cembaloconce.L: B2/8 r C#3 r
 
 bar 264
-Flute: R
-Violin: F#5/8 r G#5 r
-Violin2: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
-Viola: A3/8 r E4 r
-Cello: D3/8 r E3 r
-Contrabass: D3/8 r E3 r
-Harpsichord.R: R
-Harpsichord.L: D3/8 r E3 r
+Flautotraver: R
+Violinoprinc: F#5/8 r G#5 r
+Violinodirip: 3{(F#5/8 E5) D5} 3{(C#5 D5) E5}
+Violadiripie: A3/8 r E4 r
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r E3 r
+Cembaloconce.L: D3/8 r E3 r
 
 bar 265
-Flute: r/8 r/16 A5 D6/8. A5/16
-Violin: A5/8. A5/16 D6/8. A5/16
-Violin2: 3{A4/8 B4 C#5} 3{D5 E5 F#5}
-Viola: 3{C#4/8 D4 E4} 3{F#4 G4 A4}
-Cello: F#3/8 r F#3 r
-Contrabass: F#3/8 r F#3 r
-Harpsichord.R: R
-Harpsichord.L: F#3/8 r F#3 r
+Flautotraver: r/8 r/16 A5 D6/8. A5/16
+Violinoprinc: A5/8. A5/16 D6/8. A5/16
+Violinodirip: 3{(A4/8 B4) C#5} 3{(D5 E5) F#5}
+Violadiripie: 3{(C#4/8 D4) E4} 3{(F#4 G4) A4}
+Violoncello: F#3/8 r F#3 r
+Violone: F#3/8 r F#3 r
+Cembaloconce.L: F#3/8 r F#3 r
 
 bar 266
-Flute: 3{B5/8 A5 G5} 3{F#5 G5 A5}
-Violin: 3{B5/8 A5 G5} 3{F#5 G5 A5}
-Violin2: B4/8 r C#5 r
-Viola: D4/8 r A4 r
-Cello: G3/8 r A3 r
-Contrabass: G3/8 r A3 r
-Harpsichord.R: R
-Harpsichord.L: G3/8 r A3 r
+Flautotraver: 3{B5/8 A5 G5} 3{F#5 G5 A5}
+Violinoprinc: 3{(B5/8 A5) G5} 3{(F#5 G5) A5}
+Violinodirip: B4/8 r C#5 r
+Violadiripie: D4/8 r A4 r
+Violoncello: G3/8 r A3 r
+Violone: G3/8 r A3 r
+Cembaloconce.L: G3/8 r A3 r
 
 bar 267
-Flute: D5/8 r C#5 r
-Violin: D5/8 r C#5 r
-Violin2: 3{B4/8 D5 F#5} 3{F#5 E5 F#5}
-Viola: F#4/8 r 3{A4 G4 A4}
-Cello: B3/8 r A3 r
-Contrabass: B3/8 r A3 r
-Harpsichord.R: R
-Harpsichord.L: B3/8 r A3 r
+Flautotraver: D5/8 r C#5 r
+Violinoprinc: D5/8 r C#5 r
+Violinodirip: 3{(B4/8 D5) F#5} 3{(F#5 E5) F#5}
+Violadiripie: F#4/8 r 3{(A4 G4) A4}
+Violoncello: B3/8 r A3 r
+Violone: B3/8 r A3 r
+Cembaloconce.L: B3/8 r A3 r
 
 bar 268
-Flute: D5/8 r E5 r
-Violin: B4/8 r E5 r
-Violin2: 3{D5/8 G5 F#5} 3{E5 A5 G5}
-Viola: 3{F#4/8 E4 D4} A4 r
-Cello: B3/8 r C#4 r
-Contrabass: B3/8 r C#4 r
-Harpsichord.R: R
-Harpsichord.L: B3/8 r C#4 r
+Flautotraver: D5/8 r E5 r
+Violinoprinc: B4/8 r E5 r
+Violinodirip: 3{(D5/8 G5) F#5} 3{(E5 A5) G5}
+Violadiripie: 3{(F#4/8 E4) D4} A4 r
+Violoncello: B3/8 r C#4 r
+Violone: B3/8 r C#4 r
+Cembaloconce.L: B3/8 r C#4 r
 
 bar 269
-Flute: 3{D5/8 F#5 A5} 3{A5 G5 A5}
-Violin: 3{D5/8 F#5 A5} 3{A5 G5 A5}
-Violin2: F#5/8 r E5 r
-Viola: A4/8 r C#4 r
-Cello: D4/8 r r/4
-Contrabass: D4/8 r r/4
-Harpsichord.R: R
-Harpsichord.L: D4/8 r r/4
+Flautotraver: 3{D5/8 F#5 A5} 3{A5 G5 A5}
+Violinoprinc: 3{(D5/8 F#5) A5} 3{(A5 G5) A5}
+Violinodirip: F#5/8 r E5 r
+Violadiripie: A4/8 r C#4 r
+Violoncello: D4/8 r r/4
+Violone: D4/8 r r/4
+Cembaloconce.L: D4/8 r r/4
 
 bar 270
-Flute: 3{F#5/8 B5 A5} 3{Ab5 C#6 B5}
-Violin: 3{F#5/8 B5 A5} 3{Ab5 C#6 B5}
-Violin2: E5/8 r D5 r
-Viola: D4/8 r E4 r
-Cello: R
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: R
+Flautotraver: 3{F#5/8 B5 A5} 3{G#5 C#6 B5}
+Violinoprinc: 3{(F#5/8 B5) A5} 3{(G#5 C#6) B5}
+Violinodirip: E5/8 r D5 r
+Violadiripie: D4/8 r E4 r
+Violoncello: R
+Violone: R
+Cembaloconce.R: R
+Cembaloconce.L: R
 
 bar 271
-Flute: A5/4~ 3{A5/8 B5 C#6}
-Violin: A5/4~ 3{A5/8 B5 C#6}
-Violin2: 3{C#5/8 D5 E5} 3{F#5 G5 A5}
-Viola: F#4/8. C#5/16 A4/8. G4/16
-Cello: r/8 r/16 A3 D4/8. A3/16
-Contrabass: r/8 r/16 A3 D4/8. A3/16
-Harpsichord.R: R
-Harpsichord.L: r/8 r/16 A3 D4/8. A3/16
+Flautotraver: A5/4~ 3{A5/8 B5 C#6}
+Violinoprinc: A5/4~ 3{A5/8 B5 C#6}
+Violinodirip: 3{(C#5/8 D5) E5} 3{(F#5 G5) A5}
+Violadiripie: F#4/8. C#5/16 A4/8. G4/16
+Violoncello: r/8 r/16 A3 D4/8. A3/16
+Violone: r/8 r/16 A3 D4/8. A3/16
+Cembaloconce.R: R
+Cembaloconce.L: r/8 r/16 A3 D4/8. A3/16
 
 bar 272
-Flute: 3{D6/8 C#6 B5} 3{A5 B5 G5}
-Violin: 3{D6/8 C#6 B5} 3{A5 B5 G5}
-Violin2: D5/4.~ D5/16 C#5
-Viola: F#4/8. G4/16 A4/8. A4/16
-Cello: 3{B3/8 A3 G3} 3{F#3 G3 A3}
-Contrabass: 3{B3/8 A3 G3} 3{F#3 G3 A3}
-Harpsichord.R: r/8 r/16 D5 A5/8. E5/16
-Harpsichord.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
+Flautotraver: 3{D6/8 C#6 B5} 3{A5 B5 G5}
+Violinoprinc: 3{(D6/8 C#6) B5} 3{(A5 B5) G5}
+Violinodirip: D5/4~ D5/8. C#5/16
+Violadiripie: F#4/8. G4/16 A4/8. A4/16
+Violoncello: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Violone: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Cembaloconce.R: r/8 r/16 D5 A5/8. E5/16
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
 
 bar 273
-Flute: F#5/8 r G5 r
-Violin: F#5/8 r G5 r
-Violin2: D5/8 r C#5 r
-Viola: A4/8 r G4 r
-Cello: D3/8 r E3 r
-Contrabass: D3/8 r E3 r
-Harpsichord.R: 3{F#5/8 E5 D5} 3{C#5 D5 E5}
-Harpsichord.L: D3/8 r E3 r
+Flautotraver: F#5/8 r G5 r
+Violinoprinc: F#5/8 r G5 r
+Violinodirip: D5/8 r C#5 r
+Violadiripie: A4/8 r G4 r
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r E3 r
+Cembaloconce.R: 3{F#5/8 E5 D5 C#5 D5 E5}
+Cembaloconce.L: D3/8 r E3 r
 
 bar 274
-Flute: A5/8 r C5 r
-Violin: A5/8 r C5 r
-Violin2: D5/8 r A4 r
-Viola: F#4/8 r D4 r
-Cello: F#3/8 r F#2 r
-Contrabass: F#3/8 r F#2 r
-Harpsichord.R: 3{A4/16 F#4 G4 A4 B4 C#5} 3{D5 E5 D5 C#5 B4 A4}
-Harpsichord.L: F#3/8 r F#2 r
+Flautotraver: A5/8 r C5 r
+Violinoprinc: A5/8 r C5 r
+Violinodirip: D5/8 r A4 r
+Violadiripie: F#4/8 r D4 r
+Violoncello: F#3/8 r F#2 r
+Violone: F#3/8 r F#2 r
+Cembaloconce.R: 3{A4/16 F#4 G4} 3{A4 B4 C#5} 3{D5 E5 D5} 3{C#5 B4 A4}
+Cembaloconce.L: F#3/8 r F#2 r
 
 bar 275
-Flute: B4/8 r C#5 r
-Violin: B4/8 r C#5 r
-Violin2: G4/8 r F#4 r
-Viola: D4/8 r A4 r
-Cello: G2/8 r A2 r
-Contrabass: G2/8 r A2 r
-Harpsichord.R: 3{B4/16 D5 C#5 B4 A4 G4} 3{F#4 E4 F#4 G4 A4 F#4}
-Harpsichord.L: G2/8 r A2 r
+Flautotraver: B4/8 r C#5 r
+Violinoprinc: B4/8 r C#5 r
+Violinodirip: G4/8 r F#4 r
+Violadiripie: D4/8 r A4 r
+Violoncello: G2/8 r A2 r
+Violone: G2/8 r A2 r
+Cembaloconce.R: 3{B4/16 D5 C#5} 3{B4 A4 G4} 3{F#4 E4 F#4} 3{G4 A4 F#4}
+Cembaloconce.L: G2/8 r A2 r
 
 bar 276
-Flute: D5/8 r 3{A4 C#5 E5}
-Violin: D5/8 r 3{E4 A4 C#5}
-Violin2: B4/8 r 3{C#4 E4 A4}
-Viola: F#4/8 r 3{E4 C#4 A3}
-Cello: B2/8 r C#3 r
-Contrabass: B2/8 r C#3 r
-Harpsichord.R: 3{D4/16 C#4 D4 E4 F#4 G4} 3{A4 B4 A4 G4 F#4 E4}
-Harpsichord.L: B2/8 r C#3 r
+Flautotraver: D5/8 r 3{(A4 C#5 E5)}
+Violinoprinc: D5/8 r 3{(E4 A4 C#5)}
+Violinodirip: B4/8 r 3{(C#4 E4 A4)}
+Violadiripie: F#4/8 r 3{(E4 C#4 A3)}
+Violoncello: B2/8 r C#3 r
+Violone: B2/8 r C#3 r
+Cembaloconce.R: 3{D4/16 C#4 D4} 3{E4 F#4 G4} 3{A4 B4 A4} 3{G4 F#4 E4}
+Cembaloconce.L: B2/8 r C#3 r
 
 bar 277
-Flute: 3{A4/8 D5 F#5} 3{C#5 E5 G5}
-Violin: 3{F#4/8 A4 D5} 3{E4 A4 C#5}
-Violin2: 3{D4/8 F#4 A4} 3{A3 C#4 E4}
-Viola: 3{F#4/8 D4 A3} 3{G4 E4 C#4}
-Cello: D3/8 r E3 r
-Contrabass: D3/8 r E3 r
-Harpsichord.R: 3{F#4/16 A4 G4 F#4 E4 D4} 3{C#4 B3 C#4 D4 E4 C#4}
-Harpsichord.L: D3/8 r E3 r
+Flautotraver: 3{(A4/8 D5 F#5)} 3{(C#5 E5 G5)}
+Violinoprinc: 3{(F#4/8 A4 D5)} 3{(E4 A4 C#5)}
+Violinodirip: 3{(D4/8 F#4 A4)} 3{(A3 C#4 E4)}
+Violadiripie: 3{(F#4/8 D4 A3)} 3{(G4 E4 C#4)}
+Violoncello: D3/8 r E3 r
+Violone: D3/8 r E3 r
+Cembaloconce.R: 3{F#4/16 A4 G4} 3{F#4 E4 D4} 3{C#4 B3 C#4} 3{D4 E4 C#4}
+Cembaloconce.L: D3/8 r E3 r
 
 bar 278
-Flute: A5/8 r B5 r
-Violin: D5/8 r G5 r
-Violin2: D4/8 r D5 r
-Viola: F#4/8 r D4 r
-Cello: F#3/8 r G3 r
-Contrabass: F#3/8 r G3 r
-Harpsichord.R: 3{A3/16 D4 E4 F#4 E4 D4} 3{B3 E4 F#4 G4 F#4 E4}
-Harpsichord.L: F#3/8 r G3 r
+Flautotraver: A5/8 r B5 r
+Violinoprinc: D5/8 r G5 r
+Violinodirip: D4/8 r D5 r
+Violadiripie: F#4/8 r D4 r
+Violoncello: F#3/8 r G3 r
+Violone: F#3/8 r G3 r
+Cembaloconce.R: 3{A3/16 D4 E4} 3{F#4 E4 D4} 3{B3 E4 F#4} 3{G4 F#4 E4}
+Cembaloconce.L: F#3/8 r G3 r
 
 bar 279
-Flute: A5/8 r G5 r
-Violin: F#5/8 r D5 r
-Violin2: C#5/8 r B4 r
-Viola: F#4/8 r F#4 r
-Cello: A3/8 r B3 r
-Contrabass: A3/8 r B3 r
-Harpsichord.R: 3{C#4/16 F#4 G4 A4 G4 F#4} 3{D4 G4 A4 B4 A4 G4}
-Harpsichord.L: A3/8 r B3 r
+Flautotraver: A5/8 r G5 r
+Violinoprinc: F#5/8 r D5 r
+Violinodirip: C#5/8 r B4 r
+Violadiripie: F#4/8 r F#4 r
+Violoncello: A3/8 r B3 r
+Violone: A3/8 r B3 r
+Cembaloconce.R: 3{C#4/16 F#4 G4 A4 G4 F#4 D4 G4 A4 B4 A4 G4}
+Cembaloconce.L: A3/8 r B3 r
 
 bar 280
-Flute: G5/8 r 3{F#5 G5 A5}
-Violin: A4/8 r A4/8. G4/16
-Violin2: E5/8 r D5/8. C#5/16
-Viola: E4/8 r F#4/8. E4/16
-Cello: C#4/8. A3/16 D4/8. A3/16
-Contrabass: C#4/8. A3/16 D4/8. A3/16
-Harpsichord.R: 3{E4/16 G4 A4 B4 A4 G4} 3{F#4 G4 A4 B4 C#5 A4}
-Harpsichord.L: C#4/8. A3/16 D4/8. A3/16
+Flautotraver: G5/8 r 3{F#5 G5 A5}
+Violinoprinc: A4/8 r A4/8. G4/16
+Violinodirip: E5/8 r D5/8. C#5/16
+Violadiripie: E4/8 r F#4/8. E4/16
+Violoncello: C#4/8. A3/16 D4/8. A3/16
+Violone: C#4/8. A3/16 D4/8. A3/16
+Cembaloconce.R: 3{E4/16 G4 A4} 3{B4 A4 G4} 3{F#4 G4 A4} 3{B4 C#5 A4}
+Cembaloconce.L: C#4/8. A3/16 D4/8. A3/16
 
 bar 281
-Flute: D5/4~ 3{D5/8 E5 C#5}
-Violin: F#4/8. G4/16 A4/4~
-Violin2: B4/8. D4/16 F#4/8. E4/16
-Viola: D4/8. G4/16 E4/8. A3/16
-Cello: 3{B3/8 A3 G3} 3{F#3 G3 A3}
-Contrabass: 3{B3/8 A3 G3} 3{F#3 G3 A3}
-Harpsichord.R: 3{D5/8 C#5 B4} 3{A4 B4 G4}
-Harpsichord.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
+Flautotraver: D5/4~ 3{D5/8 E5 C#5}
+Violinoprinc: F#4/8. G4/16 A4/4~
+Violinodirip: B4/8. D4/16 F#4/8. E4/16
+Violadiripie: D4/8. G4/16 E4/8. A3/16
+Violoncello: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Violone: 3{(B3/8 A3) G3} 3{(F#3 G3) A3}
+Cembaloconce.R: 3{D5/8 C#5 B4} 3{A4 B4 G4}
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G3 A3}
 
 bar 282
-Flute: D5/8. A5/16 D6/8. A5/16
-Violin: 3{A4/8 A4 G4} 3{F#4 G4 A4}
-Violin2: D4/8 r A4 r
-Viola: A3/8 r D4 r
-Cello: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
-Contrabass: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
-Harpsichord.R: F#4/8 r D5 r
-Harpsichord.L: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
+Flautotraver: D5/8. A5/16 D6/8. A5/16
+Violinoprinc: 3{A4/8 A4 G4} 3{(F#4 G4) A4}
+Violinodirip: D4/8 r A4 r
+Violadiripie: A3/8 r D4 r
+Violoncello: 3{(D3/8 F#3) E3} 3{(D3 E3) F#3}
+Violone: 3{(D3/8 F#3) E3} 3{(D3 E3) F#3}
+Cembaloconce.R: F#4/8 r D5 r
+Cembaloconce.L: 3{D3/8 F#3 E3} 3{D3 E3 F#3}
 
 bar 283
-Flute: 3{B5/8 A5 G5} 3{F#5 G5 A5}
-Violin: D4/8. B4/16 A4/8. G4/16
-Violin2: G4/8 r C#4 r
-Viola: D4/8 r F#4 r
-Cello: G3/8 r A3 r
-Contrabass: G3/8 r A3 r
-Harpsichord.R: D5/8 r C#5 r
-Harpsichord.L: G3/8 r A3 r
+Flautotraver: 3{B5/8 A5 G5} 3{F#5 G5 A5}
+Violinoprinc: D4/8. B4/16 A4/8. G4/16
+Violinodirip: G4/8 r C#4 r
+Violadiripie: D4/8 r F#4 r
+Violoncello: G3/8 r A3 r
+Violone: G3/8 r A3 r
+Cembaloconce.R: D5/8 r C#5 r
+Cembaloconce.L: G3/8 r A3 r
 
 bar 284
-Flute: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
-Violin: 3{F#4/8 A4 G4} 3{F#4 A4 G4}
-Violin2: 3{F#4/8 D4 E4} 3{F#4 D4 E4}
-Viola: B3/2~
-Cello: B3/8 r B2 r
-Contrabass: B3/8 r B2 r
-Harpsichord.R: D5/2~
-Harpsichord.L: B3/2~
+Flautotraver: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
+Violinoprinc: 3{(F#4/8 A4) G4} 3{(F#4 A4) G4}
+Violinodirip: 3{(F#4/8 D4) E4} 3{(F#4 D4) E4}
+Violadiripie: B3/2~
+Violoncello: B3/8 r B2 r
+Violone: B3/8 r B2 r
+Cembaloconce.R: D5/2!tr~
+Cembaloconce.L: B3/2!tr~
 
 bar 285
-Flute: D5/2~
-Violin: F#4/2~
-Violin2: F#4/2~
-Viola: B3/2
-Cello: r/4 B3/8 r
-Contrabass: r/4 B3/8 r
-Harpsichord.R: 3{D5/8 F#5 E5} 3{D5 C#5 B4}
-Harpsichord.L: 3{B3/8 D4 C#4} 3{B3 A3 G3}
+Flautotraver: D5/2~
+Violinoprinc: F#4/2~
+Violinodirip: F#4/2~
+Violadiripie: B3/2
+Violoncello: r/4 B3/8 r
+Violone: r/4 B3/8 r
+Cembaloconce.R: 3{D5/8 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: 3{B3/8 D4 C#4} 3{B3 A3 G3}
 
 bar 286
-Flute: 3{D5/8 A5 G5} 3{F#5 A5 G5}
-Violin: 3{F#4/8 F#5 E5} 3{D5 F#5 E5}
-Violin2: 3{F#4/8 D4 E4} 3{F#4 D4 E4}
-Viola: A3/2~
-Cello: F#3/8 r F#2 r
-Contrabass: F#3/8 r F#2 r
-Harpsichord.R: A4/2~
-Harpsichord.L: F#3/2~
+Flautotraver: 3{D5/8 A5 G5} 3{F#5 A5 G5}
+Violinoprinc: 3{F#4/8 F#5 E5} 3{(D5 F#5) E5}
+Violinodirip: 3{F#4/8 D4 E4} 3{(F#4 D4) E4}
+Violadiripie: A3/2~
+Violoncello: F#3/8 r F#2 r
+Violone: F#3/8 r F#2 r
+Cembaloconce.R: A4/2!tr~
+Cembaloconce.L: F#3/2!tr~
 
 bar 287
-Flute: F#5/2
-Violin: D5/2~
-Violin2: F#4/8. A4/16 3{D5/8 C#5 D5}
-Viola: A3/2
-Cello: r/4 F#3/8 r
-Contrabass: r/4 F#3/8 r
-Harpsichord.R: 3{A4/8 F#4 G4} 3{A4 G4 A4}
-Harpsichord.L: 3{F#3/8 D3 E3} 3{F#3 E3 F#3}
+Flautotraver: F#5/2
+Violinoprinc: D5/2~
+Violinodirip: F#4/8. A4/16 3{(D5/8 C#5) D5}
+Violadiripie: A3/2
+Violoncello: r/4 F#3/8 r
+Violone: r/4 F#3/8 r
+Cembaloconce.R: 3{A4/8 F#4 G4} 3{A4 G4 A4}
+Cembaloconce.L: 3{F#3/8 D3 E3} 3{F#3 E3 F#3}
 
 bar 288
-Flute: E5/2~
-Violin: D5/2~
-Violin2: B4/2~
-Viola: E4/2~
-Cello: G#3/8 r Ab2 r
-Contrabass: G#3/8 r Ab2 r
-Harpsichord.R: 3{B4/8 D5 C#5} 3{B4 D5 C#5}
-Harpsichord.L: 3{G#3/8 B3 A3} 3{Ab3 B3 A3}
+Flautotraver: E5/2~
+Violinoprinc: D5/2~
+Violinodirip: B4/2~
+Violadiripie: E4/2~
+Violoncello: G#3/8 r G#2 r
+Violone: G#3/8 r G#2 r
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 D5 C#5}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 B3 A3}
 
 bar 289
-Flute: E5/2~
-Violin: D5/2
-Violin2: B4/2
-Viola: E4/2
-Cello: r/4 G#3/8 r
-Contrabass: r/4 G#3/8 r
-Harpsichord.R: 3{B4/8 Ab4 A4} 3{B4 A4 B4}
-Harpsichord.L: 3{Ab3/8 E3 F#3} 3{G#3 F#3 G#3}
+Flautotraver: E5/2~
+Violinoprinc: D5/2
+Violinodirip: B4/2
+Violadiripie: E4/2
+Violoncello: r/4 G#3/8 r
+Violone: r/4 G#3/8 r
+Cembaloconce.R: 3{B4/8 G#4 A4} 3{B4 A4 B4}
+Cembaloconce.L: 3{G#3/8 E3 F#3} 3{G#3 F#3 G#3}
 
 bar 290
-Flute: E5/4~ 3{E5/8 F#5 E5}
-Violin: 3{C#5/8 B4 A4} A5/4~
-Violin2: C#5/8 r C#5 r
-Viola: E4/8 r F#4 r
-Cello: A3/8 r F#3 r
-Contrabass: A3/8 r r/4
-Harpsichord.R v1: 3{C#5/8 D4/16 E4 F#4 G4} 3{A4/8. E5/16 D5 C#5}
-Harpsichord.R v2: r/4 3{r/16 G5 F#5 r/8.}
-Harpsichord.L: 3{A3/16 C#4 r/4} r
+Flautotraver: E5/4~ 3{E5/8 F#5 E5}
+Violinoprinc: 3{(C#5/8 B4) A4} A5/4~
+Violinodirip: C#5/8 r C#5 r
+Violadiripie: E4/8 r F#4 r
+Violoncello: A3/8 r F#3 r
+Violone: A3/8 r r/4
+Cembaloconce.R: C#5/8 r 3{r/16 G5 F#5} 3{E5 D5 C#5}
+Cembaloconce.L: 3{A3/16 C#4 <staff=Cembaloconce.R> D4} 3{E4 F#4 Gn4} A4/8 r
 
 bar 291
-Flute: D5/4~ 3{D5/8 E5 D5}
-Violin: 3{A5/8 B5 A5} G5/4~
-Violin2: B4/8 r B4 r
-Viola: F#4/8 r E4 r
-Cello: B2/8 r E3 r
-Contrabass: R
-Harpsichord.R v1: 3{D5/8. r/16 E4 F#4} 3{G4/8. D5/16 C#5 B4}
-Harpsichord.R v2: r/4 3{r/16 F#5 E5 r/8.}
-Harpsichord.L: 3{r/16 B3 C#4 D4 r/8} r/4
+Flautotraver: D5/4~ 3{D5/8 E5 D5}
+Violinoprinc: 3{A5/8 B5 A5} G5/4~
+Violinodirip: B4/8 r B4 r
+Violadiripie: F#4/8 r E4 r
+Violoncello: B2/8 r E3 r
+Violone: R
+Cembaloconce.R: D5/8 r 3{r/16 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: 3{r/16 B3 C#4} 3{D4 <staff=Cembaloconce.R> E4 F#4} G4/8 r
 
 bar 292
-Flute: C#5/4 3{C5/8 D5 C5}
-Violin: 3{G5/8 A5 G5} F#5/4~
-Violin2: A4/8 r A4 r
-Viola: E4/8 r D4 r
-Cello: A2/8 r D3 r
-Contrabass: R
-Harpsichord.R v1: 3{C#5/8. r/8 E4/16} 3{F#4/8. B#4/16 B4 A4}
-Harpsichord.R v2: r/4 3{r/16 E5 D5 r/8.}
-Harpsichord.L: 3{r/16 A3 B3 C#4 D4 r} r/4
+Flautotraver: C#5/4 3{C5/8 D5 C5}
+Violinoprinc: 3{G5/8 A5 G5} F#5/4~
+Violinodirip: A4/8 r A4 r
+Violadiripie: E4/8 r D4 r
+Violoncello: A2/8 r D3 r
+Violone: R
+Cembaloconce.R: C#5/8 r 3{r/16 E5 D5} 3{C5 B4 A4}
+Cembaloconce.L: 3{r/16 A3 B3} 3{C#4 D4 <staff=Cembaloconce.R> E4} F#4/8 r
 
 bar 293
-Flute: B4/4 G5~
-Violin: 3{F#5/8 B4 D5} 3{E5 F#5 G5}
-Violin2: B4/4 r
-Viola: D4/4 r
-Cello: G2/4 r
-Contrabass: R
-Harpsichord.R: 3{B4/16 B#4 B4 A4 G4 F#4} E4 [E4 F#4] D4 [C#4 E4 G4 B4]
-Harpsichord.L: G3/8 r 3{r/4 r/16 B3}
+Flautotraver: B4/4 G5~
+Violinoprinc: 3{F#5/8 B4 D5} 3{(E5 F#5) G5}
+Violinodirip: B4/4 r
+Violadiripie: D4/4 r
+Violoncello: G2/4 r
+Violone: R
+Cembaloconce.R: 3{B4/16 C5 B4} 3{A4 G4 F#4} r/8 r/16 [E4 G4 B4]
+Cembaloconce.L: G3/8 r 3{<staff=Cembaloconce.R> E4/16 F#4 E4} 3{D4 C#4 <staff=Cembaloconce.L> B3}
 
 bar 294
-Flute: 3{G5/8 C#5 E5} 3{F#5 G5 A5}
-Violin: 3{C#5/8 E5 C#5} 3{A4 B4 C#5}
-Violin2: r/8 r/16 C#5 D5/8. C#5/16
-Viola: r/8 r/16 A4 F#4/8. E4/16
-Cello: r/8 r/16 A2 D3/8. A2/16
-Contrabass: r/8 r/16 A2 D3/8. A2/16
-Harpsichord.R: [E4 G4 A4 C#5]/8 r [F#4 A4 D5] r
-Harpsichord.L: 3{A3/16 B3 A3 G3 F#3 E3} 3{D3 E3 D3 C#3 B2 A2}
+Flautotraver: 3{G5/8 C#5 E5} 3{F#5 G5 A5}
+Violinoprinc: 3{(C#5/8 E5) C#5} 3{(A4 B4) C#5}
+Violinodirip: r/8 r/16 C#5 D5/8. C#5/16
+Violadiripie: r/8 r/16 A4 F#4/8. E4/16
+Violoncello: r/8 r/16 A2 D3/8. A2/16
+Violone: r/8 r/16 A2 D3/8. A2/16
+Cembaloconce.R: [E4 G4 A4 C#5]/8 r [F#4 A4 D5] r
+Cembaloconce.L: 3{A3/16 B3 A3 G3 F#3 E3 D3 E3 D3 C#3 B2 A2}
 
 bar 295
-Flute: D5/8. E5/16 C#5/8. D5/16
-Violin: F#4/8. G4/16 E4/8. D4/16
-Violin2: B4/8. B4/16 A4/8. A4/16
-Viola: 3{D4/8 C#4 B3} 3{E4 F#4 G4}
-Cello: 3{B2/8 A2 G2} A2/8. A2/16
-Contrabass: 3{B2/8 A2 G2} A2/8. A2/16
-Harpsichord.R: [F#4 B4 D5]/8. [E4 B4 D5]/16 [E4 A4 C#5]/8. [E4 G4 C#5]/16
-Harpsichord.L: 3{B2/8 A2 G2} A2/8. A2/16
+Flautotraver: D5/8. E5/16 C#5/8. D5/16
+Violinoprinc: F#4/8. G4/16 E4/8. D4/16
+Violinodirip: B4/8. B4/16 A4/8. A4/16
+Violadiripie: 3{(D4/8 C#4) B3} 3{(E4 F#4) G4}
+Violoncello: 3{(B2/8 A2) G2} A2/8. A2/16
+Violone: 3{(B2/8 A2) G2} A2/8. A2/16
+Cembaloconce.R: [F#4 B4 D5]/8. [E4 B4 D5]/16 [E4 A4 C#5]/8. [E4 G4 C#5]/16
+Cembaloconce.L: 3{B2/8 A2 G2} A2/8. A2/16
 
 bar 296
-Flute: D5/4 C5
-Violin: D4/2~
-Violin2: A4/8 r r/4
-Viola: F#4/8. A4/16 D5/8. A4/16
-Cello: D2/8 r F#2 r
-Contrabass: D2/8 r r/4
-Harpsichord.R: [D4 F#4 A4 D5]/8 r r/4
-Harpsichord.L: D2/8 r F#2 r
+Flautotraver: D5/4 C5
+Violinoprinc: D4/2~
+Violinodirip: A4/8 r r/4
+Violadiripie: F#4/8. A4/16 D5/8. A4/16
+Violoncello: D2/8 r F#2 r
+Violone: D2/8 r r/4
+Cembaloconce.R: [D4 F#4 A4 D5]/8 ^"accomp." r r/4
+Cembaloconce.L: D2/8 r F#2 r
 
 bar 297
-Flute: B4/4 A4
-Violin: D4/2~
-Violin2: r/8 r/16 G4 D5/8. A4/16
-Viola: 3{B4/8 A4 G4} 3{F#4 G4 A4}
-Cello: G2/8 r B#2 r
-Contrabass: R
-Harpsichord.R: R
-Harpsichord.L: G2/8 r B#2 r
+Flautotraver: B4/4 A4
+Violinoprinc: D4/2~
+Violinodirip: r/8 r/16 G4 D5/8. A4/16
+Violadiripie: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violoncello: G2/8 r C3 r
+Violone: R
+Cembaloconce.L: G2/8 r C3 r
 
 bar 298
-Flute: 3{G4/8 A4 B4} 3{A4 B4 B#4}
-Violin: D4/2~
-Violin2: 3{B4/8 A4 G4} 3{F#4 G4 A4}
-Viola: D4/8 r D4 r
-Cello: B2/8. G3/16 D4/8. A3/16
-Contrabass: r/8 r/16 G3 D4/8. A3/16
-Harpsichord.R: R
-Harpsichord.L: B2/8. G3/16 D4/8. A3/16
+Flautotraver: 3{G4/8 A4 B4} 3{A4 B4 C5}
+Violinoprinc: D4/2~
+Violinodirip: 3{(B4/8 A4) G4} 3{(F#4 G4) A4}
+Violadiripie: D4/8 r D4 r
+Violoncello: B2/8. G3/16 D4/8. A3/16
+Violone: r/8 r/16 G3 D4/8. A3/16
+Cembaloconce.L: B2/8. G3/16 D4/8. A3/16
 
 bar 299
-Flute: F#4/4 D5~
-Violin: D4/4~ 3{D4/8 E4 F#4}
-Violin2: D4/8 r A4 r
-Viola: 3{D4/8 C4 B3} 3{A3 B3 C#4}
-Cello: 3{B3/8 A3 G3} 3{F#3 G#3 A3}
-Contrabass: 3{B3/8 A3 G3} 3{F#3 G#3 A3}
-Harpsichord.R: r/8 r/16 G4 D5/8. A4/16
-Harpsichord.L: 3{B3/8 A3 G3} 3{F#3 G#3 A3}
+Flautotraver: F#4/4 D5~
+Violinoprinc: D4/4~ 3{D4/8 E4 F#4}
+Violinodirip: D4/8 r A4 r
+Violadiripie: 3{(D4/8 C4) B3} 3{(A3 B3) C#4}
+Violoncello: 3{(B3/8 A3) G3} 3{(F#3 G#3) A3}
+Violone: 3{(B3/8 A3) G3} 3{(F#3 G#3) A3}
+Cembaloconce.R: r/8 r/16 G4 D5/8. A4/16
+Cembaloconce.L: 3{B3/8 A3 G3} 3{F#3 G#3 A3}
 
 bar 300
-Flute: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
-Violin: E4/2~
-Violin2: E4/2~
-Viola: 3{B3/8 D4 C#4} 3{B3 D4 C#4}
-Cello: Ab3/8 r Ab2 r
-Contrabass: Ab3/8 r Ab2 r
-Harpsichord.R: B4/2~
-Harpsichord.L: Ab3/2~
+Flautotraver: 3{D5/8 F#5 E5} 3{D5 F#5 E5}
+Violinoprinc: E4/2~
+Violinodirip: E4/2~
+Violadiripie: 3{(B3/8 D4) C#4} 3{(B3 D4) C#4}
+Violoncello: G#3/8 r G#2 r
+Violone: G#3/8 r G#2 r
+Cembaloconce.R: B4/2!tr~
+Cembaloconce.L: G#3/2!tr~
 
 bar 301
-Flute: D5/2~
-Violin: E4/2~
-Violin2: 3{E4/8 G#4 A4} 3{B4 Ab4 A4}
-Viola: B3/2~
-Cello: r/4 G#3/8 r
-Contrabass: r/4 G#3/8 r
-Harpsichord.R: 3{B4/8 D5 C#5} 3{B4 D5 C#5}
-Harpsichord.L: 3{Ab3/8 B3 A3} 3{Ab3 B3 A3}
+Flautotraver: D5/2~
+Violinoprinc: E4/2~
+Violinodirip: 3{E4/8 G#4 A4} 3{(B4 G#4) A4}
+Violadiripie: B3/2~
+Violoncello: r/4 G#3/8 r
+Violone: r/4 G#3/8 r
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 D5 C#5}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 B3 A3}
 
 bar 302
-Flute: 3{D5/8 B4 C#5} 3{D5 B4 C#5}
-Violin: E4/2~
-Violin2: B4/2~
-Viola: 3{B3/8 Ab3 A3} 3{B3 Ab3 A3}
-Cello: Ab3/8 r Ab2 r
-Contrabass: Ab3/8 r Ab2 r
-Harpsichord.R: B4/2~
-Harpsichord.L: Ab3/2~
+Flautotraver: 3{D5/8 B4 C#5} 3{D5 B4 C#5}
+Violinoprinc: E4/2~
+Violinodirip: B4/2~
+Violadiripie: 3{B3/8 G#3 A3} 3{B3 G#3 A3}
+Violoncello: G#3/8 r G#2 r
+Violone: G#3/8 r G#2 r
+Cembaloconce.R: ^"( )" B4/2~
+Cembaloconce.L: ^"( )" G#3/2~
 
 bar 303
-Flute: D5/4.~ D5/16 E5
-Violin: E4/4 E5~
-Violin2: 3{B4/8 Ab4 A4} B4/8. B4/16
-Viola: B3/4.~ B3/16 G#4
-Cello: r/4 G#3/8 r
-Contrabass: r/4 G#3/8 r
-Harpsichord.R: 3{B4/8 D5 C#5} 3{B4 A4 Ab4}
-Harpsichord.L: 3{Ab3/8 B3 A3} 3{Ab3 F#3 E3}
+Flautotraver: D5/4~ D5/8. E5/16
+Violinoprinc: E4/4 E5~
+Violinodirip: 3{B4/8 G#4 A4} B4/8. B4/16
+Violadiripie: B3/4~ B3/8. G#4/16
+Violoncello: r/4 G#3/8 r
+Violone: r/4 G#3/8 r
+Cembaloconce.R: 3{B4/8 D5 C#5} 3{B4 A4 G#4}
+Cembaloconce.L: 3{G#3/8 B3 A3} 3{G#3 F#3 E3}
 
 bar 304
-Flute: C#5/2
-Violin: E5/4 F#5~
-Violin2: C#5/8 r r r/16 F#5
-Viola: A4/8. E4/16 A4/8 r
-Cello: A3/8 r r r/16 F#3
-Contrabass: A3/8 r r r/16 F#3
-Harpsichord.R: 3{C#5/8 E5 D5} 3{C#5 B4 A4}
-Harpsichord.L: 3{A3/8 C#4 B3} 3{A3 G3 F#3}
+Flautotraver: C#5/2
+Violinoprinc: E5/4 F#5~
+Violinodirip: C#5/8 r r r/16 F#5
+Violadiripie: A4/8. E4/16 A4/8 r
+Violoncello: A3/8 r r r/16 F#3
+Violone: A3/8 r r r/16 F#3
+Cembaloconce.R: 3{C#5/8 E5 D5} 3{C#5 B4 A4}
+Cembaloconce.L: 3{A3/8 C#4 B3} 3{A3 Gn3 F#3}
 
 bar 305
-Flute: D5/2
-Violin: F#5/4 G5~
-Violin2: D5/8 r r r/16 G5
-Viola: r/8 r/16 F#4 B4/8 r
-Cello: B3/8 r r r/16 G3
-Contrabass: B3/8 r r r/16 G3
-Harpsichord.R: 3{D5/8 F#5 E5} 3{D5 C#5 B4}
-Harpsichord.L: 3{B3/8 D4 C#4} 3{B3 A3 G3}
+Flautotraver: D5/2
+Violinoprinc: F#5/4 G5~
+Violinodirip: D5/8 r r r/16 G5
+Violadiripie: r/8 r/16 F#4 B4/8 r
+Violoncello: B3/8 r r r/16 G3
+Violone: B3/8 r r r/16 G3
+Cembaloconce.R: 3{D5/8 F#5 E5} 3{D5 C#5 B4}
+Cembaloconce.L: 3{B3/8 D4 C#4} 3{B3 A3 G3}
 
 bar 306
-Flute: E5/2
-Violin: G5/4 A5~
-Violin2: E5/8 r r r/16 A5
-Viola: r/8 r/16 A4 C#5/8 r
-Cello: C#4/8 r r r/16 A3
-Contrabass: C#4/8 r r r/16 A3
-Harpsichord.R: 3{E5/8 G5 F#5} 3{E5 D5 C#5}
-Harpsichord.L: 3{C#4/8 E4 D4} 3{C#4 B3 A3}
+Flautotraver: E5/2
+Violinoprinc: G5/4 A5~
+Violinodirip: E5/8 r r r/16 A5
+Violadiripie: r/8 r/16 A4 C#5/8 r
+Violoncello: C#4/8 r r r/16 A3
+Violone: C#4/8 r r r/16 A3
+Cembaloconce.R: 3{E5/8 G5 F#5} 3{E5 D5 C#5}
+Cembaloconce.L: 3{C#4/8 E4 D4} 3{C#4 B3 A3}
 
 bar 307
-Flute: F#5/8. A5/16 D6/8. A5/16
-Violin: A5/8. A5/16 D6/8. A5/16
-Violin2: F#5/8 r A5 r
-Viola: r/4 D4/8 r
-Cello: D4/8 r F#3 r
-Contrabass: D4/8 r F#3 r
-Harpsichord.R: F#5/8 r r/4
-Harpsichord.L: D4/8 r F#3 r
+Flautotraver: F#5/8. A5/16 D6/8. A5/16
+Violinoprinc: A5/8. A5/16 D6/8. A5/16
+Violinodirip: F#5/8 r A5 r
+Violadiripie: r/4 D4/8 r
+Violoncello: D4/8 r F#3 r
+Violone: D4/8 r F#3 r
+Cembaloconce.R: F#5/8 r s/4
+Cembaloconce.L: D4/8 r F#3 r
 
 bar 308
-Flute: 3{B5/8 A5 G5} 3{F#5 G5 A5}
-Violin: 3{B5/8 A5 G5} 3{F#5 G5 A5}
-Violin2: D5/8 r C#5 r
-Viola: D4/8 r A4 r
-Cello: G3/8 r A3 r
-Contrabass: G3/8 r A3 r
-Harpsichord.R: R
-Harpsichord.L: G3/8 r A3 r
+Flautotraver: 3{(B5/8 A5) G5} 3{(F#5 G5) A5}
+Violinoprinc: 3{(B5/8 A5) G5} 3{(F#5 G5) A5}
+Violinodirip: D5/8 r C#5 r
+Violadiripie: D4/8 r A4 r
+Violoncello: G3/8 r A3 r
+Violone: G3/8 r A3 r
+Cembaloconce.L: G3/8 r A3 r
 
 bar 309
-Flute: D5/8. E5/16 C#5/8. D5/16
-Violin: D5/8. E5/16 C#5/8. D5/16
-Violin2: B4/8. B4/16 A4/8. A4/16
-Viola: F#4/8. G4/16 E4/8. F#4/16
-Cello: 3{B3/8 A3 G3} A3/8. A2/16
-Contrabass: 3{B3/8 A3 G3} A3/8. A2/16
-Harpsichord.R: R
-Harpsichord.L: 3{B3/8 A3 G3} A3/8. A2/16
+Flautotraver: D5/8. E5/16 C#5/8. D5/16
+Violinoprinc: D5/8. E5/16 C#5/8. D5/16
+Violinodirip: B4/8. B4/16 A4/8. A4/16
+Violadiripie: F#4/8. G4/16 E4/8. F#4/16
+Violoncello: 3{(B3/8 A3) G3} A3/8. A2/16
+Violone: 3{(B3/8 A3) G3} A3/8. A2/16
+Cembaloconce.L: 3{B3/8 A3 G3} A3/8. A2/16
 
-bar 310
-Flute: D5/2
-Violin: D5/2
-Violin2: A4/2
-Viola: F#4/2
-Cello: D3/2
-Contrabass: D3/2
-Harpsichord.R: R
-Harpsichord.L: D2/2
+bar 310 barline=final
+Flautotraver: D5/2!ferm
+Violinoprinc: D5/2!ferm
+Violinodirip: A4/2!ferm
+Violadiripie: F#4/2!ferm
+Violoncello: D3/2!ferm
+Violone: D3/2!ferm
+Cembaloconce.L: D0/2!ferm

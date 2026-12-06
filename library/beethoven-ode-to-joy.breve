@@ -1,0 +1,103 @@
+breve 0.3
+title "Ode to Joy (hymn setting)"
+composer "Ludwig van Beethoven"
+
+instrument P1 name="P1" clef=treble
+instrument P2 name="P2" clef=bass
+
+bar 1 key=G meter=4/4
+tempo: @1 tempo=100
+P1 v1: B4/4 B4 C5 D5
+P1 v2: G4/4 G4 A4 G4
+P2 v1: D4/4 D4 C4 B3
+P2 v2: G3/4 G3 G3 G3
+
+bar 2
+P1 v1: D5/4 C5 B4 A4
+P1 v2: G4/4. A4/8 G4/4 F#4
+P2 v1: E4/4. D4/8 D4/4 D4
+P2 v2: E3/4. F#3/8 G3/4 D3
+
+bar 3
+P1 v1: G4/4 G4 A4 B4
+P1 v2: D4/4 D4 F#4 G4
+P2 v1: B3/4 B3 D4 D4
+P2 v2: B3/4 B3 A3 G3
+
+bar 4 barline=double
+P1 v1: B4/4. A4/8 A4/2
+P1 v2: G4/4. F#4/8 F#4/2
+P2 v1: D4/4. D4/8 D4/2
+P2 v2: D3/4. D3/8 D3/2
+
+bar 5
+P1 v1: B4/4 B4 C5 D5
+P1 v2: G4/4 G4 A4 G4
+P2 v1: D4/4 D4 C4 B3
+P2 v2: G3/4 G3 G3 G3
+
+bar 6
+P1 v1: D5/4 C5 B4 A4
+P1 v2: G4/4. A4/8 G4/4 F#4
+P2 v1: E4/4. D4/8 D4/4 D4
+P2 v2: E3/4. F#3/8 G3/4 D3
+
+bar 7
+P1 v1: G4/4 G4 A4 B4
+P1 v2: D4/4 D4 F#4 G4
+P2 v1: B3/4 B3 D4 D4
+P2 v2: B3/4 B3 A3 G3
+
+bar 8 barline=double
+P1 v1: A4/4. G4/8 G4/2
+P1 v2: G4/4 F#4 D4/2
+P2 v1: D4/4 D4 B3/2
+P2 v2: D3/4 D3 G2/2
+
+bar 9
+P1 v1: A4/4 A4 B4 G4
+P1 v2: D4/4 D4 D4 D4
+P2 v1: F#3/4 F#3 G3 E3
+P2 v2: D3/4 D3 D3 D3
+
+bar 10
+P1 v1: A4/4 (B4/8 C5) B4/4 G4
+P1 v2: D4/4 D4 D4 D4
+P2 v1: F#3/4 (G3/8 A3) G3/4 E3
+P2 v2: D3/4 D3 D3 D3
+
+bar 11
+P1 v1: A4/4 (B4/8 C5) B4/4 A4
+P1 v2: D4/4 D4 F#4 F#4
+P2 v1: F#3/4 F#3 F#3 B3
+P2 v2: D3/4 D3 D#3 D#3
+
+bar 12 barline=double
+P1 v1: G4/4 A4 D4/2
+P1 v2: E4/4 C#4 D4/2
+P2 v1: B3/4 A3 (G3 F#3)
+P2 v2: E3/4 A2 D3/2
+
+bar 13
+P1 v1: B4/4 B4 C5 D5
+P1 v2: D4/4 G4 A4 A4
+P2 v1: G3/4 D4 F4 F4
+P2 v2: G3/4 G3 F3 F3
+
+bar 14
+P1 v1: D5/4 C5 B4 A4
+P1 v2: B4/4 (G4/8 A4) G4/4 E4
+P2 v1: G4/4. D4/8 D4/4 C4
+P2 v2: E3/4. F#3/8 G3/4 C3
+
+bar 15
+P1 v1: G4/4 G4 A4 B4
+P1 v2: E4/4 D4 F#4 G4
+P2 v1: G3/4 G3 C4 D4
+P2 v2: C3/4 B2 A2 G2
+
+bar 16 barline=final
+P1 v1: A4/4. G4/8 G4/2
+P1 v2: G4/4 F#4 G4/2
+P2 v1: D4/4 D4 B3/2
+P2 v2: D3/4 D3 G2/2

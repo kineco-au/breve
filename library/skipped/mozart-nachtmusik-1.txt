@@ -1,1 +1,15 @@
-skipped text, bar 1
+skipped \pitchedTrill's second pitch
+skipped \pitchedTrill's second pitch
+skipped \pitchedTrill's second pitch
+skipped \pitchedTrill's second pitch
+skipped \pitchedTrill's second pitch
+skipped \pitchedTrill's second pitch
+skipped \pitchedTrill's second pitch
+skipped \pitchedTrill's second pitch
+skipped \iftop (a music function)
+skipped tie to no note of the same pitch
+layout Scheme expression × 4
+layout \paper × 5
+layout \set midiInstrument × 4
+layout \override × 4
+layout \break × 16

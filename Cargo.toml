@@ -30,15 +30,18 @@ wasm-bindgen-test = "0.3.80"
 fmt = "cargo fmt --all"
 fmt-check = "cargo fmt --all --check"
 lint = "cargo clippy --workspace --all-targets -- -D warnings && cargo clippy -p breve-wasm --target wasm32-unknown-unknown -- -D warnings"
-test = "cargo test --workspace && cargo run-script test-wasm"
+test = "cargo run-script sweep && cargo test --workspace && cargo run-script test-wasm"
 test-wasm = "wasm-pack test --node crates/breve-wasm"
-test-lib = "cargo test -p breve"
-check = "cargo run-script fmt-check && cargo run-script lint"
+test-lib = "cargo run-script sweep && cargo test -p breve"
+check = "cargo run-script sweep && cargo run-script fmt-check && cargo run-script lint"
+sweep = "cargo sweep --maxsize ${SWEEP_MAX:-20GB} . >/dev/null"
 coverage = "cargo llvm-cov --workspace --jobs 2 --html --output-dir out/coverage && cargo llvm-cov report --summary-only"
 wasm = "wasm-pack build crates/breve-wasm --target web"
-build = "cargo build --workspace && cargo run-script wasm"
+build = "cargo run-script sweep && cargo build --workspace && cargo run-script wasm"
+lilypond-sample = "m=${MUTOPIA:-out/mutopia} && { [ -d $m/ftp ] || { git init -q $m && git -C $m fetch -q --depth 1 https://github.com/MutopiaProject/MutopiaProject 2144afd6f52d56c5b6995b8b589ef1268b3139f0 && git -C $m checkout -q FETCH_HEAD; }; } && BREVE_MUTOPIA=$m cargo test -p breve --test lilypond_read the_mutopia_sample -- --ignored --nocapture"
+lilypond-fixtures = "BREVE_BLESS=1 cargo test -p breve --test lilypond_read real_files_read_as_their_expected_breve"
 midi-read-fixtures = "BREVE_BLESS=1 cargo test -p breve --test midi_read real_files_read_as_their_expected_breve"
-library = "cargo build -q -p breve-cli && mkdir -p out/library library/skipped && for f in library/sources/*.mxl library/sources/*.mid; do n=$(basename ${f%.*}); case $f in *.mxl) from=mxl ;; *) from=midi ;; esac; ${CARGO_TARGET_DIR:-target}/debug/breve convert $f out/library/$n.breve --from $from --to breve --verbose 2> out/library/$n.err || { cat out/library/$n.err; exit 1; }; grep ': skipped \\|: layout ' out/library/$n.err | sed 's|^[^:]*: ||' > library/skipped/$n.txt; if [ -f library/sources/$n.header ]; then sed -e \"1r library/sources/$n.header\" -e '/^title /d' -e '/^composer /d' out/library/$n.breve > library/$n.breve; else cp out/library/$n.breve library/$n.breve; fi; echo $n: $(grep -c '^bar ' library/$n.breve) bars, $(wc -l < library/skipped/$n.txt) skipped; done"
+library = "cargo build -q -p breve-cli && mkdir -p out/library library/skipped && for f in library/sources/*.mxl library/sources/*.mid library/sources/*.ly library/sources/*/; do [ -e $f ] || continue; n=$(basename ${f%.*}); case $f in */) n=$(basename $f); f=$f$n.ly; from=lilypond ;; *.mxl) from=mxl ;; *.ly) from=lilypond ;; *) from=midi ;; esac; ${CARGO_TARGET_DIR:-target}/debug/breve convert $f out/library/$n.breve --from $from --to breve --verbose 2> out/library/$n.err || { cat out/library/$n.err; exit 1; }; grep ': skipped \\|: layout ' out/library/$n.err | sed 's|^[^:]*: ||' > library/skipped/$n.txt; if [ -f library/sources/$n.header ]; then sed -e \"1r library/sources/$n.header\" -e '/^title /d' -e '/^composer /d' out/library/$n.breve > library/$n.breve; else cp out/library/$n.breve library/$n.breve; fi; echo $n: $(grep -c '^bar ' library/$n.breve) bars, $(wc -l < library/skipped/$n.txt) skipped; done"
 midi-audio = "o=${OUT:-out/midi-audio} && mkdir -p $o && for f in ${IN:-tests/fixtures/midi/written}/*.mid; do n=$(basename $f .mid); fluidsynth -ni -q -r 44100 -F $o/$n.wav ${SOUNDFONT:-/usr/share/sounds/sf3/MuseScore_General.sf3} $f && sox $o/$n.wav -n remix - rate 6k spectrogram -x 1600 -y 513 -z 90 -t $n -o $o/$n.png || exit 1; done"
 midi-fixtures = "BREVE_BLESS=1 cargo test -p breve --test midi every_fixture_matches_its_golden_file"
 mei-fixtures = "BREVE_BLESS=1 cargo test -p breve --test mei every_spec_example_matches_its_golden_file"
@@ -49,7 +52,8 @@ musicxml-read-fixtures = "BREVE_BLESS=1 cargo test -p breve --test musicxml_read
 pdf-fixtures = "BREVE_PDF_OUT=out/pdf cargo test -p breve-render --test pdf review_pdfs && for f in out/pdf/*.pdf; do pdftoppm -png -r 60 -f 1 -l 1 $f ${f%.pdf} || exit 1; done"
 render-review = "mkdir -p out/render && for f in tests/fixtures/svg/*.svg; do rsvg-convert -b white -w 1400 $f -o out/render/$(basename $f .svg).png || exit 1; done"
 svg-fixtures = "BREVE_BLESS=1 cargo test -p breve-render --test render every_fixture_matches_its_snapshot"
-bump-version = '''test -n "$VERSION" || { echo "give VERSION, such as VERSION=0.1.1"; exit 2; } && sed -i "0,/^version = \".*\"/s//version = \"$VERSION\"/" Cargo.toml && cargo update --workspace --offline --quiet && grep -m 1 "^version = " Cargo.toml'''
+bump-version = '''test -n "$VERSION" || { echo "give VERSION, such as VERSION=0.1.1"; exit 2; } && sed -i "0,/^version = \".*\"/s//version = \"$VERSION\"/" Cargo.toml && sed -i "0,/^## \\([0-9.]*\\) — unreleased/s//## \\1 — $(date -u +%F)/" spec/CHANGELOG.md && cargo update --workspace --offline --quiet && grep -m 1 "^version = " Cargo.toml && grep -m 1 "^## " spec/CHANGELOG.md'''
+release-notes = '''awk -v tag="${TAG:-main}" '/^## .*unreleased/ { next } /^## / { if (v) exit; v = $2; print "Implements version " v " of the Breve language ([specification](https://github.com/kineco-au/breve/blob/" tag "/spec/SPEC.md)). Its changes from the version before:"; next } v { print }' spec/CHANGELOG.md'''
 cli-build = "cargo build --release --locked --quiet -p breve-cli -p breve-render"
 package = '''cargo build --release --locked -p breve-cli -p breve-render && t=${CARGO_TARGET_DIR:-target}/release && o=out/package && rm -rf $o && mkdir -p $o/breve/bin $o/breve/lib $o/breve/share/doc/verovio $o/breve/share/doc/breve && cp $t/breve $t/breve-render $o/breve/bin/ && cp ${VEROVIO_PREFIX:-/usr/local}/lib/libverovio.so $o/breve/lib/ && cp -r ${VEROVIO_PREFIX:-/usr/local}/share/verovio $o/breve/share/verovio && cp ${VEROVIO_PREFIX:-/usr/local}/share/doc/verovio/* $o/breve/share/doc/verovio/ && echo https://github.com/rism-digital/verovio > $o/breve/share/doc/verovio/SOURCE && cp LICENSE NOTICE $o/breve/share/doc/breve/ && cargo pkgid -p breve-cli | sed 's/.*[#@]//' > $o/breve/VERSION && a=breve-linux-$(uname -m | sed 's/aarch64/arm64/').tar.gz && tar -czf $o/$a -C $o/breve . && cd $o && sha256sum $a > SHA256SUMS && echo $o/$a'''
 spec-fixtures = '''mkdir -p tests/fixtures/spec && rm -f tests/fixtures/spec/*.breve && awk '/^## [0-9]+\./ { sec = sprintf("%02d", $2 + 0); n[sec] = 0 } /^```breve$/ { inb = 1; n[sec]++; f = sprintf("tests/fixtures/spec/section-%s-%d.breve", sec, n[sec]); next } /^```$/ && inb { inb = 0; close(f); next } inb { print > f }' spec/SPEC.md'''

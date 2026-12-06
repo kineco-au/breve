@@ -13,6 +13,8 @@ each.
 | `render/` | One Breve document per construct group of sections 4–15, for rendering tests |
 | `svg/` | The SVG pages Verovio draws for each `render/` and `spec/` file, `{name}-{page}.svg`. Rewritten by `cargo run-script svg-fixtures` and reviewed |
 | `canonical/` | The canonical form (`SPEC.md` section 21) of each `spec/` file, under the same name, written by hand |
+| `lilypond/` | What each LilyPond piece of `library/sources/` reads as, its skipped list as `% skipped:` lines at the top. Rewritten by `cargo run-script lilypond-fixtures` and reviewed |
+| `lilypond-sample.txt` | The 200 Mutopia pieces `cargo run-script lilypond-sample` reads (story 115), with the Mutopia commit they are at |
 
 Every `spec/` fixture matches the grammar (appendix A of `SPEC.md`) and is a
 self-contained document or fragment. When a spec example changes, regenerate

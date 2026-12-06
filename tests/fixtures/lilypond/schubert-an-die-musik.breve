@@ -1,0 +1,174 @@
+% skipped: text outside music
+% skipped: \paper
+% skipped: \PDFSimple (a music function)
+% skipped: \override
+% skipped: \set autoBeaming
+% skipped: \set autoBeaming
+% skipped: \override
+% skipped: \override
+% skipped: \set crescendoText
+% skipped: \set crescendoSpanner
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \set autoBeaming
+breve 0.3
+title "An die Musik"
+composer "Franz Schubert (1797-1828) D 547 (Op. 88 N° 4, 1817)"
+
+instrument Voice name="Voice" clef=treble
+instrument Piano name="Piano" staves=R,L clef=treble,bass
+
+movement 1
+
+bar 1 key=D meter=2/2
+Voice: ^"Mäßig." R
+Piano.R: [A3 D4 F#4]/8 [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4]
+Piano.L: <p> r/4 (A2 D3) D3!stacc
+
+bar 2
+Voice: R
+Piano.R: [A3 D4 A4]/8!acc [A3 D4 A4] [A3 D4 A4] [A3 D4 A4] [A3 C#4 G4] [A3 C#4 G4] [G3 A3 C#4 E4] [G3 A3 C#4 E4]
+Piano.L: F#2/2 A2/4!stacc A1!stacc
+
+bar 3 repeat=start
+Voice: r/4 A4 D5 D5
+Voice lyrics: Du hol- de
+Voice lyrics 2: Oft hat ein
+Piano.R: [F#3 A3 D4]/8 [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4]
+Piano.L: <pp> D2/4 r r/2
+
+bar 4
+Voice: F#4/2. B4/4
+Voice lyrics: Kunst, in
+Voice lyrics 2: Seuf- zer,
+Piano.R: [A3 D4 F#4]/8 [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [F#3 D4 F#4] [F#3 D4 F#4] [B3 D4 F#4] [B3 D4 F#4]
+Piano.L: r/4 (F#2 B2) G#2!stacc
+
+bar 5
+Voice: {B4/8} D4/4. D4/8 (F#4 E4) (D4 E4)
+Voice lyrics: wie- viel grau- _ en _
+Voice lyrics 2: dei- ner Harf _ ent- _
+Piano.R: r/8 [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] r [A3 C#4 G4] [A3 C#4 G4] [A3 C#4 G4]
+Piano.L: A2/4 r A2 r
+
+bar 6
+Voice: F#4/4 D4 r/2
+Voice lyrics: Stun- den,
+Voice lyrics 2: flos- sen,
+Piano.R: r/8 [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4]
+Piano.L: D3/4!stacc (A2 D3) D3!stacc
+
+bar 7
+Voice: r/4 A4 B4 B4
+Voice lyrics: Wo mich des
+Voice lyrics 2: Ein sü- ßer,
+Piano.R: [A3 D4 A4]/8 [A3 D4 A4] [A3 D4 A4] [A3 D4 A4] [B3 D4 B4] [B3 D4 B4] [B3 D4 B4] [B3 D4 B4]
+Piano.L: (F#2/2 G2)
+
+bar 8
+Voice: C#4/4. C#4/8 D4/4. D4/8
+Voice lyrics: Le- bens wil- der
+Voice lyrics 2: hei- li- ger Ak-
+Piano.R: <clef=bass> r/8 [E3 G3 C#4] [E3 G3 C#4] [E3 G3 C#4] r [D3 F#3 D4] [D3 F#3 D4] [D3 F#3 D4]
+Piano.L: (A2/4 A#2 B2/2)
+
+bar 9
+Voice: (F#4/8 E4) (D4 E4) F#4/2
+Voice lyrics: Kreis _ um- _ strickt,
+Voice lyrics 2: kord _ von _ dir
+Piano.R: <clef=treble> r/8 [G3 A3 E4] [G3 A3 E4] [G3 A3 E4] r [F#3 A3 F#4] [F#3 A3 F#4] [F#3 A3 F#4]
+Piano.L: (C#3/2 D3)
+
+bar 10
+Voice: R
+Piano.R: [A3 C#4 E4]/8 [A3 C#4 E4] [A3 C#4 A4] [A3 C#4 A4] [B3 D4 A4] [B3 D4 A4] [C#4 E4 A4] [C#4 E4 A4]
+Piano.L: (A2/4 A3 G#3 G3)
+
+bar 11
+Voice: r/4 D5 E5/4. G4/8
+Voice lyrics: Hast du mein
+Voice lyrics 2: Den Him- mel
+Piano.R: [D4 F#4 A4]/8 [D4 F#4 A4] [D4 F#4 A4] [D4 F#4 A4] [E4 G4 A4] [E4 G4 A4] [E4 G4 A4] [E4 G4 A4]
+Piano.L: (F#3/4 D3 C#3 A2)
+
+bar 12
+Voice: (F#4/4 A4/2) (B4/8 C#5)
+Voice lyrics: Herz _ zu _
+Voice lyrics 2: beß- _ rer _
+Piano.R: [D4 F#4 A4]/8 [D4 F#4 A4] [C#4 E4 A4] [C#4 E4 A4] [B3 D4 A4] [B3 D4 A4] [C#4 E4 A4] [C#4 E4 A4]
+Piano.L: (D3/4 A2/8 A3 G#3/4 G3)
+
+bar 13
+Voice: D5/4. F#5/8 (E5 C#5) (A4 G4)
+Voice lyrics: war- mer Lieb _ ent- _
+Voice lyrics 2: Zei- ten mir _ er- _
+Piano.R: [D4 F#4 A4]/8 [D4 F#4 A4] [D4 F#4 A4] [D4 F#4 A4] [E4 G4 A4] [E4 G4 A4] [E4 G4 A4] [E4 G4 A4]
+Piano.L: (F#3/4 D3 C#3/4. A2/8)
+
+bar 14
+Voice: {G4/8} F#4/4 F#4 r A4
+Voice lyrics: zun- den, Hast
+Voice lyrics 2: schlos- sen, Du
+Piano.R: r/8 [A3 D4 F#4] [A3 D4 F#4] [A3 D4 F#4] [A3 C#4 G4] [A3 C#4 G4] [C4 D4 A4] [C4 D4 A4]
+Piano.L: (D3/2 E3/4 F#3)
+
+bar 15
+Voice: B4/4. B4/8 B4/4 (C#5/8 D5)
+Voice lyrics: mich in ei- ne _
+Voice lyrics 2: hol- de Kunst, ich _
+Piano.R: r/8 [B3 D4 B4] [B3 D4 B4] [B3 D4 B4] r [D4 F4 B4] [D4 F4 B4] [D4 F4 B4]
+Piano.L: cresc( (G3/2 cresc) G#3)
+
+bar 16
+Voice: D5/4. D5/8 F#5/4. E5/8
+Voice lyrics: beß- re Welt ent-
+Voice lyrics 2: dan- ke dir da-
+Piano.R: r/8 [D4 F#4 A4] [D4 F#4 A4] [D4 F#4 A4] r [E4 F#4 C#5] [E4 F#4 C#5] [E4 G4 C#5]
+Piano.L: (A3/2 A#3)
+Piano.L dyn: @1.25 cresc( @1.75 cresc) @2.25 dim( @2.75 dim)
+
+bar 17
+Voice: {E5/4} D5/2 r/8 B4 C#5 D5
+Voice lyrics: rückt, in ei- ne
+Voice lyrics 2: für, Du hol- de
+Piano.R: r/8 [D4 F#4 D5] [D4 F#4 D5] [D4 F#4 D5] r [D4 F4 B4] [D4 F4 B4] [D4 F4 B4]
+Piano.L: (B3/2 G#3)
+Piano.L dyn: @2.25 <p>
+
+bar 18
+Voice: (D5/4 F#4/8) F#4 (A4/4 C#4/8) C#4
+Voice lyrics: beß- _ re Welt _ ent-
+Voice lyrics 2: Kunst, _ ich dan- _ ke
+Piano.R: r/8 [D4 F#4 A4] [D4 F#4 A4] [D4 F#4 A4] r [G3 A3 C#4] [G3 A3 C#4] [G3 A3 C#4]
+Piano.L: (A3/2 A2)
+
+bar 19
+Voice: D4/2 r
+Voice lyrics: rückt.
+Voice lyrics 2: dir!
+Piano.R: [F#3 A3 D4]/8 [D4 F#4 D5] [D4 F#4 D5] [D4 F#4 D5] [D4 F#4 D5] [D4 F#4 D5] [E4 G4 C#5] [F#4 A4 D5]
+Piano.L: cresc( D3/4 r r/2 cresc)
+
+bar 20
+Voice: R
+Piano.R v1: ^([A4 C#5]/8!acc [G4 B4]) [D4 G4 B4]!stacc [D4 G4 B4]!stacc [D4 G4 B4] [B3 G4 B4] [D4 G4 B4] [E4 G4 B4]
+Piano.R v2: D4/4 s s/2
+Piano.L: <fp> [G1 G2]/2 r/8 G2!stacc B2!stacc C#3!stacc
+
+bar 21
+Voice: R
+Piano.R: ([G4 B4]/8 [A3 F#4 A4]) [A3 F#4 A4]!stacc [A3 F#4 A4]!stacc [A3 F#4 A4] [A3 F#4 A4] [C#4 F#4 A4] [D4 F#4 A4]
+Piano.L: <fp> [D2 D3]/2 r/8 D3!stacc E3!stacc F#3!stacc
+
+bar 22 repeat=end
+Voice: R
+Piano.R v1: ^([D#4 F#4 A4]/8!acc [E4 G4]) [B3 E4 G4]!stacc [B3 E4 G4]!stacc _([C#4 E4 G4]!acc [G3 A3 C#4 E4]) [G3 A3 C#4 E4]!stacc [G3 A3 C#4 E4]!stacc
+Piano.R v2: B3/4 s s/2
+Piano.L: [G2 G3]/2 A2
+
+bar 23 barline=final
+Voice: R
+Piano.R: ([G3 A3 C#4 E4]/8!acc [F#3 A3 D4]) [F#3 A3 D4]!stacc [F#3 A3 D4]!stacc [F#3 A3 D4]/4 r
+Piano.L: [D2 D3]/2. r/4

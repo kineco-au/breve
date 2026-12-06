@@ -12,6 +12,9 @@ services:
       - cargo-target:/cargo-target
     environment:
       CARGO_TARGET_DIR: /cargo-target
+      # Incremental builds' session directories are never trimmed, and grew
+      # the target volume by many gigabytes.
+      CARGO_INCREMENTAL: "0"
 
   # This checkout's command line (story 104): builds breve and breve-render
   # (cli-build), then runs breve with the arguments given.
@@ -27,6 +30,7 @@ services:
       - cargo-target:/cargo-target
     environment:
       CARGO_TARGET_DIR: /cargo-target
+      CARGO_INCREMENTAL: "0"
       PATH: /cargo-target/release:/usr/local/cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
       # breve serve listens on every address in the container; the port is
       # published to the host's 127.0.0.1 only.

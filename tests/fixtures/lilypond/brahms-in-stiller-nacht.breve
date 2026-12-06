@@ -1,0 +1,156 @@
+% skipped: Scheme expression
+% skipped: \set midiInstrument
+% skipped: \autoBeamOff
+% skipped: \dynamicUp
+% skipped: \revert
+% skipped: \autoBeamOff
+% skipped: \dynamicDown
+% skipped: \set midiInstrument
+% skipped: \autoBeamOff
+% skipped: \dynamicUp
+% skipped: \autoBeamOff
+% skipped: \dynamicDown
+% skipped: slur across voices or on grace notes, bar 3, P2
+breve 0.3
+title "In stiller Nacht"
+composer "Johannes Brahms (1833–1897), 1860"
+
+instrument P1 name="P1" clef=treble
+instrument P2 name="P2" clef=bass
+group P1 P2
+
+bar 0 key=Eb meter=3/2 len=1/2
+P1 v1: cresc( <p> ^"Etwas langsam" G4/2 cresc)
+P1 v1 lyrics: In
+P1 v1 lyrics 2: Der
+P1 v2: Eb4/2
+P2 v1: Bb3/2
+P2 v2: cresc( <p> Eb3/2 cresc)
+
+bar 1
+P1 v1: dim( F4/4. dim) G4/8 G4/2 cresc( G4 cresc)
+P1 v1 lyrics: stil- ler Nacht, zur
+P1 v1 lyrics 2: schö- ne Mond will
+P1 v2: Eb4/4. Eb4/8 Eb4/2 Eb4
+P2 v1: Cb4/4. Bb3/8 Bb3/2 Bb3
+P2 v2: dim( Ab2/4. dim) Eb3/8 Eb3/2 cresc( Eb3 cresc)
+
+bar 2
+P1 v1: dim( F4/4. dim) G4/8 G4/2 <pp> G4
+P1 v1 lyrics: er- sten Wacht, ein
+P1 v1 lyrics 2: un- ter- gahn, für
+P1 v2: Eb4/4. Eb4/8 Eb4/2 Eb4
+P2 v1: Cb4/4. Bb3/8 Bb3/2 Eb4
+P2 v2: dim( Ab2/4. dim) Eb3/8 Eb3/2 <pp> r
+
+bar 3
+P1 v1: (G4/4!stacc Ab4!stacc) (Bb4/2!stacc Ab4!stacc)
+P1 v1 lyrics: Stimm be- gunnt zu
+P1 v1 lyrics 2: Leid nicht mehr mag
+P1 v2: Eb4/4 Eb4 Eb4/2 F4
+P2 v1: (Eb4/4!stacc Cn4!stacc) (G3/2!stacc C4!stacc)
+P2 v2: r/2 r <pp> Ab3!stacc
+
+bar 4
+P1 v1: (G4/2!stacc F4!stacc) cresc( <p> F4 cresc)
+P1 v1 lyrics: kla- gen, der
+P1 v1 lyrics 2: schei- nen, die
+P1 v2: Eb4/2 D4 D4
+P2 v1: Bb3/2!stacc Bb3!stacc Ab3
+P2 v2: Bb3/2!stacc Bb3!stacc cresc( <p> [Bb2 Bb3] cresc)
+
+bar 5
+P1 v1: dim( E4/4. dim) F4/8 F4/2 cresc( F4 cresc)
+P1 v1 lyrics: nächt- ge Wind hat
+P1 v1 lyrics 2: Ster- ne lan ihr
+P1 v2: C#4/4. D4/8 D4/2 D4
+P2 v1: G3/4. Ab3/8 Ab3/2 Ab3
+P2 v2: dim( [Bb2 Bb3]/4. dim) [Bb2 Bb3]/8 [Bb2 Bb3]/2 cresc( [Bb2 Bb3] cresc)
+
+bar 6
+P1 v1: dim( E4/4. dim) F4/8 F4/2 <pp> F4
+P1 v1 lyrics: süß und lind zu
+P1 v1 lyrics 2: Glit- zen stahn, mit
+P1 v2: C#4/4. D4/8 D4/2 D4
+P2 v1: G3/4. Ab3/8 Ab3/2 Ab3
+P2 v2: dim( [Bb2 Bb3]/4. dim) [Bb2 Bb3]/8 [Bb2 Bb3]/2 <pp> Bb3
+
+bar 7
+P1 v1: (F4/4!stacc G4!stacc) (Ab4/2!stacc G4!stacc)
+P1 v1 lyrics: mir den Klang ge-
+P1 v1 lyrics 2: mir sie wol- len
+P1 v2: D4/4 D4 D4/2 Eb4
+P2 v1: Ab3/4 G3 F3/2 G3
+P2 v2: (Bb3/4!stacc Bb3!stacc) (Bb3/2!stacc Bb3!stacc)
+
+bar 8
+P1 v1: (F4/2!stacc Eb4!stacc) cresc( Bb4 cresc)
+P1 v1 lyrics: tra- gen; von
+P1 v1 lyrics 2: wei- nen. Kein
+P1 v2: D4/2 Eb4 G4
+P2 v1: Ab3/2 G3 Eb4
+P2 v2: ([Bb2 Bb3]/2!stacc Eb3!stacc) cresc( Eb4 cresc)
+
+bar 9
+P1 v1: dim( C5/4. dim) Bb4/8 Bb4/2 cresc( Bb4 cresc)
+P1 v1 lyrics: her- bem Leid und
+P1 v1 lyrics 2: Vo- gel- sang, noch
+P1 v2: A4/4. G4/8 G4/2 G4
+P2 v1: F#4/4. G4/8 G4/2 Eb4
+P2 v2: dim( D4/4. dim) Eb4/8 Eb4/2 cresc( Eb4 cresc)
+
+bar 10
+P1 v1: dim( C5/4. dim) Bb4/8 Bb4/2 cresc( Bb4 cresc)
+P1 v1 lyrics: Trau- rig- keit ist
+P1 v1 lyrics 2: Freu- den- klang man
+P1 v2: A4/4. G4/8 G4/2 Bb4
+P2 v1: F#4/4. G4/8 G4/2 G4
+P2 v2: dim( D4/4. dim) Eb4/8 Eb4/2 cresc( Eb4 cresc)
+
+bar 11
+P1 v1: <f> F5/2. dim( D5/4 Bb4 dim) Ab4
+P1 v1 lyrics: mir das Herz zer-
+P1 v1 lyrics 2: hö- ret in den
+P1 v2: Bb4/2. Ab4/4 G4 F4
+P2 v1: Ab4/2. Fn4/4 Eb4 F4
+P2 v2: <f> D4/2. dim( Bb3/4 C4 dim) D4
+
+bar 12
+P1 v1: Ab4/2 G4 r/4 <p> G4
+P1 v1 lyrics: flos- sen, die
+P1 v1 lyrics 2: Lüf- ten, die
+P1 v2: F4/2 Eb4 s/4 Eb4
+P2 v1: D4/2 Eb4 r/4 Eb4
+P2 v2: B3/2 C4 s/4 <p> C4
+
+bar 13
+P1 v1: F4/4. Ab4/8 C5/2 r/4 D4
+P1 v1 lyrics: Blü- me- lein, mit
+P1 v1 lyrics 2: wil- den Tier traurn
+P1 v2: [Eb4 F4]/4. [Eb4 F4]/8 [Eb4 F4]/2 s/4 [D4 F4]
+P2 v1: C4/4. C4/8 C4/2 r/4 D4
+P2 v2: Ab3/4. Ab3/8 Ab3/2 s/4 Bb3
+
+bar 14
+P1 v1: Eb4/4. G4/8 Bb4/2 r/4 cresc( D4
+P1 v1 lyrics: Trä- nen rein hab
+P1 v1 lyrics 2: auch mit mir in
+P1 v2: [D4 Eb4]/4. [D4 Eb4]/8 [D4 Eb4]/2 s/4 D4
+P2 v1: C4/4. C4/8 C4/2 r/4 D4
+P2 v2: G3/4. G3/8 G3/2 s/4 cresc( G3
+
+bar 15
+P1 v1: C4/4 cresc) Ab4 dim( (G4/2!stacc dim) F4!stacc
+P1 v1 lyrics: ich sie all be-
+P1 v1 lyrics 2: Stei- nen und in
+P1 v2: C4/4 F4 Eb4/2 D4
+P2 v1: Ab3/4 C4 (Bb3/2!stacc Ab3!stacc
+P2 v2: Ab3/4 cresc) F3 dim( Bb3/2!stacc dim) [Bb2 Bb3]!stacc
+
+bar 16 len=1 barline=final
+P1 v1: F4/2!stacc Eb4!stacc)
+P1 v1 lyrics: gos- sen.
+P1 v1 lyrics 2: Klüf- ten.
+P1 v2: D4/2 Eb4
+P2 v1: Ab3/2!stacc G3!stacc)
+P2 v2: [Bb2 Bb3]/2!stacc Eb3!stacc

@@ -56,6 +56,8 @@ gh release view "v$current" 2>/dev/null
 
 Show:
 - the version, `v$version`;
+- the language version it implements, and whether this release releases it
+  (the newest heading of `spec/CHANGELOG.md` reads `unreleased`);
 - the commits since the last release
   (`git log --oneline $(git describe --tags --abbrev=0)..HEAD`).
 
@@ -66,15 +68,16 @@ release that people can download.
 
 ```sh
 docker compose run --rm -e VERSION="$version" dev cargo run-script bump-version
-git status --porcelain                   # only Cargo.toml and Cargo.lock
+git status --porcelain                   # Cargo.toml, Cargo.lock, and spec/CHANGELOG.md if a language version is released
 git commit -am "Release v$version"
 git push origin main
 ```
 
 `bump-version` sets `version` in `[workspace.package]` and refreshes the
 workspace's entries in `Cargo.lock`, which the release's `--locked` builds
-need. If anything other than those two files changed, stop and show the
-diff.
+need. When the newest heading of `spec/CHANGELOG.md` is `unreleased`, it
+dates it: this release releases that language version (story 118). If
+anything other than those three files changed, stop and show the diff.
 
 ## 5. Wait for CI on the bump commit
 
@@ -127,6 +130,7 @@ To verify a release again, or one made before `verify` existed:
 Give the user:
 - the release's URL;
 - its assets: one archive per platform, `SHA256SUMS` and `install.sh`;
+- the language version its notes open with;
 - the install command, from the root `README.md`'s Install section.
 
 **On failure:**

@@ -1,0 +1,274 @@
+% skipped: Scheme expression #(set-accidental-style 'modern-c…
+% skipped: \set midiInstrument
+% skipped: Scheme expression #(set-accidental-style 'modern-c…
+% skipped: \set midiInstrument
+% skipped: Scheme expression #(set-accidental-style 'modern-c…
+% skipped: G_8 clef, read without its octave
+% skipped: \set midiInstrument
+% skipped: Scheme expression #(set-accidental-style 'modern-c…
+% skipped: G_8 clef, read without its octave
+% skipped: \set midiInstrument
+% skipped: Scheme expression #(set-accidental-style 'modern-c…
+% skipped: \set midiInstrument
+breve 0.3
+title "O nata lux de lumine"
+composer "Thomas Tallis"
+
+instrument P1 name="P1" clef=treble
+instrument P2 name="P2" clef=treble
+instrument P3 name="P3" clef=treble
+instrument P4 name="P4" clef=treble
+instrument P5 name="P5" clef=bass
+group P1 P2 P3 P4 P5
+
+bar 0 key=Gm meter=3/2 len=3/4
+P1: ^"Superius" D5/4 Eb5 C5
+P1 lyrics: O "na-" ta
+P2: ^"Discantus" G4/4 G4 G4
+P2 lyrics: O "na-" ta
+P3: ^"Contratenor" Bb3/4 C4 G3
+P3 lyrics: O "na-" ta
+P4: ^"Tenor" G3/4 G3 C3
+P4 lyrics: O "na-" ta
+P5: ^"Bassus" G3/4 C3 Eb3
+P5 lyrics: O "na-" ta
+
+bar 1
+P1: D5/2. A4/4 Bb4 G4
+P1 lyrics: lux de "lu-" "mi-"
+P2: (F4/4. Eb4/8 D4/4) D4 D4 D4
+P2 lyrics: lux _ _ de "lu-" "mi-"
+P3: (A3/4. G3/8 F3/4) F3 D3 D4
+P3 lyrics: lux _ _ de "lu-" "mi-"
+P4: (F3/4. G3/8 A3/4) A3 G3 G3
+P4 lyrics: lux _ _ de "lu-" "mi-"
+P5: D3/2. D3/4 G2 Bb2
+P5 lyrics: lux de "lu-" "mi-"
+
+bar 2
+P1: A4/2 E5/4 F5 D5 E5~
+P1 lyrics: ne, "Je-" su "re-" "demp-"
+P2: (E4/4. D4/8 C#4/4) C5 Bb4 Bb4
+P2 lyrics: ne, _ _ "Je-" su "re-"
+P3: (C#4/4. Bb3/8 A3/2) F4/4 G4
+P3 lyrics: ne, _ _ "Je-" su
+P4: E3/2 r/4 C4 D4 Bb3
+P4 lyrics: ne, "Je-" su "re-"
+P5: A2/2. A3/4 Bb3 G3
+P5 lyrics: ne, "Je-" su "re-"
+
+bar 3
+P1: E5/4 C5 D5 (Bb4 A4/2)
+P1 lyrics: tor "sae-" "cu-" _
+P2: A4/2 A4/4 G4/2 F4/4
+P2 lyrics: "demp-" tor "sae-" "cu-"
+P3: E4/4 F4/2 Bb3/4 D4 D4
+P3 lyrics: "re-" "demp-" tor "sae-" "cu-"
+P4: C4/2 A3/4 D4/4. (C4/8 A3/4)
+P4 lyrics: "demp-" tor "sae-" "cu-" _
+P5: A3/2 F3/4 G3 D3/2
+P5 lyrics: "demp-" tor "sae-" "cu-"
+
+bar 4
+P1: G4/2 r/4 D5 C5 A4
+P1 lyrics: li, "Di-" "gna-" re
+P2: G4/2 r/4 D4 E4 F4
+P2 lyrics: li, "Di-" "gna-" re
+P3: D4/2 r/4 Bb3 A3 A3
+P3 lyrics: li, "Di-" "gna-" re
+P4: B3/2 r/4 G3 G3 F3
+P4 lyrics: li, "Di-" "gna-" re
+P5: G2/2 r/4 Bb2 C3 D3
+P5 lyrics: li, "Di-" "gna-" re
+
+bar 5
+P1: Bb4/2. Bb4/4 A4 A4
+P1 lyrics: "cle-" mens "sup-" "pli-"
+P2: G4/2. D4/4 F4 F4
+P2 lyrics: "cle-" mens "sup-" "pli-"
+P3: G3/2. Bb3/4 C4 D4
+P3 lyrics: "cle-" mens "sup-" "pli-"
+P4: D3/2 G3 A3/4 F3
+P4 lyrics: "cle-" mens "sup-" "pli-"
+P5: G2/2 G2/4 (G3 F3) D3
+P5 lyrics: "cle-" mens "sup-" _ "pli-"
+
+bar 6
+P1: (G4/4. F4/8 G4) (A4 Bb4/4) C5 C5
+P1 lyrics: cum _ _ "Lau-" _ des "pre-"
+P2: Eb4/2. Bb3/4 Eb4 Eb4
+P2 lyrics: cum "Lau-" des "pre-"
+P3: (G3/4. A3/8 Bb3/4) Bb3 Bb3 A3
+P3 lyrics: cum _ _ "Lau-" des "pre-"
+P4: (Bb3/4. A3/8 G3/4) F3 Eb3 C3
+P4 lyrics: cum _ _ "Lau-" des "pre-"
+P5: Eb3/2. D3/4 C3 C3
+P5 lyrics: cum "Lau-" des "pre-"
+
+bar 7
+P1: D5/2. Bb4/4 C5 C5
+P1 lyrics: ces que "su-" "me-"
+P2: (D4/4. Eb4/8 F4/4) G4 G4 C4
+P2 lyrics: ces _ _ que "su-" "me-"
+P3: Bb3/2. Bb3/4 Eb4 Eb4
+P3 lyrics: ces que "su-" "me-"
+P4: F3/2 F3/4 Bb3/2 A3/4
+P4 lyrics: ces que "su-" "me-"
+P5: (Bb2/4. C3/8 D3/4) Eb3 C3 C3
+P5 lyrics: ces _ _ que "su-" "me-"
+
+bar 8
+P1: D5/2 r/4 F5 Eb5 C5
+P1 lyrics: re. Qui "car-" ne
+P2: F4/2 r/4 F4 G4 A4
+P2 lyrics: re. Qui "car-" ne
+P3: D4/2 r/4 D4 C4 C4
+P3 lyrics: re. Qui "car-" ne
+P4: Bb3/2 r/4 Bb3 Bb3 A3
+P4 lyrics: re. Qui "car-" ne
+P5: Bb2/2 r/4 D3 Eb3 F3
+P5 lyrics: re. Qui "car-" ne
+
+bar 9
+P1: D5/2. D5/4 C5 A4
+P1 lyrics: "quon-" dam "con-" "te-"
+P2: Bb4/2. F4/4 A4 A4
+P2 lyrics: "quon-" dam "con-" "te-"
+P3: Bb3/4. (C4/8 D4/4.) (Eb4/8 F4/4) F4
+P3 lyrics: "quon-" dam _ "con-" _ "te-"
+P4: F3/2 Bb3 C4/4 D4
+P4 lyrics: "quon-" dam "con-" "te-"
+P5: Bb2/2 Bb2/4 (Bb3 A3) F3
+P5 lyrics: "quon-" dam "con-" _ "te-"
+
+bar 10
+P1: Bb4/2. A4/4 G4 E4
+P1 lyrics: gi "Di-" "gna-" tus
+P2: G4/2. D4/4 E4 E4
+P2 lyrics: gi "Di-" "gna-" tus
+P3: D4/2. A3/4 B3 C#4
+P3 lyrics: gi "Di-" "gna-" tus
+P4: (Bb3/4. A3/8 Bb3) (C4 D4/4) G3 G3
+P4 lyrics: gi _ _ "Di-" _ "gna-" tus
+P5: G3/2. F3/4 E3 E3
+P5 lyrics: gi "Di-" "gna-" tus
+
+bar 11
+P1: A4/2. D5/4 D5 C#5
+P1 lyrics: es pro "per-" "di-"
+P2: (F4/4. E4/8 F4) (G4 A4/4) G4 E4
+P2 lyrics: es _ _ pro _ "per-" "di-"
+P3: D4/2. D4/4 E4 E4
+P3 lyrics: es pro "per-" "di-"
+P4: A3/2. A3/4 Bb3 C4
+P4 lyrics: es pro "per-" "di-"
+P5: D3/2. F3/4 G3 A3
+P5 lyrics: es pro "per-" "di-"
+
+bar 12
+P1: D5/2 r/4 A4 A4 G4
+P1 lyrics: tis. Nos "mem-" bra
+P2: F#4/2 r/4 F4 F4 D4
+P2 lyrics: tis. Nos "mem-" bra
+P3: D4/2 r/4 D4 D4 D4
+P3 lyrics: tis. Nos "mem-" bra
+P4: A3/2 r/4 A3 A3 Bb3
+P4 lyrics: tis. Nos "mem-" bra
+P5: D3/2 r/4 D3 F3 G3
+P5 lyrics: tis. Nos "mem-" bra
+
+bar 13
+P1: A4/2. A4/4 A4 G4
+P1 lyrics: "con-" fer "ef-" "fi-"
+P2: F4/2. F4/4 F4 D4
+P2 lyrics: "con-" fer "ef-" "fi-"
+P3: D4/2. D4/4 D4 D4
+P3 lyrics: "con-" fer "ef-" "fi-"
+P4: A3/2. A3/4 A3 Bb3
+P4 lyrics: "con-" fer "ef-" "fi-"
+P5: D3/2. D3/4 F3 G3
+P5 lyrics: "con-" fer "ef-" "fi-"
+
+bar 14
+P1: A4/2. D5/4 A4 Bb4
+P1 lyrics: ci, "Tu-" i "be-"
+P2: F4/2. F4/4 F4 D4
+P2 lyrics: ci, "Tu-" i "be-"
+P3: D4/2. D4/4 D4 Bb3
+P3 lyrics: ci, "Tu-" i "be-"
+P4: A3/2. A3/4 A3 G3
+P4 lyrics: ci, "Tu-" i "be-"
+P5: D3/2. D3/4 D3 G3
+P5 lyrics: ci, "Tu-" i "be-"
+
+bar 15
+P1: A4/2 G4/4 G4/2 F#4/4
+P1 lyrics: "a-" ti "cor-" "po-"
+P2: F4/2 Eb4 D4/4 D4
+P2 lyrics: "a-" ti "cor-" "po-"
+P3: D4/4. (C4/8 Bb3/4) (C4 A3) A3
+P3 lyrics: "a-" ti _ "cor-" _ "po-"
+P4: F3/2 G3/4 (Eb3 F3/4.) Eb3/8
+P4 lyrics: "a-" ti "cor-" _ "po-"
+P5: D3/2 Eb3/4 (C3 D3) D3
+P5 lyrics: "a-" ti "cor-" _ "po-"
+
+bar 16
+P1: G4/2. A4/4 A4 G4
+P1 lyrics: ris. Nos "mem-" bra
+P2: B3/2. F4/4 F4 D4
+P2 lyrics: ris. Nos "mem-" bra
+P3: G3/2. D4/4 D4 D4
+P3 lyrics: ris. Nos "mem-" bra
+P4: D3/2. A3/4 A3 Bb3
+P4 lyrics: ris. Nos "mem-" bra
+P5: G2/2. D3/4 F3 G3
+P5 lyrics: ris. Nos "mem-" bra
+
+bar 17
+P1: A4/2. A4/4 A4 G4
+P1 lyrics: "con-" fer "ef-" "fi-"
+P2: F4/2. F4/4 F4 D4
+P2 lyrics: "con-" fer "ef-" "fi-"
+P3: D4/2. D4/4 D4 D4
+P3 lyrics: "con-" fer "ef-" "fi-"
+P4: A3/2. A3/4 A3 Bb3
+P4 lyrics: "con-" fer "ef-" "fi-"
+P5: D3/2. D3/4 F3 G3
+P5 lyrics: "con-" fer "ef-" "fi-"
+
+bar 18
+P1: A4/2. D5/4 A4 Bb4
+P1 lyrics: ci, "Tu-" i "be-"
+P2: F4/2. F4/4 F4 D4
+P2 lyrics: ci, "Tu-" i "be-"
+P3: D4/2. D4/4 D4 Bb3
+P3 lyrics: ci, "Tu-" i "be-"
+P4: A3/2. A3/4 A3 G3
+P4 lyrics: ci, "Tu-" i "be-"
+P5: D3/2. D3/4 D3 G3
+P5 lyrics: ci, "Tu-" i "be-"
+
+bar 19
+P1: A4/2 G4/4 G4/2 F#4/4
+P1 lyrics: "a-" ti "cor-" "po-"
+P2: F4/2 Eb4 D4/4 D4
+P2 lyrics: "a-" ti "cor-" "po-"
+P3: D4/4. (C4/8 Bb3/4) (C4 A3) A3
+P3 lyrics: "a-" ti _ "cor-" _ "po-"
+P4: F3/2 G3/4 (Eb3 F3/4.) Eb3/8
+P4 lyrics: "a-" ti "cor-" _ "po-"
+P5: D3/2 Eb3/4 (C3 D3) D3
+P5 lyrics: "a-" ti "cor-" _ "po-"
+
+bar 20 barline=double
+P1: G4/2.!ferm s/4 s/2
+P1 lyrics: ris.
+P2: B3/2.!ferm s/4 s/2
+P2 lyrics: ris.
+P3: G3/2.!ferm s/4 s/2
+P3 lyrics: ris.
+P4: D3/2.!ferm s/4 s/2
+P4 lyrics: ris.
+P5: G2/2.!ferm s/4 s/2
+P5 lyrics: ris.

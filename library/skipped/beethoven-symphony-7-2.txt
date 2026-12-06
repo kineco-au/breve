@@ -1,1 +1,15 @@
-skipped text, bar 1
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped slur across voices or on grace notes, bar 123, Oboi
+skipped slur across voices or on grace notes, bar 123, Clarinettiin
+skipped slur across voices or on grace notes, bar 125, Oboi
+skipped slur across voices or on grace notes, bar 125, Clarinettiin
+skipped slur across voices or on grace notes, bar 131, Oboi
+skipped slur across voices or on grace notes, bar 131, Clarinettiin
+skipped slur across voices or on grace notes, bar 133, Oboi
+skipped slur across voices or on grace notes, bar 133, Clarinettiin
+layout \paper × 1
+layout \set midiInstrument × 12
+layout \override × 6

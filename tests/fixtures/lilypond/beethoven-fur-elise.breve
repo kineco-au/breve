@@ -1,0 +1,457 @@
+% skipped: \paper
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \set ottavation
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: slur across voices or on grace notes, bar 52, Piano.R
+% skipped: slur across voices or on grace notes, bar 53, Piano.L
+% skipped: slur across voices or on grace notes, bar 96, Piano.R
+% skipped: slur across voices or on grace notes, bar 97, Piano.L
+breve 0.3
+title "Für Elise"
+composer "Ludwig van Beethoven"
+
+instrument Piano name="Piano" staves=R,L clef=treble,bass
+
+bar 0 key=Am meter=3/8 len=1/8 repeat=start
+tempo: @1 tempo=72
+Piano.R: <pp> ^"Poco moto." E5/16 D#5
+Piano.L: <pp> R
+
+bar 1
+Piano.R: E5/16 D#5 E5 B4 D5 C5
+Piano.L: R
+
+bar 2
+Piano.R: A4/8 r/16 C4 E4 A4
+Piano.L: ped( A2/16 E3 A3 r r/8 ped)
+
+bar 3
+Piano.R: B4/8 r/16 E4 G#4 B4
+Piano.L: ped( E2/16 E3 G#3 r r/8 ped)
+
+bar 4
+Piano.R: C5/8 r/16 E4 E5 D#5
+Piano.L: ped( A2/16 E3 A3 r r/8 ped)
+
+bar 5
+Piano.R: E5/16 D#5 E5 B4 D5 C5
+Piano.L: R
+
+bar 6
+Piano.R: A4/8 r/16 C4 E4 A4
+Piano.L: ped( A2/16 E3 A3 r r/8 ped)
+
+bar 7
+Piano.R: B4/8 r/16 E4 C5 B4
+Piano.L: ped( E2/16 E3 G#3 r r/8 ped)
+
+bar 8 len=1/4 repeat=end passes=1
+Piano.R: A4/4
+Piano.L: A2/16 E3 A3 r
+
+bar 9 len=1/8 passes=2
+Piano.R: A4/8
+Piano.L: A2/16 E3
+
+bar 10 len=1/4 passes=2
+Piano.R: r/16 B4 C5 D5
+Piano.L: A3/16 r r/8
+
+bar 11 repeat=start
+Piano.R: E5/8. G4/16 F5 E5
+Piano.L: ped( C3/16 G3 C4 r r/8 ped)
+
+bar 12
+Piano.R: D5/8. F4/16 E5 D5
+Piano.L: ped( G2/16 G3 B3 r r/8 ped)
+
+bar 13
+Piano.R: C5/8. E4/16 D5 C5
+Piano.L: ped( A2/16 E3 A3 r r/8
+
+bar 14
+Piano.R: B4/8 r/16 E4 E5 r
+Piano.L: E2/16 E3 E4 r r <clef=treble> (E4
+
+bar 15
+Piano.R: r/16 E5 E6 r r D#5
+Piano.L: E5/16) r r D#5 E5 r ped)
+
+bar 16
+Piano.R: E5/8 r/16 D#5 E5 D#5
+Piano.L: r/16 D#5 E5 r r/8
+
+bar 17
+Piano.R: E5/16 D#5 E5 B4 D5 C5
+Piano.L: R
+
+bar 18
+Piano.R: A4/8 r/16 C4 E4 A4
+Piano.L: <clef=bass> ped( A2/16 E3 A3 r r/8 ped)
+
+bar 19
+Piano.R: B4/8 r/16 E4 G#4 B4
+Piano.L: ped( E2/16 E3 G#3 r r/8 ped)
+
+bar 20
+Piano.R: C5/8 r/16 E4 E5 D#5
+Piano.L: ped( A2/16 E3 A3 r r/8 ped)
+
+bar 21
+Piano.R: E5/16 D#5 E5 B4 D5 C5
+Piano.L: R
+
+bar 22
+Piano.R: A4/8 r/16 C4 E4 A4
+Piano.L: ped( A2/16 E3 A3 r r/8 ped)
+
+bar 23
+Piano.R: B4/8 r/16 E4 C5 B4
+Piano.L: E2/16 E3 G#3 r r/8
+
+bar 24 repeat=end passes=1
+Piano.R: A4/8 r/16 B4 C5 D5
+Piano.L: A2/16 E3 A3 r r/8
+
+bar 25 passes=2
+Piano.R: A4/8 r/16 [E4 C5] [F4 C5] [E4 G4 C5]
+Piano.L: A2/16 E3 A3 [Bb3 C4] [A3 C4] [G3 Bb3 C4]
+
+bar 26
+Piano.R: {F4/16 A4} C5/4 F5/16. E5/32
+Piano.L: F3/16 A3 C4 A3 C4 A3
+
+bar 27
+Piano.R: (E5/8 D5) Bb5/16. A5/32
+Piano.L: F3/16 Bb3 D4 Bb3 D4 Bb3
+
+bar 28
+Piano.R: (A5/16 G5 F5 E5 D5 C5)
+Piano.L: F3/16 E4 [F3 G3 Bb3] E4 [F3 G3 Bb3] E4
+
+bar 29
+Piano.R: Bb4/8 A4 {Bb4/32} A4/32 G4 A4 Bb4
+Piano.L: F3/16 A3 C4 A3 C4 A3
+
+bar 30
+Piano.R: C5/4 D5/16 D#5
+Piano.L: F3/16 A3 C4 A3 C4 A3
+
+bar 31
+Piano.R: E5/8. E5/16 F5 A4
+Piano.L: E3/16 A3 C4 A3 [D3 D4] F3
+
+bar 32
+Piano.R: C5/4 D5/16. B4/32
+Piano.L: G3/16 E4 G3 E4 G3 F4
+
+bar 33
+Piano.R: C5/32 G5 G4 G5 A4 G5 B4 G5 C5 G5 D5 G5
+Piano.L: <clef=treble> [C4 E4]/8 r/16 [F4 G4] [E4 G4] [D4 F4 G4]
+
+bar 34
+Piano.R: E5/32 G5 C6 B5 A5 G5 F5 E5 D5 G5 F5 D5
+Piano.L: [C4 E4 G4]/8 <clef=bass> [F3 A3] [G3 B3]
+
+bar 35
+Piano.R: C5/32 G5 G4 G5 A4 G5 B4 G5 C5 G5 D5 G5
+Piano.L: <clef=treble> C4/8 r/16 [F4 G4] [E4 G4] [D4 F4 G4]
+
+bar 36
+Piano.R: E5/32 G5 C6 B5 A5 G5 F5 E5 D5 G5 F5 D5
+Piano.L: [C4 E4 G4]/8 <clef=bass> [F3 A3] [G3 B3]
+
+bar 37
+Piano.R: E5/32 F5 E5 D#5 E5 B4 E5 D#5 E5 B4 E5 D#5
+Piano.L: [G#3 B3]/8 r r
+
+bar 38
+Piano.R: E5/8. B4/16 E5 D#5
+Piano.L: R
+
+bar 39
+Piano.R: E5/8. (B4/16 E5) (D#5
+Piano.L: R
+
+bar 40
+Piano.R: E5/16) (D#5 E5) (D#5 E5) (D#5
+Piano.L: R
+
+bar 41
+Piano.R: E5/16) D#5 E5 B4 D5 C5
+Piano.L: R
+
+bar 42
+Piano.R: A4/8 r/16 C4 E4 A4
+Piano.L: A2/16 E3 A3 r r/8
+
+bar 43
+Piano.R: B4/8 r/16 E4 G#4 B4
+Piano.L: ped( E2/16 E3 G#3 r r/8 ped)
+
+bar 44
+Piano.R: C5/8 r/16 E4 E5 D#5
+Piano.L: ped( A2/16 E3 A3 r r/8 ped)
+
+bar 45
+Piano.R: E5/16 D#5 E5 B4 D5 C5
+Piano.L: R
+
+bar 46
+Piano.R: A4/8 r/16 C4 E4 A4
+Piano.L: ped( A2/16 E3 A3 r r/8 ped)
+
+bar 47
+Piano.R: B4/8 r/16 E4 C5 B4
+Piano.L: ped( E2/16 E3 G#3 r r/8 ped)
+
+bar 48
+Piano.R: A4/8 r/16 B4 C5 D5
+Piano.L: A2/16 E3 A3 r r/8
+
+bar 49
+Piano.R: E5/8. G4/16 F5 E5
+Piano.L: ped( C3/16 G3 C4 r r/8 ped)
+
+bar 50
+Piano.R: D5/8. F4/16 E5 D5
+Piano.L: G2/16 G3 B3 r r/8
+
+bar 51
+Piano.R: C5/8. E4/16 D5 C5
+Piano.L: A2/16 E3 A3 r r/8
+
+bar 52
+Piano.R: B4/8 r/16 (E4 E5) r
+Piano.L: ped( E2/16 E3 E4 r r <clef=treble> E4
+
+bar 53
+Piano.R: r/16 E5 E6 r r D#5
+Piano.L: E5/16 r r (D#5 E5) r ped)
+
+bar 54
+Piano.R: E5/16 r r D#5 E5 D#5
+Piano.L: r/16 (D#5 E5) r r/8
+
+bar 55
+Piano.R: E5/16 D#5 E5 B4 D5 C5
+Piano.L: R
+
+bar 56
+Piano.R: A4/8 r/16 C4 E4 A4
+Piano.L: <clef=bass> A2/16 E3 A3 r r/8
+
+bar 57
+Piano.R: B4/8 r/16 E4 G#4 B4
+Piano.L: E2/16 E3 G#3 r r/8
+
+bar 58
+Piano.R: C5/8 r/16 E4 E5 D#5
+Piano.L: A2/16 E3 A3 r r/8
+
+bar 59
+Piano.R: E5/16 D#5 E5 B4 D5 C5
+Piano.L: R
+
+bar 60
+Piano.R: A4/8 r/16 C4 E4 A4
+Piano.L: A2/16 E3 A3 r r/8
+
+bar 61
+Piano.R: B4/8 r/16 E4 C5 B4
+Piano.L: E2/16 E3 G#3 r r/8
+
+bar 62
+Piano.R: A4/8 r r
+Piano.L: A2/16 A2 A2 A2 A2 A2
+
+bar 63
+Piano.R: [E4 G4 Bb4 C#5]/4.
+Piano.L: A2/16 A2 A2 A2 A2 A2
+
+bar 64
+Piano.R: [F4 A4 D5]/4 [C#5 E5]/16 [D5 F5]
+Piano.L: A2/16 A2 A2 A2 A2 A2
+
+bar 65
+Piano.R: [G#4 D5 F5]/4 [G#4 D5 F5]/8
+Piano.L: A2/16 A2 A2 A2 A2 A2
+
+bar 66
+Piano.R: [A4 Cn5 E5]/4.
+Piano.L: A2/16 A2 A2 A2 A2 A2
+
+bar 67
+Piano.R: [F4 D5]/4 [E4 C5]/16 [D4 B4]
+Piano.L: [D2 A2]/16 [D2 A2] [D2 A2] [D2 A2] [D2 A2] [D2 A2]
+
+bar 68
+Piano.R: [C4 F#4 A4]/4 [C4 A4]/8
+Piano.L: [D#2 A2]/16 [D#2 A2] [D#2 A2] [D#2 A2] [D#2 A2] [D#2 A2]
+
+bar 69
+Piano.R: [C4 A4]/8 [E4 C5] [D4 B4]
+Piano.L: [E2 A2]/16 [E2 A2] [E2 A2] [E2 A2] [E2 G#2] [E2 G#2]
+
+bar 70
+Piano.R: [C4 A4]/4.
+Piano.L: [A1 A2]/16 A2 A2 A2 A2 A2
+
+bar 71
+Piano.R: [E4 G4 Bb4 C#5]/4.
+Piano.L: A2/16 A2 A2 A2 A2 A2
+
+bar 72
+Piano.R: [F4 A4 D5]/4 [C#5 E5]/16 [D5 F5]
+Piano.L: A2/16 A2 A2 A2 A2 A2
+
+bar 73
+Piano.R: [D5 F5]/4 [D5 F5]/8
+Piano.L: A2/16 A2 A2 A2 A2 A2
+
+bar 74
+Piano.R: [D5 F5]/4.
+Piano.L: Bb2/16 Bb2 Bb2 Bb2 Bb2 Bb2
+
+bar 75
+Piano.R: [G4 Eb5]/4 [F4 D5]/16 [Eb4 C5]
+Piano.L: Bb2/16 Bb2 Bb2 Bb2 Bb2 Bb2
+
+bar 76
+Piano.R: [D4 F4 Bb4]/4 [D4 F4 A4]/8
+Piano.L: Bb2/16 Bb2 Bb2 Bb2 Bb2 Bb2
+
+bar 77
+Piano.R: [D4 F4 G#4]/4 [D4 F4 G#4]/8
+Piano.L: Bn2/16 B2 B2 B2 B2 B2
+
+bar 78
+Piano.R: [C4 En4 A4]/4 r/8
+Piano.L: C3/4 r/8
+
+bar 79
+Piano.R: [E4 B4]/8 r r
+Piano.L: [E3 G#3]/8 r r
+
+bar 80
+Piano.R: 3{<pp> A3/16 C4 E4} 3{A4 C5 E5} 3{D5 C5 B4}
+Piano.L: ped( A1/8 r [A3 C4 E4]
+
+bar 81
+Piano.R: 3{A4/16 C5 E5} 3{A5 C6 E6} 3{D6 C6 B5}
+Piano.L: [A3 C4 E4]/8 r [A3 C4 E4]
+
+bar 82
+Piano.R: 3{8va( A5/16 C6 E6} 3{A6 C7 E7} 3{D7 C7 B6}
+Piano.L: [A3 C4 E4]/8 r [A3 C4 E4]
+
+bar 83
+Piano.R: 3{Bb6/16 A6 G#6} 3{G6 8va) F#6 F6} 3{E6 D#6 D6}
+Piano.L: [A3 C4 E4]/8 r r
+
+bar 84
+Piano.R: 3{C#6/16 C6 B5} 3{Bb5 A5 G#5} 3{G5 F#5 F5}
+Piano.L: R ped)
+
+bar 85
+Piano.R: E5/16 D#5 E5 B4 D5 C5
+Piano.L: R
+
+bar 86
+Piano.R: A4/8 r/16 C4 E4 A4
+Piano.L: ped( A2/16 E3 A3 r r/8 ped)
+
+bar 87
+Piano.R: B4/8 r/16 E4 G#4 B4
+Piano.L: ped( E2/16 E3 G#3 r r/8 ped)
+
+bar 88
+Piano.R: C5/8 r/16 E4 E5 D#5
+Piano.L: ped( A2/16 E3 A3 r r/8 ped)
+
+bar 89
+Piano.R: E5/16 D#5 E5 B4 D5 C5
+Piano.L: R
+
+bar 90
+Piano.R: A4/8 r/16 C4 E4 A4
+Piano.L: ped( A2/16 E3 A3 r r/8 ped)
+
+bar 91
+Piano.R: B4/8 r/16 E4 C5 B4
+Piano.L: ped( E2/16 E3 G#3 r r/8 ped)
+
+bar 92
+Piano.R: A4/8 r/16 B4 C5 D5
+Piano.L: A2/16 E3 A3 r r/8
+
+bar 93
+Piano.R: E5/8. G4/16 F5 E5
+Piano.L: ped( C3/16 G3 C4 r r/8 ped)
+
+bar 94
+Piano.R: D5/8. F4/16 E5 D5
+Piano.L: ped( G2/16 G3 B3 r r/8 ped)
+
+bar 95
+Piano.R: C5/8. E4/16 D5 C5
+Piano.L: ped( A2/16 E3 A3 r r/8 ped)
+
+bar 96
+Piano.R: B4/8 r/16 (E4 E5) r
+Piano.L: ped( E2/16 (E3 E4) r r <clef=treble> E4
+
+bar 97
+Piano.R: r/16 E5 E6 r r D#5
+Piano.L: E5/16 r r (D#5 E5) r ped)
+
+bar 98
+Piano.R: E5/16 r r D#5 E5 D#5
+Piano.L: r/16 (D#5 E5) r r/8
+
+bar 99
+Piano.R: E5/16 D#5 E5 B4 D5 C5
+Piano.L: R
+
+bar 100
+Piano.R: A4/8 r/16 C4 E4 A4
+Piano.L: <clef=bass> ped( A2/16 E3 A3 r r/8 ped)
+
+bar 101
+Piano.R: B4/8 r/16 E4 G#4 B4
+Piano.L: ped( E2/16 E3 G#3 r r/8 ped)
+
+bar 102
+Piano.R: C5/8 r/16 E4 E5 D#5
+Piano.L: A2/16 E3 A3 r r/8
+
+bar 103
+Piano.R: E5/16 D#5 E5 B4 D5 C5
+Piano.L: R
+
+bar 104
+Piano.R: A4/8 r/16 C4 E4 A4
+Piano.L: ped( A2/16 E3 A3 r r/8 ped)
+
+bar 105
+Piano.R: B4/8 r/16 E4 C5 B4
+Piano.L: ped( E2/16 E3 G#3 r r/8 ped)
+
+bar 106 len=1/4 barline=final
+Piano.R: A4/8 r
+Piano.L: [A1 A2]/8 r

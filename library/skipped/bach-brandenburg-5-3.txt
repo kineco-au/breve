@@ -1,1 +1,23 @@
-skipped text, bar 1
+skipped \figuremode
+skipped \new FiguredBass
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped words "accomp." between notes, bar 29, Cembaloconce.R
+skipped words "accomp." between notes, bar 75, Cembaloconce.R
+skipped slur across voices or on grace notes, bar 149, Violadiripie
+skipped slur across voices or on grace notes, bar 151, Violadiripie
+skipped slur across voices or on grace notes, bar 153, Violadiripie
+skipped words "accomp." between notes, bar 222, Cembaloconce.R
+skipped words "accomp." between notes, bar 261, Cembaloconce.R
+skipped words "accomp." between notes, bar 307, Cembaloconce.R
+layout Scheme expression × 9
+layout \layout × 8
+layout \paper × 9
+layout \override × 21
+layout \omit × 16
+layout \noBeam × 95
+layout \set suggestAccidentals × 2
+layout \hide × 4
+layout \stemUp × 1
+layout \stemNeutral × 1
+layout \stemDown × 6

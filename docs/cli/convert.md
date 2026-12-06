@@ -2,7 +2,7 @@
 
 <!-- Generated from the commands' help by the cli-docs script: edit the help, not this file. -->
 
-Convert between Breve, MusicXML, MIDI and MEI.
+Convert between Breve, MusicXML, MIDI and MEI, and from LilyPond.
 
 --from and --to name the formats: file names never choose one. IN `-` reads standard input, and OUT `-` writes standard output. OUT is overwritten.
 
@@ -21,6 +21,9 @@ Formats:
 | `mxl` | Compressed MusicXML | yes | yes |
 | `midi` | Standard MIDI file | yes | yes |
 | `mei` | MEI | no | yes |
+| `lilypond` | LilyPond 2.6 and later | yes | no |
+
+A LilyPond file's `\include`s are read from beside it; from standard input they are not found.
 
 Exits 0 when written, 1 when the input does not read, a range has no bars or --strict refused, and 2 for usage and I/O errors.
 
@@ -33,7 +36,7 @@ Exits 0 when written, 1 when the input does not read, a range has no bars or --s
 
 * `--from <FROM>` — IN's format
 
-  Possible values: `breve`, `musicxml`, `mxl`, `midi`
+  Possible values: `breve`, `musicxml`, `mxl`, `midi`, `lilypond`
 
 * `--to <TO>` — What to write
 

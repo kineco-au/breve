@@ -1,1 +1,19 @@
-skipped text, bar 1
+skipped \change Staff = "lh"
+skipped \crossStaff
+skipped slur across voices or on grace notes, bar 11, Piano.L
+skipped slur across voices or on grace notes, bar 13, Piano.L
+skipped slur across voices or on grace notes, bar 17, Piano.R
+layout \paper × 1
+layout Scheme expression × 1
+layout \set midiInstrument × 1
+layout \override × 9
+layout \phrasingSlurUp × 1
+layout \shape × 5
+layout \stemUp × 2
+layout \tupletDown × 1
+layout \stemNeutral × 1
+layout \set decrescendoText × 1
+layout \set decrescendoSpanner × 1
+layout \set pedalSustainStyle × 1
+layout \revert × 1
+layout \stemDown × 1

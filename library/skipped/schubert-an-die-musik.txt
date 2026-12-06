@@ -1,0 +1,7 @@
+skipped text outside music
+skipped \PDFSimple (a music function)
+layout \paper × 1
+layout \override × 7
+layout \set autoBeaming × 3
+layout \set crescendoText × 1
+layout \set crescendoSpanner × 1

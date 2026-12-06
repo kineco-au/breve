@@ -22,8 +22,12 @@ The version changes when the language does, not when an implementation does:
   document stays valid with the same meaning. Only a major version may change
   or remove something.
 
-The current version is **0.2**, unreleased. Version 0.1 was implemented by
-Breve 0.1.0 and 0.1.1.
+A version is released on a date, recorded in [`CHANGELOG.md`](CHANGELOG.md).
+Until then its heading reads `unreleased`, and what it adds may still change;
+a released version does not change.
+
+The current version is **0.3**, unreleased. The latest released version is
+**0.2**, released on 2026-12-02.
 
 ## Conformance
 

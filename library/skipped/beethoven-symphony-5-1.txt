@@ -1,1 +1,18 @@
-skipped text, bar 1
+skipped \repeat percent, written out
+skipped \repeat percent, written out
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie on only some of a chord's notes, bar 346
+skipped tie on only some of a chord's notes, bar 354
+skipped tie or glissando to no matching note, bar 90
+skipped tie or glissando to no matching note, bar 190
+skipped tie or glissando to no matching note, bar 190
+skipped tie or glissando to no matching note, bar 190
+layout \paper × 1
+layout \set midiInstrument × 12
+layout \override × 12
+layout \compressFullBarRests × 6
+layout \set crescendoText × 9
+layout \set doubleSlurs × 6
+layout \pageBreak × 2
+layout \set countPercentRepeats × 2

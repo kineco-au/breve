@@ -49,11 +49,13 @@ RUN cd /tmp/toolchain && rustup toolchain install && rustc --version && rm -rf /
 
 # crates.io 0.2.0 exits 0 when a script fails; the unreleased fix is pinned by commit.
 # cargo-llvm-cov measures test coverage (`coverage`), with rustup's llvm-tools.
+# cargo-sweep keeps the target volume under a size, oldest output first (`sweep`).
 RUN cargo install --git https://github.com/JoshMcguigan/cargo-run-script \
       --rev 96df2827f98882cd5df2fb2155b8dc4ada384c27 --locked \
  && cargo install wasm-pack --version 0.15.1 --locked \
  && cargo install wasm-bindgen-cli --version 0.2.130 --locked \
  && cargo install cargo-llvm-cov --version 0.6.16 --locked \
+ && cargo install cargo-sweep --version 0.8.0 --locked \
  && rm -rf /usr/local/cargo/registry /usr/local/cargo/git
 
 WORKDIR /work

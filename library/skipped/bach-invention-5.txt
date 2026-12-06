@@ -1,1 +1,16 @@
-skipped text, bar 1
+skipped \prall
+skipped \prall
+skipped \prall
+skipped \prall
+skipped \prall
+skipped \prall
+skipped \prall
+skipped \downmordent
+skipped \prall
+skipped \prall
+layout \set midiInstrument × 2
+layout \stemDown × 1
+layout \stemNeutral × 1
+layout \override × 3
+layout \set tupletNumberFormatFunction × 1
+layout \revert × 2

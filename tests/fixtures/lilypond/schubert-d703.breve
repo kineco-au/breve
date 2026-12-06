@@ -1,0 +1,2022 @@
+% skipped: text outside music
+% skipped: Scheme expression
+% skipped: \paper
+% skipped: Scheme expression
+% skipped: Scheme expression
+% skipped: Scheme expression
+% skipped: \set autoBeaming
+% skipped: \override
+% skipped: \setTextCresc
+% skipped: \FFZ
+% skipped: \override
+% skipped: \override
+% skipped: \setTextCresc
+% skipped: \setTextCresc
+% skipped: \setTextDim
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \setTextCresc
+% skipped: \override
+% skipped: \override
+% skipped: \setTextCresc
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \setTextDim
+% skipped: \override
+% skipped: \setTextCresc
+% skipped: \setTextCresc
+% skipped: \set autoBeaming
+% skipped: \set doubleSlurs
+% skipped: \set doubleSlurs
+% skipped: \set doubleSlurs
+% skipped: \override
+% skipped: \set doubleSlurs
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \setTextCresc
+% skipped: \FFZ
+% skipped: \override
+% skipped: \setTextDim
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \setTextCresc
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \setTextDim
+% skipped: \override
+% skipped: \setTextDim
+% skipped: \setTextCresc
+% skipped: \setTextCresc
+% skipped: \set autoBeaming
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \set doubleSlurs
+% skipped: \set doubleSlurs
+% skipped: \set doubleSlurs
+% skipped: \set doubleSlurs
+% skipped: \override
+% skipped: \override
+% skipped: \setTextCresc
+% skipped: \FFZ
+% skipped: \override
+% skipped: \setTextDim
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \setTextCresc
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \setTextDim
+% skipped: \override
+% skipped: \override
+% skipped: \setTextCresc
+% skipped: \setTextCresc
+% skipped: \set autoBeaming
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \setTextCresc
+% skipped: \FFZ
+% skipped: \override
+% skipped: \setTextDim
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \setTextCresc
+% skipped: \override
+% skipped: \set decrescendoText
+% skipped: \set decrescendoSpanner
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \override
+% skipped: \setTextCresc
+% skipped: tie to no note of the same pitch
+% skipped: tie or glissando to no matching note, bar 301
+breve 0.3
+title "Streichquartett No. 12 “Quartettsatz” in c-moll (D 703)"
+composer "Franz Schubert (1797-1828) D 703 (1820)"
+
+instrument ViolinI name="Violin I " clef=treble
+instrument ViolinII name="Violin II " clef=treble
+instrument Viola name="Viola " clef=alto
+instrument Cello name="Cello " clef=bass
+group ViolinI ViolinII Viola Cello
+
+bar 1 key=Eb meter=6/8 repeat=start
+ViolinI: <pp> ^"Allegro assai." C4/16 C4 B3 B3 C4 C4 Bb3 Bb3 A3 A3 Bb3 Bb3
+ViolinII: R
+Viola: R
+Cello: R
+
+bar 2
+ViolinI: Ab3/16 Ab3 G3 G3 Ab3 Ab3 G3 G3 C4 C4 D4 D4
+ViolinII: R
+Viola: R
+Cello: R
+
+bar 3
+ViolinI: Eb4/16 Eb4 D4 D4 Eb4 Eb4 E4 E4 F4 F4 E4 E4
+ViolinII: <pp> C4/16 C4 B3 B3 C4 C4 Bb3 Bb3 A3 A3 Bb3 Bb3
+Viola: R
+Cello: R
+
+bar 4
+ViolinI: F4/16 F4 G4 G4 F#4 F#4 G4 G4 Eb5 Eb5 Fn5 F5
+ViolinII: Ab3/16 Ab3 G3 G3 Ab3 Ab3 G3 G3 C4 C4 D4 D4
+Viola: R
+Cello: R
+
+bar 5
+ViolinI: cresc( G5/4.!trem16 C6!trem16
+ViolinII: cresc( Eb4/16 Eb4 D4 D4 Eb4 Eb4 E4 E4 F4 F4 E4 E4
+Viola: cresc( <p> C4/16 C4 B3 B3 C4 C4 Bb3 Bb3 A3 A3 Bb3 Bb3
+Cello: R
+
+bar 6
+ViolinI: C6/4.!trem16 G6!trem16
+ViolinII: F4/16 F4 G4 G4 F#4 F#4 G4 G4 Eb5 Eb5 Fn5 F5
+Viola: Ab3/16 Ab3 G3 G3 Ab3 Ab3 G3 G3 C4 C4 D4 D4
+Cello: R
+
+bar 7
+ViolinI: G6/4.!trem16 G6!trem16
+ViolinII: G5/4.!trem16 C6!trem16
+Viola: Eb4/16 Eb4 D4 D4 Eb4 Eb4 E4 E4 F4 F4 E4 E4
+Cello: <f> C3/16 C3 B2 B2 cresc( C3 C3 Bb2 Bb2 A2 A2 Bb2 Bb2
+
+bar 8
+ViolinI: F#6/16 F#6 G6 G6 F#6 F#6 G6/4.!trem16 cresc)
+ViolinII: C6/4.!trem16 Eb6!trem16 cresc)
+Viola: F4/16 F4 G4 G4 F#4 F#4 G4 G4 Eb5 Eb5 C5 C5 cresc)
+Cello: Ab2/16 Ab2 G2 G2 Ab2 Ab2 G2 G2 Eb2 Eb2 C2 C2 cresc)
+
+bar 9
+ViolinI: Ab6/8!stacc F6!stacc Db6!stacc Ab5!stacc F5!stacc Db5!stacc
+ViolinII: [F4 Db5 Ab5]/4 r/8 r/4 r/8
+Viola: [F3 Db4 Ab4]/4 r/8 r/4 r/8
+Cello: F2/4 r/8 r/4 r/8
+
+bar 10
+ViolinI: <fp> Ab5/8!stacc F5!stacc Db5!stacc Ab4!stacc F4!stacc Db4!stacc
+ViolinII: R
+Viola: R
+Cello: R
+
+bar 11
+ViolinI: cresc( <pp> (B3/4. B4 cresc)
+ViolinII: <pp> (Ab4/2.
+Viola: <pp> (D4/2.
+Cello: <pp> (G2/2.
+
+bar 12
+ViolinI: dim( Eb5/4.~ Eb5/4 dim) D5/8)
+ViolinII: G4/4.~ G4/4 F4/8)
+Viola: B3/2.)
+Cello: G2/2.)
+
+bar 13
+ViolinI: (C5/8 B4) C5!stacc (Bb4 A4) Bb4!stacc
+ViolinII: (Eb4/4. E4
+Viola: C4/2.!trem16
+Cello: C3/4 r/8 r/4 r/8
+
+bar 14
+ViolinI: (Ab4/8 G4) Ab4!stacc (G4 G5 Eb5)
+ViolinII: F4/4. Eb4/4) (C4/16 Db4
+Viola: C4/2.!trem16
+Cello: R
+
+bar 15
+ViolinI: (C5/8 B4) C5!stacc (Bb4 A4) Bb4!stacc
+ViolinII: (Eb4/4.) E4
+Viola: C4/2.!trem16
+Cello: C3/4 r/8 r/4 r/8
+
+bar 16
+ViolinI: (Ab4/8 G4) Ab4!stacc (G4 G5 Eb5)
+ViolinII: F4/4. Eb4)
+Viola: C4/2.!trem16
+Cello: R
+
+bar 17
+ViolinI: (D5/8 Ab5 F5 D5 Eb5 C5)
+ViolinII: (D4/2.
+Viola: (Ab3/2.
+Cello: (F3/2.
+
+bar 18
+ViolinI: (B4/8 F5 D5 Ab4 G4 B4)
+ViolinII: F4/2.)
+Viola: D4/2.)
+Cello: G3/2.)
+
+bar 19
+ViolinI: (C5/8 B4) C5!stacc (Bb4 A4) Bb4!stacc
+ViolinII: (Eb4/4. E4
+Viola: C4/2.!trem16
+Cello: (C2/8 Db2) C2!stacc (C2 Db2) C2!stacc
+
+bar 20
+ViolinI: (Ab4/8 G4) Ab4!stacc (G4 G5 Eb5)
+ViolinII: F4/4. Eb4/4) (C4/16 Db4
+Viola: C4/2.!trem16
+Cello: (C2/8 Db2) C2!stacc (C2 Db2) C2!stacc
+
+bar 21
+ViolinI: (C5/8 B4) C5!stacc (Bb4 A4) Bb4!stacc
+ViolinII: (Eb4/4.) E4
+Viola: C4/2.!trem16
+Cello: (C3/8 Db3) C3!stacc (C3 Db3) C3!stacc
+
+bar 22
+ViolinI: (Ab4/8 G4) Ab4!stacc (G4 G5 Eb5)
+ViolinII: F4/4. Eb4)
+Viola: C4/2.!trem16
+Cello: (C3/8 Db3) C3!stacc (C3 Db3) C3!stacc
+
+bar 23
+ViolinI: (Db5/8 Ab5 F5 Db5 C5 Db5
+ViolinII: Db4/2.~
+Viola: Ab3/2.~
+Cello: F3/2.~
+
+bar 24
+ViolinI: F5/8 Eb5 Db5 C5 Bb4 Ab4)
+ViolinII: Db4/2.~
+Viola: Ab3/2.
+Cello: F3/2.
+
+bar 25
+ViolinI: (G4/8 Db6 Bb5 Eb5 Dn5 Eb5
+ViolinII: Db4/2.~
+Viola: Bb3/2.~
+Cello: Eb3/2.~
+
+bar 26
+ViolinI: G5/8 F5 Eb5 Db5 Bb4 Eb5)
+ViolinII: Db4/2.
+Viola: (Bb3/4. G3)
+Cello: Eb3/2.
+
+bar 27
+ViolinI: ^"dolce" ^(Ab4/2.
+ViolinII: (C4/8 F4) Eb4!stacc (Eb4 F4) Eb4!stacc
+Viola: (Ab3/8 C4) C4!stacc (C4 Ab3) C4!stacc
+Cello: Ab3/4 r/8 r/4 r/8
+
+bar 28
+ViolinI: cresc( C5/4. Eb5) cresc)
+ViolinII: (Eb4/8 F4) Eb4!stacc (Eb4 F4) Eb4!stacc
+Viola: (C4/8 Ab3) C4!stacc (C4 Ab3) C4!stacc
+Cello: R
+
+bar 29
+ViolinI: dim( (Eb5/4.~ dim) Eb5/4 Db5/16 C5
+ViolinII: (Eb4/8 F4) Eb4!stacc (Eb4 F4) Eb4!stacc
+Viola: (Db4/8 Bb3) Db4!stacc (Db4 Bb3) Db4!stacc
+Cello: G3/4 r/8 r/4 r/8
+
+bar 30
+ViolinI: Bb4/4. C5)
+ViolinII: (Eb4/8 F4) Eb4!stacc (Eb4 F4) Eb4!stacc
+Viola: (Db4/8 Bb3) Db4!stacc (C4 Ab3) C4!stacc
+Cello: r/4 r/8 Gb3/4 r/8
+
+bar 31
+ViolinI: (Db5/2.
+ViolinII: (Db4/8 F4) Db4!stacc (Db4 F4) Db4!stacc
+Viola: (Ab3/8 Db4) Ab3!stacc (Ab3 Db4) Ab3!stacc
+Cello: F3/4 r/8 r/4 r/8
+
+bar 32
+ViolinI: F5/4. Ab5)
+ViolinII: (Db4/8 F4) Db4!stacc (Db4 F4) Db4!stacc
+Viola: (Ab3/8 Db4) Ab3!stacc (Ab3 Db4) Ab3!stacc
+Cello: Db3/4 r/8 r/4 r/8
+
+bar 33
+ViolinI: (Ab5/4.~ Ab5/4 G5/16 F5)
+ViolinII: (C4/8 Eb4) C4!stacc (C4 Eb4) C4!stacc
+Viola: (Ab3/8 C4) Ab3!stacc (Ab3 C4) Ab3!stacc
+Cello: Ab2/4 r/8 r/4 r/8
+
+bar 34
+ViolinI: (Eb5/4. F5
+ViolinII: (C4/8 Eb4) C4!stacc (Eb4 F4) Eb4!stacc
+Viola: (Ab3/8 C4) Ab3!stacc (C4 F3) C4!stacc
+Cello: r/4 r/8 (A3/4.
+
+bar 35
+ViolinI: Db5/4. F5/4 Eb5/8
+ViolinII: (Db4/8 F4) Db4!stacc (Db4 Eb4) Db4!stacc
+Viola: (Bb3/8 F3) Bb3!stacc (Bb3 Eb3) Bb3!stacc
+Cello: Bb3/4) r/8 (G3/4.
+
+bar 36
+ViolinI: C5/4 Ab4/8 Eb5/4 Db5/8)
+ViolinII: (C4/8 Eb4) C4!stacc (Db4 F4) Db4!stacc
+Viola: (Ab3/8 Eb3) Ab3!stacc (Ab3 F3) Ab3!stacc
+Cello: Ab3/4) r/8 (F3/4.
+
+bar 37
+ViolinI: (C5/2.
+ViolinII: (C4/8 Eb4) C4!stacc (C4 Eb4) C4!stacc
+Viola: (Ab3/8 Eb3) Ab3!stacc (Ab3 Eb3) Ab3!stacc
+Cello: Eb3/2.~)
+
+bar 38
+ViolinI: Bb4/8!stacc) (Eb5 F5 Eb5 F5 G5)
+ViolinII: (Bb3/8 Eb4) Bb3!stacc (Db4 Eb4) Db4!stacc
+Viola: (G3/8 Eb3) G3!stacc (Bb3 Eb3) Bb3!stacc
+Cello: Eb3/4 r/8 r/4 r/8
+
+bar 39
+ViolinI: <pp> (Ab5/2.
+ViolinII: <pp> (C4/8 Eb5) Eb5!stacc (Eb5 F5) Eb5!stacc
+Viola: <pp> (Ab3/8 C5) C5!stacc (C5 Ab4) C5!stacc
+Cello: <clef=tenor> <pp> (Ab4/2.~
+
+bar 40
+ViolinI: C6/4. Eb6)
+ViolinII: (Eb5/8 F5) Eb5!stacc (Eb5 F5) Eb5!stacc
+Viola: (C5/8 Ab4) C5!stacc (C5 Ab4) C5!stacc
+Cello: Ab4/2.
+
+bar 41
+ViolinI: (Eb6/4.~ Eb6/4 Db6/16 C6
+ViolinII: (Eb5/8 F5) Eb5!stacc (Eb5 F5) Eb5!stacc
+Viola: (Db5/8 Bb4) Db5!stacc (Db5 Bb4) Db5!stacc
+Cello: G4/2.~
+
+bar 42
+ViolinI: Bb5/4. C6)
+ViolinII: (Eb5/8 F5) Eb5!stacc (Eb5 F5) Eb5!stacc
+Viola: (Db5/8 Bb4) Db5!stacc (C5 Ab4) C5!stacc
+Cello: G4/4. Gb4)
+
+bar 43
+ViolinI: (Db6/2.
+ViolinII: (Db5/8 F5) Db5!stacc (Db5 F5) Db5!stacc
+Viola: (Ab4/8 Db5) Ab4!stacc (Ab4 Db5) Ab4!stacc
+Cello: (F4/2.
+
+bar 44
+ViolinI: F6/4. Ab6)
+ViolinII: (Db5/8 F5) Db5!stacc (Db5 F5) Db5!stacc
+Viola: (Ab4/8 Db5) Ab4!stacc (Ab4 Db5) Ab4!stacc
+Cello: Db4/2.
+
+bar 45
+ViolinI: (Ab6/4.~ Ab6/4 G6/16 F6)
+ViolinII: (C5/8 Eb5) C5!stacc (C5 Eb5) C5!stacc
+Viola: (Ab4/8 C5) Ab4!stacc (Ab4 C5) Ab4!stacc
+Cello: Ab3/2.
+
+bar 46
+ViolinI: (Eb6/4. F6
+ViolinII: (C5/8 Eb5) C5!stacc (Eb5 F5) Eb5!stacc
+Viola: (Ab4/8 C5) Ab4!stacc (C5 F4) C5!stacc
+Cello: Ab4/4.) (A4
+
+bar 47
+ViolinI: Db6/4. F6/4 Eb6/8)
+ViolinII: (Db5/8 F5) Db5!stacc (Db5 Eb5) Db5!stacc
+Viola: (Bb4/8 F4) Bb4!stacc (Bb4 Eb4) Bb4!stacc
+Cello: Bb4/4. G4
+
+bar 48
+ViolinI: (C6/4 Ab5/8 Eb6/4 Db6/8)
+ViolinII: (C5/8 Eb5) C5!stacc (Db5 F5) Db5!stacc
+Viola: (Ab4/8 Eb4) Ab4!stacc (Ab4 F4) Ab4!stacc
+Cello: Ab4/4. F4)
+
+bar 49
+ViolinI: (C6/2.
+ViolinII: (C5/8 Eb5) C5!stacc (C5 Eb5) C5!stacc
+Viola: (Ab4/8 Eb4) Ab4!stacc (Ab4 Eb4) Ab4!stacc
+Cello: Eb4/2.~
+
+bar 50
+ViolinI: Cb6/4. Bb5
+ViolinII: (Cb5/8 Eb5) Cb5!stacc (Bb4 Eb5) Bb4!stacc
+Viola: (Ab4/8 Eb4) Ab4!stacc (G4 Eb4) G4!stacc
+Cello: Eb4/2.~
+
+bar 51
+ViolinI: cresc( A5/4. Bb5/4 C6/8 cresc)
+ViolinII: (A4/8 C5) A4!stacc (A4 C5) A4!stacc
+Viola: (Gb4/8 Eb4) Gb4!stacc (Gb4 Eb4) Gb4!stacc
+Cello: (Eb4/2.
+
+bar 52
+ViolinI: dim( Eb6/4 Db6/8 C6/4 dim) Bb5/8)
+ViolinII: (F4/8 Bb4) F4!stacc (F4 Bb4) F4!stacc
+Viola: (F4/8 Db4) Db4!stacc (Db4 F4) Db4!stacc
+Cello: Db4/4. Db3)
+
+bar 53
+ViolinI: (Ab5/2.
+ViolinII: (Eb4/8 Ab4) Eb4!stacc (Eb4 Ab4) Eb4!stacc
+Viola: (C4/8 Eb4) C4!stacc (C4 Eb4) C4!stacc
+Cello: Eb3/2.~
+
+bar 54
+ViolinI: G5/4. Eb6)
+ViolinII: (Eb4/8 G4) Eb4!stacc (Db5 Eb5) Db5!stacc
+Viola: (Bb3/8 Eb4) Bb3!stacc (G4 Eb4) G4!stacc
+Cello: Eb3/4 r/8 r/4 r/8
+
+bar 55
+ViolinI: (Eb6/4. C6
+ViolinII: (C5/8 Eb5) C5!stacc (C5 Eb5) C5!stacc
+Viola: (Ab4/8 Eb4) Ab4!stacc (Ab4 Eb4) Ab4!stacc
+Cello: r/8 r/4 Eb4/4.~
+
+bar 56
+ViolinI: Cb6/4. Bb5
+ViolinII: (Cb5/8 Eb5) Cb5!stacc (Bb4 Eb5) Bb4!stacc
+Viola: (Ab4/8 Eb4) Ab4!stacc (G4 Eb4) G4!stacc
+Cello: Eb4/2.
+
+bar 57
+ViolinI: cresc( A5/4. Bb5/4 C6/8 cresc)
+ViolinII: (A4/8 C5) A4!stacc (A4 C5) A4!stacc
+Viola: (Gb4/8 Eb4) Gb4!stacc (Gb4 Eb4) Gb4!stacc
+Cello: (Eb4/2.
+
+bar 58
+ViolinI: dim( F6/4 Db6/8 C6/4 dim) Bb5/8)
+ViolinII: (F4/8 Bb4) F4!stacc (F4 Bb4) F4!stacc
+Viola: (F4/8 Db4) F4!stacc (Db4 F4) Db4!stacc
+Cello: Db4/4. Db3)
+
+bar 59
+ViolinI: (Ab5/2.
+ViolinII: (Eb4/8 Ab4) Eb4!stacc (Eb4 Ab4) Eb4!stacc
+Viola: (C4/8 Eb4) C4!stacc (C4 Eb4) C4!stacc
+Cello: Eb3/2.~
+
+bar 60
+ViolinI: Eb5/2.)
+ViolinII: (Eb4/8 G4) Eb4!stacc (Eb4 G4) Eb4!stacc
+Viola: (Bb3/8 Eb4) Bb3!stacc (Bb3 Eb4) Bb3!stacc
+Cello: Eb3/2.
+
+bar 61
+ViolinI: <fz> Ab4/4 r/8 r/4 r/8
+ViolinII: dim( <fz> Eb4/2.!trem16
+Viola: dim( <fz> Cb4/2.!trem16
+Cello: <clef=bass> dim( <fz> Ab3/16 Ab3 G3 G3 Ab3 Ab3 G3 G3 Ab3 Ab3 G3 G3
+
+bar 62
+ViolinI: R
+ViolinII: Eb4/2.!trem16 dim)
+Viola: Cb4/2.!trem16 dim)
+Cello: Ab3/16 Ab3 G3 G3 Ab3 Ab3 G3 G3 Ab3 Ab3 G3 dim) G3
+
+bar 63
+ViolinI: <p> (Ab3/16 Bb3 Cb4 Db4 Eb4 F4 G4 Ab4 Bb4 Cb5 Db5 Eb5
+ViolinII: <p> Eb4/2.!trem16
+Viola: <p> Cb4/2.!trem16
+Cello: <p> Ab3/8!stacc Eb3!stacc r Eb3!stacc Cb3!stacc r
+
+bar 64
+ViolinI: cresc( F5/16 G5 Ab5 Bb5 Cb6 Db6 Eb6 F6 G6 Ab6 Bb6 Ab6) cresc)
+ViolinII: cresc( Eb4/2.!trem16 cresc)
+Viola: cresc( Cb4/2.!trem16 cresc)
+Cello: cresc( Cb3/8!stacc Ab2!stacc r Ab2!stacc cresc) Ab3!stacc r
+
+bar 65
+ViolinI: <fz> Gb6/4 r/8 r/4 r/8
+ViolinII: dim( <fz> Gb4/2.!trem16
+Viola: dim( <fz> [Db4 Fb4]/2.!trem16
+Cello: dim( <fz> Bb3/16 Bb3 A3 A3 Bb3 Bb3 A3 A3 Bb3 Bb3 A3 A3
+
+bar 66
+ViolinI: R
+ViolinII: Gb4/2.!trem16 dim)
+Viola: [Db4 Fb4]/2.!trem16 dim)
+Cello: Bb3/16 Bb3 A3 A3 Bb3 Bb3 A3 A3 Bb3 Bb3 A3 dim) A3
+
+bar 67
+ViolinI: <p> (Gb4/16 Ab4 Bb4 Cb5 Db5 Cb5 Bb4 Cb5 Db5 Eb5 Fb5 Eb5)
+ViolinII: <p> Gb4/2.!trem16
+Viola: <p> [Db4 Fb4]/2.!trem16
+Cello: <p> Bb3/8!stacc Gb3!stacc r Gb3!stacc Db3!stacc r
+
+bar 68
+ViolinI: cresc( (Db5/16 Eb5 Fb5 Gb5 Ab5 Bb5 Cb6 Db6 Eb6 Fb6 Gb6 Fb6) cresc)
+ViolinII: cresc( Gb4/2.!trem16 cresc)
+Viola: cresc( [Db4 Fb4]/2.!trem16 cresc)
+Cello: cresc( Db3/8!stacc Bb2!stacc r Bb2!stacc cresc) Bb3!stacc r
+
+bar 69
+ViolinI: <fz> Eb6/4 r/8 r/4 r/8
+ViolinII: dim( <fz> [Db4 Eb4]/2.!trem16 dim)
+Viola: dim( <fz> Bb3/2.!trem16 dim)
+Cello: dim( <fz> Gn2/16 G2 G3 G3 F#3 F#3 G3 G3 F#3 F#3 G3 dim) G3
+
+bar 70
+ViolinI: cresc( (Db5/16 Eb5 Fb5 Gb5 Ab5 G5 Ab5 Bb5 C6 Db6 Eb6 cresc) Fb6)
+ViolinII: cresc( [Db4 Fb4]/2.!trem16 cresc)
+Viola: cresc( Ab3/2.!trem16 cresc)
+Cello: cresc( Ab3/8!stacc Fb3!stacc r Db3!stacc cresc) Ab2!stacc r
+
+bar 71
+ViolinI: <fz> Eb6/4 r/8 r/4 r/8
+ViolinII: dim( <fz> [Db4 Eb4]/2.!trem16 dim)
+Viola: dim( <fz> Bb3/2.!trem16 dim)
+Cello: dim( <fz> G2/16 G2 G3 G3 F#3 F#3 G3 G3 F#3 F#3 G3 dim) G3
+
+bar 72
+ViolinI: cresc( (Db5/16 Eb5 Fb5 Gb5 Ab5 G5 Ab5 Bb5 C6 Db6 Eb6 cresc) Fb6)
+ViolinII: cresc( [Db4 Fb4]/2.!trem16 cresc)
+Viola: cresc( Ab3/2.!trem16 cresc)
+Cello: cresc( Ab3/8!stacc Fb3!stacc r Db3!stacc cresc) Ab2!stacc r
+
+bar 73
+ViolinI: <fz> Eb6/4 r/8 r/4 r/8
+ViolinII: dim( <fz> [Db4 Eb4]/2.!trem16 dim)
+Viola: dim( <fz> Bb3/2.!trem16 dim)
+Cello: dim( <fz> G2/16 G2 G3 G3 F#3 F#3 G3 G3 F#3 F#3 G3 dim) G3
+
+bar 74
+ViolinI: cresc( (Eb5/16 F5 Gb5 Ab5 Bb5 A5 Bb5 C6 Dn6 Eb6 F6 cresc) Gb6)
+ViolinII: cresc( Gb4/2.!trem16 cresc)
+Viola: cresc( [Bb3 Eb4]/2.!trem16 cresc)
+Cello: cresc( Bb3/8!stacc Gb3!stacc r Eb3!stacc cresc) Bb2!stacc r
+
+bar 75
+ViolinI: <fz> F6/4 r/8 r/4 r/8
+ViolinII: dim( <fz> F4/2.!trem16 dim)
+Viola: dim( <fz> [C4 Eb4]/2.!trem16 dim)
+Cello: dim( <fz> A2/16 A2 A3 A3 G#3 G#3 A3 A3 G#3 G#3 A3 dim) A3
+
+bar 76
+ViolinI: cresc( (F5/16 G5 Ab5 Bb5 C6 B5 C6 D6 E6 F6 G6 cresc) Ab6)
+ViolinII: cresc( Ab4/2.!trem16 cresc)
+Viola: cresc( [C4 Eb4]/2.!trem16 cresc)
+Cello: cresc( C4/8!stacc Ab3!stacc r F3!stacc cresc) C3!stacc r
+
+bar 77
+ViolinI: <fz> G6/8 (F#5 G5 <fz> Ab5 G5) r
+ViolinII: <fz> G4/8 (C#5 D5 <fz> Eb5 D5) r
+Viola: <fz> [B3 D4]/8 (A#4 B4 <fz> C5 B4) r
+Cello: <fz> G2/8 r r r <clef=tenor> (F#4 G4
+
+bar 78
+ViolinI: r/8 (F#5 G5 <fz> Ab5 G5) r
+ViolinII: r/8 (C#5 D5 <fz> Eb5 D5) r
+Viola: r/8 (A#4 B4 <fz> C5 B4) r
+Cello: <fz> Ab4/8 G4) r r (F#4 G4
+
+bar 79
+ViolinI: r/8 <p> (F#4 G4 Ab4!acc G4) r
+ViolinII: r/8 <p> (C#4 D4 Eb4 D4) r
+Viola: r/8 <p> (A#3 B3 C4 B3) r
+Cello: <fz> Ab4/8 G4) r r <clef=bass> <p> (F#2 G2
+
+bar 80
+ViolinI: r/8 (F#4 G4 Ab4!acc G4) r
+ViolinII: r/8 (C#4 D4 Eb4 D4) r
+Viola: r/8 (A#3 B3 C4 B3) r
+Cello: Ab2/8!acc G2) r r <pp> (F#2 G2)
+
+bar 81
+ViolinI: r/8 <pp> (F#4 G4 Ab4!acc G4 C5
+ViolinII: r/8 <pp> Eb4/4~ (Eb4 Ab4/8)
+Viola: r/8 <pp> (A3 Bb3 C4 Bb3 D4
+Cello: Eb2/2.~
+
+bar 82
+ViolinI: Bb4/8 Ab5 G5 Fn5 Eb5 D5)
+ViolinII: (G4/8 D5 Eb5 D5 Bb4 A4)
+Viola: Eb4/8 F4 G4 Ab4 G4 A4)
+Cello: Eb2/2.~
+
+bar 83
+ViolinI: (C#5/2.
+ViolinII: G4/2.~
+Viola: Bb4/2.~
+Cello: (Eb2/2.
+
+bar 84
+ViolinI: D5/2.)
+ViolinII: (G4/4. F#4)
+Viola: (Bb4/4. A4)
+Cello: D2/2.)
+
+bar 85
+ViolinI: r/8 ^(F#4 G4 Ab4!acc G4 C5
+ViolinII: r/8 Eb4/4~ (Eb4 Ab4/8)
+Viola: r/8 (A3 Bb3 C4 Bb3 D4
+Cello: Eb2/2.!acc~
+
+bar 86
+ViolinI: Bb4/8 Ab5 G5 Fn5 Eb5 D5)
+ViolinII: (G4/8 D5 Eb5 D5 Bb4 A4)
+Viola: Eb4/8 F4 G4 Ab4 G4 A4)
+Cello: Eb2/2.~
+
+bar 87
+ViolinI: <pp> C#5/2.~
+ViolinII: <pp> (G4/2.
+Viola: <pp> (Bb4/2.
+Cello: Eb2/2.~
+
+bar 88
+ViolinI: (C#5/2.
+ViolinII: Bb4/2.~)
+Viola: G4/2.~)
+Cello: (Eb2/2.
+
+bar 89
+ViolinI: D5/2.
+ViolinII: Bb4/2.~
+Viola: G4/2.~
+Cello: D2/2.)
+
+bar 90
+ViolinI: dim( E5/2.) dim)
+ViolinII: dim( Bb4/2. dim)
+Viola: dim( G4/2.~ dim)
+Cello: dim( C#2/2. dim)
+
+bar 91
+ViolinI: (D5/4. B4
+ViolinII: (B4/4. G4
+Viola: G4/4. (D4
+Cello: D2/2.~
+
+bar 92
+ViolinI: C5/4. A4)
+ViolinII: A4/4. F#4)
+Viola: F#4/4. C4)
+Cello: D2/2.
+
+bar 93
+ViolinI: G4/4 r/8 r/4 ^(G4/8
+ViolinII: G4/2.~
+Viola: (B3/8 F#4 G4 F4 E4 F4
+Cello: G2/4 r/8 r/4 r/8
+
+bar 94
+ViolinI: D5/4!acc Cn5/8 B4/4.)
+ViolinII: G4/2.~
+Viola: E4/8 D#4 E4 D4/4) (D#4/8
+Cello: r/4 r/8 (G2!acc F#2 G2)
+
+bar 95
+ViolinI: (C5/4.~ C5/4 B4/8
+ViolinII: G4/2.~
+Viola: E4/8 D#4 E4 D4 C#4 D4
+Cello: G2/4 r/8 r/4 r/8
+
+bar 96
+ViolinI: F#5/4!acc E5/8 D5/4) (D#5/8
+ViolinII: G4/2.
+Viola: Cn4/8 B3 C4 B3/4) (B3/8
+Cello: r/4 r/8 (G2!acc F#2 G2)
+
+bar 97
+ViolinI: <fp> E5/4 C5/8 A4/4 B4/8)
+ViolinII: <fp> (F#4/2.~
+Viola: <fp> C4/4.~) (C4/4 B3/8
+Cello: <fp> G2/2.!acc~
+
+bar 98
+ViolinI: (C5/4 A4/8 E4/4 F#4/8)
+ViolinII: F#4/4. C4)
+Viola: A3/2.)
+Cello: G2/2.
+
+bar 99
+ViolinI: [B3 G4]/4 r/8 r/4 <mf> (G5/8
+ViolinII: <mf> G5/2.~
+Viola: <mf> [G3 G4]/2.~
+Cello: <mf> (G3/8 F#3 G3 F3 E3 F3
+
+bar 100
+ViolinI: D6/4!acc Cn6/8 B5/4.)
+ViolinII: G5/4. (G5/8 F#5 G5)
+Viola: G4/4. (G4/8 F#4 G4)
+Cello: E3/8 D#3 E3 D3/4) (D#3/8
+
+bar 101
+ViolinI: (C6/4.~ C6/4 B5/8
+ViolinII: G5/2.~
+Viola: G4/2.~
+Cello: E3/8 D#3 E3 D3 C#3 D3
+
+bar 102
+ViolinI: F#6/4!acc E6/8 D6/4 D#6/8)
+ViolinII: G5/4. (G5/8 F#5 G5)
+Viola: G4/4. (G4/8 F#4 G4)
+Cello: Cn3/8 B2 C3 B2/4) G4/8~
+
+bar 103
+ViolinI: dim( <fp> (E6/4 C6/8 A5/4 dim) B5/8)
+ViolinII: dim( <fp> (F#5/2.~ dim)
+Viola: dim( <fp> (C5/4.~ C5/4 dim) B4/8
+Cello: dim( <fp> G4/2.~ dim)
+
+bar 104
+ViolinI: (C6/4 A5/8 E5/4 F#5/8)
+ViolinII: F#5/4. C5)
+Viola: A4/2.)
+Cello: G4/2.
+
+bar 105
+ViolinI: <ppp> (G5/8 A5 G5 F#5 D5 E5
+ViolinII: <ppp> (D5/2.
+Viola: <ppp> (B4/4. A4~
+Cello: <ppp> (G4/4. D4
+
+bar 106
+ViolinI: Fn5/8 G5 F5 E5/4.)
+ViolinII: C5/4.) (C5/8 D5 C5)
+Viola: A4/4. G4)
+Cello: Fn4/4. C4)
+
+bar 107
+ViolinI: (F5/8 G5 F5 E5 C5 D5
+ViolinII: (C5/2.
+Viola: (A4/4. G4~
+Cello: (F4/4. C4
+
+bar 108
+ViolinI: Eb5/8 F5 Eb5 D5/4.)
+ViolinII: Bb4/4.) (Bb4/8 C5 Bb4)
+Viola: G4/4. F4)
+Cello: Eb4/4. Bb3)
+
+bar 109
+ViolinI: dim( <fp> Eb5/2.~
+ViolinII: dim( <fp> (C5/4.~ C5/8 Bb4 C5)
+Viola: dim( <fp> (Ab4/4.~ Ab4/8 G4 Ab4)
+Cello: dim( <fp> (Ab3/2.
+
+bar 110
+ViolinI: Eb5/2. dim)
+ViolinII: (Db5/8 dim) Eb5 Db5 C5/4 Bb4/8)
+Viola: (Bb4/8 dim) C5 Bb4 Ab4/4 G4/8)
+Cello: G3/4. dim) Ab3/4 Bb3/8)
+
+bar 111
+ViolinI: <p> (D5/4.~ D5/8 G5 C5
+ViolinII: (A4/4. B4/4 A4/8)
+Viola: (F#4/4. G4/4 E4/8)
+Cello: (C4/4. B3/4 C4/8
+
+bar 112
+ViolinI: B4/4. A4)
+ViolinII: (G4/4. F#4)
+Viola: (D4/4.~ D4/8 E4 D4)
+Cello: D4/2.)
+
+bar 113
+ViolinI: <ppp> (G6/8 A6 G6 F#6 D6 E6
+ViolinII: <ppp> (B5/4. A5~
+Viola: <ppp> (D5/2.
+Cello: <pizz> G4/4 r/8 D4/4 r/8
+
+bar 114
+ViolinI: Fn6/8 G6 F6 E6/4.)
+ViolinII: A5/4. G5)
+Viola: Cn5/4.) (C5/8 D5 C5)
+Cello: Fn4/4 r/8 C4/4 r/8
+
+bar 115
+ViolinI: (F6/8 G6 F6 E6 C6 D6
+ViolinII: (A5/4. G5~
+Viola: (C5/2.
+Cello: F4/4 r/8 C4/4 r/8
+
+bar 116
+ViolinI: Eb6/8 F6 Eb6 D6/4.)
+ViolinII: G5/4. F5)
+Viola: Bb4/4.) (Bb4/8 C5 Bb4)
+Cello: Eb4/4 r/8 Bb3/4 r/8
+
+bar 117
+ViolinI: dim( <fp> Eb6/2.~ dim)
+ViolinII: dim( <fp> (Ab5/4.~ Ab5/8 G5 dim) Ab5)
+Viola: dim( <fp> (C5/4.~ C5/8 Bb4 dim) C5)
+Cello: dim( <fp> Ab3/4 r/8 r/4 dim) r/8
+
+bar 118
+ViolinI: Eb6/2.
+ViolinII: (Bb5/8 C6 Bb5 Ab5/4 G5/8)
+Viola: (Db5/8 Eb5 Db5 C5/4 Bb4/8)
+Cello: Gn3/4 r/8 Ab3/4 Bb3/8
+
+bar 119
+ViolinI: <p> (D6/4.~ D6/8 G6 C6
+ViolinII: <p> (F#5/4. G5/4 E5/8
+Viola: <p> (A4/4. B4/4 G4/8)
+Cello: <p> C4/4 r/8 B3/4 C4/8
+
+bar 120
+ViolinI: B5/4. A5)
+ViolinII: D5/2.)
+Viola: (G4/4. F#4)
+Cello: D4/4 r/8 D4/4 r/8
+
+bar 121
+ViolinI: dim( (Eb5/2.~
+ViolinII: dim( (Bb4/2.
+Viola: dim( (Db4/2.
+Cello: <arco> dim( (G2/2.
+
+bar 122
+ViolinI: Eb5/8 Ab5 Eb5 C5 dim) Ab4 C5)
+ViolinII: Ab4/2. dim)
+Viola: C4/2. dim)
+Cello: Ab2/4. C3/4 dim) Eb3/8)
+
+bar 123
+ViolinI: D5/2.~
+ViolinII: G4/2.
+Viola: Bb3/2.
+Cello: D3/2.~
+
+bar 124
+ViolinI: D5/2.
+ViolinII: F#4/2.)
+Viola: A3/2.)
+Cello: D3/2.
+
+bar 125
+ViolinI: cresc( (G4/4. B4 cresc)
+ViolinII: cresc( (D4/4. G4 cresc)
+Viola: cresc( (B3/4. D4 cresc)
+Cello: (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 126
+ViolinI: dim( C5/4. A4) dim)
+ViolinII: dim( A4/4. F#4) dim)
+Viola: dim( F#4/4. C4) dim)
+Cello: (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 127
+ViolinI: cresc( (G4/4. B4 cresc)
+ViolinII: cresc( (D4/4. G4 cresc)
+Viola: cresc( (B3/4. D4 cresc)
+Cello: (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 128
+ViolinI: dim( C5/4. dim) A4)
+ViolinII: dim( A4/4. dim) F#4)
+Viola: dim( F#4/4. dim) C4)
+Cello: (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 129
+ViolinI: (G4/4. B4
+ViolinII: (D4/4. G4
+Viola: (B3/4. D4
+Cello: (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 130
+ViolinI: D5/4. F#5)
+ViolinII: B4/4. D5)
+Viola: G4/4. C5)
+Cello: (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 131
+ViolinI: <ppp> (G5/4. B5
+ViolinII: <ppp> (D5/4. G5
+Viola: <ppp> (B4/4. D5
+Cello: <ppp> (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 132
+ViolinI: C6/4. A5)
+ViolinII: A5/4. F#5)
+Viola: F#5/4. C5)
+Cello: (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 133
+ViolinI: (G5/4. B5
+ViolinII: (D5/4. G5
+Viola: (B4/4. D5
+Cello: (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 134
+ViolinI: C6/4. A5)
+ViolinII: A5/4. F#5)
+Viola: F#5/4. C5)
+Cello: (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 135
+ViolinI: (G5/4. B5
+ViolinII: (D5/4. G5
+Viola: (B4/4. D5
+Cello: (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 136
+ViolinI: D6/4. F#6)
+ViolinII: B5/4. C6)
+Viola: G5/4. D5)
+Cello: (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 137
+ViolinI: G6/2.~
+ViolinII: B5/2.~
+Viola: D5/2.~
+Cello: (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 138
+ViolinI: G6/2.~
+ViolinII: B5/2.~
+Viola: D5/2.~
+Cello: (G2/8 F#2 G2 D3 C#3 D3)
+
+bar 139
+ViolinI: (G6/8 Fn6 D6 B5 Ab5 F5
+ViolinII: B5/8 r r r/4 r/8
+Viola: D5/8 r r r/4 r/8
+Cello: G2/8 r r r/4 r/8
+
+bar 140 repeat=end
+ViolinI: D5/8 B4 Ab4 F4 D4 B3)
+ViolinII: R
+Viola: R
+Cello: R
+
+bar 141
+ViolinI: <ff> Ab3/2.!trem16
+ViolinII: <ff> C4/2.!trem16
+Viola: <ff> Eb3/2.!trem16
+Cello: <ff> (Ab2/8 G2 Ab2 Eb3 D3 Eb3)
+
+bar 142
+ViolinI: Ab3/8 r r r/4 <pp> (Eb5/8
+ViolinII: C4/8 r r r/4 <pp> (Ab4/8
+Viola: Eb3/8 r r r/4 <pp> ([C4 Eb4]/8
+Cello: <p> (Ab2/8 G2 Ab2 Eb3 D3 Eb3)
+
+bar 143
+ViolinI: (Bb4/4.) C5/4 Db5/8
+ViolinII: (G4/2.)
+Viola: ([Db4 Eb4]/2.)
+Cello: (Ab2/8 G2 Ab2 Eb3 D3 Eb3)
+
+bar 144
+ViolinI: F5/8 Eb5 C5 Ab4 C5 Eb5)
+ViolinII: Ab4/2.)
+Viola: [C4 Eb4]/2.)
+Cello: (Ab2/8 G2 Ab2 Eb3 D3 Eb3)
+
+bar 145
+ViolinI: (Bb4/4. C5/4 Db5/8
+ViolinII: ([G4 Bb4]/2.
+Viola: ([Db4 Eb4]/2.
+Cello: (Ab2/8 G2 Ab2 Eb3 D3 Eb3)
+
+bar 146
+ViolinI: F5/8 Eb5 C5 Ab5 Eb5 C5)
+ViolinII: [Ab4 C5]/2.)
+Viola: [C4 Eb4]/2.)
+Cello: (Ab2/8 G2 Ab2 Eb3 D3 Eb3)
+
+bar 147
+ViolinI: cresc( (Gb5/8 Eb5 C5 Eb5 C5 A4
+ViolinII: cresc( (Gb5/8 Eb5 C5 Eb5 C5 A4
+Viola: cresc( (Gb4/8 Eb4 C4 Eb4 C4 A3
+Cello: cresc( (A2/8 G#2 A2 F3 E3 F3)
+
+bar 148
+ViolinI: Gb4/8 F4 E4 Eb4 Db4 cresc) C4)
+ViolinII: Gb4/8 F4 E4 Eb4 Db4 cresc) C4)
+Viola: Gb3/8 F3 E3 Eb3 Db3 cresc) C3)
+Cello: (A2/8 G#2 A2 F3 E3 cresc) F3)
+
+bar 149
+ViolinI: <ff> Db4/2.!trem16
+ViolinII: <ff> Bb3/2.!trem16
+Viola: <ff> F3/2.!trem16
+Cello: <ff> (Bb2/8 A2 Bb2 F3 E3 F3)
+
+bar 150
+ViolinI: Db4/8 r r r/4 <p> (F5/8
+ViolinII: Bb3/8 r r r/4 <p> ([F4 Bb4]/8
+Viola: F3/8 r r r/4 <p> (Db4/8
+Cello: <p> (Bb2/8 A2 Bb2 F3 E3 F3)
+
+bar 151
+ViolinI: (C5/4.) Db5/4 Eb5/8
+ViolinII: ([F4 A4]/2.)
+Viola: (Eb4/2.)
+Cello: (Bb2/8 A2 Bb2 F3 E3 F3)
+
+bar 152
+ViolinI: Gb5/8 F5 Db5 Bb4 Db5 F5)
+ViolinII: [F4 Bb4]/2.)
+Viola: Db4/2.)
+Cello: (Bb2/8 A2 Bb2 F3 E3 F3)
+
+bar 153
+ViolinI: (Eb5/4. F5/4 Gb5/8
+ViolinII: ([Ab4 Eb5]/2.
+Viola: ([Gb4 C5]/2.
+Cello: (Ab2/8 G2 Ab2 Ab3 G3 Ab3)
+
+bar 154
+ViolinI: Bb5/8 Ab5 F5 Db6 Ab5 F5)
+ViolinII: [Ab4 F5]/2.)
+Viola: [F4 Db5]/2.)
+Cello: (Ab2/8 G2 Ab2 Ab3 G3 Ab3)
+
+bar 155
+ViolinI: cresc( (Eb5/8 Gb5 F5 Eb5 Db6 cresc) C6)
+ViolinII: cresc( [Bb4 Eb5]/2.~ cresc)
+Viola: cresc( ([Gb4 Db5]/2. cresc)
+Cello: (Ab2/8 G2 Ab2 Ab3 G3 Ab3)
+
+bar 156
+ViolinI: dim( (Bb5/8 Ab5 Gb5 Gb5 F5 dim) Eb5)
+ViolinII: dim( [Bb4 Eb5]/4. [Ab4 Eb5] dim)
+Viola: dim( [G4 D5]/4.) [Gb4 C5] dim)
+Cello: (Ab2/8 G2 Ab2 Ab3 G3 Ab3)
+
+bar 157
+ViolinI: <p> (Db5/4.~ Db5/4 Ab5/8)
+ViolinII: <p> (Ab4/8 Gn4 Ab4 F4 Gb4 Eb4
+Viola: <p> (F4/8 E4 F4 Db4 Eb4 Ab3
+Cello: <p> Db3/4.!trem16 Db3/8 r r
+
+bar 158
+ViolinI: (Ab5/4.~ Ab5/4 C5/8)
+ViolinII: Db4/8 F4 Eb4 Db4 F4 Gb4)
+Viola: F3/8 Db4 Ab3 F3 Db4 Eb4)
+Cello: R
+
+bar 159
+ViolinI: (Db5/4 Ab5/8) (Db6/4 Ab6/8)
+ViolinII: (Ab4/8 Gn4 Ab4 F4 Gb4 Eb4
+Viola: (F4/8 E4 F4 Db4 Eb4 Ab3
+Cello: Db3/4.!trem16 Db3/8 r r
+
+bar 160
+ViolinI: (Ab6/4.~ Ab6/8 F6 Db6)
+ViolinII: Db4/8 F4 Eb4 Db4 F4 Ab4)
+Viola: F3/8 Db4 Ab3 F3 Db4 F4)
+Cello: R
+
+bar 161
+ViolinI: <mf> (Ab3/4.!acc~ Ab3/4 Bbb3/8)
+ViolinII: <mf> (Gb4/8 F4 Gb4) (Gb4 F4 Gb4)
+Viola: <mf> (Eb4/8 Dn4 Eb4) (Eb4 D4 Eb4)
+Cello: <mf> (C4/4.~ C4/4 Db4/8)
+
+bar 162
+ViolinI: (Bbb3/4.!acc~ Bbb3/4 Ab3/8)
+ViolinII: (Gb4/8 F4 Gb4) (Gb4 F4 Gb4)
+Viola: (Eb4/8 D4 Eb4) (Eb4 D4 Eb4)
+Cello: (Db4/4.!acc~ Db4/4 C4/8)
+
+bar 163
+ViolinI: (Ab3/4!acc Bbb3/8) (Ab3/4!acc Bbb3/8)
+ViolinII: (Gb4/8 Ab4 Gb4) (Gb4 Ab4 Gb4)
+Viola: (Eb4/8 F4 Eb4) (Eb4 F4 Eb4)
+Cello: (C4/4!acc Db4/8) (C4/4!acc Db4/8)
+
+bar 164
+ViolinI: (Ab3/4!acc Bbb3/8) (Bbb3/4!acc Ab3/8)
+ViolinII: (Gb4/8 Ab4 Gb4) (Gb4 F4 Gb4)
+Viola: (Eb4/8 F4 Eb4) (Eb4 D4 Eb4)
+Cello: (C4/4!acc Db4/8) (Db4/4!acc C4/8)
+
+bar 165
+ViolinI: <pp> (Db5/4.~ Db5/4 Ab5/8)
+ViolinII: <pp> (F4/8 Ab4 Gb4 F4 Gb4 Eb4)
+Viola: <pp> (Db4/8 F4 Eb4 Db4 Eb4 Ab3)
+Cello: <pp> Db3/4.!trem16 Db3/8 r r
+
+bar 166
+ViolinI: (Ab5/4.~ Ab5/4 C5/8)
+ViolinII: (Db4/8 F4 Eb4 Db4 F4 Gb4)
+Viola: (F3/8 Db4 Ab3 F3 Db4 Eb4)
+Cello: R
+
+bar 167
+ViolinI: (Db5/4 Ab5/8) (Db6/4 Ab6/8)
+ViolinII: (F4/8 Ab4 Gb4 F4 Gb4 Eb4
+Viola: (Db4/8 F4 Eb4 Db4 Eb4 Ab3
+Cello: Db3/4.!trem16 Db3/8 r r
+
+bar 168
+ViolinI: (Ab6/4.~ Ab6/8 F6 Db6)
+ViolinII: Db4/8 F4 Eb4 Db4 Eb4 F4)
+Viola: F3/8 Db4 Ab3 F3 Ab3 Db4)
+Cello: R
+
+bar 169
+ViolinI: <mf> (A3/4.!acc~ A3/4 Bb3/8)
+ViolinII: <mf> (Eb4/8 Dn4 Eb4) (Eb4 D4 Eb4)
+Viola: <mf> (C4/8 B3 C4) (C4 B3 C4)
+Cello: <clef=tenor> <mf> (F4/4.!acc~ F4/4 Gb4/8)
+
+bar 170
+ViolinI: (Bb3/4.!acc~ Bb3/4 A3/8)
+ViolinII: (Eb4/8 D4 Eb4) (Eb4 D4 Eb4)
+Viola: (C4/8 B3 C4) (C4 B3 C4)
+Cello: (Gb4/4.!acc~ Gb4/4 F4/8)
+
+bar 171
+ViolinI: (A3/4!acc Bb3/8) (A3/4!acc Bb3/8)
+ViolinII: (Eb4/8 F4 Eb4) (Eb4 F4 Eb4)
+Viola: (C4/8 Db4 C4) (C4 Db4 C4)
+Cello: (F4/4!acc Gb4/8) (F4/4!acc Gb4/8)
+
+bar 172
+ViolinI: (A3/4!acc Bb3/8) (Bb3/4!acc A3/8)
+ViolinII: (Eb4/8 F4 Eb4) (Eb4 D4 Eb4)
+Viola: (C4/8 Db4 C4) (C4 B3 C4)
+Cello: (F4/4!acc Gb4/8) (Gb4/4!acc F4/8)
+
+bar 173
+ViolinI: <pp> (Bb4/4.~ Bb4/4 F5/8)
+ViolinII: <pp> (Db4/8 F4 Eb4 Db4 Eb4 C4
+Viola: <pp> (Bb3/8 Db4 C4 Bb3 C4 F3
+Cello: Bb3/4 r/8 r/4 r/8
+
+bar 174
+ViolinI: (F5/4.~ F5/8 Db5 Bb4)
+ViolinII: Bb3/8 Db4 C4 Bb3 Db4 F4)
+Viola: Db3/8 Bb3 F3 Db3 Bb3 Db4)
+Cello: R
+
+bar 175
+ViolinI: (A4/2.
+ViolinII: (F4/8 E4 F4) (F4 E4 F4)
+Viola: C4/2.
+Cello: <clef=bass> (F2/4.~ F2/4 C3/8)
+
+bar 176
+ViolinI: Ab4/2.)
+ViolinII: F4/2.
+Viola: (C4/8 B3 C4) (C4 B3 C4)
+Cello: (C3/4.~ C3/8 Ab2 F2)
+
+bar 177
+ViolinI: (C5/4.~ C5/4 G5/8)
+ViolinII: (Eb4/8 G4 F4 Eb4 F4 D4
+Viola: (C4/8 Eb4 D4 C4 D4 G3
+Cello: C2/4 r/8 r/4 r/8
+
+bar 178
+ViolinI: (G5/4.~ G5/8 Eb5 C5)
+ViolinII: C4/8 Eb4 D4 C4 Eb4 G4)
+Viola: Eb3/8 G3 F3 Eb3 C4 Eb4)
+Cello: R
+
+bar 179
+ViolinI: (B4/2.
+ViolinII: (G4/8 F#4 G4) (G4 F#4 G4)
+Viola: D4/2.
+Cello: (G2/4.~ G2/4 D3/8)
+
+bar 180
+ViolinI: Bb4/2.)
+ViolinII: G4/2.
+Viola: (D4/8 C#4 D4) (D4 C#4 D4)
+Cello: (D3/4.~ D3/8 Bb2 G2)
+
+bar 181
+ViolinI: (D5/2.
+ViolinII: (Bb4/8 A4 Bb4 C5 Bb4 A4
+Viola: (G3/8 A3 G3 F#3 G3 A3
+Cello: Eb2/2.~
+
+bar 182
+ViolinI: C#5/2.!tr)
+ViolinII: G4/8 F#4 G4 A4 Bb4 G4)
+Viola: Bb3/8 C4 Bb3 A3 G3 Bb3)
+Cello: Eb2/2.
+
+bar 183
+ViolinI: (D5/4.~ D5/4 A5/8)
+ViolinII: (F#4/8 D4 F#4) (F#4 D4 F#4)
+Viola: (A3/8 D4 A3) (A3 D4 A3)
+Cello: D2/4 r/8 r/4 r/8
+
+bar 184
+ViolinI: (A5/4.~ A5/8 F#5 D5)
+ViolinII: (F#4/8 D4 F#4) (F#4 D4 F#4)
+Viola: (A3/8 D4 A3) (A3 D4 A3)
+Cello: R
+
+bar 185
+ViolinI: (C#5/2.
+ViolinII: (G4/8 C#4 G4) (G4 C#4 G4)
+Viola: (G3/8 Eb4 G3) (G3 Eb4 G3)
+Cello: (Eb2/4.~ Eb2/4 Bb2/8)
+
+bar 186
+ViolinI: C#6/2.)
+ViolinII: (G4/8 C#4 G4) (G4 C#4 G4)
+Viola: (G3/8 Eb4 G3) (G3 Eb4 G3)
+Cello: (Bb2/4.~ Bb2/8 G2 Eb2)
+
+bar 187
+ViolinI: (D6/4.~ D6/4 A6/8)
+ViolinII: (F#4/8 D4 F#4) (F#4 D4 F#4)
+Viola: (A3/8 D4 A3) (A3 D4 A3)
+Cello: (D2/4. D3)
+
+bar 188
+ViolinI: (A6/4.~ A6/8 F#6 D6)
+ViolinII: (F#4/8 D4 F#4) (F#4 D4 F#4)
+Viola: (A3/8 D4 A3) (A3 D4 A3)
+Cello: R
+
+bar 189
+ViolinI: (C#6/2.
+ViolinII: (G4/8 C#4 G4) (G4 C#4 G4)
+Viola: (G3/8 Eb4 G3) (G3 Eb4 G3)
+Cello: (Eb2/4.~ Eb2/4 Bb2/8)
+
+bar 190
+ViolinI: C#5/2.)
+ViolinII: (G4/8 C#4 G4) (G4 C#4 G4)
+Viola: (G3/8 Eb4 G3) (G3 Eb4 G3)
+Cello: (Bb2/4.~ Bb2/8 G2 Eb2)
+
+bar 191
+ViolinI: (D5/4. C#5
+ViolinII: F#4/4 r/8 r/4 r/8
+Viola: A3/4 r/8 r/4 r/8
+Cello: D2/4 r/8 r/4 r/8
+
+bar 192
+ViolinI: D5/4. C#5
+ViolinII: R
+Viola: R
+Cello: R
+
+bar 193
+ViolinI: D5/4. C#5
+ViolinII: R
+Viola: R
+Cello: R
+
+bar 194
+ViolinI: D5/4. A4)
+ViolinII: R
+Viola: R
+Cello: R
+
+bar 195
+ViolinI: <p> ^"dolce" (Bb4/2.
+ViolinII: <pp> (F4/8 G4) F4!stacc (F4 G4) F4!stacc
+Viola: <pp> (D4/8 Bb3) D4!stacc (D4 Bb3) D4!stacc
+Cello: <p> Bb3/4 r/8 r/4 r/8
+
+bar 196
+ViolinI: D5/4. F5)
+ViolinII: (F4/8 G4) F4!stacc (F4 G4) F4!stacc
+Viola: (D4/8 Bb3) D4!stacc (D4 Bb3) D4!stacc
+Cello: R
+
+bar 197
+ViolinI: (F5/4.~ F5/4 Eb5/16 D5
+ViolinII: (F4/8 G4) F4!stacc (F4 G4) F4!stacc
+Viola: (Eb4/8 C4) Eb4!stacc (Eb4 C4) Eb4!stacc
+Cello: A3/4 r/8 r/4 r/8
+
+bar 198
+ViolinI: (C5/4.) D5)
+ViolinII: (F4/8 G4) F4!stacc (F4 Bb4) F4!stacc
+Viola: (Eb4/8 C4) Eb4!stacc (D4 Bb3) D4!stacc
+Cello: r/4 r/8 (Ab3/4.
+
+bar 199
+ViolinI: (Eb5/2.
+ViolinII: (G4/8 Bb4) G4!stacc (G4 Bb4) G4!stacc
+Viola: (Eb4/8 Bb3) Eb4!stacc (Eb4 Bb3) Eb4!stacc
+Cello: G3/4) r/8 r/4 r/8
+
+bar 200
+ViolinI: G5/4. Bb5)
+ViolinII: (G4/8 Bb4) G4!stacc (G4 Bb4) G4!stacc
+Viola: (Eb4/8 Bb3) Eb4!stacc (Eb4 Bb3) Eb4!stacc
+Cello: Eb3/4 r/8 r/4 r/8
+
+bar 201
+ViolinI: (Bb5/4.~ Bb5/4 A5/16 G5
+ViolinII: (F4/8 Bb4) F4!stacc (F4 Bb4) F4!stacc
+Viola: (D4/8 Bb3) D4!stacc (D4 Bb3) D4!stacc
+Cello: (Bb2/2.
+
+bar 202
+ViolinI: F5/4. (G5)
+ViolinII: (F4/8 Bb4) F4!stacc (G4 D5) G4!stacc
+Viola: (D4/8 Bb3) D4!stacc (F4 D4) F4!stacc
+Cello: Bb3/4) r/8 (B3/4.
+
+bar 203
+ViolinI: Eb5/4. G5/4 F5/8
+ViolinII: (G4/8 C5) G4!stacc (F4 C5) F4!stacc
+Viola: (Eb4/8 C4) Eb4!stacc (Eb4 C4) Eb4!stacc
+Cello: C4/4) r/8 (A3/4.
+
+bar 204
+ViolinI: D5/4 Bb4/8 dim( F5/4 dim) Eb5/8)
+ViolinII: (F4/8 Bb4) F4!stacc (Eb4 G4) Eb4!stacc
+Viola: (D4/8 Bb3) D4!stacc (Bb3 G3) Bb3!stacc
+Cello: Bb3/4) r/8 G3/4 r/8
+
+bar 205
+ViolinI: (D5/2.
+ViolinII: (D4/8 F4) D4!stacc (D4 F4) D4!stacc
+Viola: (Bb3/8 F3) Bb3!stacc (Bb3 F3) Bb3!stacc
+Cello: F3/2.~
+
+bar 206
+ViolinI: C5/4.) D5!tr
+ViolinII: (C4/8 F4) C4!stacc (F4 Ab4) F4!stacc
+Viola: (A3/8 F3) A3!stacc (Ab3 F3) Ab3!stacc
+Cello: F3/4 r/8 Bb3/4 r/8
+
+bar 207
+ViolinI: (Eb5/2.
+ViolinII: (Eb4/8 C5) Bb4!stacc (Bb4 C5) Bb4!stacc
+Viola: (G3/8 Ab4) G4!stacc (G4 Eb4) G4!stacc
+Cello: (Eb3/2.
+
+bar 208
+ViolinI: G5/4. Bb5)
+ViolinII: (Bb4/8 C5) Bb4!stacc (Bb4 C5) Bb4!stacc
+Viola: (G4/8 Eb4) G4!stacc (G4 Eb4) G4!stacc
+Cello: Eb4/2.)
+
+bar 209
+ViolinI: (Bb5/4.~ Bb5/4 Ab5/16 G5
+ViolinII: (Bb4/8 C5) Bb4!stacc (Bb4 C5) Bb4!stacc
+Viola: (Ab4/8 F4) Ab4!stacc (Ab4 F4) Ab4!stacc
+Cello: (D4/2.~
+
+bar 210
+ViolinI: (F5/4.) G5)
+ViolinII: (Bb4/8 C5) Bb4!stacc (Bb4 Eb5) Bb4!stacc
+Viola: (Ab4/8 F4) Ab4!stacc (G4 Eb4) G4!stacc
+Cello: D4/4. Db4)
+
+bar 211
+ViolinI: (Ab5/2.
+ViolinII: (C5/8 Eb5) C5!stacc (C5 Eb5) C5!stacc
+Viola: (Ab4/8 Eb4) Ab4!stacc (Ab4 Eb4) Ab4!stacc
+Cello: (C4/2.
+
+bar 212
+ViolinI: C6/4. Eb6)
+ViolinII: (C5/8 Eb5) C5!stacc (C5 Eb5) C5!stacc
+Viola: (Ab4/8 Eb4) Ab4!stacc (Ab4 Eb4) Ab4!stacc
+Cello: Ab3/2.)
+
+bar 213
+ViolinI: (Eb6/4.~ Eb6/4 D6/16 C6
+ViolinII: (Bb4/8 Eb5) Bb4!stacc (Bb4 Eb5) Bb4!stacc
+Viola: (G4/8 Eb4) G4!stacc (G4 Eb4) G4!stacc
+Cello: (Eb3/2.
+
+bar 214
+ViolinI: Bb5/4.) (C6
+ViolinII: (Bb4/8 Eb5) Bb4!stacc (C5 G5) C5!stacc
+Viola: (G4/8 Eb4) G4!stacc (Bb4 G4) Bb4!stacc
+Cello: Eb4/4.) (E4
+
+bar 215
+ViolinI: Ab5/4.) (C6/4 Bb5/8
+ViolinII: (C5/8 F5) C5!stacc (Bb4 F5) Bb4!stacc
+Viola: (Ab4/8 F4) Ab4!stacc (Ab4 F4) Ab4!stacc
+Cello: F4/4.) (D4
+
+bar 216
+ViolinI: G5/4) (Eb5/8 Bb5/4 Ab5/8)
+ViolinII: (Bb4/8 Eb5) Bb4!stacc (Ab4 C5) Ab4!stacc
+Viola: (Gn4/8 Eb4) G4!stacc (Eb4 C4) Eb4!stacc
+Cello: Eb4/4. C4)
+
+bar 217
+ViolinI: (G5/2.
+ViolinII: (G4/8 Bb4) G4!stacc (G4 Bb4) G4!stacc
+Viola: (Eb4/8 Bb3) Eb4!stacc (Eb4 Bb3) Eb4!stacc
+Cello: Bb3/2.~
+
+bar 218
+ViolinI: Gb5/4. F5)
+ViolinII: (Gb4/8 Bb4) Gb4!stacc (F4 Bb4) F4!stacc
+Viola: (Eb4/8 Bb3) Eb4!stacc (D4 Bb3) D4!stacc
+Cello: Bb3/2.
+
+bar 219
+ViolinI: (E5/4. F5/4 Gn5/8
+ViolinII: (E4/8 G4) E4!stacc (E4 G4) E4!stacc
+Viola: (Db4/8 Bb3) Db4!stacc (Db4 Bb3) Db4!stacc
+Cello: (Bb3/2.
+
+bar 220
+ViolinI: Bb5/4 Ab5/8 G5/4 F5/8)
+ViolinII: (F4/8 Ab4) F4!stacc (C4 F4) C4!stacc
+Viola: (C4/8 Ab3) C4!stacc (Ab3 C4) Ab3!stacc
+Cello: Ab3/4.) (Ab2
+
+bar 221
+ViolinI: (Eb5/2.
+ViolinII: (Bb3/8 Eb4) Bb3!stacc (Bb3 Eb4) Bb3!stacc
+Viola: (G3/8 Bb3) G3!stacc (G3 Bb3) G3!stacc
+Cello: Bb2/2.~)
+
+bar 222
+ViolinI: D5/4.) (Bb5~
+ViolinII: (Bb3/8 D4) Bb3!stacc (Ab4 Bb4) Ab4!stacc
+Viola: (F3/8 Bb3) F3!stacc (F4 Bb3) F4!stacc
+Cello: Bb2/4 r/8 r/4 r/8
+
+bar 223
+ViolinI: Bb5/4. G5
+ViolinII: (G4/8 Bb4) G4!stacc (G4 Bb4) G4!stacc
+Viola: (Eb4/8 Bb3) Eb4!stacc (Eb4 Bb3) Eb4!stacc
+Cello: r/4 r/8 Bb3/4.~
+
+bar 224
+ViolinI: Gb5/4. F5)
+ViolinII: (Gb4/8 Bb4) Gb4!stacc (F4 Bb4) F4!stacc
+Viola: (Eb4/8 Bb3) Eb4!stacc (D4 Bb3) D4!stacc
+Cello: Bb3/2.
+
+bar 225
+ViolinI: (E5/4. F5/4 G5/8
+ViolinII: (E4/8 G4) E4!stacc (E4 G4) E4!stacc
+Viola: (Db4/8 Bb3) Db4!stacc (Db4 Bb3) Db4!stacc
+Cello: (Bb3/2.
+
+bar 226
+ViolinI: C6/4 Ab5/8 G5/4 F5/8)
+ViolinII: (F4/8 Ab4) F4!stacc (C4 F4) C4!stacc
+Viola: (C4/8 Ab3) C4!stacc (Ab3 C4) Ab3!stacc
+Cello: Ab3/4.) (Ab2
+
+bar 227
+ViolinI: (Eb5/2.
+ViolinII: (Bb3/8 Eb4) Bb3!stacc (Bb3 Eb4) Bb3!stacc
+Viola: (G3/8 Bb3) G3!stacc (G3 Bb3) G3!stacc
+Cello: Bb2/2.~)
+
+bar 228
+ViolinI: Bb4/2.)
+ViolinII: (Bb3/8 D4) Bb3!stacc (Bb3 D4) Bb3!stacc
+Viola: (Ab3/8 Bb3) Ab3!stacc (Ab3 Bb3) Ab3!stacc
+Cello: Bb2/2.
+
+bar 229
+ViolinI: R
+ViolinII: dim( <fz> Bb3/2.!trem16 dim)
+Viola: dim( <fz> Gb3/2.!trem16 dim)
+Cello: dim( <fz> Eb3/16 Eb3 D3 D3 Eb3 Eb3 D3 D3 Eb3 Eb3 D3 dim) D3
+
+bar 230
+ViolinI: R
+ViolinII: Bb3/2.!trem16
+Viola: Gb3/2.!trem16
+Cello: Eb3/16 Eb3 D3 D3 Eb3 Eb3 D3 D3 Eb3 Eb3 D3 D3
+
+bar 231
+ViolinI: <p> (Eb4/16 F4 Gb4 Ab4 Gb4 F4 Eb4 F4 Gb4 Ab4 Bb4 Cb5
+ViolinII: <p> Bb3/2.!trem16
+Viola: <p> Gb3/2.!trem16
+Cello: <p> Eb3/8!stacc Bb2!stacc r Bb2!stacc Gb2!stacc r
+
+bar 232
+ViolinI: cresc( Bb4/16 D5 Eb5 F5 Gb5 F5 Gb5 Ab5 Bb5 Cb6 Db6 cresc) Eb6)
+ViolinII: cresc( Bb3/2.!trem16 cresc)
+Viola: cresc( Gb3/2.!trem16 cresc)
+Cello: cresc( Gb2/8!stacc Eb2!stacc r Eb2!stacc cresc) Eb3!stacc r
+
+bar 233
+ViolinI: <fz> [Db5 Db6]/8 r r r/4 r/8
+ViolinII: dim( <fz> Db4/2.!trem16 dim)
+Viola: dim( <fz> [Ab3 Cb4]/2.!trem16 dim)
+Cello: dim( <fz> F3/16 F3 E3 E3 F3 F3 E3 E3 F3 F3 E3 dim) E3
+
+bar 234
+ViolinI: R
+ViolinII: Db4/2.!trem16
+Viola: [Ab3 Cb4]/2.!trem16
+Cello: F3/16 F3 E3 E3 F3 F3 E3 E3 F3 F3 E3 E3
+
+bar 235
+ViolinI: <p> (Db4/16 Eb4 F4 Gb4 F4 Eb4 Db4 Eb4 F4 Gb4 Ab4 Bb4
+ViolinII: <p> Db4/2.!trem16
+Viola: <p> [Ab3 Cb4]/2.!trem16
+Cello: <p> F3/8!stacc Db3!stacc r Db3!stacc Ab2!stacc r
+
+bar 236
+ViolinI: cresc( Cb5/16 Db5 Eb5 F5 Gb5 Ab5 cresc) F5 Gb5 Ab5 Bb5 Cb6 Db6)
+ViolinII: cresc( Db4/2.!trem16 cresc)
+Viola: cresc( [Ab3 Cb4]/2.!trem16 cresc)
+Cello: cresc( Ab2/8!stacc F2!stacc r F2!stacc F3!stacc r cresc)
+
+bar 237
+ViolinI: <fz> [Bb4 Bb5]/4 r/8 r/4 r/8
+ViolinII: dim( <fz> Bb3/2.!trem16 dim)
+Viola: dim( <fz> [F3 Ab3]/2.!trem16 dim)
+Cello: dim( <fz> Dn3/16 D3 C#3 C#3 D3 D3 C#3 C#3 D3 D3 D2 dim) D2
+
+bar 238
+ViolinI: cresc( <p> (Bb4/16 C5 Db5 Eb5 F5 E5 F5 G5 A5 Bb5 C6 cresc) Db6)
+ViolinII: cresc( <p> Db4/2.!trem16 cresc)
+Viola: cresc( <p> [F3 Bb3]/2.!trem16 cresc)
+Cello: <p> F2/8!stacc F3!stacc r r/4 r/8
+
+bar 239
+ViolinI: <fz> [C5 C6]/4 r/8 r/4 r/8
+ViolinII: dim( <fz> C4/2.!trem16 dim)
+Viola: dim( <fz> [Gn3 Bb3]/2.!trem16 dim)
+Cello: dim( <fz> E3/16 E3 D#3 D#3 E3 E3 D#3 D#3 E3 E3 Cn3 dim) C3
+
+bar 240
+ViolinI: cresc( <p> F5/16 G5 Ab5 Bb5 C6 Db6 C6 Db6 Eb6 F6 G6 cresc) F6
+ViolinII: cresc( <p> [B3 F4]/2.!trem16 cresc)
+Viola: cresc( <p> [F3 Ab3]/2.!trem16 cresc)
+Cello: <p> Db3/8!stacc Db2!stacc r Db2!stacc Db3!stacc r
+
+bar 241
+ViolinI: <fz> E6/8 B3/16 B3 C4 C4 B3 B3 C4 C4 B3 B3
+ViolinII: <fz> [C4 E4]/16 [C4 E4] B3 B3 C4 C4 B3 B3 C4 C4 B3 B3
+Viola: <fz> C4/16 C4 B3 B3 C4 C4 B3 B3 C4 C4 B3 B3
+Cello: <fz> C3/16 C3 B2 B2 C3 C3 B2 B2 C3 C3 B2 B2
+
+bar 242
+ViolinI: dim( C4/16 C4 B3 B3 C4 C4 B3 B3 C4 C4 B3 dim) B3
+ViolinII: dim( C4/16 C4 B3 B3 C4 C4 B3 B3 C4 C4 B3 dim) B3
+Viola: dim( C4/16 C4 B3 B3 C4 C4 B3 B3 C4 C4 B3 dim) B3
+Cello: dim( C3/16 C3 B2 B2 C3 C3 B2 B2 C3 C3 B2 dim) B2
+
+bar 243
+ViolinI: C4/8 r r r/4 r/8
+ViolinII: C4/8 r r r/4 r/8
+Viola: C4/8 r r r/4 r/8
+Cello: <p> (C3/8 B2 C3 B2 C3 B2
+
+bar 244
+ViolinI: R
+ViolinII: R
+Viola: R
+Cello: dim( C3/8 B2 C3 dim) B2 C3 G2)
+
+bar 245
+ViolinI: r/8 <pp> (B3 C4 cresc( Db4 C4 cresc) F4
+ViolinII: r/8 <pp> (Ab3/4~ cresc( Ab3 cresc) Db4/8)
+Viola: r/8 <pp> (Dn3 Eb3 cresc( F3 Eb3 cresc) G3
+Cello: <pp> Ab2/2.~
+
+bar 246
+ViolinI: dim( Eb4/8 Db5 dim) C5 Bb4 Ab4 G4)
+ViolinII: dim( (C4/8 G4 dim) Ab4 G4 Eb4 Dn4)
+Viola: dim( Ab3/8 Bb3 dim) C4 Db4 C4 D4)
+Cello: Ab2/2.~
+
+bar 247
+ViolinI: <pp> (F#4/2.
+ViolinII: <pp> (C4/2.~
+Viola: <pp> (Eb4/2.~
+Cello: (Ab2/2.
+
+bar 248
+ViolinI: G4/2.)
+ViolinII: C4/4. B3)
+Viola: Eb4/4. D4)
+Cello: G2/2.)
+
+bar 249
+ViolinI: r/8 (B4 C5 cresc( Db5 C5 cresc) F5
+ViolinII: r/8 ^(Ab4/4~ cresc( Ab4 cresc) Db5/8)
+Viola: r/8 (D4 Eb4 cresc( F4 Eb4 cresc) G4
+Cello: Ab3/2.!acc~
+
+bar 250
+ViolinI: dim( Eb5/8 Db6 dim) C6 Bb5 Ab5 G5)
+ViolinII: dim( (C5/8 G5 dim) Ab5 G5 Eb5 Dn5)
+Viola: dim( Ab4/8 Bb4 dim) C5 Db5 C5 D5)
+Cello: Ab3/2.~
+
+bar 251
+ViolinI: <ppp> F#5/2.~
+ViolinII: <ppp> (C5/2.
+Viola: <ppp> (Eb5/2.
+Cello: <ppp> Ab3/2.~
+
+bar 252
+ViolinI: F#5/2.
+ViolinII: Eb5/2.~)
+Viola: C5/2.~)
+Cello: Ab3/2.
+
+bar 253
+ViolinI: (G5/2.
+ViolinII: Eb5/2.~
+Viola: C5/2.~
+Cello: (G2/2.
+
+bar 254
+ViolinI: A5/2.)
+ViolinII: Eb5/2.
+Viola: C5/2.
+Cello: F#2/2.)
+
+bar 255
+ViolinI: (G5/4. E5
+ViolinII: (E5/4. C5
+Viola: (C5/4. G4
+Cello: G2/2.~
+
+bar 256
+ViolinI: F5/4. D5)
+ViolinII: D5/4. B4)
+Viola: B4/4. F4)
+Cello: G2/2.
+
+bar 257
+ViolinI: C5/4.~ C5/4 (C5/8
+ViolinII: C5/2.~
+Viola: (E4/8 B4) C5!stacc (Bb4 A4) Bb4!stacc
+Cello: C2/4 r/8 r/4 r/8
+
+bar 258
+ViolinI: G5/4 F5/8 E5/4.)
+ViolinII: C5/2.
+Viola: (A4/8 G#4) A4!stacc (G4/4 G#4/8)
+Cello: r/4 r/8 (C3!acc B2 C3)
+
+bar 259
+ViolinI: F5/4.~ F5/4 (E5/8
+ViolinII: C5/2.~
+Viola: (A4/8 G#4) A4!stacc (G4 F#4) G4!stacc
+Cello: C3/4 r/8 r/4 r/8
+
+bar 260
+ViolinI: B5/4!acc A5/8 G5/4) (G#5/8
+ViolinII: C5/2.
+Viola: (Fn4/8 E4) F4!stacc E4/4.!acc
+Cello: r/4 r/8 (C3!acc B2 C3)
+
+bar 261
+ViolinI: dim( <fp> A5/4 F5/8 dim) D5/4 E5/8)
+ViolinII: <fp> (B4/2.~
+Viola: <fp> (F4/4.~ F4/4 E4/8
+Cello: <fp> C3/2.~
+
+bar 262
+ViolinI: (F5/4 D5/8 A4/4 B4/8)
+ViolinII: B4/4. F4)
+Viola: D4/2.)
+Cello: C3/2.
+
+bar 263
+ViolinI: <mf> C5/4.~ C5/4 (C5/8
+ViolinII: <mf> C5/2.~
+Viola: <mf> C4/2.~
+Cello: <mf> (C3/8 B2) C3!stacc (Bb2 A2) Bb2!stacc
+
+bar 264
+ViolinI: G5/4!acc F5/8 E5/4.)
+ViolinII: C5/4. (C5/8 B4 C5)
+Viola: C4/4. (C4/8 B3 C4)
+Cello: (A2/8 G#2) A2!stacc (G2/4 G#2/8)
+
+bar 265
+ViolinI: C5/4.~ C5/4 (C5/8
+ViolinII: C5/2.~
+Viola: C4/2.~
+Cello: (A2/8 G#2) A2!stacc (G2 F#2) G2!stacc
+
+bar 266
+ViolinI: B5/4!acc A5/8 G5/4) (G#5/8
+ViolinII: C5/4. (C5/8 B4 C5)
+Viola: C4/4. (C4/8 B3 C4)
+Cello: (Fn2/8 E2) F2!stacc (E2/4 C3/8)
+
+bar 267
+ViolinI: dim( <fp> (A5/4) F5/8 D5/4 E5/8
+ViolinII: dim( <fp> (B4/2.~
+Viola: dim( <fp> (F4/4.~ F4/4 E4/8
+Cello: dim( <fp> C3/2.~
+
+bar 268
+ViolinI: F5/4 dim) D5/8 A4/4 B4/8)
+ViolinII: B4/4. dim) F4)
+Viola: D4/2.) dim)
+Cello: C3/2. dim)
+
+bar 269
+ViolinI: <ppp> (C5/8 D5 C5 B4 G4 A4)
+ViolinII: <ppp> (G4/2.
+Viola: <ppp> (E4/4. D4
+Cello: <ppp> (C4/4. G3
+
+bar 270
+ViolinI: (Bb4/8 C5 Bb4 A4/4.)
+ViolinII: F4/4.) (F4/8 G4 F4)
+Viola: Db4/4. C4)
+Cello: Bb3/4. F3)
+
+bar 271
+ViolinI: (Bb4/8 C5 Bb4 A4 F4 G4)
+ViolinII: (F4/2.
+Viola: (Dn4/4. C4~
+Cello: (Bb3/4. F3
+
+bar 272
+ViolinI: (Ab4/8 Bb4 Ab4 G4/4.)
+ViolinII: Eb4/4.) (Eb4/8 F4 Eb4)
+Viola: C4/4. Bb3)
+Cello: Ab3/4. Eb3)
+
+bar 273
+ViolinI: cresc( <fp> Ab4/2.~ cresc)
+ViolinII: cresc( <fp> (F4/4.~ F4/8 Eb4 cresc) F4
+Viola: cresc( <fp> (Db4/4.~ Db4/8 C4 cresc) Db4
+Cello: cresc( <fp> (Db3/2. cresc)
+
+bar 274
+ViolinI: dim( Ab4/2. dim)
+ViolinII: dim( Gb4/8 Ab4 dim) Gb4 F4/4 Eb4/8)
+Viola: dim( Eb4/8 F4 dim) Eb4 Db4/4 C4/8)
+Cello: dim( C3/4. dim) Db3/4 Eb3/8)
+
+bar 275
+ViolinI: (G4/4.!acc~ G4/8 C5 F4
+ViolinII: (D4/4.!acc E4/4 C4/8)
+Viola: (B3/4.!acc C4/4 A3/8)
+Cello: (F3/4.!acc E3/4 F3/8
+
+bar 276
+ViolinI: E4/4. D4)
+ViolinII: (C4/4. B3)
+Viola: G3/2.
+Cello: G3/2.)
+
+bar 277
+ViolinI: (C6/8 D6 C6 B5 G5 A5)
+ViolinII: (E5/4. D5
+Viola: (G4/2.
+Cello: <pizz> C4/4 r/8 G3/4 r/8
+
+bar 278
+ViolinI: (Bb5/8 C6 Bb5 A5/4.)
+ViolinII: Db5/4. C5)
+Viola: F4/4.) (F4/8 G4 F4)
+Cello: Bb3/4 r/8 F3/4 r/8
+
+bar 279
+ViolinI: (Bb5/8 C6 Bb5 A5 F5 G5)
+ViolinII: (Dn5/4. C5~
+Viola: (F4/2.
+Cello: Bb3/4 r/8 F3/4 r/8
+
+bar 280
+ViolinI: (Ab5/8 Bb5 Ab5 G5/4.)
+ViolinII: C5/4. Bb4)
+Viola: Eb4/4.) (Eb4/8 F4 Eb4)
+Cello: Ab3/4 r/8 Eb3/4 r/8
+
+bar 281
+ViolinI: <fp> Ab5/2.~
+ViolinII: <fp> (Db5/4.~ Db5/8 C5 Db5
+Viola: <fp> (F4/4.~ F4/8 Eb4 F4
+Cello: <fp> Db3/4 r/8 r/4 r/8
+
+bar 282
+ViolinI: Ab5/2.
+ViolinII: Eb5/8 F5 Eb5 Db5/4 C5/8)
+Viola: Gb4/8 Ab4 Gb4 F4/4 Eb4/8)
+Cello: C3/4!acc r/8 Db3/4 Eb3/8
+
+bar 283
+ViolinI: (G5/4.!acc~ G5/8 C6 F5
+ViolinII: (B4/4. C5/4 A4/8)
+Viola: (D4/4. E4/4 C4/8)
+Cello: F3/4!acc r/8 E3/4 F3/8
+
+bar 284
+ViolinI: E5/4. D5)
+ViolinII: G4/2.
+Viola: (C4/4. B3)
+Cello: G3/4 r/8 G3/4 r/8
+
+bar 285
+ViolinI: dim( <fp> Ab4/2.~ dim)
+ViolinII: dim( <fp> (Eb4/2. dim)
+Viola: dim( <fp> (Gb3/2. dim)
+Cello: <arco> dim( <fp> (C2/2. dim)
+
+bar 286
+ViolinI: Ab4/8 (Db5 Ab4 F4 Db4 F4)
+ViolinII: dim( Db4/2. dim)
+Viola: F3/2.
+Cello: (Db2/4.) F2/4 Ab2/8)
+
+bar 287
+ViolinI: G4/2.~
+ViolinII: C4/2.
+Viola: Eb3/2.
+Cello: G2/2.~
+
+bar 288
+ViolinI: G4/2.
+ViolinII: B3/2.)
+Viola: D3/2.)
+Cello: G2/2.
+
+bar 289
+ViolinI: <pp> (C4/4. E4
+ViolinII: <pp> (G3/4. C4
+Viola: <pp> (E3/4. G3
+Cello: <pp> (C2/8 D2 C2 G2 F#2 G2)
+
+bar 290
+ViolinI: F4/4. D4)
+ViolinII: D4/4. B3)
+Viola: B3/4. F3)
+Cello: (C2/8 D2 C2 G2 F#2 G2)
+
+bar 291
+ViolinI: (C4/4. E4
+ViolinII: (G3/4. C4
+Viola: (E3/4. G3
+Cello: (C2/8 D2 C2 G2 F#2 G2)
+
+bar 292
+ViolinI: F4/4. D4)
+ViolinII: D4/4. B3)
+Viola: B3/4. F3)
+Cello: (C2/8 D2 C2 G2 F#2 G2)
+
+bar 293
+ViolinI: (C4/4. E4
+ViolinII: (G3/4. C4
+Viola: (E3/4. G3
+Cello: (C2/8 D2 C2 G2 F#2 G2)
+
+bar 294
+ViolinI: G4/4. B4)
+ViolinII: E4/4. G4)
+Viola: C4/4. F4)
+Cello: (C2/8 D2 C2 G2 F#2 G2)
+
+bar 295
+ViolinI: dim( (C5/4. dim) E5
+ViolinII: dim( (G4/4. dim) C5
+Viola: dim( (E4/4. dim) G4
+Cello: (C2/8 D2 C2 G2 F#2 G2)
+
+bar 296
+ViolinI: F5/4. D5)
+ViolinII: D5/4. B4)
+Viola: B4/4. F4)
+Cello: (C2/8 D2 C2 G2 F#2 G2)
+
+bar 297
+ViolinI: (C5/4. E5
+ViolinII: (G4/4. C5
+Viola: (E4/4. G4
+Cello: (C2/8 D2 C2 G2 F#2 G2)
+
+bar 298
+ViolinI: F5/4. D5)
+ViolinII: D5/4. B4)
+Viola: B4/4. F4)
+Cello: (C2/8 D2 C2 G2 F#2 G2)
+
+bar 299
+ViolinI: (C5/4. E5
+ViolinII: (G4/4. C5
+Viola: <ppp> (E4/4. G4
+Cello: (C2/8 D2 C2 G2 F#2 G2)
+
+bar 300
+ViolinI: G5/4. B5)
+ViolinII: E5/4. G5)
+Viola: C5/4. F5)
+Cello: (C2/8 D2 C2 G2 F#2 G2)
+
+bar 301
+ViolinI: C6/2.~
+ViolinII: Gn5/2.
+Viola: E5/2.~
+Cello: (C2/8 D2 C2 G2 F#2 G2)
+
+bar 302
+ViolinI: C6/2.~
+ViolinII: G5/2.~
+Viola: E5/2.~
+Cello: (C2/8 D2 C2 G2 F#2 G2)
+
+bar 303
+ViolinI: C6/4 r/8 r/4 r/8
+ViolinII: G5/4 r/8 r/4 r/8
+Viola: E5/4 r/8 r/4 r/8
+Cello: (C2/8 D2 C2 G2 F#2 G2
+
+bar 304
+ViolinI: R
+ViolinII: R
+Viola: <ppp> R
+Cello: C2/8 D2 C2 G2 F#2 G2)
+
+bar 305
+ViolinI: <pp> C4/16 C4 B3 B3 C4 C4 Bb3 Bb3 A3 A3 Bb3 Bb3
+ViolinII: R
+Viola: R
+Cello: R
+
+bar 306
+ViolinI: Ab3/16 Ab3 G3 G3 Ab3 Ab3 G3 G3 C4 C4 D4 D4
+ViolinII: R
+Viola: R
+Cello: R
+
+bar 307
+ViolinI: Eb4/16 Eb4 D4 D4 Eb4 Eb4 cresc( E4 E4 F4 F4 E4 E4
+ViolinII: <pp> C4/16 C4 B3 B3 C4 C4 cresc( Bb3 Bb3 A3 A3 Bb3 Bb3
+Viola: R
+Cello: R
+
+bar 308
+ViolinI: F4/16 F4 G4 G4 F#4 F#4 G4 G4 Eb5 Eb5 Fn5 cresc) F5
+ViolinII: Ab3/16 Ab3 G3 G3 Ab3 Ab3 G3 G3 C4 C4 D4 cresc) D4
+Viola: R
+Cello: R
+
+bar 309
+ViolinI: G5/4.!trem16 cresc( C6!trem16 cresc)
+ViolinII: Eb4/16 Eb4 D4 D4 Eb4 Eb4 cresc( E4 E4 F4 F4 cresc) E4 E4
+Viola: C4/16 C4 B3 B3 C4 C4 cresc( Bb3 Bb3 A3 A3 cresc) Bb3 Bb3
+Cello: R
+
+bar 310
+ViolinI: C6/4.!trem16 G6!trem16
+ViolinII: F4/16 F4 G4 G4 F#4 F#4 G4 G4 Eb5 Eb5 Fn5 F5
+Viola: Ab3/16 Ab3 G3 G3 Ab3 Ab3 G3 G3 C4 C4 D4 D4
+Cello: R
+
+bar 311
+ViolinI: <f> G6/2.!trem16
+ViolinI dyn: @4 cresc( @6 cresc)
+ViolinII: <f> G5/4.!trem16 cresc( C6!trem16 cresc)
+Viola: <f> Eb4/16 Eb4 D4 D4 Eb4 Eb4 cresc( E4 E4 F4 F4 cresc) E4 E4
+Cello: <f> C3/16 C3 B2 B2 C3 C3 cresc( Bb2 Bb2 A2 A2 cresc) Bb2 Bb2
+
+bar 312
+ViolinI: cresc( F#6/16 F#6 G6 G6 F#6 F#6 G6/4.!trem16 cresc)
+ViolinII: cresc( C6/4.!trem16 Eb6!trem16 cresc)
+Viola: cresc( F4/16 F4 G4 G4 F#4 F#4 G4 G4 Eb4 Eb4 C4 cresc) C4
+Cello: cresc( Ab2/16 Ab2 G2 G2 Ab2 Ab2 G2 G2 Eb2 Eb2 C2 cresc) C2
+
+bar 313
+ViolinI: <ff> Ab6/4 r/8 r/4 r/8
+ViolinII: <ff> [Db5 Db6]/4 r/8 r/4 r/8
+Viola: <ff> [F3 Db4 Ab4]/4 r/8 r/4 r/8
+Cello: <ff> F2/4 r/8 r/4 r/8
+
+bar 314
+ViolinI: [G3 D4 B4 G5]/4 r/8 r/4 r/8
+ViolinII: [G3 D4 B4]/4 r/8 r/4 r/8
+Viola: [G3 G4]/4 r/8 r/4 r/8
+Cello: G2/4 r/8 r/4 r/8
+
+bar 315 barline=final
+ViolinI: [G3 Eb4 C5]/4 r/8 r/4 r/8
+ViolinII: [G3 Eb4 C5]/4 r/8 r/4 r/8
+Viola: [C3 C4]/4 r/8 r/4 r/8
+Cello: C2/4 r/8 r/4 r/8

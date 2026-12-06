@@ -1,0 +1,656 @@
+% skipped: \paper
+% skipped: \set midiInstrument
+% skipped: \break
+% skipped: \override
+% skipped: \override
+% skipped: \stemUp
+% skipped: Scheme expression #(set-octavation 1)
+% skipped: Scheme expression #(set-octavation 0)
+% skipped: \override
+% skipped: \stemUp
+% skipped: \override
+% skipped: \stemUp
+% skipped: \set midiInstrument
+% skipped: \break
+% skipped: \set midiInstrument
+% skipped: \break
+% skipped: \set midiInstrument
+% skipped: \break
+% skipped: tie or glissando to no matching note, bar 25
+breve 0.3
+title "Quartet No. 4 in C Minor - Opus 18 No. 4"
+composer "Ludwig van Beethoven"
+
+instrument ViolinoI name="Violino I" clef=treble
+instrument ViolinoII name="Violino II" clef=treble
+instrument Viola name="Viola" clef=alto
+instrument Violoncello name="Violoncello" clef=bass
+group ViolinoI ViolinoII Viola Violoncello
+
+bar 0 key=Cm meter=3/4 len=1/4 repeat=start
+ViolinoI: ^"Allegretto" ^"MENUETTO." (G3/8. C4/16)
+ViolinoII: R
+Viola: R
+Violoncello: R
+
+bar 1
+ViolinoI: (Eb4/2 <sf> F4/4)
+ViolinoII: (C4/2 <sf> D4/4)
+Viola: (G3/2 <sf> Bb3/4)
+Violoncello: C2/4!stacc C3!stacc <sf> Bb2!stacc
+
+bar 2
+ViolinoI: (G4/2 <sf> Ab4/4)
+ViolinoII: Eb4/2 <sf> Eb4/4
+Viola: (Bb3/2 <sf> Ab3/4)
+Violoncello: Eb3/4 Eb2 <sf> C3
+
+bar 3
+ViolinoI: Bb4/2 <sf> Eb5/4~
+ViolinoII: Eb4/2 <sf> Gb4/4~
+Viola: G3/4 (G4 <sf> A4
+Violoncello: G2/4 (G3 <sf> C4
+
+bar 4
+ViolinoI: (Eb5/4 D5) (F4/8. Ab4/16)
+ViolinoII: (Gb4/4 F4) r
+Viola: C5/4 Bb4) r
+Violoncello: A3/4 Bb3) r
+
+bar 5
+ViolinoI: (C5/2 <sf> E5/4)
+ViolinoII: (C4/2 <sf> E4/4)
+Viola: (Ab3/2 <sf> Bb3/4)
+Violoncello: F2/4!stacc F3!stacc <sf> G3!stacc
+
+bar 6
+ViolinoI: F5/2 <sf> Ab5/4~
+ViolinoII: F4/2 <sf> C5/4~
+Viola: C4/4!stacc C3!stacc <sf> (D4!stacc
+Violoncello: Ab3/4 Ab2 <sf> (F3
+
+bar 7
+ViolinoI: (Ab5/4 G5) B4!stacc
+ViolinoII: C5/4 C5!stacc F4!stacc
+Viola: Eb4/4) Eb4!stacc D4!stacc
+Violoncello: G2/4) G3!stacc G3!stacc
+
+bar 8 len=1/2 repeat=end
+ViolinoI: C5/4 r
+ViolinoII: Eb4/4!stacc r
+Viola: C4/4 r
+Violoncello: C3/4 r
+
+bar 9 len=1/4 repeat=start
+ViolinoI: R
+ViolinoII: <f> (G3/8. C4/16)
+Viola: R
+Violoncello: R
+
+bar 10
+ViolinoI: R
+ViolinoII: (E4/2 F4/4
+Viola: <f> C4/2 (D4/4
+Violoncello: C3/4 C4 C4
+
+bar 11
+ViolinoI: R
+ViolinoII: F#4/4 G4 Ab4
+Viola: D#4/4 E4 F4
+Violoncello: C4/4 C4 C4
+
+bar 12
+ViolinoI: R
+ViolinoII: A4/4 Bb4 C5)
+Viola: F#4/4 G4 Ab4)
+Violoncello: C4/4 C4 C4
+
+bar 13
+ViolinoI: <sf> E5/2.
+ViolinoII: <sf> (Db5/2 C5/8 Bb4)
+Viola: <sf> (Bb4/2 Ab4/8 G4)
+Violoncello: <sf> C4/4 C4 C4
+
+bar 14
+ViolinoI: (F5/2 <sf> G5/4)
+ViolinoII: (Ab4/2 <sf> Bb4/4)
+Viola: (F4/2 <sf> E4/4)
+Violoncello: F3/4 C4 <sf> C3
+
+bar 15
+ViolinoI: (F5/2 <sf> G5/4)
+ViolinoII: (Ab4/2 <sf> Bb4/4)
+Viola: (F4/2 <sf> E4/4)
+Violoncello: F3/4 C4 <sf> C3
+
+bar 16
+ViolinoI: (F5/2 <sf> G5/4)
+ViolinoII: (Ab4/2 <sf> Bb4/4)
+Viola: (F4/2 <sf> E4/4)
+Violoncello: F3/4 C4 <sf> C3
+
+bar 17
+ViolinoI: F5/4 r <p> (Ab4/8. Db5/16)
+ViolinoII: Ab4/4 r <p> (Ab3/8. Db4/16)
+Viola: F4/4 r r
+Violoncello: F3/4 r r
+
+bar 18
+ViolinoI: _"cresc." (F5/2 Gb5/4
+ViolinoII: _"cresc." (F4/2 Gb4/4
+Viola: <p> _"cresc." (Db3/2 Eb3/4
+Violoncello: <p> Db3/4 _"cresc." Db4 Db4
+
+bar 19
+ViolinoI: Gn5/4 Ab5 A5
+ViolinoII: Gn4/4 Ab4 A4
+Viola: E3/4 F3 F#3
+Violoncello: Db4/4 Db4 Db4
+
+bar 20
+ViolinoI: Bb5/4 B5 C6
+ViolinoII: Bb4/4 B4 C5
+Viola: G3/4 Ab3 A3
+Violoncello: Db4/4 Db4 Db4
+
+bar 21
+ViolinoI: Db6/4 Eb6/8 Db6 C6 Bb5)
+ViolinoII: Db5/4 Eb5/8 Db5 C5 Bb4)
+Viola: Bb3/4 C4/8 Bb3 Ab3 Gb3)
+Violoncello: Db4/4 Db4 Db4
+
+bar 22
+ViolinoI: (Ab5/2 <sf> Gb5/4)
+ViolinoII: (Ab4/4 F4 <sf> C5)
+Viola: (F3/4 Db4 <sf> Ab3)
+Violoncello: Db4/4 <sf> Db3/2~
+
+bar 23
+ViolinoI: (F5/2 <sf> Gb5/4)
+ViolinoII: (Ab4/4 Db5 <sf> C5)
+Viola: (Db4/4 Ab4 <sf> Ab3)
+Violoncello: Db3/4 <sf> Db3/2~
+
+bar 24
+ViolinoI: (F5/2 <sf> Gb5/4)
+ViolinoII: (Ab4/4 Db5 <sf> C5)
+Viola: (Db4/4 Ab4 <sf> Ab3)
+Violoncello: Db3/4 <sf> Db3/2~
+
+bar 25
+ViolinoI: F5/2.~
+ViolinoII: Ab4/4 (Ab4 Dn5)
+Viola: (Db4/4 C4 B3)
+Violoncello: (Db3/4 C3 B2)
+
+bar 26
+ViolinoI: F5/2.
+ViolinoII: (D5/4 G4 C5~)
+Viola: (C4/2 Bb3/4
+Violoncello: (C3/2 Bb2/4
+
+bar 27
+ViolinoI: Eb5/2.
+ViolinoII: C5/4 C5 C5
+Viola: Ab3/4 G3 F#3)
+Violoncello: Ab2/4 G2 F#2)
+
+bar 28
+ViolinoI: {D5/16 Eb5} D5/2 Ab5/4~
+ViolinoII: (C5/4 B4/2)
+Viola: (G3/2 Fn4/4
+Violoncello: G2/2.~
+
+bar 29
+ViolinoI: (Ab5/4 G5) Eb5~
+ViolinoII: (C5/2 F#4/4)
+Viola: Eb4/2 C4/4)
+Violoncello: G2/2.~
+
+bar 30
+ViolinoI: _"decresc." (Eb5/4 D5) Ab5~
+ViolinoII: _"decresc." (G4/2 B4/4
+Viola: _"decresc." (B3/2 F4/4
+Violoncello: _"decresc." G2/2.~
+
+bar 31
+ViolinoI: (Ab5/4 G5) Eb5~
+ViolinoII: C5/2) C5/4~
+Viola: Eb4/2 F#4/4)
+Violoncello: G2/2.~
+
+bar 32
+ViolinoI: (Eb5/4 D5) Eb5~
+ViolinoII: (C5/4 B4) C5~
+Viola: (G4/2 F#4/4
+Violoncello: G2/4 G3 G3
+
+bar 33
+ViolinoI: (Eb5/4 D5) (G3/8. C4/16)
+ViolinoII: (C5/4 B4) r
+Viola: G4/4) r r
+Violoncello: G3/4 r r
+
+bar 34
+ViolinoI: (Eb4/2 <sf> F4/4)
+ViolinoII: (C4/2 <sf> D4/4)
+Viola: (G3/2 <sf> Bb3/4)
+Violoncello: C2/4!stacc C3!stacc <sf> Bb2!stacc
+
+bar 35
+ViolinoI: (G4/2 <sf> Ab4/4)
+ViolinoII: Eb4/2 <sf> Eb4/4
+Viola: (Bb3/2 <sf> Ab3/4)
+Violoncello: Eb3/4 Eb2 <sf> C3
+
+bar 36
+ViolinoI: Bb4/2 <sf> Eb5/4~
+ViolinoII: Eb4/2 <sf> Gb4/4~
+Viola: G3/4 (G4 <sf> A4
+Violoncello: G2/4 (G3 <sf> C4
+
+bar 37
+ViolinoI: (Eb5/4 D5 Db5!stacc)
+ViolinoII: (Gb4/4 F4) Bb4~
+Viola: C5/4 Bb4) (G3
+Violoncello: A3/4 Bb3) (E4
+
+bar 38
+ViolinoI: C5/2 F5/4~
+ViolinoII: (Bb4/4 A4) (Ab4
+Viola: E3/4 F3) (F4
+Violoncello: G4/4 F4) (Db3
+
+bar 39
+ViolinoI: (F5/4 E5 Eb5!stacc)
+ViolinoII: D5/4 C5) (C5
+Viola: Ab4/4 G4) (F#3
+Violoncello: B2/4 C3) (Ab2
+
+bar 40
+ViolinoI: D5/2 Ab5/4~
+ViolinoII: C5/4 B4) (B4
+Viola: A3/4 G3) (D4
+Violoncello: F#2/4 G2) (Fn3
+
+bar 41
+ViolinoI: _"cresc." (Ab5/4 G5 F#5
+ViolinoII: _"cresc." F5/4 Eb5) (Eb5
+Viola: _"cresc." B3/4 C4) (C4
+Violoncello: _"cresc." D3/4 Eb3) (A2
+
+bar 42
+ViolinoI: Fn5/4 E5 <sf> Eb5~)
+ViolinoII: D5/4 C5) <sf> C4~
+Viola: Ab4/4 G4) <sf> (F#4
+Violoncello: B2/4 C3) (Ab2
+
+bar 43
+ViolinoI: (Eb5/8 D5) C5/4!stacc B4!stacc
+ViolinoII: (C4/8 D4) Eb4/4!stacc F4!stacc
+Viola: A4/4 G4) D4!stacc
+Violoncello: F#2/4 G2) G2!stacc
+
+bar 44
+ViolinoI: C5/4 r r
+ViolinoII: Eb4/4 r <sf> G4~
+Viola: C4/4 r <sf> Eb4~
+Violoncello: C2/4 G3 <sf> G3
+
+bar 45
+ViolinoI: R
+ViolinoII: (G4/4 F4) D4!stacc
+Viola: (Eb4/4 D4) B3!stacc
+Violoncello: G3/4 G3 G3
+
+bar 46
+ViolinoI: <sf> ([G4 Eb5]/4 [G4 D5]) r
+ViolinoII: <sf> (Eb4/4 D4) r
+Viola: <sf> (C4/4 B3!stacc) r
+Violoncello: <sf> (C3/4 G2) r
+
+bar 47
+ViolinoI: <sf> ([G4 Eb5]/4 [G4 D5]) r
+ViolinoII: <sf> (Eb4/4 D4) r
+Viola: <sf> (C4/4 B3!stacc) r
+Violoncello: <sf> (C3/4 G2) r
+
+bar 48
+ViolinoI: R
+ViolinoII: r/4 r <sf> Ab4~
+Viola: r/4 r <sf> F4~
+Violoncello: G2/4 G3 <sf> G3
+
+bar 49
+ViolinoI: R
+ViolinoII: (Ab4/4 G4) Eb4!stacc
+Viola: (F4/4 Eb4) C4!stacc
+Violoncello: G3/4 G3 G3
+
+bar 50
+ViolinoI: <sf> (Ab5/4. F5/8 D5 B4)
+ViolinoII v1: (D4/4. F4/8 D4 F4)
+ViolinoII v2: <sf> G3/2.
+Viola: <sf> (B3/4. D4/8 B3 D4)
+Violoncello: <sf> G2/2.
+
+bar 51 len=1/2 repeat=end passes=1
+ViolinoI: C5/4 r
+ViolinoII: [G3 Eb4]/4 r
+Viola: C4/4 r
+Violoncello: C3/4 r
+
+bar 52 len=1/4 passes=2
+ViolinoI: C5/4
+ViolinoII: [G3 Eb4]/4
+Viola: C4/4
+Violoncello: C3/4
+
+bar 53 len=1/2 passes=2
+ViolinoI: r/4 r
+ViolinoII: r/4 r
+Viola: r/4 r
+Violoncello: r/4 r
+
+bar 54 key=Ab len=1/4 repeat=start
+ViolinoI: 3{<p> ^"Trio." C4/8 C4 C4}
+ViolinoII: R
+Viola: <p> Eb3/4~
+Violoncello: <p> Ab2/4~
+
+bar 55
+ViolinoI: 3{Eb4/8 Eb4 Eb4} 3{Ab4 Ab4 Ab4} 3{C5 C5 C5}
+ViolinoII: <p> Eb5/4!stacc Eb5!stacc (Eb5~
+Viola: Eb3/2~ Eb3/4~
+Violoncello: Ab2/2~ Ab2/4~
+
+bar 56
+ViolinoI: 3{Ab4/8 Ab4 Ab4} 3{Eb4 Eb4 Eb4} 3{C4 C4 C4}
+ViolinoII: Eb5/8 C5 Ab4/4!stacc) Eb4
+Viola: Eb3/2~ Eb3/4
+Violoncello: Ab2/2~ Ab2/4
+
+bar 57
+ViolinoI: 3{Eb4/8 Eb4 Eb4} 3{Ab4 Ab4 Ab4} 3{C5 C5 C5}
+ViolinoII: r/4 r r
+Viola: Eb3/4 Eb3!stacc (Eb3~
+Violoncello: Eb3/4!stacc Eb3!stacc (Eb3~
+
+bar 58
+ViolinoI: 3{Ab4/8 Ab4 Ab4} 3{Eb4 Eb4 Eb4} 3{Db4 Db4 Db4}
+ViolinoII: r/2 r/4
+Viola: Eb3/8 Ab3 C4/4!stacc) [Eb3 Bb3]~
+Violoncello: Eb3/8 C3 Ab2/4!stacc) G2~
+
+bar 59
+ViolinoI: 3{Eb4/8 Eb4 Eb4} 3{Bb4 Bb4 Bb4} 3{Db5 Db5 Db5}
+ViolinoII: Eb5/4!stacc Eb5!stacc (Eb5~
+Viola: [Eb3 Bb3]/2~ [Eb3 Bb3]/4~
+Violoncello: G2/2~ G2/4~
+
+bar 60
+ViolinoI: 3{Bb4/8 Bb4 Bb4} 3{Eb4 Eb4 Eb4} 3{Db4 Db4 Db4}
+ViolinoII: Eb5/8 Db5 Bb4/4!stacc) Eb4
+Viola: [Eb3 Bb3]/2~ [Eb3 Bb3]/4
+Violoncello: G2/2~ G2/4
+
+bar 61
+ViolinoI: 3{Db5/8 Db5 Db5} 3{Bb4 Bb4 Bb4} 3{G4 G4 G4}
+ViolinoII: r/4 r r
+Viola: Eb3/4!stacc Eb3!stacc (Eb3~
+Violoncello: Eb3/4!stacc Eb3!stacc (Eb3~
+
+bar 62
+ViolinoI: 3{Eb4/8 Eb4 Eb4} 3{Db4 Db4 Db4} 3{C4 C4 C4}
+ViolinoII: r/2 r/4
+Viola: Eb3/8 G3 Bb3/4!stacc) Eb3
+Violoncello: Eb3/8 Bb2 G2/4!stacc) Ab2
+
+bar 63
+ViolinoI: 3{Eb4/8 Eb4 Eb4} 3{Ab4 Ab4 Ab4} 3{C5 C5 C5}
+ViolinoII: Eb5/4!stacc Eb5!stacc (Eb5~
+Viola: r/4 r r
+Violoncello: r/4 r r
+
+bar 64
+ViolinoI: 3{Eb5/8 Eb5 Eb5} 3{Ab5 Ab5 Ab5} 3{_"cresc." D4 D4 D4}
+ViolinoII: Eb5/8 C5 Ab4/4!stacc) r
+Viola: C3/4!stacc C3!stacc _"cresc." (Ab3~
+Violoncello: r/2 _"cresc." F2/4
+
+bar 65
+ViolinoI: 3{F4/8 F4 F4} 3{Ab4 Ab4 Ab4} 3{Bb4 Bb4 Bb4}
+ViolinoII: _"cresc." Ab5/4!stacc Ab5!stacc (Ab5~
+Viola: Ab3/8 F3 D3/4!stacc) r
+Violoncello: r/4 r r
+
+bar 66
+ViolinoI: 3{D5/8 D5 D5} 3{F5 F5 F5} 3{Bb5 Bb5 Bb5}
+ViolinoII: Ab5/8 F5 D5/4!stacc) r
+Viola: Ab4/4!stacc Ab4!stacc (Ab4~
+Violoncello: r/2 D2/4
+
+bar 67
+ViolinoI: 3{D6/8 D6 D6} 3{F6 F6 F6} 3{Ab6 Ab6 Ab6}
+ViolinoII: Ab5/4!stacc Ab5!stacc (Ab5~
+Viola: Ab4/8 F4 D4/4!stacc) (F3~
+Violoncello: r/4 r _"cresc." (D3~
+
+bar 68
+ViolinoI: 3{Ab6/8 Ab6 Ab6} 3{Ab6 Ab6 Ab6} <sf> Ab6/4!ferm~
+ViolinoII: Ab5/8 F5 D5/4!stacc) <sf> Bb4!ferm~
+Viola: F3/8 Bb3 D4/4!stacc) <sf> F4!ferm~
+Violoncello: D3/8 F3 Bb3/4!stacc) <sf> D4!ferm~
+
+bar 69
+ViolinoI: Ab6/2 r/8 <p> (Ab5
+ViolinoII: Bb4/2 r/4
+Viola: F4/2 r/4
+Violoncello: D4/2 r/4
+
+bar 70
+ViolinoI: G5/8 F5 Eb5 D5) (Eb5/4~
+ViolinoII: r/4 <p> (F4 Eb4)
+Viola: r/4 <p> Bb3~ Bb3
+Violoncello: r/4 <p> (Ab3 G3)
+
+bar 71
+ViolinoI: Eb5/8 Bb4 G4/4!stacc) (C5~
+ViolinoII: r/4 r Eb4
+Viola: r/4 r C4
+Violoncello: r/4 r Ab3
+
+bar 72
+ViolinoI: C5/8 Ab4 F4/4!stacc) (Eb4~
+ViolinoII: r/4 r r
+Viola: r/4 r r
+Violoncello: r/4 r r
+
+bar 73
+ViolinoI v1: Eb4/4 G4/8 F4) Eb4/4
+ViolinoI v2: F4/16 Eb4 D4 Eb4 s/2
+ViolinoII: (Bb3/4 D4 Eb4)
+Viola: (G3/4 Ab3 G3)
+Violoncello: Bb3/4 Bb2 Eb3
+
+bar 74 len=1/2 repeat=end
+ViolinoI: r/4 r
+ViolinoII: r/4 r
+Viola: r/4 r
+Violoncello: r/4 r
+
+bar 75 len=1/4
+ViolinoI: 3{<p> G3/8 G3 G3}
+ViolinoII: R
+Viola: <p> G3/4~
+Violoncello: <p> [Eb2 Bb2]/4~
+
+bar 76
+ViolinoI: 3{Bb3/8 Bb3 Bb3} 3{Eb4 Eb4 Eb4} 3{G4 G4 G4}
+ViolinoII: <p> Bb4/4!stacc Bb4!stacc (Bb4~
+Viola: G3/2~ G3/4~
+Violoncello: [Eb2 Bb2]/2~ [Eb2 Bb2]/4~
+
+bar 77
+ViolinoI: 3{Eb4/8 Eb4 Eb4} 3{Bb3 Bb3 Bb3} 3{G3 G3 G3}
+ViolinoII: Bb4/8 G4 Eb4/4!stacc) Bb3
+Viola: G3/2~ G3/4
+Violoncello: [Eb2 Bb2]/2~ [Eb2 Bb2]/4
+
+bar 78
+ViolinoI: 3{Bb3/8 Bb3 Bb3} 3{Eb4 Eb4 Eb4} 3{G4 G4 G4}
+ViolinoII: r/4 r r
+Viola: Bb3/4!stacc Bb3!stacc (Bb3~
+Violoncello: Bb2/4!stacc Bb2!stacc (Bb2~
+
+bar 79
+ViolinoI: 3{Eb4/8 Eb4 Eb4} 3{Bb3 Bb3 Bb3} 3{Ab3 Ab3 Ab3}
+ViolinoII: r/2 r/4
+Viola: Bb3/8 Eb4 G4/4!stacc) Ab4!stacc
+Violoncello: Bb2/8 G2 Eb2/4!stacc) [D2 Bb2]~
+
+bar 80
+ViolinoI: 3{Bb3/8 Bb3 Bb3} 3{F4 F4 F4} 3{Ab4 Ab4 Ab4}
+ViolinoII: Bb4/4!stacc Bb4!stacc (Bb4~
+Viola: r/4 r F3~
+Violoncello: [D2 Bb2]/2~ [D2 Bb2]/4~
+
+bar 81
+ViolinoI: 3{F4/8 F4 F4} 3{Bb3 Bb3 Bb3} 3{Ab3 Ab3 Ab3}
+ViolinoII: Bb4/8 Ab4 F4/4!stacc) Bb3
+Viola: F3/2~ F3/4
+Violoncello: [D2 Bb2]/2~ [D2 Bb2]/4
+
+bar 82
+ViolinoI: 3{Ab4/8 Ab4 Ab4} 3{F4 F4 F4} 3{D4 D4 D4}
+ViolinoII: r/4 r r
+Viola: Bb3/4!stacc Bb3!stacc (Bb3~
+Violoncello: Bb2/4!stacc Bb2!stacc (Bb2~
+
+bar 83
+ViolinoI: 3{Bb3/8 Bb3 Bb3} 3{Ab3 Ab3 Ab3} 3{_"cresc." G3 G3 G3}
+ViolinoII: r/2 r/4
+Viola: Bb3/8 D4 F4/4!stacc) G4!stacc
+Violoncello: Bb2/8 F2 D2/4!stacc) Db2!stacc
+
+bar 84
+ViolinoI: 3{Bb3/8 Bb3 Bb3} 3{Eb4 Eb4 Eb4} 3{G4 G4 G4}
+ViolinoII: _"cresc." Bb4/4!stacc Bb4!stacc (Bb4~
+Viola: r/4 r r
+Violoncello: r/4 r r
+
+bar 85
+ViolinoI: 3{Bb4/8 Bb4 Bb4} 3{Eb5 Eb5 Eb5} 3{Ab3 Ab3 Ab3}
+ViolinoII: Bb4/8 G4 Eb4/4!stacc) r
+Viola: _"cresc." Eb3/4!stacc Eb3!stacc (Eb3~
+Violoncello: _"cresc." Db3/4!stacc Db3!stacc C3
+
+bar 86
+ViolinoI: 3{C4/8 C4 C4} 3{Eb4 Eb4 Eb4} 3{Ab4 Ab4 Ab4}
+ViolinoII: C5/4!stacc C5!stacc (C5~
+Viola: Eb3/8 Ab3 C4/4!stacc) r
+Violoncello: r/4 r r
+
+bar 87
+ViolinoI: 3{C5/8 C5 C5} 3{Eb5 Eb5 Eb5} 3{Bb3 Bb3 Bb3}
+ViolinoII: C5/8 Ab4 Eb4/4!stacc) r
+Viola: Eb3/4!stacc Eb3!stacc (Eb3~
+Violoncello: C3/4!stacc C3!stacc G2!stacc
+
+bar 88
+ViolinoI: 3{Eb4/8 Eb4 Eb4} 3{G4 G4 G4} 3{Bb4 Bb4 Bb4}
+ViolinoII: Db5/4!stacc Db5!stacc (Db5~
+Viola: Eb3/8 Bb3 Db4/4!stacc) r
+Violoncello: r/4 r r
+
+bar 89
+ViolinoI: 3{Eb5/8 Eb5 Eb5} 3{G5 G5 G5} 3{Bb5 Bb5 Bb5}
+ViolinoII: Db5/8 Bb4 G4/4!stacc) (G5~
+Viola: r/2 r/4
+Violoncello: r/2 r/4
+
+bar 90
+ViolinoI: 3{Eb6/8 Eb6 Eb6} 3{G6 G6 G6} 3{Bb6 Bb6 Bb6}
+ViolinoII: G5/8 Db5 Bb4/4!stacc) (Bb5~
+Viola: r/2 (Bb3/4~
+Violoncello: r/2 (G3/4~
+
+bar 91
+ViolinoI: 3{Db7/8 Db7 Db7} 3{Db7 Db7 Db7} Db7/4!ferm~
+ViolinoII: Bb5/8 G5 Eb5/4!stacc) <sf> Eb5!ferm~
+Viola: Bb3/8 Eb4 G4/4!stacc) <sf> Bb4!ferm~
+Violoncello: G3/8 Bb3 Eb4/4!stacc) <sf> G4!ferm~
+
+bar 92
+ViolinoI: Db7/2 r/8 <p> Db6
+ViolinoII: Eb5/2 r/4
+Viola: Bb4/2 r/4
+Violoncello: G4/2 r/4
+
+bar 93
+ViolinoI: C6/8 Bb5 Ab5 G5 (Ab5/4~
+ViolinoII: r/4 <p> (Bb4 Ab4)
+Viola: r/4 <p> Eb4~ Eb4
+Violoncello: r/4 <p> (Db4 C4)
+
+bar 94
+ViolinoI: Ab5/8 Eb5 C5/4!stacc) (F5~
+ViolinoII: r/4 r Ab4
+Viola: r/4 r F4
+Violoncello: r/4 r Db4
+
+bar 95
+ViolinoI: F5/8 Db5 Bb4/4!stacc) (Ab4~
+ViolinoII: r/4 r r
+Viola: r/4 r r
+Violoncello: r/4 r r
+
+bar 96
+ViolinoI v1: Ab4/4 C5/8 Bb4) Ab4/4
+ViolinoI v2: Bb4/16 Ab4 G4 Ab4 s/2
+ViolinoII: (Eb4/4 G4 Ab4)
+Viola: (C4/4 Db4 C4)
+Violoncello: Eb3/4 Eb3 Ab3
+
+bar 97
+ViolinoI: r/4 r ^"decresc." (Ab3~
+ViolinoII: r/4 r r
+Viola: r/4 r r
+Violoncello: r/4 r r
+
+bar 98
+ViolinoI v1: Ab3/4 C4/8 Bb3) Ab3/4
+ViolinoI v2: Bb3/16 Ab3 G3 Ab3 s/2
+ViolinoII: ^"decresc." (Ab3/4 G3 Ab3)
+Viola: ^"decresc." (C3/4 Db3 C3)
+Violoncello: ^"decresc." (Eb2/4 E2 F2)
+
+bar 99
+ViolinoI: r/4 r <pp> F4
+ViolinoII: r/4 r <pp> D4
+Viola: r/4 r <pp> Ab3
+Violoncello: r/4 r <pp> F3
+
+bar 100
+ViolinoI: r/4 r Eb4
+ViolinoII: r/4 r C4
+Viola: r/4 r A3
+Violoncello: r/4 r F#3
+
+bar 101
+ViolinoI: r/4 r ^"Men. D.C." D4
+ViolinoII: r/4 r B3
+Viola: r/4 r B3
+Violoncello: r/4 r G3
+
+bar 102
+ViolinoI: r/4 r r
+ViolinoII: r/4 r r
+Viola: r/4 r r
+Violoncello: r/4 r r
+
+bar 103 len=1/4 barline=final
+ViolinoI: R
+ViolinoII: R
+Viola: R
+Violoncello: R

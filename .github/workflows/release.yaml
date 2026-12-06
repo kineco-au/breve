@@ -235,6 +235,19 @@ jobs:
         with:
           path: dist
           merge-multiple: true
+      - name: Restore cargo-run-script
+        id: runscript
+        uses: actions/cache@v4
+        with:
+          path: ~/.cargo/bin/cargo-run-script
+          key: cargo-run-script-${{ env.CARGO_RUN_SCRIPT_REV }}-ubuntu
+      - name: Install cargo-run-script
+        if: steps.runscript.outputs.cache-hit != 'true'
+        run: cargo install --git https://github.com/JoshMcguigan/cargo-run-script --rev "$CARGO_RUN_SCRIPT_REV" --locked
+      # The language version this release implements, and its changes
+      # (story 118), before the notes GitHub generates.
+      - name: Write the release notes
+        run: TAG="$GITHUB_REF_NAME" cargo run-script release-notes > notes.md
       - name: Publish the release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -242,7 +255,8 @@ jobs:
           cp install.sh dist/
           cd dist
           sha256sum breve-*.tar.gz > SHA256SUMS
-          gh release create "$GITHUB_REF_NAME" --title "Breve $GITHUB_REF_NAME" --generate-notes \
+          gh release create "$GITHUB_REF_NAME" --title "Breve $GITHUB_REF_NAME" \
+            --notes "$(cat ../notes.md)" --generate-notes \
             breve-*.tar.gz SHA256SUMS install.sh
 
   # The published release, installed with curl … | sh on clean machines and

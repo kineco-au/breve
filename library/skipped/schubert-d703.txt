@@ -1,0 +1,13 @@
+skipped text outside music
+skipped tie to no note of the same pitch
+skipped tie or glissando to no matching note, bar 301
+layout Scheme expression × 4
+layout \paper × 1
+layout \set autoBeaming × 4
+layout \override × 70
+layout \setTextCresc × 18
+layout \FFZ × 4
+layout \setTextDim × 8
+layout \set doubleSlurs × 8
+layout \set decrescendoText × 1
+layout \set decrescendoSpanner × 1

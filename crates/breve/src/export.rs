@@ -37,7 +37,9 @@ impl Format {
     pub fn from_extension(ext: &str) -> Option<Format> {
         match ext.to_ascii_lowercase().as_str() {
             "mei" => Some(Format::Mei),
-            other => crate::import::Format::from_extension(other).map(Format::from),
+            other => {
+                crate::import::Format::from_extension(other).and_then(crate::import::Format::writer)
+            }
         }
     }
 
@@ -70,17 +72,6 @@ impl Format {
             Format::Mxl => Some(crate::import::Format::Mxl),
             Format::Midi => Some(crate::import::Format::Midi),
             Format::Mei => None,
-        }
-    }
-}
-
-impl From<crate::import::Format> for Format {
-    fn from(f: crate::import::Format) -> Format {
-        match f {
-            crate::import::Format::Breve => Format::Breve,
-            crate::import::Format::MusicXml => Format::MusicXml,
-            crate::import::Format::Mxl => Format::Mxl,
-            crate::import::Format::Midi => Format::Midi,
         }
     }
 }

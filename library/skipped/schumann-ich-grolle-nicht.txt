@@ -1,0 +1,6 @@
+layout Scheme expression × 1
+layout \autoBeamOff × 2
+layout \dynamicUp × 1
+layout \override × 4
+layout \startTextSpan × 2
+layout \stopTextSpan × 2

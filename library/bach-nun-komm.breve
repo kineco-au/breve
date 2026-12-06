@@ -1,0 +1,53 @@
+breve 0.3
+title "Chorale: Nun komm, der Heiden Heiland (371 Chorales, No. 28)"
+composer "Johann Sebastian Bach"
+
+instrument VoiceSATB name="Voice (SATB)" staves=R,L clef=treble,bass
+
+bar 1 key=Bm meter=4/4
+VoiceSATB.R v1: B4/4 B4 A4 D5
+VoiceSATB.R v2: F#4/4 E4 F#4 F#4/8 G4/16 A4
+VoiceSATB.L v1: D4/4 C#4/8 B3 C#4/4 B3
+VoiceSATB.L v2: B3/8 A3 G3/4 F#3/8 E3 D3 B2
+
+bar 2
+VoiceSATB.R v1: C#5/8 B4 C#5/4 B4/2!ferm
+VoiceSATB.R v2: G4/8 F#4 E4/4 D4/2
+VoiceSATB.L v1: B3/4. A#3/8 F#3/2
+VoiceSATB.L v2: E3/8 D3 E3 F#3 B2/2
+
+bar 3
+VoiceSATB.R v1: B4/8 C#5 D5/4 E5 D5
+VoiceSATB.R v2: F#4/4. G#4/8 A4/4. B4/8
+VoiceSATB.L v1: D4/8 C#4 B3/4 C#4 D4
+VoiceSATB.L v2: B2/4 B3 A3/8 G3 F#3/4
+
+bar 4
+VoiceSATB.R v1: E5/4 F#5 D5/2!ferm
+VoiceSATB.R v2: C#5/4 D5/8 F#4 G4/2
+VoiceSATB.L v1: G3/4 A3/8 B3/16 C4 B3/2
+VoiceSATB.L v2: E3/4 D3 G3/2!ferm
+
+bar 5
+VoiceSATB.R v1: D5/4 E5 F#5/8 E5 D5/4
+VoiceSATB.R v2: A4/4 A4 A4/8 A#4 B4/4
+VoiceSATB.L v1: A3/4 E4 D4/8 C#4 B3/4
+VoiceSATB.L v2: F#3/8 E3 D3 C#3 D3/4 G3/8 F#3
+
+bar 6
+VoiceSATB.R v1: E5/8 D5 C#5/4 B4/2!ferm
+VoiceSATB.R v2: C#5/8 B4 A#4/4 F#4/2
+VoiceSATB.L v1: G4/4 C#4/8 F#4 D4/2
+VoiceSATB.L v2: E3/4 F#3 B2/2!ferm
+
+bar 7
+VoiceSATB.R v1: B4/4 B4 A4 D5
+VoiceSATB.R v2: F#4/4 E#4 F#4/8 G#4 A4 B4
+VoiceSATB.L v1: D4/4 C#4/8 B3 C#4/4 F#4
+VoiceSATB.L v2: B3/8 A3 G#3/4 F#3/8 E3 F#3 G#3
+
+bar 8 barline=final
+VoiceSATB.R v1: C#5/8 B4 C#5/4 B4/2!ferm
+VoiceSATB.R v2: F#4/8 B4~ B4 A#4 F#4/2
+VoiceSATB.L v1: E4/8 D4 C#4/16 D4 E4/8 D#4/2
+VoiceSATB.L v2: A#3/8 B3 F#3/4 B2/2!ferm

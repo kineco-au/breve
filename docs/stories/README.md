@@ -78,6 +78,7 @@ epics below.
 | `004` | Pickup and irregular bars | must | S | done | — |
 | `099` | CI caches its builds | should | S | done | — |
 | `100` | Releases are cut with one command | should | S | done | 098, 099 |
+| `118` | Language versions are released with the library | should | S | done | 100 |
 | `102` | The code is Apache-2.0 licensed | should | S | done | 001, 098 |
 
 ### Epic B — Core
@@ -113,7 +114,7 @@ epics below.
 | `035` | ABC reads and writes | could | M | ready | 013, 011 |
 | `095` | MEI round trips | should | M | backlog | 032, 033 |
 | `089` | MIDI plays as a performance | could | M | ready | 030 |
-| `115` | LilyPond reads as Breve | could | L | ready | 013, 014, 067 |
+| `115` | LilyPond reads as Breve | could | L | done | 013, 014, 067 |
 
 ### Epic E — Notation output
 
@@ -162,6 +163,6 @@ epics below.
 | `066` | Slashed grace notes | should | S | done | 011 |
 | `067` | Scores have movements | should | L | done | 011, 013 |
 | `091` | Tremolos | should | M | done | 011, 030 |
-| `116` | Mutopia's pieces are a local library by composer | could | M | backlog | 115 |
+| `116` | Mutopia's pieces are a local library by composer | could | M | ready | 115 |
 | `117` | Slurs and hairpins take a side | should | M | done | 011, 021 |
 

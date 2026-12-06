@@ -1,7 +1,9 @@
 # Changelog
 
 Changes to the Breve language, newest first. Implementation changes are not
-listed here.
+listed here. Each heading gives the date a version was released, or
+`unreleased` for a version that may still change (see "Versions" in the
+[README](README.md)).
 
 ## 0.3 — unreleased
 
@@ -10,7 +12,7 @@ listed here.
   hairpin is below the staff and a slur away from its stems, or across two
   staves toward its voice's staff (sections 14, 15 and appendix A).
 
-## 0.2 — unreleased
+## 0.2 — 2026-12-02
 
 - Dynamics are written in angle brackets, like the changes of section 14:
   `<mp> A4/2 <ff> B4`, on note lines and `dyn:` lines, with `...<f>` as a
@@ -21,7 +23,7 @@ listed here.
   their case, and Breve is printed with capitals (sections 3, 7, 15, 21 and
   appendix A).
 
-## 0.1 — implemented by Breve 0.1.0 and 0.1.1
+## 0.1 — 2026-12-01
 
 The first version, built up while the reference implementation was written.
 

@@ -1,0 +1,7656 @@
+% skipped: \paper
+% skipped: \set midiInstrument
+% skipped: \override
+% skipped: \compressFullBarRests
+% skipped: \override
+% skipped: \override
+% skipped: \set crescendoText
+% skipped: \set midiInstrument
+% skipped: \set crescendoText
+% skipped: \set doubleSlurs
+% skipped: \set doubleSlurs
+% skipped: \set midiInstrument
+% skipped: \set crescendoText
+% skipped: \set midiInstrument
+% skipped: \set doubleSlurs
+% skipped: \set doubleSlurs
+% skipped: \set crescendoText
+% skipped: \set doubleSlurs
+% skipped: \set doubleSlurs
+% skipped: \set midiInstrument
+% skipped: \set crescendoText
+% skipped: \set midiInstrument
+% skipped: \set crescendoText
+% skipped: \set midiInstrument
+% skipped: \set crescendoText
+% skipped: \set midiInstrument
+% skipped: \override
+% skipped: \compressFullBarRests
+% skipped: \pageBreak
+% skipped: \set crescendoText
+% skipped: \set midiInstrument
+% skipped: \override
+% skipped: \compressFullBarRests
+% skipped: \set crescendoText
+% skipped: \set midiInstrument
+% skipped: \override
+% skipped: \compressFullBarRests
+% skipped: \set midiInstrument
+% skipped: \override
+% skipped: \compressFullBarRests
+% skipped: \set countPercentRepeats
+% skipped: \override
+% skipped: \override
+% skipped: \repeat percent, written out
+% skipped: \pageBreak
+% skipped: \set countPercentRepeats
+% skipped: \override
+% skipped: \override
+% skipped: \repeat percent, written out
+% skipped: \set midiInstrument
+% skipped: \override
+% skipped: \compressFullBarRests
+% skipped: tie to no note of the same pitch
+% skipped: tie to no note of the same pitch
+% skipped: tie on only some of a chord's notes, bar 346
+% skipped: tie on only some of a chord's notes, bar 354
+% skipped: tie or glissando to no matching note, bar 90
+% skipped: tie or glissando to no matching note, bar 190
+% skipped: tie or glissando to no matching note, bar 190
+% skipped: tie or glissando to no matching note, bar 190
+breve 0.3
+title "Symphony No. 5 - Opus 67"
+composer "Ludwig van Beethoven"
+
+instrument Fl name="Flauti." clef=treble
+instrument Ob name="Oboi." clef=treble
+instrument Cl name="Clarinetti in B." clef=treble sounds=-M2
+instrument Fa name="Fagotti." clef=bass
+instrument Co name="Corni in Es." clef=treble sounds=-M6
+instrument Tb name="Corni in Es." clef=treble
+instrument Ti name="Timpani in C.G." clef=bass
+instrument Vi1 name="Violino I." clef=treble
+instrument Vi2 name="Violino II." clef=treble
+instrument Va name="Viola." clef=alto
+instrument Vc name="Violoncello." clef=bass
+instrument Cb name="Basoo." clef=bass
+group Fl Ob Cl Fa Co Tb Ti Vi1 Vi2 Va Vc Cb
+subgroup Vi1 Vi2
+subgroup Vc Cb
+
+bar 1 key=Cm meter=2/4 repeat=start
+tempo: @1 tempo=192
+Fl: ^"Allegro con brio" R
+Ob: R
+Cl v1: r/8 G4 G4 G4
+Cl v2: s/8 <ff> G4 G4 G4
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: r/8 <ff> G4 G4 G4
+Vi2: r/8 <ff> G4 G4 G4
+Va: r/8 <ff> G3 G3 G3
+Vc: r/8 <ff> G2 G2 G2
+Cb: r/8 <ff> G3 G3 G3
+
+bar 2
+Fl: R!ferm
+Ob: R!ferm
+Cl v1: Eb4/2!ferm
+Cl v2: Eb4/2
+Fa: R!ferm
+Co: R!ferm
+Tb: R!ferm
+Ti: R!ferm
+Vi1: Eb4/2!ferm
+Vi2: Eb4/2!ferm
+Va: Eb3/2!ferm
+Vc: Eb2/2!ferm
+Cb: Eb3/2!ferm
+
+bar 3
+Fl: R
+Ob: R
+Cl v1: r/8 F4 F4 F4
+Cl v2: s/8 F4 F4 F4
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: r/8 F4 F4 F4
+Vi2: r/8 F4 F4 F4
+Va: r/8 F3 F3 F3
+Vc: r/8 F2 F2 F2
+Cb: r/8 F3 F3 F3
+
+bar 4
+Fl: R
+Ob: R
+Cl v1: D4/2~
+Cl v2: D4/2~
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: D4/2~
+Vi2: D4/2~
+Va: D3/2~
+Vc: D2/2~
+Cb: D3/2~
+
+bar 5
+Fl: R!ferm
+Ob: R!ferm
+Cl v1: D4/2!ferm
+Cl v2: D4/2
+Fa: R!ferm
+Co: R!ferm
+Tb: R!ferm
+Ti: R!ferm
+Vi1: D4/2!ferm
+Vi2: D4/2!ferm
+Va: D3/2!ferm
+Vc: D2/2!ferm
+Cb: D3/2!ferm
+
+bar 6
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: r/8 <p> G4 G4 G4
+Va: R
+Vc: R
+Cb: R
+
+bar 7
+Fl: R
+Ob: R
+Cl: R
+Fa v1: C4/2~
+Fa v2: <p> C4/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: Eb4/2~
+Va: r/8 <p> Ab4 Ab4 Ab4
+Vc: <p> C4/2~
+Cb: R
+
+bar 8
+Fl: R
+Ob: R
+Cl: R
+Fa v1: C4/2~
+Fa v2: C4/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: r/8 <p> Eb5 Eb5 Eb5
+Vi2: Eb4/2~
+Va: G4/2~
+Vc: C4/2~
+Cb: R
+
+bar 9
+Fl: R
+Ob: R
+Cl: R
+Fa v1: C4/2~
+Fa v2: C4/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: C5/2~
+Vi2: Eb4/2~
+Va: G4/2~
+Vc: C4/2~
+Cb: R
+
+bar 10
+Fl: R
+Ob: R
+Cl: R
+Fa v1: C4/2
+Fa v2: C4/2
+Co: R
+Tb: R
+Ti: R
+Vi1: C5/4 r
+Vi2: Eb4/8 G4 G4 G4
+Va: G4/4 r
+Vc: C4/2
+Cb: R
+
+bar 11
+Fl: R
+Ob: R
+Cl: R
+Fa v1: B3/2~
+Fa v2: B3/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: D4/2~
+Va: r/8 Ab4 Ab4 Ab4
+Vc: B3/2~
+Cb: R
+
+bar 12
+Fl: R
+Ob: R
+Cl: R
+Fa v1: B3/2~
+Fa v2: B3/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: r/8 F5 F5 F5
+Vi2: D4/2
+Va: G4/2
+Vc: B3/2~
+Cb: R
+
+bar 13
+Fl: R
+Ob: R
+Cl: R
+Fa v1: B3/2~
+Fa v2: B3/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: D5/2~
+Vi2: G4/2~
+Va: D4/2~
+Vc: B3/2~
+Cb: R
+
+bar 14
+Fl: R
+Ob: R
+Cl: R
+Fa v1: B3/2
+Fa v2: B3/2
+Co: R
+Tb: R
+Ti: R
+Vi1: D5/8 G5 G5 F5
+Vi2: G4/2~
+Va: D4/2
+Vc: B3/2
+Cb: R
+
+bar 15
+Fl: R
+Ob: R
+Cl: R
+Fa v1: C4/2
+Fa v2: C4/2
+Co: R
+Tb: R
+Ti: R
+Vi1: (Eb5/2
+Vi2: G4/8 Eb4 Eb4 F4
+Va: Eb4/8 Eb4 Eb4 F4
+Vc: C4/2
+Cb: R
+
+bar 16
+Fl: R
+Ob: R
+Cl: R
+Fa v1: B3/2
+Fa v2: B3/2
+Co: R
+Tb: R
+Ti: R
+Vi1: D5/8) G5 G5 F5
+Vi2: G4/2~
+Va: G4/2~
+Vc: B3/2
+Cb: R
+
+bar 17
+Fl: R
+Ob: R
+Cl: R
+Fa v1: C4/2
+Fa v2: C4/2
+Co: R
+Tb: R
+Ti: R
+Vi1: (Eb5/2
+Vi2: G4/8 Eb4 Eb4 F4
+Va: G4/8 Eb4 Eb4 F4
+Vc: C4/2
+Cb: R
+
+bar 18
+Fl: r/8 _"p cresc." [D6 G6] [D6 G6] [D6 F6]
+Ob: r/8 _"p cresc." [D5 G5] [D5 G5] [D5 F5]
+Cl: r/8 [G3 B3] _"p cresc." [B3 D4] [D4 G4]
+Fa v1: B3/8 B3 B3 B3
+Fa v2: _"cresc." B3/8 B3 B3 B3
+Co v1: r/8 G4 G4 G4
+Co v2: s/8 _"p cresc." G4 G4 G4
+Tb: r/8 _"p cresc." [G3 G4] [G3 G4] [G3 G4]
+Ti: r/8 _"p cresc." G2 G2 G2
+Vi1: _"cresc." D5/8) G5 G5 F5
+Vi2: _"cresc." G4/8 D5 D5 G4
+Va: _"cresc." G4/4. D4/8
+Vc: _"cresc." B3/8 B3 B3 B3
+Cb: r/8 _"p cresc." B2 B2 B2
+
+bar 19
+Fl: <f> [C6 Eb6]/4 r
+Ob: <f> [C5 Eb5]/4 r
+Cl: <f> [Eb4 G4]/4 r
+Fa v1: C4/4 r
+Fa v2: <f> C4/4 s
+Co v1: G4/4 r
+Co v2: <f> G4/4 s
+Tb: <f> [C4 C5]/4 r
+Ti: <f> C3/4 r
+Vi1: <f> Eb5/4 r
+Vi2: <f> [C4 G4 Eb5]/4 r
+Va: <f> Eb4/4 r
+Vc: <f> C4/4 r
+Cb: <f> C3/4 r
+
+bar 20
+Fl v1: C6/4 r
+Fl v2: C6/4 s
+Ob: [C5 F#5]/4 r
+Cl: [C4 F#4]/4 r
+Fa v1: Ab2/4 r
+Fa v2: Ab2/4 s
+Co: [Eb3 Eb4]/4 r
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: [A3 F#4 C5]/4 r
+Vi2: [A3 F#4 C5]/4 r
+Va: Ab3/4 r
+Vc: Ab2/4 r
+Cb: Ab2/4 r
+
+bar 21
+Fl: [B5 G6]/4 r!ferm
+Ob: [B4 G5]/4 r!ferm
+Cl: [B3 D4]/4 r!ferm
+Fa v1: G2/4 r!ferm
+Fa v2: G2/4 s
+Co: [G3 G4]/4 r!ferm
+Tb: [G3 G4]/4 r!ferm
+Ti: G2/4 r!ferm
+Vi1 v1: G5/2!ferm
+Vi1 v2: [G3 D4 B4]/4 s
+Vi2: [G3 D4 B4]/4 r!ferm
+Va: G3/4 r!ferm
+Vc: G2/4 r!ferm
+Cb: G2/4 r!ferm
+
+bar 22 rehearsal=A
+Fl v1: r/8 Ab5 Ab5 Ab5
+Fl v2: s/8 <ff> Ab5 Ab5 Ab5
+Ob v1: r/8 Ab5 Ab5 Ab5
+Ob v2: s/8 <ff> Ab5 Ab5 Ab5
+Cl v1: r/8 Ab4 Ab4 Ab4
+Cl v2: s/8 <ff> Ab4 Ab4 Ab4
+Fa v1: r/8 Ab2 Ab2 Ab2
+Fa v2: s/8 <ff> Ab2 Ab2 Ab2
+Co v1: r/8 Ab4 Ab4 Ab4
+Co v2: s/8 <ff> Ab4 Ab4 Ab4
+Tb: R
+Ti: R
+Vi1: r/8 <ff> Ab4 Ab4 Ab4
+Vi2: r/8 <ff> Ab4 Ab4 Ab4
+Va: r/8 <ff> Ab3 Ab3 Ab3
+Vc: r/8 <ff> Ab2 Ab2 Ab2
+Cb: r/8 <ff> Ab2 Ab2 Ab2
+
+bar 23
+Fl v1: F5/2~
+Fl v2: F5/2~
+Ob v1: F5/2~
+Ob v2: F5/2~
+Cl v1: F4/2~
+Cl v2: F4/2~
+Fa v1: F2/2~
+Fa v2: F2/2~
+Co v1: F4/2~
+Co v2: F4/2~
+Tb: R
+Ti: R
+Vi1: F4/2~
+Vi2: F4/2~
+Va: F3/2~
+Vc: F2/2~
+Cb: F2/2~
+
+bar 24
+Fl v1: F5/2!ferm
+Fl v2: F5/2
+Ob v1: F5/2!ferm
+Ob v2: F5/2
+Cl v1: F4/2!ferm
+Cl v2: F4/2
+Fa v1: F2/2!ferm
+Fa v2: F2/2
+Co v1: F4/2!ferm
+Co v2: F4/2
+Tb: R!ferm
+Ti: R!ferm
+Vi1: F4/2!ferm
+Vi2: F4/2!ferm
+Va: F3/2!ferm
+Vc: F2/2!ferm
+Cb: F2/2!ferm
+
+bar 25
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: r/8 <p> Ab4 Ab4 Ab4
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 26
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: F4/2~
+Vi2: r/8 <p> D4 D4 D4
+Va: R
+Vc: R
+Cb: R
+
+bar 27
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: F4/2~
+Vi2: B3/2~
+Va: r/8 <p> Ab3 Ab3 Ab3
+Vc: R
+Cb: R
+
+bar 28
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: F4/2
+Vi2: B3/2
+Va: G3/2~
+Vc: r/8 <p> G2 G2 G2
+Cb: r/8 <p> G2 G2 G2
+
+bar 29
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: Eb4/8 Ab4 Ab4 Ab4
+Vi2: C4/4 r
+Va: G3/4 r
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 30
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: F4/2~
+Vi2: r/8 D4 D4 D4
+Va: R
+Vc: R
+Cb: R
+
+bar 31
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: F4/2~
+Vi2: B3/2~
+Va: r/8 <p> Ab3 Ab3 Ab3
+Vc: R
+Cb: R
+
+bar 32
+Fl: R
+Ob v1: r/8 <p> F5 F5 F5
+Ob v2: R
+Cl v1: r/8 <p> D5 D5 D5
+Cl v2: R
+Fa: R
+Co: r/8 <p> [G3 G4] [G3 G4] [G3 G4]
+Tb: R
+Ti: R
+Vi1: F4/2
+Vi2: B3/2
+Va: G3/2~
+Vc: r/8 <p> G2 G2 G2
+Cb: r/8 <p> G2 G2 G2
+
+bar 33
+Fl: R
+Ob v1: Eb5/4 r
+Ob v2: R
+Cl v1: C5/4 r
+Cl v2: R
+Fa: R
+Co: [G3 G4]/4 r
+Tb: R
+Ti: R
+Vi1: Eb4/8 G4 C5 C5
+Vi2: C4/8 G4 G4 Eb4
+Va: G3/8 Eb4 Eb4 C4
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 34
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: [F4 Ab4]/2~
+Tb: R
+Ti: R
+Vi1: cresc( C5/2
+Vi2: cresc( F4/2~
+Va: cresc( D4/2~
+Vc: r/8 cresc( C3 C3 C3
+Cb: r/8 cresc( C3 C3 C3
+
+bar 35
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: [F4 Ab4]/4 r
+Tb: R
+Ti: R
+Vi1: B4/8 B4 B4 D5
+Vi2: F4/8 Ab4 Ab4 F4
+Va: D4/8 F4 F4 D4
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 36
+Fl: R
+Ob: _"cresc." [Eb5 G5]/2~
+Cl: R
+Fa: <clef=tenor> _"cresc." [Eb4 G4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: D5/2
+Vi2: G4/2~
+Va: Eb4/2~
+Vc: r/8 C3 C3 C3 cresc)
+Cb: r/8 C3 C3 C3
+
+bar 37
+Fl: R
+Ob: [Eb5 G5]/4 r
+Cl: R
+Fa: [Eb4 G4]/4 r
+Co: R
+Tb: R
+Ti: R
+Vi1: C5/8 C5 C5 Eb5 cresc)
+Vi2: G4/8 G4 G4 Eb4 cresc)
+Va: Eb4/8 Eb4 Eb4 C4 cresc)
+Vc: <sf> C3/4 r
+Cb: C3/4 r cresc)
+
+bar 38
+Fl: R
+Ob: <sf> [F5 Ab5]/4 r
+Cl: <sf> [F4 Ab4]/4 r
+Fa v1: <clef=bass> B3/4 r
+Fa v2: <sf> B3/4 s
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> (Eb5/8 D5) D5!stacc F5!stacc
+Vi2: <sf> Ab4/8 Ab4 Ab4 F4
+Va: <sf> F4/8 F4 F4 B3
+Vc: <sf> C3/4 r
+Cb: <sf> C3/4 r
+
+bar 39
+Fl v1: <sf> C6/4 r
+Fl v2: R
+Ob: <sf> [E5 G5]/4 r
+Cl: <sf> [E4 G4]/4 r
+Fa: <sf> [C3 Bb3]/4 r
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> (F5/8 E5) E5!stacc G5!stacc
+Vi2: <sf> Bb4/8 Bb4 Bb4 G4
+Va: <sf> G4/8 G4 G4 Bb3
+Vc: <sf> C3/4 r
+Cb: <sf> C3/4 r
+
+bar 40
+Fl v1: <sf> C6/4 r
+Fl v2: R
+Ob: <sf> [F5 Ab5]/4 r
+Cl: <sf> [F4 Ab4]/4 r
+Fa: <sf> [C3 Ab3]/4 r
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> (G5/8 F5) F5!stacc Ab5!stacc
+Vi2: <sf> C5/8 C4 C4 Ab3
+Va: <sf> Ab4/8 Ab3 Ab3 F3
+Vc: <sf> C3/4 r
+Cb: <sf> C3/4 r
+
+bar 41
+Fl v1: <sf> C6/4 r
+Fl v2: R
+Ob: <sf> [G5 Bb5]/4 r
+Cl: <sf> [G4 Bb4]/4 r
+Fa: <sf> [C3 E3]/4 r
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> (Ab5/8 G5) G5!stacc Bb5!stacc
+Vi2: <sf> E4/8 E4 E4 Bb3
+Va: <sf> Bb3/8 Bb3 Bb3 G3
+Vc: <sf> C3/4 r
+Cb: <sf> C3/4 r
+
+bar 42
+Fl v1: <sf> C6/4 r
+Fl v2: R
+Ob: <sf> [F5 Ab5]/4 r
+Cl: <sf> [F4 Ab4]/4 r
+Fa: <sf> [C3 F3]/4 r
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> (Bb5/8 Ab5) Ab5!stacc C6!stacc
+Vi2: <sf> F4/8 F4 F4 C4
+Va: <sf> C4/8 C4 C4 Ab3
+Vc: <sf> C3/4 r
+Cb: <sf> C3/4 r
+
+bar 43
+Fl: <sf> [B5 D6]/4 r
+Ob: <sf> [F5 Ab5]/4 r
+Cl: <sf> [D4 F4]/4 r
+Fa: <sf> [C3 C4]/4 r
+Co: <sf> [F4 Ab4]/4 r
+Tb: <f> [C4 C5]/4 r
+Ti: <f> C3/4 r
+Vi1: <sf> (C6/8 B5) B5!stacc D6!stacc
+Vi2: <sf> Ab4/8 Ab4 Ab4 F4
+Va: <sf> F4/8 F4 F4 D4
+Vc: <sf> C3/4 r
+Cb: <sf> C3/4 r
+
+bar 44 rehearsal=B
+Fl: <f> [C6 Eb6]/2~
+Ob: <f> [Eb5 G5]/2~
+Cl: <f> [Eb4 G4]/2~
+Fa: <f> [C3 Eb3]/2~
+Co: <f> [Eb4 G4]/2~
+Tb: <f> [C4 C5]/4 r
+Ti: <f> C3/4 r
+Vi1: <f> C6/8 Eb6 Eb6 Eb6
+Vi2: <f> G4/8 [Eb4 C5] [Eb4 C5] [Eb4 C5]
+Va: <f> Eb4/8 [C3 Eb3] [C3 Eb3] [C3 Eb3]
+Vc: <f> C3/2~
+Cb: <f> C3/2~
+
+bar 45
+Fl: [C6 Eb6]/2~
+Ob: [Eb5 G5]/2~
+Cl: [Eb4 G4]/2~
+Fa: [C3 Eb3]/2~
+Co: [Eb4 G4]/2~
+Tb: R
+Ti: R
+Vi1: C6/8 G5 G5 G5
+Vi2: [Eb4 C5]/2!trem8
+Va: [C3 Eb3]/2!trem8
+Vc: C3/2~
+Cb: C3/2~
+
+bar 46
+Fl: [C6 Eb6]/2~
+Ob: [Eb5 G5]/2~
+Cl: [Eb4 G4]/2~
+Fa: [C3 Eb3]/2~
+Co: [Eb4 G4]/2~
+Tb: R
+Ti: R
+Vi1: Eb5/8 C5 G4 G4
+Vi2: [Eb4 C5]/2!trem8
+Va: [C3 Eb3]/2!trem8
+Vc: C3/2~
+Cb: C3/2~
+
+bar 47
+Fl: [C6 Eb6]/2
+Ob: [Eb5 G5]/2
+Cl: [Eb4 G4]/2
+Fa: [C3 Eb3]/2
+Co: [Eb4 G4]/2
+Tb: r/4 [C4 C5]/8 [C4 C5]
+Ti: r/4 C3/8 C3
+Vi1: Eb4/8 C4 C4 C4
+Vi2: [Eb4 C5]/2!trem8
+Va: [C3 Eb3]/2!trem8
+Vc: C3/8 C3 C3 C3
+Cb: C3/8 C3 C3 C3
+
+bar 48
+Fl: [D6 F6]/2~
+Ob: [F5 G5]/2~
+Cl: [D4 F4]/2~
+Fa: [B2 D3]/2~
+Co: [F4 G4]/2~
+Tb: [G3 G4]/4 r
+Ti: G2/4 r
+Vi1: B3/8 F6 D6 D6
+Vi2: [D4 B4]/8 F5 D5 D5
+Va: [D3 F3]/2!trem8
+Vc: G2/2~
+Cb: G2/2~
+
+bar 49
+Fl: [D6 F6]/2~
+Ob: [F5 G5]/2~
+Cl: [D4 F4]/2~
+Fa: [B2 D3]/2~
+Co: [F4 G4]/2~
+Tb: R
+Ti: R
+Vi1: B5/8 G5 F5 F5
+Vi2: B4/8 G4 F4 F4
+Va: [D3 F3]/2!trem8
+Vc: G2/2~
+Cb: G2/2~
+
+bar 50
+Fl: [D6 F6]/2~
+Ob: [F5 G5]/2~
+Cl: [D4 F4]/2~
+Fa: [B2 D3]/2~
+Co: [F4 G4]/2~
+Tb: R
+Ti: R
+Vi1: D5/8 B4 G4 F4
+Vi2: D4/8 B3 G3 F4
+Va: [D3 F3]/2!trem8
+Vc: G2/2~
+Cb: G2/2~
+
+bar 51
+Fl: [D6 F6]/4 [C6 Eb6]
+Ob: [F5 G5]/4 [Eb5 G5]
+Cl: [D4 F4]/4 [C4 Eb4]
+Fa: [B2 D3]/4 [C3 Eb3]
+Co: [F4 G4]/4 [Eb4 G4]
+Tb: r/4 [C4 C5]/8 [C4 C5]
+Ti: r/4 C3/8 C3
+Vi1: D4/8 B3 C4 C4
+Vi2: D4/8 B3 C4 C4
+Va: [D3 F3]/8 [D3 F3] [C3 Eb3] [C3 Eb3]
+Vc: G2/8 G2 C3 C3
+Cb: G2/8 G2 C3 C3
+
+bar 52
+Fl: <ff> [C6 Eb6]/2~
+Ob: <ff> [Eb5 Gb5]/2~
+Cl: <ff> [Gb4 Eb5]/2~
+Fa: <ff> [Eb3 A3]/2~
+Co: <ff> [Eb4 Gb4]/2~
+Tb: <ff> [C4 C5]/2~
+Ti: <ff> C3/2!trem8
+Vi1: <ff> C4/8 Eb6 Eb6 Eb6
+Vi2: <ff> C5/8 Eb5 Eb5 Eb5
+Va: <ff> [C3 Eb3]/8 [Eb3 Gb3] [Eb3 Gb3] [Eb3 Gb3]
+Vc: <ff> C3/2!trem8
+Cb: <ff> C3/2!trem8
+
+bar 53
+Fl: [C6 Eb6]/2~
+Ob: [Eb5 Gb5]/2~
+Cl: [Gb4 Eb5]/2~
+Fa: [Eb3 A3]/2~
+Co: [Eb4 Gb4]/2~
+Tb: [C4 C5]/2~
+Ti: C3/2!trem8
+Vi1: C6/8 A5 A5 A5
+Vi2: C5/8 A4 A4 A4
+Va: [Eb3 Gb3]/2!trem8
+Vc: C3/2!trem8
+Cb: C3/2!trem8
+
+bar 54
+Fl: [C6 Eb6]/2~
+Ob: [Eb5 Gb5]/2~
+Cl: [Gb4 Eb5]/2~
+Fa: [Eb3 A3]/2~
+Co: [Eb4 Gb4]/2~
+Tb: [C4 C5]/2~
+Ti: C3/2!trem8
+Vi1: Gb5/8 Eb5 Eb5 Eb5
+Vi2: Gb4/8 Eb4 Eb4 Eb4
+Va: [Eb3 Gb3]/2!trem8
+Vc: C3/2!trem8
+Cb: C3/2!trem8
+
+bar 55
+Fl: [C6 Eb6]/2
+Ob: [Eb5 Gb5]/2
+Cl: [Gb4 Eb5]/2
+Fa: [Eb3 A3]/2
+Co: [Eb4 Gb4]/2
+Tb: [C4 C5]/2
+Ti: C3/2!trem8
+Vi1: C5/8 [A3 A4] [A3 A4] [A3 A4]
+Vi2: C4/8 [A3 A4] [A3 A4] [A3 A4]
+Va: [Eb3 Gb3]/2!trem8
+Vc: C3/2!trem8
+Cb: C3/2!trem8
+
+bar 56
+Fl: [A5 Gb6]/4 r
+Ob: [Eb5 Gb5]/4 r
+Cl: [Gb4 Eb5]/4 r
+Fa: [Eb3 A3]/4 r
+Co: [Eb4 Gb4]/4 r
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: [A3 A4]/4 r
+Vi2: [A3 A4]/4 r
+Va: [Eb3 Gb3]/4 r
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 57
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 58
+Fl v1: Bb5/4 r
+Fl v2: Bb5/4 s
+Ob: [Bb4 F5]/4 r
+Cl v1: Bb4/4 r
+Cl v2: Bb4/4 s
+Fa: [D3 F3]/4 r
+Co: [Bb3 F4]/4 r
+Tb: R
+Ti: R
+Vi1: [Bb3 F4 Bb4]/4 r
+Vi2: [Bb3 F4 Bb4]/4 r
+Va: F3/4 r
+Vc: D3/4 r
+Cb: D3/4 r
+
+bar 59 rehearsal=C
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: r/8 <ff> Bb4 Bb4 Bb4
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 60
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: <sf> Eb4/2
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 61
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: <sf> F4/2
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 62
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: dim( <sf> Bb3/2~ dim)
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 63
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: <p> Bb3/2~
+Tb: R
+Ti: R
+Vi1: <p> (Bb4/4 _"dolce" Eb5
+Vi2: <p> (G4/2
+Va: <p> (Eb4/2
+Vc: R
+Cb: R
+
+bar 64
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: Bb3/2~
+Tb: R
+Ti: R
+Vi1: D5/4 Eb5
+Vi2: Ab4/2)
+Va: F4/2)
+Vc: R
+Cb: R
+
+bar 65
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: Bb3/2~
+Tb: R
+Ti: R
+Vi1: F5/4 C5)
+Vi2: (Ab4/2
+Va: (D4/2
+Vc: r/8 <p> Bb2 Bb2 Bb2
+Cb: r/8 <p> Bb2 Bb2 Bb2
+
+bar 66
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: Bb3/2~
+Tb: R
+Ti: R
+Vi1: (C5/4 Bb4)
+Vi2: G4/2)
+Va: Eb4/2)
+Vc: Eb3/4 r
+Cb: Eb3/4 r
+
+bar 67
+Fl: R
+Ob: R
+Cl v1: <p> (Bb4/4 Eb5
+Cl v2: R
+Fa: <p> ([G3 Bb3]/2
+Co: Bb3/2~
+Tb: R
+Ti: R
+Vi1: R
+Vi2: (G4/2
+Va: (Eb4/2
+Vc: R
+Cb: R
+
+bar 68
+Fl: R
+Ob: R
+Cl v1: D5/4 Eb5
+Cl v2: R
+Fa: [F3 Ab3]/2)
+Co: Bb3/2~
+Tb: R
+Ti: R
+Vi1: R
+Vi2: Ab4/2)
+Va: F4/2)
+Vc: R
+Cb: R
+
+bar 69
+Fl: R
+Ob: R
+Cl v1: F5/4 C5)
+Cl v2: R
+Fa: ([Bb2 F3]/2
+Co: Bb3/2~
+Tb: R
+Ti: R
+Vi1: R
+Vi2: (Ab4/2
+Va: (D4/2
+Vc: r/8 Bb2 Bb2 Bb2
+Cb: r/8 Bb2 Bb2 Bb2
+
+bar 70
+Fl: R
+Ob: R
+Cl v1: (C5/4 Bb4)
+Cl v2: R
+Fa: [Eb3 G3]/2)
+Co: Bb3/2~
+Tb: R
+Ti: R
+Vi1: R
+Vi2: G4/2)
+Va: Eb4/2)
+Vc: Eb3/4 r
+Cb: Eb3/4 r
+
+bar 71
+Fl v1: <p> (Bb5/4 Eb6
+Fl v2: R
+Ob: R
+Cl: R
+Fa: <p> ([G3 Bb3]/2
+Co: Bb3/2~
+Tb: R
+Ti: R
+Vi1: <p> (Bb4/4 Eb5
+Vi2: (G4/2
+Va: (Eb4/2
+Vc: R
+Cb: R
+
+bar 72
+Fl v1: D6/4 Eb6
+Fl v2: R
+Ob: R
+Cl: R
+Fa: [F3 Ab3]/2)
+Co: Bb3/2~
+Tb: R
+Ti: R
+Vi1: D5/4 Eb5
+Vi2: Ab4/2)
+Va: F4/2)
+Vc: R
+Cb: R
+
+bar 73
+Fl v1: F6/4 C6)
+Fl v2: R
+Ob: R
+Cl: R
+Fa: ([Bb2 F3]/2
+Co: Bb3/2~
+Tb: R
+Ti: R
+Vi1: F5/4 C5)
+Vi2: (Ab4/2
+Va: (D4/2
+Vc: r/8 Bb2 Bb2 Bb2
+Cb: r/8 Bb2 Bb2 Bb2
+
+bar 74
+Fl v1: (C6/4 Bb5)
+Fl v2: R
+Ob: R
+Cl: R
+Fa: [Eb3 G3]/2)
+Co: Bb3/2
+Tb: R
+Ti: R
+Vi1: (C5/4 Bb4)
+Vi2: G4/2)
+Va: Eb4/2)
+Vc: Eb3/4 r
+Cb: Eb3/4 r
+
+bar 75 rehearsal=D
+Fl: R
+Ob: R
+Cl: R
+Fa: ([G3 Bb3]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: (Bb4/4 C5
+Vi2: G4/2~
+Va: (Eb4/2
+Vc: R
+Cb: R
+
+bar 76
+Fl: R
+Ob: R
+Cl: R
+Fa: [E3 G3]/2)
+Co: R
+Tb: R
+Ti: R
+Vi1: Db5/4 C5)
+Vi2: G4/2
+Va: E4/2)
+Vc: R
+Cb: R
+
+bar 77
+Fl: R
+Ob: R
+Cl: R
+Fa: ([C3 E3]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: (Bb4/4 C5
+Vi2: (G4/2
+Va: (E4/2
+Vc: r/8 C3 C3 C3
+Cb: r/8 C3 C3 C3
+
+bar 78
+Fl: R
+Ob: R
+Cl: R
+Fa: [F3 Ab3]/2)
+Co: R
+Tb: R
+Ti: R
+Vi1: Bb4/4 Ab4)
+Vi2: F4/2)
+Va: C4/2)
+Vc: F3/4 r
+Cb: F3/4 r
+
+bar 79
+Fl: R
+Ob: R
+Cl: R
+Fa: ([Ab3 Db4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: (Db5/4 Eb5
+Vi2: (Ab4/2
+Va: (F4/2
+Vc: R
+Cb: R
+
+bar 80
+Fl: R
+Ob: R
+Cl: R
+Fa: [G3 Bb3]/2)
+Co: R
+Tb: R
+Ti: R
+Vi1: F5/4 Eb5)
+Vi2: Bb4/2)
+Va: G4/2)
+Vc: R
+Cb: R
+
+bar 81
+Fl: R
+Ob: R
+Cl: R
+Fa: ([Eb3 G3]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: (Db5/4 Eb5
+Vi2: (Bb4/2
+Va: (G4/2
+Vc: r/8 Eb3 Eb3 Eb3
+Cb: r/8 Eb3 Eb3 Eb3
+
+bar 82
+Fl: R
+Ob: R
+Cl: R
+Fa: [Ab3 C4]/2)
+Co: R
+Tb: R
+Ti: R
+Vi1: Db5/4 C5)
+Vi2: Ab4/2)
+Va: D4/2)
+Vc: Ab3/4 r
+Cb: Ab3/4 r
+
+bar 83
+Fl: R
+Ob: R
+Cl: cresc( [C5 Eb5]/2~
+Fa: [Ab2 Ab3]/2
+Co: <p> [Eb3 Eb4]/2~
+Tb: R
+Ti: R
+Vi1: (Eb5/4 F5
+Vi2: (Eb4/4 F4
+Va: R
+Vc: <clef=tenor> (Eb4/4 F4
+Cb: R
+
+bar 84
+Fl: R
+Ob v1: cresc( C6/2~
+Ob v2: R
+Cl: [C5 Eb5]/2~
+Fa: cresc( [A2 A3]/2~
+Co: cresc( [Eb3 Eb4]/2~
+Tb: R
+Ti: R
+Vi1: cresc( Gb5/4 F5
+Vi2: cresc( Gb4/4 F4
+Va: r/8 cresc( A3 A3 A3
+Vc: cresc( Gb4/4 F4
+Cb: r/8 cresc( A3 A3 A3
+
+bar 85
+Fl: R
+Ob v1: C6/2
+Ob v2: R
+Cl: [C5 Eb5]/2
+Fa: [A2 A3]/2
+Co: [Eb3 Eb4]/2~
+Tb: R
+Ti: R
+Vi1: Eb5/4 F5)
+Vi2: Eb4/4 F4)
+Va: A3/4 r
+Vc: Eb4/4 F4)
+Cb: A3/4 r
+
+bar 86
+Fl: R
+Ob v1: Bb5/2~
+Ob v2: R
+Cl: [Bb4 Eb5]/2~
+Fa: [Bb2 Bb3]/2~
+Co: [Eb3 Eb4]/2~
+Tb: R
+Ti: R
+Vi1: (Gb5/4 F5
+Vi2: (Gb4/4 F4
+Va: r/8 Bb3 Bb3 Bb3
+Vc: (Gb4/4 F4
+Cb: r/8 Bb3 Bb3 Bb3
+
+bar 87
+Fl: R
+Ob v1: Bb5/2
+Ob v2: R
+Cl: [Bb4 Eb5]/2
+Fa: [Bb2 Bb3]/2
+Co: [Eb3 Eb4]/2~
+Tb: R
+Ti: R
+Vi1: Eb5/4 F5)
+Vi2: Eb4/4 F4)
+Va: Bb3/4 r
+Vc: Eb4/4 F4)
+Cb: Bb3/4 r
+
+bar 88
+Fl: R
+Ob v1: A5/2~
+Ob v2: R
+Cl: [A4 Eb5]/2~
+Fa: [Cb3 Cb4]/2~
+Co: [Eb3 Eb4]/2~
+Tb: R
+Ti: R
+Vi1: (Gb5/4 F5
+Vi2: (Gb4/4 F4
+Va: r/8 Cb4 Cb4 Cb4
+Vc: (Gb4/4 F4
+Cb: r/8 Cb4 Cb4 Cb4
+
+bar 89
+Fl: R
+Ob v1: A5/2~
+Ob v2: R
+Cl: [A4 Eb5]/2~
+Fa: [Cb3 Cb4]/2
+Co: [Eb3 Eb4]/2~
+Tb: R
+Ti: R
+Vi1: Eb5/4 F5)
+Vi2: Eb4/4 F4)
+Va: Cb4/4 r
+Vc: Eb4/4 F4)
+Cb: Cb4/4 r
+
+bar 90
+Fl: R
+Ob v1: A5/2~
+Ob v2: R
+Cl: [A4 Eb5]/2~
+Fa: [Cn3 Cn4]/2
+Co: [Eb3 Eb4]/2~
+Tb: R
+Ti: R
+Vi1: (Gb5/4 F5
+Vi2: (Gb4/4 F4
+Va: r/8 Cn4 C4 C4
+Vc: (Gb4/4 F4
+Cb: r/8 Cn4 C4 C4
+
+bar 91
+Fl v1: cresc( (Eb6/4 F6
+Fl v2: R
+Ob v1: A5/2~
+Ob v2: R
+Cl: [A4 Eb5]/2~
+Fa: [C3 C4]/2~
+Co: [Eb3 Eb4]/2~
+Tb: R
+Ti: R
+Vi1: Eb5/4 F5
+Vi2: Eb4/4 F4
+Va: C4/4 r
+Vc: Eb4/4 F4
+Cb: C4/4 r
+
+bar 92
+Fl v1: Gb6/4 F6
+Fl v2: R
+Ob v1: A5/4 A5
+Ob v2: R
+Cl: [A4 Eb5]/4 [A4 Eb5]
+Fa: [C3 C4]/4 [C3 C4]
+Co: [Eb3 Eb4]/4 [Eb3 Eb4]
+Tb: R
+Ti: R
+Vi1: Gb5/4 F5
+Vi2: Gb4/4 F4
+Va: r/8 C4 C4 C4
+Vc: Gb4/4 F4
+Cb: r/8 C4 C4 C4
+
+bar 93
+Fl v1: Gb6/4 cresc) Ab6)
+Fl v2: R
+Ob v1: A5/4 cresc) A5
+Ob v2: R
+Cl: [A4 Eb5]/4 cresc) [A4 Eb5]
+Fa: [C3 C4]/4 cresc) [C3 C4]
+Co: [Eb3 Eb4]/4 cresc) [Eb3 Eb4]
+Tb: R
+Ti: R
+Vi1: Gb5/4 cresc) A5)
+Vi2: Gb4/4 cresc) A4)
+Va: C4/4 C4/8 cresc) C4
+Vc: Gb4/4 cresc) C4)
+Cb: C4/4 C4/8 cresc) C4
+
+bar 94 rehearsal=E
+Fl: <ff> [Bb5 F6]/2~
+Ob: <ff> [F5 Ab5]/2~
+Cl: <ff> [Ab4 Bb4]/2~
+Fa: <ff> [D3 D4]/2~
+Co: <ff> [Bb3 F4]/2~
+Tb v1: F5/2~
+Tb v2: <ff> F5/2~
+Ti: R
+Vi1: <ff> [Bb4 Bb5]/2~
+Vi2: <ff> [Bb4 Bb5]/2~
+Va: <ff> D4/2~
+Vc: <clef=bass> <ff> D4/2~
+Cb: <ff> D4/2~
+
+bar 95
+Fl: [Bb5 F6]/4 [Bb5 F6]
+Ob: [F5 Ab5]/4 [F5 Ab5]
+Cl: [Ab4 Bb4]/4 [F4 Bb4]
+Fa: [D3 D4]/4 [D3 F3]
+Co: [Bb3 F4]/4 [Bb2 Bb3]
+Tb v1: F5/4 r
+Tb v2: F5/4 s
+Ti: R
+Vi1: [Bb4 Bb5]/8 C6!stacc Bb5!stacc Ab5!stacc
+Vi2: [Bb4 Bb5]/8 C6!stacc Bb5!stacc Ab5!stacc
+Va: D4/4 D3
+Vc: D4/4 D3
+Cb: D4/4 D3
+
+bar 96
+Fl: [Bb5 Gn6]/4 r
+Ob: [Eb5 G5]/4 r
+Cl: [G4 Bb4]/4 r
+Fa: [Eb3 G3]/4 r
+Co: [Bb2 Bb3]/4 r
+Tb: R
+Ti: R
+Vi1: (Ab5/8 G5) F5!stacc Eb5!stacc
+Vi2: (Ab5/8 G5) F5!stacc Eb5!stacc
+Va: Eb3/4 r
+Vc: Eb3/4 r
+Cb: Eb3/4 r
+
+bar 97
+Fl: [Bb5 F6]/4 r
+Ob v1: Ab5/4 r
+Ob v2: Ab5/4 s
+Cl: [Ab4 Bb4]/4 r
+Fa: [F3 Ab3]/4 r
+Co: [Bb2 Bb3]/4 r
+Tb: R
+Ti: R
+Vi1: (Eb5/8 D5) C5!stacc D5!stacc
+Vi2: (Eb5/8 D5) C5!stacc D5!stacc
+Va: F3/4 r
+Vc: F3/4 r
+Cb: F3/4 r
+
+bar 98
+Fl: [Bb5 Eb6]/4 r
+Ob: [Eb5 Bb5]/4 r
+Cl: [G4 Bb4]/4 r
+Fa: [G3 Bb3]/4 r
+Co: [Bb2 Bb3]/4 r
+Tb: <f> [G3 G4]/4 r
+Ti: <f> G2/4 r
+Vi1: (F5/8 Eb5) Bb4!stacc G4!stacc
+Vi2: (F5/8 Eb5) Bb4!stacc G4!stacc
+Va: G3/4 r
+Vc: G3/4 r
+Cb: G3/4 r
+
+bar 99
+Fl: [C6 Eb6]/4 r
+Ob: [Eb5 C6]/4 r
+Cl: [F4 C5]/4 r
+Fa: [Ab3 C4]/4 r
+Co: [Eb3 Eb4]/4 r
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: (D5/8 C5) Ab4!stacc F4!stacc
+Vi2: (D5/8 C5) Ab4!stacc F4!stacc
+Va: Ab3/4 r
+Vc: Ab3/4 r
+Cb: Ab3/4 r
+
+bar 100
+Fl: [Bb5 Eb6]/4 r
+Ob: [Eb5 G5]/4 r
+Cl: [G4 Bb4]/4 r
+Fa v1: Bb3/4 r
+Fa v2: Bb3/4 s
+Co: [Eb4 G4]/4 r
+Tb: R
+Ti: R
+Vi1: (C5/8 Bb4) G4!stacc Eb4!stacc
+Vi2: (C5/8 Bb4) G4!stacc Eb4!stacc
+Va: Bb3/4 r
+Vc: Bb3/4 r
+Cb: Bb3/4 r
+
+bar 101
+Fl: [Bb5 D6]/4 r
+Ob: [D5 F5]/4 r
+Cl: [F4 Bb4]/8 ([A4 A5] [Bb4 Bb5] [A4 A5]
+Fa v1: Bb2/4 r
+Fa v2: Bb2/4 s
+Co: [Bb3 F4]/4 [Bb2 Bb3]~
+Tb: R
+Ti: R
+Vi1: Bb3/8 (A5 Bb5 A5
+Vi2: Bb3/8 (A4 Bb4 A4
+Va: Bb3/4 r
+Vc: Bb2/4 r
+Cb: Bb2/4 r
+
+bar 102
+Fl: <ff> [Bb5 F6]/2~
+Ob: <ff> [F5 Ab5]/2~
+Cl: <ff> [Bb4 Bb5]/8 [A4 A5] [Bb4 Bb5] [A4 A5])
+Fa: <clef=tenor> <ff> [F4 Ab4]/2~
+Co: <ff> [Bb2 Bb3]/2~
+Tb v1: F5/2~
+Tb v2: <ff> F5/2~
+Ti: R
+Vi1: Bb5/8 A5 Bb5 A5)
+Vi2: Bb4/8 A4 Bb4 A4)
+Va: <ff> F3/8 F3 Bb3 Bb3
+Vc: <ff> D3/4 F3
+Cb: <ff> D3/4 F3
+
+bar 103
+Fl: [Bb5 F6]/2
+Ob: [F5 Ab5]/2
+Cl: [Bb4 Bb5]/8!stacc [C5 C6]!stacc [Bb4 Bb5]!stacc [Ab4 Ab5]!stacc
+Fa: [F4 Ab4]/4 [Bb3 F4]
+Co: [Bb2 Bb3]/2~
+Tb v1: F5/2
+Tb v2: F5/2
+Ti: R
+Vi1: Bb5/8!stacc C6!stacc Bb5!stacc Ab5!stacc
+Vi2: Bb4/8!stacc C6!stacc Bb5!stacc Ab5!stacc
+Va: F3/8 F3 Bb3 Bb3
+Vc: D3/4 F3
+Cb: D3/4 F3
+
+bar 104
+Fl: [Bb5 G6]/4 [Bb5 G6]
+Ob: [Eb5 G5]/4 [Eb5 G5]
+Cl: [G4 G5]/4 [G4 G5]
+Fa: [Eb4 G4]/4 [Eb4 G4]
+Co: [Bb2 Bb3]/4 [Bb2 Bb3]
+Tb v1: G5/4 [G4 G5]
+Tb v2: G5/4 s
+Ti: r/4 G2
+Vi1: (Ab5/8 G5) F5!stacc Eb5!stacc
+Vi2: (Ab5/8 G5) F5!stacc Eb5!stacc
+Va: G3/8 G3 Bb3 Bb3
+Vc: Eb3/4 G3
+Cb: Eb3/4 G3
+
+bar 105
+Fl: r/4 [Bb5 D6]
+Ob: r/4 [D5 F5]
+Cl: r/4 [F4 D5]
+Fa: r/4 [Bb3 F4]
+Co: r/4 [Bb2 Bb3]
+Tb: R
+Ti: R
+Vi1: (Eb5/8 D5) C5!stacc D5!stacc
+Vi2: (Eb5/8 D5) C5!stacc D5!stacc
+Va: Ab3/8 Ab3 Bb3 Bb3
+Vc: F3/4 Ab3
+Cb: F3/4 Ab3
+
+bar 106
+Fl: r/4 [Bb5 Eb6]
+Ob: r/4 [Eb5 G5]
+Cl: r/4 [G4 Eb5]
+Fa: r/4 [Bb3 Eb4]
+Co: r/4 [Eb3 Eb4]
+Tb: r/4 [G3 G4]
+Ti: r/4 G2
+Vi1: (F5/8 Eb5!stacc) Bb4!stacc G4!stacc
+Vi2: (F5/8 Eb5!stacc) Bb4!stacc G4!stacc
+Va: (F4/8 Eb4) Bb3!stacc G3!stacc
+Vc: G3/4 Bb3
+Cb: G3/4 Bb3
+
+bar 107
+Fl: r/4 [Ab5 Eb6]
+Ob: r/4 [Eb5 F5]
+Cl: r/4 [F4 Ab4]
+Fa: <clef=bass> r/4 [Ab3 C4]
+Co: r/4 [Eb3 Eb4]
+Tb: r/4 [C4 C5]
+Ti: r/4 C3
+Vi1: (D5/8 C5) Ab4!stacc F4!stacc
+Vi2: (D5/8 C5) Ab4!stacc F4!stacc
+Va: (D4/8 C4) Ab3!stacc F3!stacc
+Vc: Ab3/4 C4
+Cb: Ab3/4 C4
+
+bar 108
+Fl: r/4 [Bb5 Eb6]
+Ob: r/4 [Eb5 G5]
+Cl: r/4 [Eb4 G4]
+Fa: r/4 [G3 Bb3]
+Co: r/4 [Eb3 Eb4]
+Tb: R
+Ti: R
+Vi1: (C5/8 Bb4) G4!stacc Eb4!stacc
+Vi2: (C5/8 Bb4) G4!stacc Eb4!stacc
+Va: (C4/8 Bb3) G3!stacc Eb3!stacc
+Vc: Bb3/4 Bb2
+Cb: Bb3/4 Bb2
+
+bar 109
+Fl: r/4 [Bb5 D6]
+Ob: r/4 [D5 F5]
+Cl: r/4 [F4 D5]
+Fa: r/4 [Bb2 Bb3]
+Co: r/4 [Bb2 Bb3]
+Tb: R
+Ti: R
+Vi1: Bb3/8 Bb4 Bb5 Bb5
+Vi2: Bb3/8 Bb4 Bb5 Bb5
+Va: D3/8 [F3 D4] [Ab3 F4] [F3 D4]
+Vc: Bb3/4 Bb2
+Cb: Bb3/4 Bb2
+
+bar 110 rehearsal=F
+Fl v1: [Bb5 Eb6]/8 G6 G6 G6
+Fl v2: s/8 G6 G6 G6
+Ob v1: [Eb5 G5]/8 G5 G5 G5
+Ob v2: s/8 G5 G5 G5
+Cl v1: [G4 Eb5]/8 G5 G5 G5
+Cl v2: s/8 G5 G5 G5
+Fa v1: [Eb3 Eb4]/8 <clef=tenor> G4 G4 G4
+Fa v2: s/8 G4 G4 G4
+Co: [Eb3 Eb4]/4 r
+Tb: R
+Ti: R
+Vi1: Eb5/2~
+Vi2: Eb4/2~
+Va: G3/2~
+Vc: Eb3/2~
+Cb: Eb3/2~
+
+bar 111
+Fl v1: Eb6/8 Bb5 Bb5 Bb5
+Fl v2: Eb6/8 Bb5 Bb5 Bb5
+Ob v1: Eb5/8 Bb5 Bb5 Bb5
+Ob v2: Eb5/8 Bb5 Bb5 Bb5
+Cl v1: D5/8 [Bb4 Bb5] [Bb4 Bb5] [Bb4 Bb5]
+Cl v2: D5/8 s s/4
+Fa v1: Eb4/8 <clef=bass> Bb3 Bb3 Bb3
+Fa v2: Eb4/8 Bb3 Bb3 Bb3
+Co: r/8 [Bb3 Bb4] [Bb3 Bb4] [Bb3 Bb4]
+Tb: R
+Ti: R
+Vi1: Eb5/2~
+Vi2: Eb4/2~
+Va: G3/2~
+Vc: Eb3/2~
+Cb: Eb3/2~
+
+bar 112
+Fl v1: G5/8 Eb5 Eb5 Eb5
+Fl v2: G5/8 Eb5 Eb5 Eb5
+Ob v1: G5/8 Eb5 Eb5 Eb5
+Ob v2: G5/8 Eb5 Eb5 Eb5
+Cl: [G4 G5]/8 [Eb4 Eb5] [Eb4 Eb5] [Eb4 Eb5]
+Fa v1: G3/8 Eb3 Eb3 Eb3
+Fa v2: G3/8 Eb3 Eb3 Eb3
+Co: [G3 G4]/8 [Eb3 Eb4] [Eb3 Eb4] [Eb3 Eb4]
+Tb: R
+Ti: R
+Vi1: Eb5/2~
+Vi2: Eb4/2~
+Va: G3/2~
+Vc: Eb3/2~
+Cb: Eb3/2~
+
+bar 113
+Fl v1: Bb4/2~
+Fl v2: Bb4/2~
+Ob v1: Bb4/2~
+Ob v2: Bb4/2~
+Cl: [Bb3 Bb4]/2~
+Fa v1: Bb2/2~
+Fa v2: Bb2/2~
+Co: [Bb2 Bb3]/2~
+Tb: R
+Ti: R
+Vi1: Eb5/8 F5 F5 F5
+Vi2: Eb4/8 D4 D4 D4
+Va: G3/8 Bb3 Bb3 Bb3
+Vc: Eb3/8 Bb2 Bb2 Bb2
+Cb: Eb3/8 Bb2 Bb2 Bb2
+
+bar 114
+Fl v1: Bb4/8 G6 G6 G6
+Fl v2: Bb4/8 G6 G6 G6
+Ob v1: Bb4/8 G5 G5 G5
+Ob v2: Bb4/8 G5 G5 G5
+Cl v1: [Bb3 Bb4]/8 G5 G5 G5
+Cl v2: s/8 G5 G5 G5
+Fa v1: Bb2/8 <clef=tenor> G4 G4 G4
+Fa v2: Bb2/8 G4 G4 G4
+Co: [Bb2 Bb3]/4 r
+Tb: R
+Ti: R
+Vi1: G5/2~
+Vi2: Eb4/2~
+Va: Bb3/2~
+Vc: Eb3/2~
+Cb: Eb3/2~
+
+bar 115
+Fl v1: Eb6/8 Bb5 Bb5 Bb5
+Fl v2: Eb6/8 Bb5 Bb5 Bb5
+Ob v1: Eb5/8 Bb5 Bb5 Bb5
+Ob v2: Eb5/8 Bb5 Bb5 Bb5
+Cl v1: D5/8 [Bb4 Bb5] [Bb4 Bb5] [Bb4 Bb5]
+Cl v2: D5/8 s s/4
+Fa v1: Eb4/8 <clef=bass> Bb3 Bb3 Bb3
+Fa v2: Eb4/8 Bb3 Bb3 Bb3
+Co: r/8 [Bb3 Bb4] [Bb3 Bb4] [Bb3 Bb4]
+Tb: R
+Ti: R
+Vi1: G5/2~
+Vi2: Eb4/2~
+Va: Bb3/2~
+Vc: Eb3/2~
+Cb: Eb3/2~
+
+bar 116
+Fl v1: G5/8 Eb5 Eb5 Eb5
+Fl v2: G5/8 Eb5 Eb5 Eb5
+Ob v1: G5/8 Eb5 Eb5 Eb5
+Ob v2: G5/8 Eb5 Eb5 Eb5
+Cl: [G4 G5]/8 [Eb4 Eb5] [Eb4 Eb5] [Eb4 Eb5]
+Fa v1: G3/8 Eb3 Eb3 Eb3
+Fa v2: G3/8 Eb3 Eb3 Eb3
+Co: [G3 G4]/8 [Eb3 Eb4] [Eb3 Eb4] [Eb3 Eb4]
+Tb: R
+Ti: R
+Vi1: G5/2~
+Vi2: Eb4/2~
+Va: Bb3/2~
+Vc: Eb3/2~
+Cb: Eb3/2~
+
+bar 117
+Fl v1: Bb4/2~
+Fl v2: Bb4/2~
+Ob v1: Bb4/2~
+Ob v2: Bb4/2~
+Cl: [Bb3 Bb4]/2~
+Fa v1: Bb2/2~
+Fa v2: Bb2/2~
+Co: [Bb2 Bb3]/2~
+Tb: R
+Ti: R
+Vi1: G5/8 [Bb4 Bb5] [Bb4 Bb5] [Bb4 Bb5]
+Vi2: Eb4/8 [F4 D5] [F4 D5] [F4 D5]
+Va: Bb3/8 Bb3 Bb3 Bb3
+Vc: Eb3/8 Bb2 Bb2 Bb2
+Cb: Eb3/8 Bb2 Bb2 Bb2
+
+bar 118
+Fl v1: Bb4/4 r
+Fl v2: Bb4/4 s
+Ob v1: Bb4/4 r
+Ob v2: Bb4/4 s
+Cl: [Bb3 Bb4]/4 r
+Fa v1: Bb2/4 r
+Fa v2: Bb2/4 s
+Co: [Bb2 Bb3]/4 r
+Tb: R
+Ti: R
+Vi1: [Bb4 Bb5]/4 r
+Vi2: [G4 Eb5]/4 r
+Va: Bb3/4 r
+Vc: Eb3/4 r
+Cb: Eb3/4 r
+
+bar 119
+Fl v1: r/8 Bb5 Bb5 Bb5
+Fl v2: s/8 Bb5 Bb5 Bb5
+Ob: r/8 [D5 F5] [D5 F5] [D5 F5]
+Cl: r/8 [F4 D5] [F4 D5] [F4 D5]
+Fa: r/8 [Bb3 D4] [Bb3 D4] [Bb3 D4]
+Co: r/8 [Bb2 Bb3] [Bb2 Bb3] [Bb2 Bb3]
+Tb: R
+Ti: R
+Vi1: r/8 [Bb4 Bb5] [Bb4 Bb5] [Bb4 Bb5]
+Vi2: r/8 [F4 D5] [F4 D5] [F4 D5]
+Va: r/8 Bb3 Bb3 Bb3
+Vc: r/8 Bb2 Bb2 Bb2
+Cb: r/8 Bb2 Bb2 Bb2
+
+bar 120
+Fl v1: Bb5/4 r
+Fl v2: Bb5/4 s
+Ob: [Eb5 G5]/4 r
+Cl: [G4 Eb5]/4 r
+Fa: [Bb3 Eb4]/4 r
+Co: [Eb3 Eb4]/4 r
+Tb: R
+Ti: R
+Vi1: [Bb4 Bb5]/4 r
+Vi2: [G4 Eb5]/4 r
+Va: Bb3/4 r
+Vc: Eb3/4 r
+Cb: Eb3/4 r
+
+bar 121
+Fl: r/8 [F5 D6] [F5 D6] [F5 D6]
+Ob: r/8 [F5 Bb5] [F5 Bb5] [F5 Bb5]
+Cl: r/8 [D5 F5] [D5 F5] [D5 F5]
+Fa v1: r/8 Bb2 Bb2 Bb2
+Fa v2: s/8 Bb2 Bb2 Bb2
+Co: r/8 [Bb3 F4] [Bb3 F4] [Bb3 F4]
+Tb: R
+Ti: R
+Vi1: r/8 [F5 D6] [F5 D6] [F5 D6]
+Vi2: r/8 [Bb4 F5] [Bb4 F5] [Bb4 F5]
+Va: r/8 Bb3 Bb3 Bb3
+Vc: r/8 Bb2 Bb2 Bb2
+Cb: r/8 Bb2 Bb2 Bb2
+
+bar 122
+Fl: [G5 Eb6]/4 r
+Ob: [Eb5 G5]/4 r
+Cl: [G4 Eb5]/4 r
+Fa v1: Eb3/4 r
+Fa v2: Eb3/4 s
+Co: [Eb3 Eb4]/4 r
+Tb: R
+Ti: R
+Vi1: [G5 Eb6]/4 r
+Vi2: [Eb4 Bb4 G5]/4 r
+Va: Eb4/4 r
+Vc: Eb3/4 r
+Cb: Eb3/4 r
+
+bar 123
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 124 repeat=end
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 125 rehearsal=G
+Fl: R
+Ob: R
+Cl v1: r/8 Bb4 Bb4 Bb4
+Cl v2: s/8 <ff> Bb4 Bb4 Bb4
+Fa: R
+Co v1: r/8 Bb4 Bb4 Bb4
+Co v2: s/8 <ff> Bb4 Bb4 Bb4
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 126
+Fl: R
+Ob: R
+Cl v1: G4/2~
+Cl v2: G4/2~
+Fa v1: <clef=tenor> G4/2~
+Fa v2: <ff> G4/2~
+Co v1: G4/2~
+Co v2: G4/2~
+Tb: R
+Ti: R
+Vi1: r/8 <ff> Db4 Db4 Db4
+Vi2: r/8 <ff> Db4 Db4 Db4
+Va: r/8 <ff> Db3 Db3 Db3
+Vc: r/8 <ff> Db3 Db3 Db3
+Cb: r/8 <ff> Db3 Db3 Db3
+
+bar 127
+Fl: R
+Ob: R
+Cl v1: G4/2~
+Cl v2: G4/2~
+Fa v1: G4/2~
+Fa v2: G4/2~
+Co v1: G4/2~
+Co v2: G4/2~
+Tb: R
+Ti: R
+Vi1: C4/2~
+Vi2: C4/2~
+Va: C3/2~
+Vc: C3/2~
+Cb: C3/2~
+
+bar 128
+Fl: R!ferm
+Ob: R!ferm
+Cl v1: G4/2!ferm
+Cl v2: G4/2
+Fa v1: G4/2!ferm
+Fa v2: G4/2
+Co v1: G4/2!ferm
+Co v2: G4/2
+Tb: R!ferm
+Ti: R!ferm
+Vi1: C4/2!ferm
+Vi2: C4/2!ferm
+Va: C3/2!ferm
+Vc: C3/2!ferm
+Cb: C3/2!ferm
+
+bar 129
+Fl: R
+Ob: R
+Cl: R
+Fa: <clef=bass> R
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: r/8 <p> C5 C5 C5
+Va: R
+Vc: R
+Cb: R
+
+bar 130
+Fl: R
+Ob: R
+Cl v1: r/8 Db5 Db5 Db5
+Cl v2: s/8 <p> Db5 Db5 Db5
+Fa: <p> [F3 F4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: Ab4/2~
+Va: <p> C4/2~
+Vc: <p> C4/2~
+Cb: R
+
+bar 131
+Fl: R
+Ob: R
+Cl v1: C5/2~
+Cl v2: C5/2~
+Fa: [F3 F4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: r/8 <p> Ab5 Ab5 Ab5
+Vi2: Ab4/2~
+Va: C4/2~
+Vc: C4/2~
+Cb: R
+
+bar 132
+Fl: R
+Ob: R
+Cl v1: C5/2~
+Cl v2: C5/2~
+Fa: [F3 F4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: F5/2~
+Vi2: Ab4/2~
+Va: C4/8 Db4 Db4 Db4
+Vc: C4/8 Db4 Db4 Db4
+Cb: R
+
+bar 133
+Fl: R
+Ob: R
+Cl v1: C5/2~
+Cl v2: C5/2~
+Fa: [F3 F4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: F5/4 r
+Vi2: Ab4/8 C5 C5 C5
+Va: C4/2~
+Vc: C4/2~
+Cb: R
+
+bar 134
+Fl: R
+Ob: R
+Cl v1: C5/8 Db5 Db5 Db5
+Cl v2: C5/8 Db5 Db5 Db5
+Fa: [E3 E4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: G4/2~
+Va: C4/2~
+Vc: C4/2~
+Cb: R
+
+bar 135
+Fl: R
+Ob: R
+Cl v1: C5/2~
+Cl v2: C5/2~
+Fa: [E3 E4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: r/8 Bb5 Bb5 Bb5
+Vi2: G4/2~
+Va: C4/2~
+Vc: C4/2~
+Cb: R
+
+bar 136
+Fl: R
+Ob: R
+Cl v1: C5/2~
+Cl v2: C5/2~
+Fa: [E3 E4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: G5/2~
+Vi2: G4/2~
+Va: C4/8 Db4 Db4 Db4
+Vc: C4/8 Db4 Db4 Db4
+Cb: R
+
+bar 137
+Fl: R
+Ob: R
+Cl v1: C5/2
+Cl v2: C5/2
+Fa: [E3 E4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: G5/8 C6 C6 Bb5
+Vi2: G4/2
+Va: C4/2~
+Vc v2: C4/2~
+Cb: R
+
+bar 138
+Fl: R
+Ob: R
+Cl v1: C5/2~
+Cl v2: (Ab4/2
+Fa: ([F3 F4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: (Ab5/2
+Vi2: Ab4/8 Ab4 Ab4 Bb4
+Va: C4/2~
+Vc v2: C4/2~
+Cb: R
+
+bar 139
+Fl: R
+Ob: R
+Cl v1: C5/2~
+Cl v2: G4/2
+Fa: [E3 E4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: G5/8) C6 C6 Bb5
+Vi2: C5/2~
+Va: C4/2~
+Vc v2: C4/2~
+Cb: R
+
+bar 140
+Fl: R
+Ob: R
+Cl v1: C5/2~
+Cl v2: Ab4/2
+Fa: [F3 F4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: (Ab5/2
+Vi2: C5/8 Ab4 Ab4 Bb4
+Va: C4/2~
+Vc v2: C4/2~
+Cb: R
+
+bar 141
+Fl: R
+Ob: R
+Cl v1: C5/2~
+Cl v2: G4/2
+Fa: [E3 E4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: G5/8) C6 C6 Bb5
+Vi2: C5/2~
+Va: C4/2~
+Vc v2: C4/2~
+Cb: R
+
+bar 142
+Fl: R
+Ob: R
+Cl v1: C5/4 r
+Cl v2: Ab4/4) s
+Fa: [F3 F4]/4) r
+Co: R
+Tb: R
+Ti: R
+Vi1: cresc( Ab5/8 Ab5 Ab5 G5
+Vi2: C5/4 r
+Va: cresc( (C4/2
+Vc v2: cresc( C4/2
+Cb: R
+
+bar 143
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co v1: r/4 Eb4
+Co v2: s/4 cresc( Eb4
+Tb: R
+Ti: R
+Vi1: F5/8 F5 F5 Eb5
+Vi2: R
+Va: D4/4 Eb4
+Vc v2: (D4/4 Eb4
+Cb: R
+
+bar 144
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co v1: F4/4 F#4
+Co v2: F4/4 cresc) F#4
+Tb: R
+Ti: R
+Vi1: D5/8 D5 D5 cresc) C5
+Vi2: R
+Va: F4/4 F#4) cresc)
+Vc v2: F4/4 F#4) cresc)
+Cb: R
+
+bar 145
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: <p> [G3 G4]/2~
+Tb: R
+Ti: R
+Vi1: <p> B4/4 r
+Vi2: R
+Va: <p> G4/8 G4 G4 Fn4
+Vc v2: <p> G4/8 G4 G4 Fn4
+Cb: r/4 <pizz> <p> G2
+
+bar 146
+Fl: R
+Ob: R
+Cl: <p> ([C5 Eb5]/2
+Fa: <clef=tenor> <p> ([C4 Eb4]/2
+Co: [G3 G4]/2~
+Tb: R
+Ti: R
+Vi1: r/8 Eb5 Eb5 F5
+Vi2: r/8 <p> Eb4 Eb4 F4
+Va: Eb4/2
+Vc: Eb4/2
+Cb: C3/4 r
+
+bar 147
+Fl: R
+Ob: R
+Cl: [B4 D5]/2
+Fa: [B3 D4]/2
+Co: [G3 G4]/2~
+Tb: R
+Ti: R
+Vi1: G5/2~
+Vi2: G4/2~
+Va: D4/8 G4 G4 F4
+Vc: D4/8 G4 G4 F4
+Cb: G2/4 r
+
+bar 148
+Fl: R
+Ob: R
+Cl: [C5 Eb5]/2
+Fa: [C4 Eb4]/2
+Co: [G3 G4]/2~
+Tb: R
+Ti: R
+Vi1: G5/8 Eb5 Eb5 F5
+Vi2: G4/8 Eb4 Eb4 F4
+Va: Eb4/2
+Vc: Eb4/2
+Cb: C3/4 r
+
+bar 149
+Fl: R
+Ob: R
+Cl: [B4 D5]/2
+Fa: [B3 D4]/2
+Co: [G3 G4]/2~
+Tb: R
+Ti: R
+Vi1: G5/2~
+Vi2: G4/2~
+Va: D4/8 G4 G4 F4
+Vc: D4/8 G4 G4 F4
+Cb: G2/4 r
+
+bar 150
+Fl: R
+Ob: R
+Cl: [C5 Eb5]/4) r
+Fa: [C4 Eb4]/4) r
+Co: [G3 G4]/4 r
+Tb: R
+Ti: R
+Vi1: cresc( (G5/2
+Vi2: cresc( (G4/2
+Va: cresc( Eb4/8 Eb4 Eb4 D4
+Vc: cresc( Eb4/8 Eb4 Eb4 D4
+Cb: C3/4 r
+
+bar 151
+Fl: R
+Ob: R
+Cl: R
+Fa v1: r/8 Eb4 Eb4 D4
+Fa v2: s/8 cresc( Eb4 Eb4 D4
+Co: R
+Tb: R
+Ti: R
+Vi1: A5/4 Bb5
+Vi2: A4/4 Bb4
+Va: C4/8 C4 C4 Bb3
+Vc: C4/8 C4 C4 Bb3
+Cb: R
+
+bar 152
+Fl: R
+Ob: R
+Cl: R
+Fa v1: C4/8 C4 C4 Bb3
+Fa v2: C4/8 C4 C4 cresc) Bb3
+Co: R
+Tb: R
+Ti: R
+Vi1: C6/4 C#6) cresc)
+Vi2: C5/4 C#5) cresc)
+Va: A3/8 A3 A3 G3 cresc)
+Vc: A3/8 A3 A3 G3 cresc)
+Cb: A2/4 r
+
+bar 153 rehearsal=H
+Fl v1: r/8 <p> D6 D6 C6
+Fl v2: R
+Ob v1: r/8 <p> F#5 F#5 A5
+Ob v2: R
+Cl: r/8 <p> [F#4 D5] [F#4 D5] [A4 C5]
+Fa v1: A3/8 s s/4
+Fa v2: <p> A3/8 [F#3 D4] [F#3 D4] [A3 C4]
+Co: R
+Tb: R
+Ti: R
+Vi1: <p> [D5 D6]/2~
+Vi2: <p> D5/2~
+Va: <p> F#3/4 r
+Vc: <p> F#3/4 r
+Cb: D3/4 r
+
+bar 154
+Fl v1: Bb5/2
+Fl v2: R
+Ob v1: G5/2
+Ob v2: R
+Cl: [G4 Bb4]/2
+Fa: [G3 Bb3]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: [D5 D6]/2~
+Vi2: D5/8 G4 G4 A4
+Va: r/8 Bb3 Bb3 C4
+Vc: r/8 Bb3 Bb3 C4
+Cb: G3/4 r
+
+bar 155
+Fl v1: A5/8 D6 D6 C6
+Fl v2: R
+Ob v1: F#5/8 F#5 F#5 A5
+Ob v2: R
+Cl: [F#4 A4]/8 [F#4 D5] [F#4 D5] [A4 C5]
+Fa: [F#3 A3]/8 [F#3 D4] [F#3 D4] [A3 C4]
+Co: R
+Tb: R
+Ti: R
+Vi1: [D5 D6]/2~
+Vi2: F#4/4 r
+Va: D4/2~
+Vc: D4/2~
+Cb: D3/4 r
+
+bar 156
+Fl v1: Bb5/2
+Fl v2: R
+Ob v1: G5/2
+Ob v2: R
+Cl: [G4 Bb4]/2
+Fa: [G3 B3]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: [D5 D6]/2~
+Vi2: r/8 G5 G5 A5
+Va: D4/8 Bb3 Bb3 C4
+Vc: D4/8 Bb3 Bb3 C4
+Cb: G3/4 r
+
+bar 157
+Fl v1: A5/2
+Fl v2: R
+Ob v1: F#5/2
+Ob v2: R
+Cl: [F#4 A4]/2
+Fa: [F#3 A3]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: [D5 D6]/2~
+Vi2: F#5/4 D5~
+Va: D4/8 D4 D4 C4
+Vc: D4/8 D4 D4 C4
+Cb: D3/4 r
+
+bar 158
+Fl v1: Bb5/2~
+Fl v2: R
+Ob v1: G5/2~
+Ob v2: R
+Cl v1: Bb4/2~
+Cl v2: G4/2~
+Fa: [G3 B3]/4 r
+Co: r/8 <p> [G3 G4] [G3 G4] [G3 G4]
+Tb: <pp> [G3 G4]/4 r
+Ti: <pp> G2/4 r
+Vi1: [D5 D6]/8 G5 G5 A5
+Vi2: D5/8 G4 G4 A4
+Va: Bb3/8 Bb3 Bb3 A3
+Vc: Bb3/8 Bb3 Bb3 A3
+Cb: <arco> G2/2~
+
+bar 159
+Fl v1: Bb5/8 G5 A5 Bb5
+Fl v2: R
+Ob v1: G5/8 r r/4
+Ob v2: R
+Cl v1: Bb4/8 G4 A4 Bb4
+Cl v2: G4/8 r r/4
+Fa v1: <clef=bass> r/8 G3 A3 Bb3
+Fa v2: G2/2!trem8
+Co: [G3 G4]/4 r
+Tb: R
+Ti: R
+Vi1: Bb5/4 r
+Vi2: Bb4/4 r
+Va: G3/8 G3 G3 F3
+Vc: G3/8 G3 G3 F3
+Cb: G2/2!trem8
+
+bar 160
+Fl v1: C6/4 r
+Fl v2: R
+Ob: [C5 F#5]/4 r
+Cl v1: C5/4 r
+Cl v2: F#4/4 s
+Fa v1: C4/4 r
+Fa v2: A2/2~
+Co: r/8 [Eb3 Eb4] [Eb3 Eb4] [Eb3 Eb4]
+Tb v1: C4/4 r
+Tb v2: C4/4 s
+Ti: C3/4 r
+Vi1: r/8 F#5 A5 Bb5
+Vi2: r/8 F#4 A4 Bb4
+Va: Eb3/8 Eb3 Eb3 D3
+Vc: Eb3/8 Eb3 Eb3 D3
+Cb: A2/2~
+
+bar 161
+Fl v1: r/8 F#5 A5 Bb5
+Fl v2: R
+Ob: R
+Cl v1: r/8 F#4 A4 Bb4
+Cl v2: R
+Fa v1: r/8 F#3 A3 Bb3
+Fa v2: A2/2!trem8
+Co: [Eb3 Eb4]/4 r
+Tb: R
+Ti: R
+Vi1: C6/4 r
+Vi2: C5/4 r
+Va: C3/8 C4 C4 Bb3
+Vc: C3/8 C4 C4 Bb3
+Cb: A2/2!trem8
+
+bar 162
+Fl v1: C6/4 r
+Fl v2: R
+Ob: [C5 F#5]/4 r
+Cl v1: C5/4 r
+Cl v2: F#4/4 s
+Fa v1: C4/4 r
+Fa v2: A2/2~
+Co: r/8 [Eb3 Eb4] [Eb3 Eb4] [Eb3 Eb4]
+Tb v1: C4/4 r
+Tb v2: C4/4 s
+Ti: C3/4 r
+Vi1: r/8 F#5 A5 Bb5
+Vi2: r/8 F#4 A4 Bb4
+Va: A3/8 A3 A3 G3
+Vc: A3/8 A3 A3 G3
+Cb: A2/2~
+
+bar 163
+Fl v1: r/8 A5 Bb5 C6
+Fl v2: R
+Ob: R
+Cl v1: r/8 A4 Bb4 C5
+Cl v2: R
+Fa v1: r/8 A3 Bb3 C4
+Fa v2: A2/2!trem8
+Co: [Eb3 Eb4]/4 r
+Tb: R
+Ti: R
+Vi1: C6/4 r
+Vi2: C5/4 r
+Va: F#3/8 F#3 F#3 Eb3
+Vc: F#3/8 F#3 F#3 Eb3
+Cb: A2/2!trem8
+
+bar 164
+Fl v1: D6/4 r
+Fl v2: R
+Ob: [G4 G5]/4 r
+Cl: [G4 D5]/4 r
+Fa v1: D4/4 r
+Fa v2: Bb2/2~
+Co: r/8 [G3 G4] [G3 G4] [G3 G4]
+Tb: [G3 G4]/4 r
+Ti: G2/4 r
+Vi1: r/8 G5 Bb5 C6
+Vi2: r/8 G4 Bb4 C5
+Va: D3/8 D3 D3 C3
+Vc: D3/8 D3 D3 C3
+Cb: Bb2/2~
+
+bar 165
+Fl v1: r/8 G5 Bb5 C6
+Fl v2: R
+Ob: R
+Cl v1: r/8 G4 Bb4 C5
+Cl v2: R
+Fa v1: r/8 G3 Bb3 C4
+Fa v2: Bb2/2!trem8
+Co: [G3 G4]/4 r
+Tb: R
+Ti: R
+Vi1: D6/4 r
+Vi2: D5/4 r
+Va: Bb3/8 D4 D4 C4
+Vc: Bb2/8 D4 D4 C4
+Cb: Bb2/2!trem8
+
+bar 166
+Fl v1: D6/4 r
+Fl v2: R
+Ob: [D5 G5]/4 r
+Cl: [G4 D5]/4 r
+Fa v1: D4/4 r
+Fa v2: Bb2/2
+Co: r/8 _"cresc." [G3 G4] [G3 G4] [G3 G4]
+Tb: [G3 G4]/4 r
+Ti: G2/4 r
+Vi1: r/8 _"cresc." G5 Bb5 C6
+Vi2: r/8 _"cresc." G4 Bb4 C5
+Va: _"cresc." Bb3/8 Bb3 Bb3 A3
+Vc: _"cresc." Bb3/8 Bb3 Bb3 A3
+Cb: _"cresc." Bb2/2~
+
+bar 167
+Fl v1: r/8 _"cresc." Bb5 C6 D6
+Fl v2: R
+Ob v1: r/8 _"cresc." G5 A5 Bb5
+Ob v2: R
+Cl: r/8 _"cresc." [G4 Bb4] [A4 C5] [Bb4 D5]
+Fa: r/8 _"cresc." [G3 Bb3] [A3 C4] [Bb3 D4]
+Co: [G3 G4]/4 [G3 G4]
+Tb: R
+Ti: R
+Vi1: D6/8 Bb5 C6 D6
+Vi2: D5/8 Bb4 C5 D5
+Va: G3/8 F3 Eb3 D3
+Vc: G3/8 F3 Eb3 D3
+Cb: Bb2/2!trem8
+
+bar 168 rehearsal=I
+Fl: <f> [A5 Eb6]/2~
+Ob: <f> [F#5 A5]/2~
+Cl: <f> [F#4 A4]/2~
+Fa: <f> [F#3 A3]/2~
+Co: <f> [Eb3 Eb4]/2~
+Tb: <f> [C4 C5]/2~
+Ti: <f> C3/2!trem8
+Vi1: <f> [Eb5 Eb6]/2!trem8
+Vi2: <f> A4/8 [A4 F#5] [A4 F#5] [A4 F#5]
+Va: <f> C3/8 [C3 C4] [C3 C4] [C3 C4]
+Vc: <f> [C2 C3]/2!trem8
+Cb: <f> C3/2!trem8
+
+bar 169
+Fl: [A5 Eb6]/2
+Ob: [F#5 A5]/2
+Cl: [F#4 A4]/2
+Fa: [F#3 A3]/2
+Co: [Eb3 Eb4]/2
+Tb: [C4 C5]/2
+Ti: C3/2!trem8
+Vi1: [Eb5 Eb6]/2!trem8
+Vi2: [A4 F#5]/2!trem8
+Va: [C3 C4]/2!trem8
+Vc: <f> [C2 C3]/2!trem8
+Cb: C3/2!trem8
+
+bar 170
+Fl: [A5 Eb6]/4 r
+Ob: [F#5 A5]/4 r
+Cl: [F#4 A4]/4 r
+Fa: [F#3 A3]/4 r
+Co: [Eb3 Eb4]/4 r
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: [Eb5 Eb6]/4 r
+Vi2: [A4 F#5]/4 r
+Va: [C3 C4]/4 r
+Vc: [C2 C3]/4 r
+Cb: C3/4 r
+
+bar 171
+Fl: r/8 [G5 E6] [G5 E6] [G5 E6]
+Ob: r/8 [G5 Bb5] [G5 Bb5] [G5 Bb5]
+Cl: r/8 [G4 Bb4] [G4 Bb4] [G4 Bb4]
+Fa: r/8 [C#3 C#4] [C#3 C#4] [C#3 C#4]
+Co: r/8 [G3 G4] [G3 G4] [G3 G4]
+Tb: r/8 [E4 E5] [E4 E5] [E4 E5]
+Ti: r/8 G2 G2 G2
+Vi1: r/8 [E5 E6] [E5 E6] [E5 E6]
+Vi2: r/8 [G4 Bb4] [G4 Bb4] [G4 Bb4]
+Va: r/8 C#3 C#3 C#3
+Vc: r/8 C#3 C#3 C#3
+Cb: r/8 C#3 C#3 C#3
+
+bar 172
+Fl: [G5 E6]/2~
+Ob: [G5 Bb5]/2~
+Cl: [G4 Bb4]/2~
+Fa: [C#3 C#4]/2~
+Co: [G3 G4]/2~
+Tb: [E4 E5]/2~
+Ti: G2/2!trem8
+Vi1: [E5 E6]/2!trem8
+Vi2: [G4 Bb4]/8 [Bb4 G5] [Bb4 G5] [Bb4 G5]
+Va: C#3/8 C#4 C#4 C#4
+Vc: C#3/2!trem8
+Cb: C#3/2!trem8
+
+bar 173
+Fl: [G5 E6]/2
+Ob: [G5 Bb5]/2
+Cl: [G4 Bb4]/2
+Fa: [C#3 C#4]/2
+Co: [G3 G4]/2
+Tb: [E4 E5]/2
+Ti: G2/2!trem8
+Vi1: [E5 E6]/2!trem8
+Vi2: [Bb4 G5]/2!trem8
+Va: C#4/2!trem8
+Vc: C#3/2!trem8
+Cb: C#3/2!trem8
+
+bar 174
+Fl: [G5 E6]/4 r
+Ob: [G5 Bb5]/4 r
+Cl: [G4 Bb4]/4 r
+Fa: [C#3 C#4]/4 r
+Co: [G3 G4]/4 r
+Tb: [E4 E5]/4 r
+Ti: G2/4 r
+Vi1: [E5 E6]/4 r
+Vi2: [Bb4 G5]/4 r
+Va: C#4/4 r
+Vc: C#3/4 r
+Cb: C#3/4 r
+
+bar 175
+Fl: r/8 cresc( [Bb5 D6] [Bb5 D6] [Bb5 D6]
+Ob: r/8 cresc( [G5 Bb5] [G5 Bb5] [G5 Bb5]
+Cl: r/8 cresc( [G4 Bb4] [G4 Bb4] [G4 Bb4]
+Fa: r/8 cresc( [D3 D4] [D3 D4] [D3 D4]
+Co: r/8 cresc( [G3 G4] [G3 G4] [G3 G4] cresc)
+Tb: r/8 cresc( [G4 G5] [G4 G5] [G4 G5]
+Ti: r/8 cresc( G2 G2 G2
+Vi1: r/8 cresc( [D5 D6] [D5 D6] [D5 D6]
+Vi2: r/8 cresc( [Bb4 G5] [Bb4 G5] [Bb4 G5]
+Va: r/8 _"più" D4 D4 D4
+Vc: r/8 _"più" D3 D3 D3
+Cb: r/8 _"più" D3 D3 D3
+
+bar 176
+Fl: [Bb5 D6]/4 r
+Ob: [G5 Bb5]/4 r
+Cl: [G4 Bb4]/4 r
+Fa: [D3 D4]/4 r
+Co: [G3 G4]/4 r
+Tb: [G4 G5]/4 r
+Ti: G2/4 r
+Vi1: [D5 D6]/4 r
+Vi2: [Bb4 G5]/4 r
+Va: <f> D4/4 r
+Vc: <f> D3/4 r
+Cb: <f> D3/4 r
+
+bar 177
+Fl: r/4 [C#5 C#6]/8 [C#5 C#6]
+Ob: r/4 [G5 Bb5]/8 [G5 Bb5]
+Cl: r/4 [G4 Bb4]/8 [G4 Bb4]
+Fa: r/4 [E3 E4]/8 [E3 E4]
+Co: R
+Tb: r/4 [G4 G5]/8 [G4 G5] cresc)
+Ti: r/4 G2/8 G2 cresc)
+Vi1: r/4 C#6/8 C#6
+Vi2: r/4 C#5/8 C#5
+Va: r/4 E4/8 E4
+Vc: r/4 E3/8 E3
+Cb: r/4 E3/8 E3
+
+bar 178
+Fl: [C#5 C#6]/4 [D5 D6]/8 [D5 D6] cresc)
+Ob: [G5 Bb5]/4 [D5 A5]/8 [D5 A5] cresc)
+Cl: [G4 Bb4]/4 [D4 A4]/8 [D4 A4] cresc)
+Fa: [E3 E4]/4 [F#3 F#4]/8 [F#3 F#4] cresc)
+Co: R
+Tb: [G4 G5]/4 r
+Ti: G2/4 r
+Vi1: C#6/4 D6/8 D6 cresc)
+Vi2: C#5/4 D5/8 D5 cresc)
+Va: E4/4 F#3/8 F#3
+Vc: E3/4 F#3/8 F#3
+Cb: E3/4 F#3/8 F#3
+
+bar 179 rehearsal=K
+Fl: [D5 D6]/4 r
+Ob: [D5 A5]/4 r
+Cl: [D4 A4]/4 r
+Fa: [F#3 F#4]/4 r
+Co: R
+Tb v1: D5/4 r
+Tb v2: D5/4 s
+Ti: R
+Vi1: D6/8 <ff> D6 D6 D6
+Vi2: D5/8 <ff> D5 D5 D5
+Va: F#3/4 r
+Vc: F#3/4 r
+Cb: F#3/4 r
+
+bar 180
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> G5/2
+Vi2: <sf> G4/2
+Va: R
+Vc: R
+Cb: R
+
+bar 181
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> A5/2
+Vi2: <sf> A4/2
+Va: R
+Vc: R
+Cb: R
+
+bar 182
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb v1: r/4 C4/8 C4
+Tb v2: s/4 C4/8 C4
+Ti: R
+Vi1: <sf> D5/2~
+Vi2: <sf> D4/2~
+Va: r/4 C5~
+Vc: r/4 C4~
+Cb: r/4 C4~
+
+bar 183
+Fl: R
+Ob: R
+Cl: R
+Fa v1: r/4 F#4/8 F#4
+Fa v2: s/4 F#4/8 F#4
+Co: R
+Tb v1: C4/4 r
+Tb v2: C4/4 s
+Ti: R
+Vi1: D5/2~
+Vi2: D4/2~
+Va: C5/4 A4!stacc
+Vc: C4/4 A3!stacc
+Cb: C4/4 A3!stacc
+
+bar 184
+Fl: R
+Ob: R
+Cl v1: r/4 C5/8 C5
+Cl v2: s/4 C5/8 C5
+Fa v1: F#4/4 r
+Fa v2: F#4/4 s
+Co: R
+Tb: R
+Ti: R
+Vi1: D5/2~
+Vi2: D4/2~
+Va: F#4/4!stacc D4!stacc
+Vc: F#3/4!stacc D3!stacc
+Cb: F#3/4!stacc D3!stacc
+
+bar 185
+Fl: R
+Ob v1: r/4 F#5/8 F#5
+Ob v2: s/4 F#5/8 F#5
+Cl v1: C5/4 r
+Cl v2: C5/4 s
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: D5/4 F#5/8 F#5
+Vi2: D4/4 F#4/8 F#4
+Va: C4/4!stacc A3!stacc
+Vc: C3/4!stacc A2!stacc
+Cb: C3/4!stacc A2!stacc
+
+bar 186
+Fl v1: r/4 D6/8 D6
+Fl v2: s/4 D6/8 D6
+Ob v1: F#5/4 [F#5 A5]/8 [F#5 A5]
+Ob v2: F#5/4 s
+Cl: r/4 [F#4 A4]/8 [F#4 A4]
+Fa: r/4 [D3 D4]/8 [D3 D4]
+Co: R
+Tb v1: r/4 D5/8 D5
+Tb v2: s/4 D5/8 D5
+Ti: R
+Vi1: A5/4 D6/8 D6
+Vi2: A4/4 D5/8 D5
+Va: F#3/4!stacc D3!stacc
+Vc: F#2/4!stacc D2!stacc
+Cb: F#2/4!stacc D3!stacc
+
+bar 187
+Fl: [D6 G6]/4 r
+Ob: [G5 B5]/4 r
+Cl: [G4 B4]/4 r
+Fa: [G2 G3]/4 r
+Co: R
+Tb: [G4 D5]/4 r
+Ti: G2/4 r
+Vi1: B5/8 G5 G5 G5
+Vi2: B4/8 G4 G4 G4
+Va: G3/4 r
+Vc: G2/4 r
+Cb: G2/4 r
+
+bar 188
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> C5/2
+Vi2: <sf> C4/2
+Va: R
+Vc: R
+Cb: R
+
+bar 189
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> D5/2
+Vi2: <sf> D4/2
+Va: R
+Vc: R
+Cb: R
+
+bar 190
+Fl: R
+Ob: R
+Cl: R
+Fa v1: r/4 B3/8 B3
+Fa v2: s/4 B3/8 B3
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> G4/2~
+Vi2: <sf> G3/2~
+Va: r/4 Fn5
+Vc: r/4 Fn4
+Cb: r/4 Fn4
+
+bar 191
+Fl: R
+Ob: R
+Cl: R
+Fa v1: B3/4 r
+Fa v2: B3/4 s
+Co v1: r/4 F4/8 F4
+Co v2: s/4 F4/8 F4
+Tb: R
+Ti: R
+Vi1: G4/2~
+Vi2: G3/2~
+Va: F5/4 D5!stacc
+Vc: F4/4 D4!stacc
+Cb: F4/4 D4!stacc
+
+bar 192
+Fl: R
+Ob: R
+Cl v1: r/4 B4/8 B4
+Cl v2: s/4 B4/8 B4
+Fa: R
+Co v1: F4/4 r
+Co v2: F4/4 s
+Tb: R
+Ti: R
+Vi1: G4/2~
+Vi2: G3/2~
+Va: B4/4!stacc G4!stacc
+Vc: B3/4!stacc G3!stacc
+Cb: B3/4!stacc G3!stacc
+
+bar 193
+Fl: R
+Ob v1: r/4 F5/8 F5
+Ob v2: s/4 F5/8 F5
+Cl v1: B4/4 r
+Cl v2: B4/4 s
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: G4/4 B4/8 B4
+Vi2: G3/4 B3/8 B3
+Va: F4/4!stacc D4!stacc
+Vc: F3/4!stacc D3!stacc
+Cb: F3/4!stacc D3!stacc
+
+bar 194
+Fl: r/4 [B5 D6]/8 [B5 D6]
+Ob v1: F5/4 r
+Ob v2: F5/4 s
+Cl: r/4 [B4 D5]/8 [B4 D5]
+Fa: R
+Co v1: r/4 G4/8 G4
+Co v2: s/4 G4/8 G4
+Tb: r/4 [G3 G4]/8 [G3 G4]
+Ti: r/4 G2/8 G2
+Vi1: D5/4 G5/8 G5
+Vi2: D4/4 G4/8 G4
+Va: B3/4!stacc G3!stacc
+Vc: B2/4!stacc G2!stacc
+Cb: B2/4!stacc G2!stacc
+
+bar 195
+Fl v1: [C6 E6]/8 C6 C6 C6
+Fl v2: s/8 <ff> C6 C6 C6
+Ob: r/8 <ff> [C5 C6] [C5 C6] [C5 C6]
+Cl: [C5 E5]/8 <ff> [C5 C6] [C5 C6] [C5 C6]
+Fa v1: r/8 C4 C4 C4
+Fa v2: s/8 <ff> C4 C4 C4
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: E5/4 r
+Vi2: E4/4 r
+Va: C4/4 r
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 196
+Fl v1: F5/2
+Fl v2: F5/2
+Ob v1: F5/2
+Ob v2: F5/2
+Cl: [F4 F5]/2
+Fa: [Ab3 C4]/2
+Co v1: F4/2
+Co v2: F4/2
+Tb v1: C4/2
+Tb v2: C4/2
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 197
+Fl v1: G5/2
+Fl v2: G5/2
+Ob v1: G5/2
+Ob v2: G5/2
+Cl: [G4 G5]/2
+Fa: [Bb3 Db4]/2
+Co v1: G4/2
+Co v2: G4/2
+Tb v1: C4/2
+Tb v2: C4/2
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 198 rehearsal=L
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: [G3 E4]/2
+Vi2: Bb3/2
+Va: [C3 C4]/2
+Vc: G2/2
+Cb: G2/2
+
+bar 199
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: [Ab3 F4]/2
+Vi2: C4/2
+Va: [C3 C4]/2
+Vc: Ab2/2
+Cb: Ab2/2
+
+bar 200
+Fl v1: F5/2
+Fl v2: F5/2
+Ob: [F4 F5]/2
+Cl: [F4 F5]/2
+Fa: [Ab3 C4]/2
+Co v1: F4/2
+Co v2: F4/2
+Tb v1: C4/2
+Tb v2: C4/2
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 201
+Fl v1: G5/2
+Fl v2: G5/2
+Ob: [G4 G5]/2
+Cl: [G4 G5]/2
+Fa: [Bb3 Db4]/2
+Co v1: G4/2
+Co v2: G4/2
+Tb v1: C4/2
+Tb v2: C4/2
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 202
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: [G3 E4]/2
+Vi2: Bb3/2
+Va: G3/2
+Vc: G2/2
+Cb: G2/2
+
+bar 203
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: [Ab3 F4]/2
+Vi2: C4/2
+Va: Ab3/2
+Vc: Ab2/2
+Cb: Ab2/2
+
+bar 204
+Fl v1: F5/2
+Fl v2: F5/2
+Ob v1: F5/2
+Ob v2: F5/2
+Cl: [Ab4 C5]/2
+Fa: [Ab3 C4]/2
+Co v1: F4/2
+Co v2: F4/2
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 205
+Fl v1: Gb5/2
+Fl v2: Gb5/2
+Ob v1: Gb5/2
+Ob v2: Gb5/2
+Cl: [Gb4 Db5]/2
+Fa: [Bb3 Db4]/2
+Co v1: Gb4/2
+Co v2: Gb4/2
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 206
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: Gb4/2
+Vi2: Db4/2
+Va: Bb3/2
+Vc: Bb2/2
+Cb: Bb2/2
+
+bar 207
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: A4/2
+Vi2: A3/2
+Va: Eb3/2
+Vc: C3/2
+Cb: C3/2
+
+bar 208
+Fl v1: A5/2
+Fl v2: A5/2
+Ob v1: A5/2
+Ob v2: A5/2
+Cl: [A4 Eb5]/2
+Fa: [C4 Eb4]/2
+Co v1: F4/2
+Co v2: F4/2
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 209
+Fl v1: Bb5/2
+Fl v2: Bb5/2
+Ob v1: Bb5/2
+Ob v2: Bb5/2
+Cl: [Bb4 Db5]/2
+Fa: [Db4 F4]/2
+Co v1: F4/2
+Co v2: F4/2
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 210
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: _"dimin." Bb4/2
+Vi2: _"dimin." F4/2
+Va: _"dimin." F3/2
+Vc: _"dimin." Db3/2
+Cb: _"dimin." Db3/2
+
+bar 211
+Fl v1: _"dimin." Cb6/2
+Fl v2: R
+Ob: R
+Cl v1: _"dimin." Cb5/2
+Cl v2: R
+Fa: <clef=tenor> _"dimin." [Eb4 Gb4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 212
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: Cb5/2
+Vi2: Cb4/2
+Va: Gb3/2
+Vc: Eb3/2
+Cb: Eb3/2
+
+bar 213
+Fl v1: Db6/2
+Fl v2: R
+Ob: R
+Cl: [Ab4 Db5]/2
+Fa: [F4 Ab4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 214
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: Db5/2
+Vi2: Ab3/2
+Va: F3/2
+Vc: F3/2
+Cb: F3/2
+
+bar 215
+Fl v1: <p> Db6/2
+Fl v2: R
+Ob: R
+Cl: [A4 Db5]/2
+Fa: <p> [F#4 A4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 216
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: <p> C#4/2
+Vi2: <p> A3/2
+Va: <p> F#3/2
+Vc: <p> F#2/2
+Cb: <p> F#2/2
+
+bar 217
+Fl v1: _"sempre più p" Db6/2
+Fl v2: R
+Ob v1: _"sempre più p" A5/2
+Ob v2: R
+Cl: _"sempre più p" [A4 Db5]/2
+Fa: _"sempre più p" [F#4 A4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 218
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: _"sempre più p" C#4/2
+Vi2: _"sempre più p" A3/2
+Va: _"sempre più p" F#3/2
+Vc: _"sempre più p" F#2/2
+Cb: _"sempre più p" F#2/2
+
+bar 219
+Fl v1: Db6/2
+Fl v2: R
+Ob v1: A5/2
+Ob v2: R
+Cl: [A4 Db5]/2
+Fa: [F#4 A4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 220
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: C#4/2
+Vi2: A3/2
+Va: F#3/2
+Vc: F#2/2
+Cb: F#2/2
+
+bar 221
+Fl v1: <pp> Dn6/2
+Fl v2: R
+Ob v1: <pp> A5/2
+Ob v2: R
+Cl: <pp> [A4 D5]/2
+Fa: <pp> [F#4 A4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 222
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: <pp> Dn4/2
+Vi2: <pp> A3/2
+Va: <pp> Dn3/2
+Vc: <pp> F#2/2
+Cb: <pp> F#2/2
+
+bar 223
+Fl v1: D6/2
+Fl v2: R
+Ob v1: A5/2
+Ob v2: R
+Cl: [A4 D5]/2
+Fa: [F#4 A4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 224
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: D4/2
+Vi2: A3/2
+Va: D3/2
+Vc: F#2/2
+Cb: F#2/2
+
+bar 225
+Fl v1: D6/2
+Fl v2: R
+Ob v1: A5/2
+Ob v2: R
+Cl: [A4 D5]/2
+Fa: [F#4 A4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 226
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: D4/2
+Vi2: A3/2
+Va: D3/2
+Vc: F#2/2
+Cb: F#2/2
+
+bar 227
+Fl v1: D6/2
+Fl v2: R
+Ob v1: A5/2
+Ob v2: R
+Cl: [A4 D5]/2
+Fa: [F#4 A4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 228 rehearsal=M
+Fl v1: r/8 D6 D6 D6
+Fl v2: s/8 <ff> D6 D6 D6
+Ob: r/8 <ff> [D5 D6] [D5 D6] [D5 D6]
+Cl v1: r/8 D5 D5 D5
+Cl v2: s/8 <ff> D5 D5 D5
+Fa: r/8 <clef=bass> <ff> [D3 D4] [D3 D4] [D3 D4]
+Co: R
+Tb v1: r/8 D5 D5 D5
+Tb v2: s/8 <ff> D5 D5 D5
+Ti: R
+Vi1: <ff> D4/8 D5 D5 D5
+Vi2: <ff> A3/8 D4 D4 D4
+Va: <ff> D3/8 [D3 D4] [D3 D4] [D3 D4]
+Vc: <ff> F#2/8 D3 D3 D3
+Cb: <ff> F#2/8 D3 D3 D3
+
+bar 229
+Fl: [B5 D6]/2
+Ob: [B4 B5]/2
+Cl v1: B4/2
+Cl v2: B4/2
+Fa: [B2 B3]/2
+Co: R
+Tb v1: D5/2
+Tb v2: D5/2
+Ti: R
+Vi1: B4/2
+Vi2: B3/2
+Va: [D3 D4]/2
+Vc: B2/2
+Cb: B2/2
+
+bar 230
+Fl: [C6 D6]/2
+Ob: [C5 C6]/2
+Cl v1: C5/2
+Cl v2: C5/2
+Fa: [C3 C4]/2
+Co: R
+Tb v1: D5/2
+Tb v2: D5/2
+Ti: R
+Vi1: C5/2
+Vi2: C4/2
+Va: [D3 D4]/2
+Vc: C3/2
+Cb: C3/2
+
+bar 231
+Fl: [A5 D6]/2~
+Ob: [A4 A5]/2~
+Cl v1: A4/2~
+Cl v2: A4/2~
+Fa: [A2 A3]/2~
+Co: R
+Tb v1: D5/2~
+Tb v2: D5/2~
+Ti: R
+Vi1: A4/2~
+Vi2: A3/2~
+Va: [D3 D4]/2~
+Vc: A2/2~
+Cb: A2/2~
+
+bar 232
+Fl: [A5 D6]/2
+Ob: [A4 A5]/2
+Cl v1: A4/2
+Cl v2: A4/2
+Fa: [A2 A3]/2
+Co: R
+Tb v1: D5/2
+Tb v2: D5/2
+Ti: R
+Vi1: A4/2
+Vi2: A3/2
+Va: [D3 D4]/2
+Vc: A2/2
+Cb: A2/2
+
+bar 233
+Fl v1: <pp> D6/2
+Fl v2: R
+Ob v1: <pp> Ab5/2
+Ob v2: R
+Cl: <pp> [Ab4 D5]/2
+Fa: <pp> [B3 F4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 234
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: <pp> [F4 Ab4]/2
+Tb: R
+Ti: R
+Vi1: <pp> D4/2
+Vi2: <pp> Ab3/2
+Va: <pp> F3/2
+Vc: <pp> B2/2
+Cb: <pp> B2/2
+
+bar 235
+Fl v1: D6/2
+Fl v2: R
+Ob v1: Ab5/2
+Ob v2: R
+Cl: [Ab4 D5]/2
+Fa: [B3 F4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 236
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: [F4 Ab4]/2
+Tb: R
+Ti: R
+Vi1: D4/2
+Vi2: Ab3/2
+Va: F3/2
+Vc: B2/2
+Cb: B2/2
+
+bar 237
+Fl v1: D6/2
+Fl v2: R
+Ob v1: Ab5/2
+Ob v2: R
+Cl: [Ab4 D5]/2
+Fa: [B3 F4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 238
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: [F4 Ab4]/2
+Tb: R
+Ti: R
+Vi1: D4/2
+Vi2: Ab3/2
+Va: F3/2
+Vc: B2/2
+Cb: B2/2
+
+bar 239
+Fl v1: D6/2
+Fl v2: R
+Ob v1: Ab5/2
+Ob v2: R
+Cl: [Ab4 D5]/2
+Fa: [B3 F4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 240
+Fl: R
+Ob: R
+Cl: R
+Fa: r/8 <ff> [Ab2 Ab3] [Ab2 Ab3] [Ab2 Ab3]
+Co v1: r/8 Ab4 Ab4 Ab4
+Co v2: s/8 <ff> Ab4 Ab4 Ab4
+Tb: R
+Ti: R
+Vi1: <f> D4/4 r
+Vi2: <f> Ab3/4 r
+Va: <f> F3/4 r
+Vc: <ff> B2/8 Ab2 Ab2 Ab2
+Cb: <ff> B2/8 Ab3 Ab3 Ab3
+
+bar 241
+Fl: r/8 <ff> [Ab5 Ab6] [Ab5 Ab6] [Ab5 Ab6]
+Ob v1: r/8 Ab5 Ab5 Ab5
+Ob v2: s/8 <ff> Ab5 Ab5 Ab5
+Cl: r/8 <ff> [Ab4 Ab5] [Ab4 Ab5] [Ab4 Ab5]
+Fa: [F2 F3]/2~
+Co v1: F4/2~
+Co v2: F4/2~
+Tb: R
+Ti: R
+Vi1: r/8 <ff> Ab5 Ab5 Ab5
+Vi2: r/8 <ff> Ab4 Ab4 Ab4
+Va: r/8 <ff> Ab3 Ab3 Ab3
+Vc: F2/2~
+Cb: F3/2~
+
+bar 242
+Fl: [F5 F6]/2~
+Ob v1: F5/2~
+Ob v2: F5/2~
+Cl: [F4 F5]/2~
+Fa: [F2 F3]/8 [Ab2 Ab3] [Ab2 Ab3] [Ab2 Ab3]
+Co v1: F4/8 Ab4 Ab4 Ab4
+Co v2: F4/8 Ab4 Ab4 Ab4
+Tb: R
+Ti: R
+Vi1: F5/2~
+Vi2: F4/2~
+Va: F3/2~
+Vc: F2/8 Ab2 Ab2 Ab2
+Cb: F3/8 Ab3 Ab3 Ab3
+
+bar 243
+Fl: [F5 F6]/8 [Ab5 Ab6] [Ab5 Ab6] [Ab5 Ab6]
+Ob v1: F5/8 Ab5 Ab5 Ab5
+Ob v2: F5/8 Ab5 Ab5 Ab5
+Cl: [F4 F5]/8 [Ab4 Ab5] [Ab4 Ab5] [Ab4 Ab5]
+Fa: [F2 F3]/2~
+Co v1: F4/2~
+Co v2: F4/2~
+Tb: R
+Ti: R
+Vi1: F5/8 Ab5 Ab5 Ab5
+Vi2: F4/8 Ab4 Ab4 Ab4
+Va: F3/8 Ab3 Ab3 Ab3
+Vc: F2/2~
+Cb: F3/2~
+
+bar 244
+Fl: [F5 F6]/2~
+Ob v1: F5/2~
+Ob v2: F5/2~
+Cl: [F4 F5]/2~
+Fa: [F2 F3]/8 [Ab2 Ab3] [Ab2 Ab3] [Ab2 Ab3]
+Co v1: F4/8 Ab4 Ab4 Ab4
+Co v2: F4/8 Ab4 Ab4 Ab4
+Tb: R
+Ti: R
+Vi1: F5/2~
+Vi2: F4/2~
+Va: F3/2~
+Vc: F2/8 Ab2 Ab2 Ab2
+Cb: F3/8 Ab3 Ab3 Ab3
+
+bar 245
+Fl: [F5 F6]/8 [Ab5 Ab6] [Ab5 Ab6] [Ab5 Ab6]
+Ob v1: F5/8 Ab5 Ab5 Ab5
+Ob v2: F5/8 Ab5 Ab5 Ab5
+Cl: [F4 F5]/8 [Ab4 Ab5] [Ab4 Ab5] [Ab4 Ab5]
+Fa: [F2 F3]/8 [Ab2 Ab3] [Ab2 Ab3] [Ab2 Ab3]
+Co v1: F4/4 Ab4
+Co v2: F4/4 Ab4
+Tb: R
+Ti: R
+Vi1: F5/8 Ab5 Ab5 Ab5
+Vi2: F4/8 Ab4 Ab4 Ab4
+Va: F3/8 Ab3 Ab3 Ab3
+Vc: F2/8 Ab2 Ab2 Ab2
+Cb: F3/8 Ab3 Ab3 Ab3
+
+bar 246
+Fl: [F5 F6]/8 [Ab5 Ab6] [Ab5 Ab6] [Ab5 Ab6]
+Ob v1: F5/8 Ab5 Ab5 Ab5
+Ob v2: F5/8 Ab5 Ab5 Ab5
+Cl: [F4 F5]/8 [Ab4 Ab5] [Ab4 Ab5] [Ab4 Ab5]
+Fa: [F2 F3]/8 [Ab2 Ab3] [Ab2 Ab3] [Ab2 Ab3]
+Co v1: F4/4 Ab4
+Co v2: F4/4 Ab4
+Tb: R
+Ti: R
+Vi1: F5/8 Ab5 Ab5 Ab5
+Vi2: F4/8 Ab4 Ab4 Ab4
+Va: F3/8 Ab3 Ab3 Ab3
+Vc: F2/8 Ab2 Ab2 Ab2
+Cb: F3/8 Ab3 Ab3 Ab3
+
+bar 247
+Fl: [F5 F6]/8 [Ab5 Ab6] [Ab5 Ab6] [Ab5 Ab6]
+Ob v1: F5/8 Ab5 Ab5 Ab5
+Ob v2: F5/8 Ab5 Ab5 Ab5
+Cl: [F4 F5]/8 [Ab4 Ab5] [Ab4 Ab5] [Ab4 Ab5]
+Fa: [F2 F3]/8 [Ab2 Ab3] [Ab2 Ab3] [Ab2 Ab3]
+Co v1: F4/4 Ab4
+Co v2: F4/4 Ab4
+Tb: R
+Ti: R
+Vi1: F5/8 Ab5 Ab5 Ab5
+Vi2: F4/8 Ab4 Ab4 Ab4
+Va: F3/8 Ab3 Ab3 Ab3
+Vc: F2/8 Ab2 Ab2 Ab2
+Cb: F3/8 Ab3 Ab3 Ab3
+
+bar 248
+Fl: [F5 F6]/8 [G5 G6] [G5 G6] [G5 G6]
+Ob: [F4 F5]/8 [G4 G5] [G4 G5] [G4 G5]
+Cl: [F4 F5]/8 [G4 G5] [G4 G5] [G4 G5]
+Fa: [F2 F3]/8 [G2 G3] [G2 G3] [G2 G3]
+Co v1: F4/8 G4 G4 G4
+Co v2: F4/8 G4 G4 G4
+Tb: r/8 <ff> [G4 G5] [G4 G5] [G4 G5]
+Ti: r/8 <ff> G2 G2 G2
+Vi1: F5/8 G5 G5 G5
+Vi2: F4/8 G4 G4 G4
+Va: F3/8 G3 G3 G3
+Vc: F2/8 G2 G2 G2
+Cb: F3/8 G3 G3 G3
+
+bar 249
+Fl: [Eb6 G6]/2!ferm
+Ob: [Eb5 G5]/2!ferm
+Cl: [Eb4 Eb5]/2!ferm
+Fa: [Eb2 Eb3]/2!ferm
+Co v1: Eb4/2!ferm
+Co v2: Eb4/2
+Tb: [G4 G5]/2!ferm
+Ti: _"ten." G2/2!tr
+Vi1: Eb5/2!ferm
+Vi2: Eb4/2!ferm
+Va: Eb3/2!ferm
+Vc: Eb2/2!ferm
+Cb: Eb3/2!ferm
+
+bar 250
+Fl: r/8 [F6 G6] [F6 G6] [F6 G6]
+Ob: r/8 [F5 G5] [F5 G5] [F5 G5]
+Cl: r/8 [F4 F5] [F4 F5] [F4 F5]
+Fa: r/8 [F2 F3] [F2 F3] [F2 F3]
+Co: r/8 [G3 G4] [G3 G4] [G3 G4]
+Tb: r/8 [G4 G5] [G4 G5] [G4 G5]
+Ti: r/8 G2 G2 G2
+Vi1: r/8 F5 F5 F5
+Vi2: r/8 F4 F4 F4
+Va: r/8 F3 F3 F3
+Vc: r/8 F2 F2 F2
+Cb: r/8 F3 F3 F3
+
+bar 251
+Fl: [D6 G6]/2~
+Ob: [D5 G5]/2~
+Cl: [D4 D5]/2~
+Fa: [D2 D3]/2~
+Co: [G3 G4]/2~
+Tb: [G4 G5]/2~
+Ti: tr( G2/2!tr~
+Vi1: D5/2~
+Vi2: D4/2~
+Va: D3/2~
+Vc: D2/2~
+Cb: D3/2~
+
+bar 252
+Fl: [D6 G6]/2!ferm
+Ob: [D5 G5]/2!ferm
+Cl: [D4 D5]/2!ferm
+Fa: [D2 D3]/2!ferm
+Co: [G3 G4]/2!ferm
+Tb: [G4 G5]/2!ferm
+Ti: _"ten." G2/2!ferm tr)
+Vi1: D5/2!ferm
+Vi2: D4/2!ferm
+Va: D3/2!ferm
+Vc: D2/2!ferm
+Cb: D3/2!ferm
+
+bar 253 rehearsal=N
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: r/8 <p> G4 G4 G4
+Va: R
+Vc: R
+Cb: R
+
+bar 254
+Fl: R
+Ob v1: <p> C5/2~
+Ob v2: R
+Cl: R
+Fa: <p> [C3 C4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: r/8 <p> Ab4 Ab4 Ab4
+Vi2: <pizz> Eb4/2~
+Va: <pizz> <p> C4/4 r
+Vc: <pizz> <p> C3/4 r
+Cb: <pizz> <p> C3/4 r
+
+bar 255
+Fl: R
+Ob v1: C5/2~
+Ob v2: R
+Cl: R
+Fa: [C3 C4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: G4/8 Eb5 Eb5 Eb5
+Vi2: Eb4/2~
+Va: R
+Vc: R
+Cb: R
+
+bar 256
+Fl: R
+Ob v1: C5/2~
+Ob v2: R
+Cl: <p> [Eb4 G4]/2~
+Fa: [C3 C4]/4 ([C3 C4]
+Co: R
+Tb: R
+Ti: R
+Vi1: C5/4 r
+Vi2: Eb4/4 r
+Va: C4/4 r
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 257
+Fl: R
+Ob v1: C5/2
+Ob v2: R
+Cl: [Eb4 G4]/2
+Fa: [Eb3 Eb4]/4 [C3 C4])
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: r/8 G4 G4 G4
+Va: R
+Vc: R
+Cb: R
+
+bar 258
+Fl: R
+Ob v1: D5/2~
+Ob v2: R
+Cl: [D4 G4]/4 r
+Fa: [B2 B3]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: r/8 Ab4 Ab4 Ab4
+Vi2: D4/2~
+Va: B3/4 r
+Vc: B2/4 r
+Cb: B2/4 r
+
+bar 259
+Fl: R
+Ob v1: D5/2~
+Ob v2: R
+Cl: R
+Fa: [B2 B3]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: G4/8 F5 F5 F5
+Vi2: D4/2~
+Va: R
+Vc: R
+Cb: R
+
+bar 260
+Fl v1: F4/2~
+Fl v2: <p> F4/2~
+Ob v1: D5/2~
+Ob v2: R
+Cl: [D4 G4]/2~
+Fa: [B2 B3]/4 ([G2 G3]
+Co: R
+Tb: R
+Ti: R
+Vi1: D5/2~
+Vi2: D4/4 r
+Va: B3/4 r
+Vc: B2/4 r
+Cb: B2/4 r
+
+bar 261
+Fl v1: F4/2
+Fl v2: F4/2
+Ob v1: D5/2
+Ob v2: R
+Cl: [D4 G4]/2
+Fa: [B2 B3]/4 [G2 G3])
+Co: R
+Tb: R
+Ti: R
+Vi1: D5/8 G5 G5 F5
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 262
+Fl v1: Eb4/4 r
+Fl v2: Eb4/4 s
+Ob v1: (Eb5/2
+Ob v2: R
+Cl: [Eb4 G4]/4 r
+Fa: [C3 C4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: Eb5/2
+Vi2: r/8 Eb4 Eb4 F4
+Va: C4/4 r
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 263
+Fl: R
+Ob v1: D5/2
+Ob v2: R
+Cl: R
+Fa: [B2 B3]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: D5/8 G5 G5 F5
+Vi2: G4/2~
+Va: B3/4 r
+Vc: B2/4 r
+Cb: B2/4 r
+
+bar 264
+Fl: R
+Ob v1: C5/2
+Ob v2: R
+Cl: R
+Fa: [C3 C4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: Eb5/2
+Vi2: G4/8 Eb4 Eb4 F4
+Va: r/8 <arco> Eb3 Eb3 F3
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 265
+Fl: R
+Ob v1: B4/4 C5/8 D5)
+Ob v2: R
+Cl: R
+Fa: [G2 G3]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: D5/8 G5 G5 F5
+Vi2: G4/8 B3 C4 D4
+Va: G3/8 G3 A3 B3
+Vc: G2/4 r
+Cb: G2/4 r
+
+bar 266
+Fl: R
+Ob v1: _"cresc." (Eb5/2
+Ob v2: R
+Cl: R
+Fa: _"cresc." [C3 C4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: _"cresc." Eb5/4 r
+Vi2: _"cresc." Eb4/4 r
+Va: _"cresc." C4/4 r
+Vc: _"cresc." C3/4 r
+Cb: _"cresc." C3/4 r
+
+bar 267
+Fl: _"cresc." [F#5 C6]/2
+Ob v1: C5/2)
+Ob v2: R
+Cl: _"cresc." [C4 F#4]/2
+Fa: [Ab2 Ab3]/2
+Co: R
+Tb: <p> [C4 C5]/4 r
+Ti: <p> C3/4 r
+Vi1: [Ab3 F#4 C5]/4 r
+Vi2: [Ab3 F#4 C5]/4 r
+Va: Ab3/4 r
+Vc: Ab2/4 r
+Cb: Ab2/4 r
+
+bar 268 len=3
+Fl: <f> [G5 B5]/4 r!ferm s/1 s s/2
+Ob v1: dim( <f> G5/2!ferm ^"Adagio" _(F5/4 dim) Eb5 D5/2 Eb5/16 D5 C5 D5 F5/4 Eb5 D5!ferm) s/2
+Ob v2: r/2!ferm s/1 s s/2
+Cl: <f> [B3 G4]/4 r!ferm s/1 s s/2
+Fa: <f> [G2 G3]/4 r!ferm s/1 s s/2
+Co: r/2!ferm s/1 s s/2
+Tb: <f> [G3 G4]/4 r!ferm s/1 s s/2
+Ti: <f> G2/4 r!ferm s/1 s s/2
+Vi1: <ff> [G3 D4 B4 G5]/4 r!ferm s/1 s s/2
+Vi2: <ff> [G3 D4 B4 G5]/4 r!ferm s/1 s s/2
+Va: <ff> G3/4 r!ferm s/1 s s/2
+Vc: <arco> <ff> G2/4 r!ferm s/1 s s/2
+Cb: <arco> <ff> G2/4 r!ferm s/1 s s/2
+
+bar 269 rehearsal=O
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: r/8 <p> Ab4 Ab4 Ab4
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 270
+Fl: R
+Ob: <p> [D5 F5]/2~
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: F4/2~
+Vi2: r/8 <p> D4 D4 D4
+Va: R
+Vc: R
+Cb: R
+
+bar 271
+Fl: R
+Ob: [D5 F5]/2~
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: F4/2~
+Vi2: B3/2~
+Va: r/8 <p> Ab3 Ab3 Ab3
+Vc: R
+Cb: R
+
+bar 272
+Fl: R
+Ob: [D5 F5]/2
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: F4/2
+Vi2: B3/2
+Va: G3/2
+Vc: r/8 <p> G2 G2 G2
+Cb: r/8 <p> G2 G2 G2
+
+bar 273
+Fl: R
+Ob: [C5 Eb5]/4 r
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: Eb4/8 _"cresc." Ab4 Ab4 Ab4
+Vi2: C4/8 _"cresc." Ab4 Ab4 Ab4
+Va: G3/8 _"cresc." Ab3 Ab3 Ab3
+Vc: C3/8 _"cresc." Ab3 Ab3 Ab3
+Cb: C3/8 _"cresc." Ab3 Ab3 Ab3
+
+bar 274
+Fl: R
+Ob: R
+Cl: R
+Fa v1: <clef=tenor> D4/2~
+Fa v2: _"cresc." D4/2~
+Co v1: F4/2~
+Co v2: _"cresc." F4/2~
+Tb: R
+Ti: R
+Vi1: F4/8 D4 D4 D4
+Vi2: F4/8 D4 D4 D4
+Va: F3/8 D3 D3 D3
+Vc: F3/8 D3 D3 D3
+Cb: F3/8 D3 D3 D3
+
+bar 275
+Fl: R
+Ob v1: _"cresc." B5/2~
+Ob v2: R
+Cl v1: _"cresc." B4/2~
+Cl v2: R
+Fa v1: D4/2~
+Fa v2: D4/2~
+Co v1: F4/2~
+Co v2: F4/2~
+Tb: R
+Ti: R
+Vi1: B3/8 Ab3 Ab3 Ab3
+Vi2: B3/8 Ab3 Ab3 Ab3
+Va: B3/8 Ab3 Ab3 Ab3
+Vc: B2/8 Ab2 Ab2 Ab2
+Cb: B2/8 Ab2 Ab2 Ab2
+
+bar 276
+Fl: R
+Ob v1: B5/2
+Ob v2: R
+Cl v1: B4/2
+Cl v2: R
+Fa v1: D4/2
+Fa v2: D4/2
+Co v1: F4/2
+Co v2: F4/2
+Tb: R
+Ti: R
+Vi1: G3/8 B4 B4 B4
+Vi2: G3/8 D4 D4 D4
+Va: G3/2!trem8
+Vc: G2/8 G3 G3 G3
+Cb: G2/8 G3 G3 G3
+
+bar 277
+Fl: R
+Ob v1: <f> C6/4 r
+Ob v2: R
+Cl v1: <f> C5/4 r
+Cl v2: R
+Fa v1: C4/4 r
+Fa v2: <f> C4/4 s
+Co v1: Eb4/4 r
+Co v2: <f> Eb4/4 s
+Tb: R
+Ti: R
+Vi1: <f> C5/8 G4 C5 C5
+Vi2: <f> Eb4/8 Eb4 G4 G4
+Va: <f> G3/8 C4 Eb4 Eb4
+Vc: <f> C3/2!trem8
+Cb: <f> C3/2!trem8
+
+bar 278
+Fl: R
+Ob: R
+Cl: R
+Fa: r/8 [F4 Ab4] [F4 Ab4] [F4 Ab4]
+Co: r/8 [F4 Ab4] [F4 Ab4] [F4 Ab4]
+Tb: <f> [C4 C5]/4 r
+Ti: <f> C3/4 r
+Vi1: C5/2
+Vi2: F4/2~
+Va: D4/2~
+Vc: C3/2~
+Cb: C3/2~
+
+bar 279
+Fl: R
+Ob: <f> [F5 Ab5]/4 r
+Cl: R
+Fa: [F4 Ab4]/4 r
+Co: [F4 Ab4]/4 r
+Tb: R
+Ti: R
+Vi1: B4/8 B4 B4 D5
+Vi2: F4/8 Ab4 Ab4 F4
+Va: D4/8 F4 F4 D4
+Vc: C3/2!trem8
+Cb: C3/2!trem8
+
+bar 280
+Fl: R
+Ob: r/8 [Eb5 G5] [Eb5 G5] [Eb5 G5]
+Cl: R
+Fa: r/8 [Eb4 G4] [Eb4 G4] [Eb4 G4]
+Co: r/8 [Eb4 G4] [Eb4 G4] [Eb4 G4]
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: D5/2
+Vi2: G4/2~
+Va: Eb4/2~
+Vc: C3/2~
+Cb: C3/2~
+
+bar 281
+Fl: R
+Ob: [Eb5 G5]/4 r
+Cl: R
+Fa: [Eb4 G4]/4 r
+Co: [Eb4 G4]/4 r
+Tb: R
+Ti: R
+Vi1: C5/8 C5 C5 Eb5
+Vi2: G4/8 G4 G4 Eb4
+Va: Eb4/8 Eb4 Eb4 C4
+Vc: C3/2!trem8
+Cb: C3/2!trem8
+
+bar 282
+Fl: R
+Ob: <sf> [F5 Ab5]/4 r
+Cl: <sf> [F4 Ab4]/4 r
+Fa v1: <clef=bass> B3/4 r
+Fa v2: <sf> B3/4 s
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> (Eb5/8 D5) D5!stacc F5!stacc
+Vi2: <sf> Ab4/8 Ab4 Ab4 F4
+Va: <sf> F4/8 F4 F4 B3
+Vc: <sf> C3/4 r
+Cb: <sf> C3/4 r
+
+bar 283
+Fl v1: <sf> C6/4 r
+Fl v2: R
+Ob: <sf> [E5 G5]/4 r
+Cl: <sf> [E4 G4]/4 r
+Fa: <sf> [C3 Bb3]/4 r
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> (F5/8 E5) E5!stacc G5!stacc
+Vi2: <sf> Bb4/8 Bb4 Bb4 G4
+Va: <sf> G4/8 G4 G4 Bb3
+Vc: <sf> C3/4 r
+Cb: <sf> C3/4 r
+
+bar 284
+Fl v1: <sf> C6/4 r
+Fl v2: R
+Ob: <sf> [F5 Ab5]/4 r
+Cl: <sf> [F4 Ab4]/4 r
+Fa: <sf> [C3 Ab3]/4 r
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> (G5/8 F5) F5!stacc Ab5!stacc
+Vi2: <sf> C5/8 C4 C4 Ab3
+Va: <sf> Ab4/8 Ab3 Ab3 F3
+Vc: <sf> C3/4 r
+Cb: <sf> C3/4 r
+
+bar 285
+Fl v1: <sf> C6/4 r
+Fl v2: R
+Ob: <sf> [G5 Bb5]/4 r
+Cl: <sf> [G4 Bb4]/4 r
+Fa: <sf> [C3 E3]/4 r
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> (Ab5/8 G5) G5!stacc Bb5!stacc
+Vi2: <sf> E4/8 E4 E4 Bb3
+Va: <sf> Bb3/8 Bb3 Bb3 G3
+Vc: <sf> C3/4 r
+Cb: <sf> C3/4 r
+
+bar 286
+Fl v1: <sf> C6/4 r
+Fl v2: R
+Ob: <sf> [F5 Ab5]/4 r
+Cl: <sf> [F4 Ab4]/4 r
+Fa: <sf> [C3 F3]/4 r
+Co: R
+Tb: R
+Ti: R
+Vi1: <sf> (Bb5/8 Ab5) Ab5!stacc C6!stacc
+Vi2: <sf> F4/8 F4 F4 C4
+Va: <sf> C4/8 C4 C4 Ab3
+Vc: <sf> C3/4 r
+Cb: <sf> C3/4 r
+
+bar 287
+Fl: <sf> [B5 D6]/4 r
+Ob: <sf> [F5 Ab5]/4 r
+Cl: <sf> [D4 F4]/4 r
+Fa: <sf> [C3 C4]/4 r
+Co: <f> [F4 Ab4]/4 r
+Tb: <f> [C4 C5]/4 r
+Ti: <f> C3/4 r
+Vi1: <sf> (C6/8 B5) B5!stacc D6!stacc
+Vi2: <sf> Ab4/8 Ab4 Ab4 F4
+Va: <sf> F4/8 F4 F4 D4
+Vc: <sf> C3/4 r
+Cb: <sf> C3/4 r
+
+bar 288
+Fl: <f> [C6 Eb6]/2~
+Ob: <f> [Eb5 G5]/2~
+Cl: <f> [Eb4 G4]/2~
+Fa: <f> [C3 Eb3]/2~
+Co: <f> [Eb4 G4]/2~
+Tb: <f> [C4 C5]/4 r
+Ti: <f> C3/4 r
+Vi1: <f> C6/8 Eb6 Eb6 Eb6
+Vi2: <f> G4/8 [Eb4 C5] [Eb4 C5] [Eb4 C5]
+Va: <f> Eb4/8 [C3 Eb3] [C3 Eb3] [C3 Eb3]
+Vc: <f> C3/2~
+Cb: <f> C3/2~
+
+bar 289
+Fl: [C6 Eb6]/2~
+Ob: [Eb5 G5]/2~
+Cl: [Eb4 G4]/2~
+Fa: [C3 Eb3]/2~
+Co: [Eb4 G4]/2~
+Tb: R
+Ti: R
+Vi1: C6/8 G5 G5 G5
+Vi2: [Eb4 C5]/2!trem8
+Va: [C3 Eb3]/2!trem8
+Vc: C3/2~
+Cb: C3/2~
+
+bar 290
+Fl: [C6 Eb6]/2~
+Ob: [Eb5 G5]/2~
+Cl: [Eb4 G4]/2~
+Fa: [C3 Eb3]/2~
+Co: [Eb4 G4]/2~
+Tb: R
+Ti: R
+Vi1: Eb5/8 C5 G4 G4
+Vi2: [Eb4 C5]/2!trem8
+Va: [C3 Eb3]/2!trem8
+Vc: C3/2~
+Cb: C3/2~
+
+bar 291
+Fl: [C6 Eb6]/2
+Ob: [Eb5 G5]/2
+Cl: [Eb4 G4]/2
+Fa: [C3 Eb3]/2
+Co: [Eb4 G4]/2
+Tb: r/4 [C4 C5]/8 [C4 C5]
+Ti: r/4 C3/8 C3
+Vi1: Eb4/8 C4 C4 C4
+Vi2: [Eb4 C5]/2!trem8
+Va: [C3 Eb3]/2!trem8
+Vc: C3/2!trem8
+Cb: C3/2!trem8
+
+bar 292
+Fl: [D6 F6]/2~
+Ob: [F5 G5]/2~
+Cl: [D4 F4]/2~
+Fa: [B2 D3]/2~
+Co: [F4 G4]/2~
+Tb: [G3 G4]/4 r
+Ti: G2/4 r
+Vi1: B3/8 F6 D6 D6
+Vi2: [D4 B4]/8 F5 D5 D5
+Va: [D3 F3]/2!trem8
+Vc: G2/2~
+Cb: G2/2~
+
+bar 293
+Fl: [D6 F6]/2~
+Ob: [F5 G5]/2~
+Cl: [D4 F4]/2~
+Fa: [B2 D3]/2~
+Co: [F4 G4]/2~
+Tb: R
+Ti: R
+Vi1: B5/8 G5 F5 F5
+Vi2: B4/8 G4 F4 F4
+Va: [D3 F3]/2!trem8
+Vc: G2/2~
+Cb: G2/2~
+
+bar 294
+Fl: [D6 F6]/2~
+Ob: [F5 G5]/2~
+Cl: [D4 F4]/2~
+Fa: [B2 D3]/2~
+Co: [F4 G4]/2~
+Tb: R
+Ti: R
+Vi1: D5/8 B4 G4 F4
+Vi2: D4/8 B3 G3 F4
+Va: [D3 F3]/2!trem8
+Vc: G2/2~
+Cb: G2/2~
+
+bar 295
+Fl: [D6 F6]/4 [C6 Eb6]
+Ob: [F5 G5]/4 [Eb5 G5]
+Cl: [D4 F4]/4 [C4 Eb4]
+Fa: [B2 D3]/4 [C3 Eb3]
+Co: [F4 G4]/4 [Eb4 G4]
+Tb: r/4 [C4 C5]/8 [C4 C5]
+Ti: r/4 C3/8 C3
+Vi1: D4/8 B3 C4 C4
+Vi2: D4/8 B3 C4 C4
+Va: [D3 F3]/8 [D3 F3] [C3 Eb3] [C3 Eb3]
+Vc: G2/8 G2 C3 C3
+Cb: G2/8 G2 C3 C3
+
+bar 296
+Fl: <ff> [C6 F#6]/2~
+Ob: <ff> [F#5 A5]/2~
+Cl: <ff> [F#4 Eb5]/2~
+Fa: <ff> [C4 Eb4]/2~
+Co: <ff> [Eb3 Eb4]/2~
+Tb: <ff> [C4 C5]/2~
+Ti: <f> C3/2!trem8
+Vi1: <ff> C4/8 Eb6 Eb6 Eb6
+Vi2: <ff> C5/8 Eb6 Eb6 Eb6
+Va: <ff> [Eb3 A3]/8 Eb5 Eb5 Eb5
+Vc: <ff> C3/8 Eb4 Eb4 Eb4
+Cb: <ff> C3/8 Eb4 Eb4 Eb4
+
+bar 297
+Fl: [C6 F#6]/2~
+Ob: [F#5 A5]/2~
+Cl: [F#4 Eb5]/2~
+Fa: [C4 Eb4]/2~
+Co: [Eb3 Eb4]/2~
+Tb: [C4 C5]/2~
+Ti: C3/2!trem8
+Vi1: C6/8 A5 A5 A5
+Vi2: C6/8 A5 A5 A5
+Va: C5/8 A4 A4 A4
+Vc: C4/8 A3 A3 A3
+Cb: C4/8 A3 A3 A3
+
+bar 298
+Fl: [C6 F#6]/2~
+Ob: [F#5 A5]/2~
+Cl: [F#4 Eb5]/2~
+Fa: [C4 Eb4]/2~
+Co: [Eb3 Eb4]/2~
+Tb: [C4 C5]/2~
+Ti: C3/2!trem8
+Vi1: F#5/8 Eb5 Eb5 Eb5
+Vi2: F#5/8 Eb5 Eb5 Eb5
+Va: F#4/8 Eb4 Eb4 Eb4
+Vc: F#3/8 Eb3 Eb3 Eb3
+Cb: F#3/8 Eb3 Eb3 Eb3
+
+bar 299
+Fl: [C6 F#6]/2
+Ob: [F#5 A5]/2
+Cl: [F#4 Eb5]/2
+Fa: [C4 Eb4]/2
+Co: [Eb3 Eb4]/2
+Tb: [C4 C5]/2
+Ti: C3/2!trem8
+Vi1: C5/8 A4 A4 A4
+Vi2: C5/8 A4 A4 A4
+Va: C4/8 A3 A3 A3
+Vc: C3/8 A2 A2 A2
+Cb: C3/8 A2 A2 A2
+
+bar 300
+Fl: [C6 F#6]/4 r
+Ob: [F#5 A5]/4 r
+Cl: [A4 Eb5]/4 r
+Fa: [C4 Eb4]/4 r
+Co: [Eb3 Eb4]/4 r
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: F#4/4 r
+Vi2: A3/4 r
+Va: C4/4 r
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 301
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 302
+Fl: [G5 G6]/4 r
+Ob: [D5 G5]/4 r
+Cl: [B4 D5]/4 r
+Fa: [B3 D4]/4 r
+Co: [G3 G4]/4 r
+Tb: [G3 G4]/4 r
+Ti: G2/4 r
+Vi1: [G3 G4]/4 r
+Vi2: [G3 G4]/4 r
+Va: [B3 D4]/4 r
+Vc: B2/4 r
+Cb: B2/4 r
+
+bar 303 rehearsal=P
+Fl: R
+Ob: R
+Cl: R
+Fa v1: r/8 <clef=tenor> G4 G4 G4
+Fa v2: s/8 <ff> G4 G4 G4
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 304
+Fl: R
+Ob: R
+Cl: R
+Fa v1: C4/2
+Fa v2: <sf> C4/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 305
+Fl: R
+Ob: R
+Cl: R
+Fa v1: D4/2
+Fa v2: <sf> D4/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 306
+Fl: R
+Ob: R
+Cl: R
+Fa v1: G3/2
+Fa v2: dim( <sf> G3/2~ dim)
+Co: dim( <sf> G3/2~ dim)
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 307
+Fl: R
+Ob: R
+Cl: R
+Fa v1: G3/2~
+Fa v2: <p> G3/2~
+Co: <p> G3/2~
+Tb: R
+Ti: R
+Vi1: <p> (G4/4 C5
+Vi2: <p> (E4/2
+Va: <p> (C4/2
+Vc: R
+Cb: R
+
+bar 308
+Fl: R
+Ob: R
+Cl: R
+Fa v1: G3/2~
+Fa v2: G3/2~
+Co: G3/2~
+Tb: R
+Ti: R
+Vi1: B4/4 C5
+Vi2: F4/2)
+Va: D4/2)
+Vc: R
+Cb: R
+
+bar 309
+Fl: R
+Ob: R
+Cl: R
+Fa v1: G3/2~
+Fa v2: G3/2~
+Co: G3/2~
+Tb: R
+Ti: R
+Vi1: D5/4 A4)
+Vi2: (F4/2
+Va: (B3/2
+Vc: r/8 <p> G2 G2 G2
+Cb: r/8 <p> G2 G2 G2
+
+bar 310
+Fl: R
+Ob: R
+Cl: R
+Fa v1: G3/2
+Fa v2: G3/2
+Co: G3/2~
+Tb: R
+Ti: R
+Vi1: (A4/4 G4)
+Vi2: E4/2)
+Va: C4/2)
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 311
+Fl v1: <p> (G5/4 C6
+Fl v2: R
+Ob: <p> ([C5 E5]/2
+Cl: R
+Fa: ([E4 G4]/2
+Co: G3/2~
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 312
+Fl v1: B5/4 C6
+Fl v2: R
+Ob: [D5 F5]/2)
+Cl: R
+Fa: [D4 F4]/2)
+Co: G3/2~
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 313
+Fl v1: D6/4 A5)
+Fl v2: R
+Ob: ([B4 F5]/2
+Cl: R
+Fa: ([G3 D4]/2
+Co: G3/2~
+Tb: R
+Ti: r/8 <p> G2 G2 G2
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 314
+Fl v1: (A5/4 G5)
+Fl v2: R
+Ob: [C5 E5]/2)
+Cl: R
+Fa: [C4 E4]/2)
+Co: G3/2~
+Tb: R
+Ti: C3/4 r
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 315
+Fl: R
+Ob: R
+Cl: R
+Fa: <clef=bass> ([E3 G3]/2
+Co: G3/2~
+Tb: R
+Ti: R
+Vi1: (G4/4 C5
+Vi2: (E4/2
+Va: (C4/2
+Vc: R
+Cb: R
+
+bar 316
+Fl: R
+Ob: R
+Cl: R
+Fa: [D3 F3]/2)
+Co: G3/2~
+Tb: R
+Ti: R
+Vi1: B4/4 C5
+Vi2: F4/2)
+Va: D4/2)
+Vc: R
+Cb: R
+
+bar 317
+Fl: R
+Ob: R
+Cl: R
+Fa: ([G2 D3]/2
+Co: G3/2~
+Tb: R
+Ti: R
+Vi1: D5/4 A4)
+Vi2: (F4/2
+Va: (B3/2
+Vc: r/8 G2 G2 G2
+Cb: r/8 G2 G2 G2
+
+bar 318
+Fl: R
+Ob: R
+Cl: R
+Fa: [C3 E3]/2)
+Co: G3/2~
+Tb: R
+Ti: R
+Vi1: (A4/4 G4)
+Vi2: E4/2)
+Va: C4/2)
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 319
+Fl v1: (G5/4 C6
+Fl v2: R
+Ob: ([C5 E5]/2
+Cl: R
+Fa: <clef=tenor> ([E4 G4]/2
+Co: G3/2~
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 320
+Fl v1: B5/4 C6
+Fl v2: R
+Ob: [D5 F5]/2)
+Cl: R
+Fa: [D4 F4]/2)
+Co: G3/2~
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 321
+Fl v1: D6/4 A5)
+Fl v2: R
+Ob: ([B4 F5]/2
+Cl: R
+Fa: ([G3 D4]/2
+Co: G3/2
+Tb: R
+Ti: r/8 G2 G2 G2
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 322
+Fl v1: (A5/4 G5)
+Fl v2: R
+Ob: [C5 E5]/2)
+Cl: R
+Fa: [C4 E4]/2)
+Co: R
+Tb: R
+Ti: C3/4 r
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 323
+Fl: R
+Ob: R
+Cl: R
+Fa: <clef=bass> ([G3 Bb3]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: (Bb4/4 C5
+Vi2: (Bb4/2
+Va: (G4/2
+Vc: R
+Cb: R
+
+bar 324
+Fl: R
+Ob: R
+Cl: R
+Fa: [E3 G3]/2)
+Co: R
+Tb: R
+Ti: R
+Vi1: Db5/4 C5)
+Vi2: G4/2)
+Va: E4/2)
+Vc: R
+Cb: R
+
+bar 325
+Fl v1: (Bb5/4 C6
+Fl v2: R
+Ob: R
+Cl v1: <p> (Bb4/4 C5
+Cl v2: R
+Fa v1: (E3/2
+Fa v2: C3/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: (G4/2
+Va: (E4/2
+Vc: r/8 C3 C3 C3
+Cb: r/8 C3 C3 C3
+
+bar 326
+Fl v1: Bb5/4 A5)
+Fl v2: R
+Ob: R
+Cl v1: Bb4/4 A4)
+Cl v2: R
+Fa v1: F3/2)
+Fa v2: F3/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: F4/2)
+Va: C4/2)
+Vc: F3/4 r
+Cb: F3/4 r
+
+bar 327
+Fl: R
+Ob: R
+Cl: R
+Fa: ([A3 C4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: (C5/4 Dn5
+Vi2: A4/2~
+Va: (F4/2
+Vc: R
+Cb: R
+
+bar 328
+Fl: R
+Ob: R
+Cl: R
+Fa: [F#3 A3]/2)
+Co: R
+Tb: R
+Ti: R
+Vi1: Eb5/4 D5)
+Vi2: A4/2
+Va: F#4/2)
+Vc: R
+Cb: R
+
+bar 329
+Fl v1: (C6/4 D6
+Fl v2: R
+Ob: R
+Cl v1: (C5/4 D5
+Cl v2: R
+Fa v1: (F#3/2
+Fa v2: D3/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: (A4/2
+Va: (F#4/2
+Vc: r/8 D3 D3 D3
+Cb: r/8 D3 D3 D3
+
+bar 330
+Fl v1: C6/4 B5)
+Fl v2: R
+Ob: R
+Cl v1: C5/4 B4)
+Cl v2: R
+Fa v1: G3/2)
+Fa v2: G3/2
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: G4/2)
+Va: D4/2)
+Vc: G3/4 r
+Cb: G3/4 r
+
+bar 331 rehearsal=Q
+Fl: R
+Ob: R
+Cl: R
+Fa: cresc( [Ab2 Ab3]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: (F5/4 G5
+Vi2: (F4/4 G4
+Va: R
+Vc: <clef=tenor> (F4/4 G4
+Cb: R
+
+bar 332
+Fl: R
+Ob: R
+Cl: R
+Fa: [Ab2 Ab3]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: cresc( Ab5/4 G5
+Vi2: cresc( Ab4/4 G4
+Va: r/8 cresc( Ab3 Ab3 Ab3
+Vc: cresc( Ab4/4 G4
+Cb: r/8 cresc( Ab3 Ab3 Ab3
+
+bar 333
+Fl: R
+Ob: R
+Cl: R
+Fa: [Ab2 Ab3]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: F5/4 G5)
+Vi2: F4/4 G4)
+Va: Ab3/4 r
+Vc: F4/4 G4)
+Cb: Ab3/4 r
+
+bar 334
+Fl: R
+Ob: R
+Cl: R
+Fa: [B2 B3]/2~ cresc)
+Co: R
+Tb: R
+Ti: R
+Vi1: (Ab5/4 G5
+Vi2: (Ab4/4 G4
+Va: r/8 A3 A3 A3
+Vc: (Ab4/4 G4
+Cb: r/8 B3 B3 B3
+
+bar 335
+Fl: R
+Ob: R
+Cl: R
+Fa: [B2 B3]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: F5/4 G5)
+Vi2: F4/4 G4)
+Va: A3/4 r
+Vc: F4/4 G4)
+Cb: B3/4 r
+
+bar 336
+Fl: R
+Ob: R
+Cl: cresc( ([Ab4 Ab5]/4 [G4 G5]
+Fa: cresc( [D3 D4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: (Ab5/4 G5
+Vi2: (Ab4/4 G4
+Va: R
+Vc: (Ab4/4 G4
+Cb: r/8 D4 D4 D4
+
+bar 337
+Fl: R
+Ob: R
+Cl: [F4 F5]/4 [G4 G5])
+Fa: [D3 D4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: F5/4 G5)
+Vi2: F4/4 G4)
+Va: (F3/4 G3)
+Vc: F4/4 G4)
+Cb: D4/4 r
+
+bar 338
+Fl v1: cresc( (Ab6/4 G6
+Fl v2: R
+Ob: R
+Cl: ([Ab4 Ab5]/4 [G4 G5]
+Fa: [D3 D4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: (Ab5/4 G5
+Vi2: (Ab4/4 G4
+Va: (Ab3/4 G3
+Vc: (Ab4/4 G4
+Cb: r/8 D4 D4 D4
+
+bar 339
+Fl v1: F#6/4 G6)
+Fl v2: R
+Ob: R
+Cl: [F#4 F#5]/4 [G4 G5])
+Fa: [D3 D4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: F#5/4 G5)
+Vi2: F#4/4 G4)
+Va: F#3/4 G3)
+Vc: F#4/4 G4)
+Cb: D4/4 r
+
+bar 340
+Fl v1: (A6/4 G6
+Fl v2: R
+Ob: R
+Cl: ([A4 A5]/4 [G4 G5]
+Fa: [D3 D4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: (A5/4 G5
+Vi2: (A4/4 G4
+Va: (A3/4 G3
+Vc: (A4/4 G4
+Cb: r/8 D4 D4 D4
+
+bar 341
+Fl v1: F#6/4 G6)
+Fl v2: R
+Ob: R
+Cl: [F#4 F#5]/4 [G4 G5])
+Fa: [D3 D4]/2
+Co: R
+Tb: R
+Ti: R
+Vi1: F#5/4 G5)
+Vi2: F#4/4 G4)
+Va: F#3/4 G3)
+Vc: F#4/4 G4)
+Cb: D4/4 r
+
+bar 342
+Fl v1: (A6/4 G6
+Fl v2: R
+Ob: R
+Cl: ([A4 A5]/4 [G4 G5]
+Fa: [D3 D4]/2~
+Co v1: r/4 F4
+Co v2: s/4 F4
+Tb: R
+Ti: R
+Vi1: (A5/4 G5
+Vi2: (A4/4 G4
+Va: (A3/4 G3
+Vc: (A4/4 G4
+Cb: r/4 D4
+
+bar 343
+Fl v1: F#6/4 G6
+Fl v2: R
+Ob: R
+Cl: [F#4 F#5]/4 [G4 G5]
+Fa: [D3 D4]/2~
+Co v1: r/4 F4
+Co v2: s/4 F4
+Tb: R
+Ti: R
+Vi1: F#5/4 G5
+Vi2: F#4/4 G4
+Va: F#3/4 G3
+Vc: F#4/4 G4
+Cb: r/4 D4
+
+bar 344
+Fl v1: F#6/4 G6
+Fl v2: R
+Ob: R
+Cl: [F#4 F#5]/4 [G4 G5]
+Fa: [D3 D4]/2~ cresc)
+Co v1: r/4 F4
+Co v2: s/4 F4
+Tb: R
+Ti: R
+Vi1: F#5/4 G5
+Vi2: F#4/4 G4
+Va: F#3/4 G3
+Vc: F#4/4 G4
+Cb: r/4 D4
+
+bar 345
+Fl v1: F#6/4 cresc) G6)
+Fl v2: R
+Ob: R
+Cl: [F#4 F#5]/4 cresc) [G4 G5])
+Fa: [D3 D4]/2
+Co v1: r/4 F4
+Co v2: s/4 F4
+Tb: R
+Ti: R
+Vi1: F#5/4 cresc) G5)
+Vi2: F#4/4 cresc) G4)
+Va: F#3/4 cresc) G3)
+Vc: F#4/4 cresc) G4)
+Cb: r/4 cresc) D4
+
+bar 346 rehearsal=R
+Fl: <ff> [Fn6 G6]/2~
+Ob: <ff> [G5 B5]/2~
+Cl: <ff> [F5 G5]/2~
+Fa: <clef=tenor> <ff> [D4 F4]/2~
+Co v1: G4/2~
+Co v2: <ff> G4/2~
+Tb: <ff> [G4 D5]/2~
+Ti: tr( <ff> G2/2!tr~
+Vi1: <ff> G5/2~
+Vi2: <ff> G5/2~
+Va: <ff> [G3 F4]/2~
+Vc: <clef=bass> <ff> D4/2~
+Cb: <ff> D4/2~
+
+bar 347
+Fl: [F6 G6]/4 [F6 G6]
+Ob: [G5 B5]/4 [G5 D6]
+Cl: [F5 G5]/4 [D5 G5]
+Fa: [D4 F4]/4 [B3 F4]
+Co v1: G4/4 G4
+Co v2: G4/4 G4
+Tb: [G4 D5]/4 [G4 D5]
+Ti: G2/4 G2 tr)
+Vi1: G5/8 A5!stacc G5!stacc F5!stacc
+Vi2: G5/8 A5!stacc G5!stacc F5!stacc
+Va: [G3 F4]/4 D3/8 D3
+Vc: D4/4 B3
+Cb: D4/4 B3
+
+bar 348
+Fl: [E6 G6]/4 r
+Ob: [G5 C6]/4 r
+Cl: [E5 G5]/4 r
+Fa: [C4 E4]/4 r
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [E4 C5]/4 r
+Ti: C3/4 r
+Vi1: (F5/8 E5) D5!stacc C5!stacc
+Vi2: (F5/8 E5) D5!stacc C5!stacc
+Va: E3/8 E3 G3 G3
+Vc: C4/4 r
+Cb: C4/4 r
+
+bar 349
+Fl: [B5 G6]/4 r
+Ob: [F5 G5]/4 r
+Cl: [B4 F5]/4 r
+Fa: [B3 F4]/4 r
+Co: [F4 G4]/4 r
+Tb: [G3 G4]/4 r
+Ti: G2/4 r
+Vi1: (C5/8 B4) A4!stacc B4!stacc
+Vi2: (C5/8 B4) A4!stacc B4!stacc
+Va: F3/8 F3 G3 G3
+Vc: D4/4 r
+Cb: D4/4 r
+
+bar 350
+Fl: [C6 G6]/4 r
+Ob: [C5 G5]/4 r
+Cl: [C5 E5]/4 r
+Fa: [C4 E4]/4 r
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: (D5/8 C5) G4!stacc E4!stacc
+Vi2: (D5/8 C5) G4!stacc E4!stacc
+Va: E3/8 E3 G3 G3
+Vc: E4/4 r
+Cb: E4/4 r
+
+bar 351
+Fl: [C6 A6]/4 r
+Ob: [D5 C6]/4 r
+Cl: [C5 D5]/4 r
+Fa: <clef=bass> [F3 F4]/4 r
+Co v1: F4/4 r
+Co v2: F4/4 s
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: (B4/8 A4) F4!stacc D4!stacc
+Vi2: (B4/8 A4) F4!stacc D4!stacc
+Va: D3/8 D3 A3 A3
+Vc: F4/4 r
+Cb: F4/4 r
+
+bar 352
+Fl: [E6 G6]/4 r
+Ob: [E5 C6]/4 r
+Cl: [C5 E5]/4 r
+Fa: [G3 G4]/4 r
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [C4 C5]/4 r
+Ti: G2/4 r
+Vi1: (A4/8 G4) E4!stacc C4!stacc
+Vi2: G3/8 G3 C4 C4
+Va: E3/8 E3 G3 G3
+Vc: G4/4 r
+Cb: G4/4 r
+
+bar 353
+Fl v1: (G6/8 F#6 G6 F#6)
+Fl v2: B5/4 r
+Ob: [D5 B5]/4 r
+Cl: [B4 D5]/4 r
+Fa: [G2 G3]/4 r
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [G3 G4]/4 r
+Ti: G2/4 r
+Vi1: G3/8!stacc (F#5 G5 F#5
+Vi2: B3/8!stacc (F#4 G4 F#4
+Va: D3/4 r
+Vc: G3/4 r
+Cb: G3/4 r
+
+bar 354
+Fl: [Fn6 G6]/2~
+Ob: [F5 D6]/2~
+Cl: [D5 F5]/2~
+Fa: [B2 D3]/2~
+Co: [G3 G4]/2~
+Tb: [G4 D5]/2~
+Ti: tr( G2/2!tr~
+Vi1: G5/8 F#5 G5 F#5)
+Vi2: G4/8 F#4 G4 F#4)
+Va: D3/8 D3 G3 G3
+Vc: B2/4 D3
+Cb: B2/4 D3
+
+bar 355
+Fl: [F6 G6]/2
+Ob: [F5 D6]/2
+Cl: [D5 F5]/2
+Fa: [B2 D3]/2
+Co: [G3 G4]/2
+Tb: [G4 D5]/2
+Ti: G2/2
+Vi1: G5/8!stacc A5!stacc G5!stacc Fn5!stacc
+Vi2: G4/8!stacc A5!stacc G5!stacc Fn5!stacc
+Va: D3/8 D3 G3 G3
+Vc: B2/4 D3
+Cb: B2/4 D3
+
+bar 356
+Fl: [E6 G6]/4 [E6 G6]
+Ob: [E5 C6]/4 [E5 C6]
+Cl: [C5 E5]/4 [C5 E5]
+Fa: [C3 E3]/4 [C3 E3]
+Co: [G3 G4]/4 [G3 G4]
+Tb: [C5 E5]/4 [C4 C5]
+Ti: C3/4 tr) C3
+Vi1: (F5/8 E5) D5!stacc C5!stacc
+Vi2: (F5/8 E5) D5!stacc C5!stacc
+Va: E3/8 E3 G3 G3
+Vc: C3/4 E3
+Cb: C3/4 E3
+
+bar 357
+Fl: r/4 [B5 G6]
+Ob: r/4 [D5 B5]
+Cl: r/4 [B4 D5]
+Fa: r/4 [D3 F3]
+Co: r/4 [G3 G4]
+Tb: r/4 [G3 G4]
+Ti: r/4 G2
+Vi1: (C5/8 B4) A4!stacc B4!stacc
+Vi2: (C5/8 B4) A4!stacc B4!stacc
+Va: F3/8 F3 B3 B3
+Vc: D3/4 F3
+Cb: D3/4 F3
+
+bar 358
+Fl: r/4 [C6 G6]
+Ob: r/4 [E5 C6]
+Cl: r/4 [C5 E5]
+Fa: r/4 [E3 G3]
+Co: r/4 [G3 G4]
+Tb: r/4 [C4 C5]
+Ti: r/4 C3
+Vi1: (D5/8 C5) G4!stacc E4!stacc
+Vi2: (D5/8 C5) G4!stacc E4!stacc
+Va: (D4/8 C4) G3!stacc E3!stacc
+Vc: E3/4 G3
+Cb: E3/4 G3
+
+bar 359
+Fl: r/4 [D6 F6]
+Ob: r/4 [D5 C6]
+Cl: r/4 [C5 D5]
+Fa: r/4 [F3 A3]
+Co v1: r/4 F4
+Co v2: s/4 F4
+Tb: r/4 [C4 C5]
+Ti: r/4 C3
+Vi1: (B4/8 A4) F4!stacc D4!stacc
+Vi2: (B4/8 A4) F4!stacc D4!stacc
+Va: (B3/8 A3) F3!stacc D3!stacc
+Vc: F3/4 A3
+Cb: F3/4 A3
+
+bar 360
+Fl: r/4 [E6 G6]
+Ob: r/4 [E5 C6]
+Cl: r/4 [C5 E5]
+Fa: r/4 [G3 C4]
+Co v1: r/4 G4
+Co v2: s/4 G4
+Tb: r/4 [C5 E5]
+Ti: r/4 G2
+Vi1: (A4/8 G4) E4!stacc C4!stacc
+Vi2: (A4/8 G4) E4!stacc C4!stacc
+Va: (A3/8 G3) E3!stacc C3!stacc
+Vc: G3/4 G2
+Cb: G3/4 G2
+
+bar 361
+Fl: r/4 [D6 G6]
+Ob: r/4 [D5 B5]
+Cl: r/4 [B4 D5]
+Fa: r/4 [G3 B3]
+Co v1: r/4 G4
+Co v2: s/4 G4
+Tb: r/4 [G4 D5]
+Ti: r/4 G2
+Vi1: G3/8 G4 G5 G5
+Vi2: G3/8 G4 G5 G5
+Va: [D3 B3]/8 [D3 B3] [F3 D4] [F3 D4]
+Vc: G3/4 G2
+Cb: G3/4 G2
+
+bar 362
+Fl v1: C6/8 E6 E6 E6
+Fl v2: C6/8 E6 E6 E6
+Ob v1: [E5 C6]/8 E5 E5 E5
+Ob v2: s/8 E5 E5 E5
+Cl: [E4 C5]/8 [E4 E5] [E4 E5] [E4 E5]
+Fa: [G3 C4]/8 [E3 E4] [E3 E4] [E3 E4]
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [E4 C5]/4 r
+Ti: C3/4 r
+Vi1: C5/2~
+Vi2: E4/2~
+Va: G3/2~
+Vc: C3/2~
+Cb: C3/2~
+
+bar 363
+Fl v1: C6/8 G5 G5 G5
+Fl v2: C6/8 G5 G5 G5
+Ob v1: C5/8 G5 G5 G5
+Ob v2: C5/8 G5 G5 G5
+Cl: [C4 C5]/8 [G4 G5] [G4 G5] [G4 G5]
+Fa: [C3 C4]/8 [G3 G4] [G3 G4] [G3 G4]
+Co: R
+Tb: R
+Ti: R
+Vi1: C5/2~
+Vi2: E4/2~
+Va: G3/2~
+Vc: C3/2~
+Cb: C3/2~
+
+bar 364
+Fl v1: E5/8 C5 C5 C5
+Fl v2: E5/8 C5 C5 C5
+Ob v1: E5/8 C5 C5 C5
+Ob v2: E5/8 C5 C5 C5
+Cl: [E4 E5]/8 [C4 C5] [C4 C5] [C4 C5]
+Fa: [E3 E4]/8 [C3 C4] [C3 C4] [C3 C4]
+Co: R
+Tb: R
+Ti: R
+Vi1: C5/2~
+Vi2: E4/2~
+Va: G3/2~
+Vc: C3/2~
+Cb: C3/2~
+
+bar 365
+Fl v1: G4/2~
+Fl v2: G4/2~
+Ob v1: G4/2~
+Ob v2: G4/2~
+Cl: [G3 G4]/2~
+Fa: [G2 G3]/2~
+Co v1: r/8 G4 G4 G4
+Co v2: s/8 G4 G4 G4
+Tb: r/8 [G3 G4] [G3 G4] [G3 G4]
+Ti: r/8 G2 G2 G2
+Vi1: C5/8 D5 D5 D5
+Vi2: E4/8 B3 B3 B3
+Va: G3/8 G3 G3 G3
+Vc: C3/8 G2 G2 G2
+Cb: C3/8 G2 G2 G2
+
+bar 366
+Fl v1: G4/8 E6 E6 E6
+Fl v2: G4/8 E6 E6 E6
+Ob v1: G4/8 E5 E5 E5
+Ob v2: G4/8 E5 E5 E5
+Cl: [G3 G4]/8 [E4 E5] [E4 E5] [E4 E5]
+Fa v1: [G2 G3]/8 E4 E4 E4
+Fa v2: s/8 E4 E4 E4
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: E5/2~
+Vi2: C4/2~
+Va: G3/2~
+Vc: C3/2~
+Cb: C3/2~
+
+bar 367
+Fl v1: C6/8 G5 G5 G5
+Fl v2: C6/8 G5 G5 G5
+Ob v1: C5/8 G5 G5 G5
+Ob v2: C5/8 G5 G5 G5
+Cl: [C4 C5]/8 [G4 G5] [G4 G5] [G4 G5]
+Fa v1: C4/8 [G3 G4] [G3 G4] [G3 G4]
+Fa v2: C4/8 s s/4
+Co: R
+Tb: R
+Ti: R
+Vi1: E5/2~
+Vi2: C4/2~
+Va: G3/2~
+Vc: C3/2~
+Cb: C3/2~
+
+bar 368
+Fl v1: E5/8 C5 C5 C5
+Fl v2: E5/8 C5 C5 C5
+Ob v1: E5/8 C5 C5 C5
+Ob v2: E5/8 C5 C5 C5
+Cl: [E4 E5]/8 [C4 C5] [C4 C5] [C4 C5]
+Fa: [E3 E4]/8 [C3 C4] [C3 C4] [C3 C4]
+Co: R
+Tb: R
+Ti: R
+Vi1: E5/2~
+Vi2: C4/2~
+Va: G3/2~
+Vc: C3/2~
+Cb: C3/2~
+
+bar 369
+Fl v1: G4/8 [D5 G5] [D5 G5] [D5 G5]
+Fl v2: G4/8 s s/4
+Ob v1: G4/8 [B4 D5] [B4 D5] [B4 D5]
+Ob v2: G4/8 s s/4
+Cl: [G3 G4]/8 [G4 B4] [G4 B4] [G4 B4]
+Fa: [G2 G3]/8 [B3 D4] [B3 D4] [B3 D4]
+Co v1: r/8 G4 G4 G4
+Co v2: s/8 G4 G4 G4
+Tb: r/8 [G3 G4] [G3 G4] [G3 G4]
+Ti: r/8 G2 G2 G2
+Vi1: E5/8 G5 G5 G5
+Vi2: C4/8 [D4 B4] [D4 B4] [D4 B4]
+Va: G3/8 G4 G4 G4
+Vc: C3/8 G2 G2 G2
+Cb: C3/8 G2 G2 G2
+
+bar 370
+Fl: [E5 G5]/4 r
+Ob: [C5 E5]/4 r
+Cl: [G4 C5]/4 r
+Fa: [C4 E4]/4 r
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: G5/4 r
+Vi2: [E4 C5]/4 r
+Va: G4/4 r
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 371
+Fl: r/8 [D5 G5] [D5 G5] [D5 G5]
+Ob: r/8 [B4 D5] [B4 D5] [B4 D5]
+Cl: r/8 [G4 B4] [G4 B4] [G4 B4]
+Fa: r/8 [B3 D4] [B3 D4] [B3 D4]
+Co: r/8 [G3 G4] [G3 G4] [G3 G4]
+Tb: r/8 [G3 G4] [G3 G4] [G3 G4]
+Ti: r/8 G2 G2 G2
+Vi1: r/8 G5 G5 G5
+Vi2: r/8 [D4 B4] [D4 B4] [D4 B4]
+Va: r/8 G4 G4 G4
+Vc: r/8 G2 G2 G2
+Cb: r/8 G2 G2 G2
+
+bar 372
+Fl: [E5 G5]/4 r
+Ob: [C5 E5]/4 r
+Cl: [G4 C5]/4 r
+Fa: [C4 E4]/4 r
+Co: [G3 G4]/4 r
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: G5/4 r
+Vi2: [E4 C5]/4 r
+Va: G4/4 r
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 373
+Fl: r/8 [D5 B5] [D5 B5] [D5 B5]
+Ob: r/8 [D5 G5] [D5 G5] [D5 G5]
+Cl: r/8 [B4 D5] [B4 D5] [B4 D5]
+Fa: r/8 [G3 D4] [G3 D4] [G3 D4]
+Co: r/8 [G3 G4] [G3 G4] [G3 G4]
+Tb: r/8 [G3 G4] [G3 G4] [G3 G4]
+Ti: r/8 G2 G2 G2
+Vi1: r/8 [D5 B5] [D5 B5] [D5 B5]
+Vi2: r/8 [B4 G5] [B4 G5] [B4 G5]
+Va: r/8 G3 G3 G3
+Vc: r/8 G2 G2 G2
+Cb: r/8 G2 G2 G2
+
+bar 374
+Fl: [E5 C6]/8 [C5 C6] [C5 C6] [C5 C6]
+Ob: [E5 G5]/8 [C5 C6] [C5 C6] [C5 C6]
+Cl: [C5 E5]/8 [C4 C5] [C4 C5] [C4 C5]
+Fa: [C3 C4]/2!trem8
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [C4 C5]/2!trem8
+Ti: C3/2!trem8
+Vi1: <sf> C6/2~
+Vi2: <sf> E5/2~
+Va: <sf> G4/2~
+Vc: <sf> C3/2~
+Cb: <sf> C3/2~
+
+bar 375
+Fl: [C5 C6]/2~
+Ob: [C5 C6]/2~
+Cl: [C4 C5]/2~
+Fa: [C3 C4]/2~
+Co: R
+Tb: [C4 C5]/2~
+Ti: C3/4 r
+Vi1: C6/2!trem8
+Vi2: E5/2!trem8
+Va: G4/2!trem8
+Vc: C3/2!trem8
+Cb: C3/2!trem8
+
+bar 376
+Fl: [C5 C6]/2!trem8
+Ob: [C5 C6]/2!trem8
+Cl: [C4 C5]/2!trem8
+Fa: [C3 C4]/2!trem8
+Co v1: F4/4 r
+Co v2: F4/4 s
+Tb: [C4 C5]/2!trem8
+Ti: r/8 C3 C3 C3
+Vi1: <sf> C6/2~
+Vi2: <sf> [C5 F5]/2~
+Va: <sf> F4/2~
+Vc: <sf> Ab2/2~
+Cb: <sf> Ab2/2~
+
+bar 377
+Fl: [C5 C6]/2~
+Ob: [C5 C6]/2~
+Cl: [C4 C5]/2~
+Fa: [C3 C4]/2~
+Co: R
+Tb: [C4 C5]/2~
+Ti: C3/4 r
+Vi1: C6/2!trem8
+Vi2: [C5 F5]/2!trem8
+Va: F4/2!trem8
+Vc: Ab2/2!trem8
+Cb: Ab2/2!trem8
+
+bar 378
+Fl: [C5 C6]/2!trem8
+Ob: [C5 C6]/2!trem8
+Cl: [C4 C5]/2!trem8
+Fa: [C3 C4]/2!trem8
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [C4 C5]/2!trem8
+Ti: r/8 C3 C3 C3
+Vi1: <sf> C6/2~
+Vi2: <sf> [C5 G5]/2~
+Va: <sf> C4/2~
+Vc: <sf> E3/2~
+Cb: <sf> E3/2~
+
+bar 379
+Fl: [C5 C6]/2~
+Ob: [C5 C6]/2~
+Cl: [C4 C5]/2~
+Fa: [C3 C4]/2~
+Co: R
+Tb: [C4 C5]/2~
+Ti: C3/4 r
+Vi1: C6/2!trem8
+Vi2: [C5 G5]/2!trem8
+Va: C4/2!trem8
+Vc: E3/2!trem8
+Cb: E3/2!trem8
+
+bar 380
+Fl: [C5 C6]/2!trem8
+Ob: [C5 C6]/2!trem8
+Cl: [C4 C5]/2!trem8
+Fa: [C3 C4]/2!trem8
+Co v1: Ab4/4 r
+Co v2: Ab4/4 s
+Tb: [C4 C5]/2!trem8
+Ti: r/8 C3 C3 C3
+Vi1: <sf> C6/2~
+Vi2: <sf> [C5 Ab5]/2~
+Va: <sf> Ab3/2~
+Vc: <sf> F3/2~
+Cb: <sf> F3/2~
+
+bar 381
+Fl: [C5 C6]/2
+Ob: [C5 C6]/2
+Cl: [C4 C5]/2
+Fa: [C3 C4]/8 [F3 Ab3] [F3 Ab3] [F3 Ab3]
+Co: R
+Tb: [C4 C5]/2
+Ti: C3/4 r
+Vi1: C6/2!trem8
+Vi2: [C5 Ab5]/2!trem8
+Va: Ab3/2!trem8
+Vc: F3/2!trem8
+Cb: F3/2!trem8
+
+bar 382
+Fl: [Ab5 Db6]/2~
+Ob v1: (Db6/4 Ab5~)
+Ob v2: Db5/2~
+Cl: [Ab4 Db5]/2~
+Fa: [F3 Ab3]/2~
+Co: [F4 Ab4]/2~
+Tb: R
+Ti: R
+Vi1: <ff> Db6/2!trem8
+Vi2: <ff> Db5/2
+Va: <ff> Ab3/8 Ab4 Ab4 Ab4
+Vc: <ff> F2/8 F3 F3 F3
+Cb: <ff> F2/8 F3 F3 F3
+
+bar 383
+Fl: [Ab5 Db6]/2~
+Ob v1: Ab5/2~
+Ob v2: Db5/2~
+Cl: [Ab4 Db5]/2~
+Fa: [F3 Ab3]/2~
+Co: [F4 Ab4]/2~
+Tb: R
+Ti: R
+Vi1: Db6/2
+Vi2: Db5/2
+Va: Ab4/2!trem8
+Vc: F3/2!trem8
+Cb: F3/2!trem8
+
+bar 384
+Fl: [Ab5 Db6]/2~
+Ob v1: Ab5/2~
+Ob v2: Db5/2~
+Cl: [Ab4 Db5]/2~
+Fa: [F3 Ab3]/2~
+Co: [F4 Ab4]/2~
+Tb: R
+Ti: R
+Vi1: Db6/2
+Vi2: Db5/2
+Va: Ab4/2!trem8
+Vc: F3/2!trem8
+Cb: F3/2!trem8
+
+bar 385
+Fl: [Ab5 Db6]/2
+Ob v1: Ab5/2
+Ob v2: Db5/2
+Cl: [Ab4 Db5]/2
+Fa: [F3 Ab3]/2
+Co: [F4 Ab4]/2
+Tb: R
+Ti: R
+Vi1: Db6/2
+Vi2: Db5/2
+Va: Ab4/2!trem8
+Vc: F3/2!trem8
+Cb: F3/2!trem8
+
+bar 386
+Fl: [Ab5 Db6]/4 r
+Ob: [Db5 Ab5]/4 r
+Cl: [Ab4 Db5]/4 r
+Fa: [F3 Ab3]/4 r
+Co: [F4 Ab4]/4 r
+Tb: R
+Ti: R
+Vi1: Db6/4 r
+Vi2: Db5/4 r
+Va: Ab4/4 r
+Vc: F3/4 r
+Cb: F3/4 r
+
+bar 387 rehearsal=S
+Fl: R
+Ob: R
+Cl v1: r/8 F4 F4 F4
+Cl v2: s/8 <p> F4 F4 F4
+Fa v1: r/8 <clef=tenor> F4 F4 F4
+Fa v2: s/8 <p> F4 F4 F4
+Co v1: r/8 F4 F4 F4
+Co v2: s/8 <p> F4 F4 F4
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 388
+Fl: R
+Ob: R
+Cl v1: Ab4/4 r
+Cl v2: Ab4/4 s
+Fa v1: Ab4/4 r
+Fa v2: Ab4/4 s
+Co v1: Ab4/4 r
+Co v2: Ab4/4 s
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 389
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 390
+Fl: r/8 <ff> [C6 Eb6] [C6 Eb6] [C6 Eb6]
+Ob: r/8 <ff> [Eb5 A5] [Eb5 A5] [Eb5 A5]
+Cl: r/8 <ff> [A4 C5] [A4 C5] [A4 C5]
+Fa: r/8 <clef=bass> <ff> [F#3 A3] [F#3 A3] [F#3 A3]
+Co v1: r/8 Eb4 Eb4 Eb4
+Co v2: s/8 <ff> Eb4 Eb4 Eb4
+Tb: r/8 <ff> [C4 C5] [C4 C5] [C4 C5]
+Ti: r/8 <ff> C3 C3 C3
+Vi1: r/8 <ff> [Eb5 Eb6] [Eb5 Eb6] [Eb5 Eb6]
+Vi2: r/8 <ff> [Eb5 C6] [Eb5 C6] [Eb5 C6]
+Va: r/8 <ff> A3 A3 A3
+Vc: r/8 <ff> F#2 F#2 F#2
+Cb: r/8 <ff> F#2 F#2 F#2
+
+bar 391
+Fl: [C6 Eb6]/2~
+Ob: [Eb5 A5]/2~
+Cl: [A4 C5]/2~
+Fa: [F#3 A3]/2~
+Co v1: Eb4/2~
+Co v2: Eb4/2~
+Tb: [C4 C5]/2~
+Ti: C3/2!trem8
+Vi1: [Eb5 Eb6]/2!trem8
+Vi2: [Eb5 C6]/2!trem8
+Va: A3/8 A4 A4 A4
+Vc: F#2/8 F#3 F#3 F#3
+Cb: F#2/8 F#3 F#3 F#3
+
+bar 392
+Fl: [C6 Eb6]/2~
+Ob: [Eb5 A5]/2~
+Cl: [A4 C5]/2~
+Fa: [F#3 A3]/2~
+Co v1: Eb4/2~
+Co v2: Eb4/2~
+Tb: [C4 C5]/2~
+Ti: C3/2!trem8
+Vi1: [Eb5 Eb6]/2!trem8
+Vi2: [Eb5 C6]/2!trem8
+Va: A4/2!trem8
+Vc: F#3/2!trem8
+Cb: F#3/2!trem8
+
+bar 393
+Fl: [C6 Eb6]/2~
+Ob: [Eb5 A5]/2~
+Cl: [A4 C5]/2~
+Fa: [F#3 A3]/2~
+Co v1: Eb4/2~
+Co v2: Eb4/2~
+Tb: [C4 C5]/2~
+Ti: C3/2!trem8
+Vi1: [Eb5 Eb6]/2!trem8
+Vi2: [Eb5 C6]/2!trem8
+Va: A4/2!trem8
+Vc: F#3/2!trem8
+Cb: F#3/2!trem8
+
+bar 394
+Fl: [C6 Eb6]/2
+Ob: [Eb5 A5]/2
+Cl: [A4 C5]/2
+Fa: [F#3 A3]/2~
+Co v1: Eb4/2
+Co v2: Eb4/2
+Tb: [C4 C5]/2
+Ti: C3/2!trem8
+Vi1: [Eb5 Eb6]/2!trem8
+Vi2: [Eb5 C6]/2!trem8
+Va: A4/2!trem8
+Vc: F#3/2!trem8
+Cb: F#3/2!trem8
+
+bar 395
+Fl: [C6 Eb6]/4 r
+Ob: [Eb5 A5]/4 r
+Cl: [A4 C5]/4 r
+Fa: [F#3 A3]/4 r
+Co v1: Eb4/4 r
+Co v2: Eb4/4 s
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: [Eb5 Eb6]/4 r
+Vi2: [Eb5 C6]/4 r
+Va: A4/4 r
+Vc: F#3/4 r
+Cb: F#3/4 r
+
+bar 396
+Fl v1: r/8 C6 C6 C6
+Fl v2: s/8 C6 C6 C6
+Ob v1: r/8 C5 C5 C5
+Ob v2: s/8 C5 C5 C5
+Cl: r/8 [C4 C5] [C4 C5] [C4 C5]
+Fa: r/8 <clef=tenor> C4 C4 C4
+Co: R
+Tb: r/8 [C4 C5] [C4 C5] [C4 C5]
+Ti: r/8 C3 C3 C3
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 397
+Fl v1: Eb6/4 r
+Fl v2: Eb6/4 s
+Ob v1: Eb5/4 r
+Ob v2: Eb5/4 s
+Cl: [Eb4 Eb5]/4 r
+Fa: Eb4/4 r
+Co: R
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 398
+Fl: R
+Ob: R
+Cl: R
+Fa: r/8 <f> G4 G4 G4
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: r/8 <f> G4 G4 G4
+Vc: <clef=tenor> r/8 <f> G4 G4 G4
+Cb: R
+
+bar 399
+Fl: R
+Ob: R
+Cl: R
+Fa: Eb4/2
+Co: R
+Tb: [G3 G4]/4 r
+Ti: G2/4 r
+Vi1: R
+Vi2: R
+Va: Eb4/2
+Vc: Eb4/2
+Cb: <f> G2/4 r
+
+bar 400
+Fl: R
+Ob: R
+Cl: R
+Fa: F4/2
+Co: R
+Tb: R
+Ti: R
+Vi1: (B4/8 C5 D5 Eb5
+Vi2: (B4/8 C5 D5 Eb5
+Va: F4/2
+Vc: F4/2
+Cb: R
+
+bar 401
+Fl: [B5 F6]/2~
+Ob: [F5 B5]/2~
+Cl v1: Ab5/2~
+Cl v2: B4/2~
+Fa: D4/2~
+Co v1: Ab4/2~
+Co v2: F4/2~
+Tb: R
+Ti: R
+Vi1: F5/8 G5 Ab5 G5
+Vi2: F5/8 G5 Ab5 G5
+Va: D4/2~
+Vc: D4/2~
+Cb: R
+
+bar 402
+Fl: [B5 F6]/2
+Ob: [F5 B5]/2
+Cl v1: Ab5/4 G5
+Cl v2: B4/2
+Fa: D4/8 G4 G4 G4
+Co v1: Ab4/4 G4
+Co v2: F4/2
+Tb: R
+Ti: R
+Vi1: Ab5/8 G5 Ab5 G5)
+Vi2: Ab5/8 G5 Ab5 G5)
+Va: D4/8 G4 G4 G4
+Vc: D4/8 G4 G4 G4
+Cb: R
+
+bar 403
+Fl: R
+Ob: R
+Cl: R
+Fa: Eb4/2
+Co: R
+Tb: [G3 G4]/4 r
+Ti: G2/4 r
+Vi1: R
+Vi2: R
+Va: Eb4/2
+Vc: Eb4/2
+Cb: G2/4 r
+
+bar 404
+Fl: R
+Ob: R
+Cl: R
+Fa: F4/2
+Co: R
+Tb: R
+Ti: R
+Vi1: (B4/8 C5 D5 Eb5
+Vi2: (B4/8 C5 D5 Eb5
+Va: F4/2
+Vc: F4/2
+Cb: R
+
+bar 405
+Fl: [B5 F6]/2~
+Ob: [F5 B5]/2~
+Cl v1: Ab5/2~
+Cl v2: B4/2~
+Fa: D4/2~
+Co v1: Ab4/2~
+Co v2: F4/2~
+Tb: R
+Ti: R
+Vi1: F5/8 G5 Ab5 G5
+Vi2: F5/8 G5 Ab5 G5
+Va: D4/2~
+Vc: D4/2~
+Cb: R
+
+bar 406
+Fl: [B5 F6]/2
+Ob: [F5 B5]/2
+Cl v1: Ab5/4 G5
+Cl v2: B4/2
+Fa: D4/8 G4 G4 G4
+Co v1: Ab4/4 G4
+Co v2: F4/2
+Tb: R
+Ti: R
+Vi1: Ab5/8 G5 Ab5 G5)
+Vi2: Ab5/8 G5 Ab5 G5)
+Va: D4/8 G4 G4 G4
+Vc: D4/8 G4 G4 G4
+Cb: R
+
+bar 407
+Fl: R
+Ob: R
+Cl: R
+Fa: Eb4/4 F4
+Co: R
+Tb: R
+Ti: R
+Vi1: Ab5/8 G5 Bb5 Ab5
+Vi2: Ab5/8 G5 Bb5 Ab5
+Va: Eb4/4 F4
+Vc: <clef=bass> Eb4/4 F4
+Cb: R
+
+bar 408
+Fl: R
+Ob: R
+Cl: R
+Fa: D4/4 Eb4
+Co: R
+Tb: R
+Ti: R
+Vi1: G5/8 F5 Ab5 G5
+Vi2: G5/8 F5 Ab5 G5
+Va: D4/4 Eb4
+Vc: D4/4 Eb4
+Cb: R
+
+bar 409
+Fl v1: Eb6/4 F6
+Fl v2: R
+Ob: R
+Cl v1: Eb5/4 F5
+Cl v2: Eb5/4 F5
+Fa: C4/4 D4
+Co: R
+Tb: R
+Ti: R
+Vi1: F5/8 Eb5 G5 F5
+Vi2: F5/8 Eb5 G5 F5
+Va: C4/4 D4
+Vc: C4/4 D4
+Cb: R
+
+bar 410
+Fl v1: D6/4 Eb6
+Fl v2: R
+Ob: R
+Cl v1: D5/4 Eb5
+Cl v2: D5/4 Eb5
+Fa: Bb3/4 C4
+Co: R
+Tb: R
+Ti: R
+Vi1: Eb5/8 D5 F5 Eb5
+Vi2: Eb5/8 D5 F5 Eb5
+Va: Bb3/4 C4
+Vc: Bb3/4 C4
+Cb: R
+
+bar 411
+Fl v1: C6/4 D6
+Fl v2: R
+Ob: [C5 C6]/4 [D5 D6]
+Cl v1: C5/4 D5
+Cl v2: C5/4 D5
+Fa: <clef=bass> Ab3/4 Bb3
+Co: R
+Tb: R
+Ti: R
+Vi1: D5/8 C5 Eb5 D5
+Vi2: D5/8 C5 Eb5 D5
+Va: Ab3/4 Bb3
+Vc: Ab3/4 Bb3
+Cb: Ab3/4 Bb3
+
+bar 412
+Fl v1: Bb5/4 C6
+Fl v2: R
+Ob: [Bb4 Bb5]/4 [C5 C6]
+Cl v1: Bb4/4 C5
+Cl v2: Bb4/4 C5
+Fa: G3/4 Ab3
+Co: R
+Tb: R
+Ti: R
+Vi1: C5/8 Bb4 D5 C5
+Vi2: C5/8 Bb4 D5 C5
+Va: G3/4 Ab3
+Vc: G3/4 Ab3
+Cb: G3/4 Ab3
+
+bar 413
+Fl v1: Ab5/4 Bb5
+Fl v2: R
+Ob: [Ab4 Ab5]/4 [Bb4 Bb5]
+Cl v1: Ab4/4 Bb4
+Cl v2: Ab4/4 Bb4
+Fa: F3/4 G3
+Co v1: Ab4/4 Bb4
+Co v2: Ab4/4 Bb4
+Tb: R
+Ti: R
+Vi1: Bb4/8 Ab4 C5 Bb4
+Vi2: Bb4/8 Ab4 C5 Bb4
+Va: F3/4 G3
+Vc: F3/4 G3
+Cb: F3/4 G3
+
+bar 414
+Fl v1: G5/4 Ab5
+Fl v2: R
+Ob v1: [G4 G5]/4 Ab5
+Ob v2: s/4 Ab5
+Cl v1: G4/4 Ab4
+Cl v2: G4/4 Ab4
+Fa: Eb3/4 F3
+Co v1: G4/4 Ab4
+Co v2: G4/4 Ab4
+Tb: R
+Ti: R
+Vi1: Ab4/8 G4 Bb4 Ab4
+Vi2: Ab4/8 G4 Bb4 Ab4
+Va: Eb3/4 F3
+Vc: Eb3/4 F3
+Cb: Eb3/4 F3
+
+bar 415
+Fl v1: F5/4 G5
+Fl v2: F5/4 G5
+Ob v1: F5/4 Eb5
+Ob v2: F5/4 Eb5
+Cl v1: F4/4 [Eb4 G4]
+Cl v2: F4/4 s
+Fa: D3/4 C3
+Co v1: F4/4 r
+Co v2: F4/4 s
+Tb: r/4 [G3 G4]
+Ti: r/4 G2
+Vi1: F4/8 G4 Eb4 G4
+Vi2: F4/8 G4 Eb4 G4
+Va: D3/4 C4
+Vc: D3/4 C3
+Cb: D3/4 C3
+
+bar 416
+Fl v1: G5/4 G5
+Fl v2: G5/4 G5
+Ob v1: D5/4 Eb5
+Ob v2: D5/4 Eb5
+Cl: [D4 G4]/4 [Eb4 G4]
+Fa: B2/4 C3
+Co v1: r/4 Eb4
+Co v2: s/4 Eb4
+Tb: [G3 G4]/4 [G3 G4]
+Ti: G2/4 G2
+Vi1: D4/8 G4 Eb4 G4
+Vi2: D4/8 G4 Eb4 G4
+Va: B3/4 C4
+Vc: B2/4 C3
+Cb: B2/4 C3
+
+bar 417
+Fl v1: G5/4 G5
+Fl v2: G5/4 G5
+Ob v1: F5/4 Eb5
+Ob v2: F5/4 Eb5
+Cl: [F4 G4]/4 [Eb4 G4]
+Fa: D3/4 C3
+Co v1: F4/4 r
+Co v2: F4/4 s
+Tb: [G3 G4]/4 [G3 G4]
+Ti: G2/4 G2
+Vi1: F4/8 G4 Eb4 G4
+Vi2: F4/8 G4 Eb4 G4
+Va: D4/4 C4
+Vc: D3/4 C3
+Cb: D3/4 C3
+
+bar 418
+Fl v1: G5/4 C6
+Fl v2: G5/4 C6
+Ob v1: F5/4 G5
+Ob v2: F5/4 G5
+Cl: [F4 G4]/4 [G4 C5]
+Fa: D3/4 E3
+Co v1: r/4 G4
+Co v2: s/4 G4
+Tb: [G3 G4]/4 [C4 C5]
+Ti: G2/4 C3
+Vi1: F4/8 G4 G4 C5
+Vi2: F4/8 G4 G4 C5
+Va: D4/4 E4
+Vc: D3/4 E3
+Cb: D3/4 E3
+
+bar 419
+Fl v1: C6/4 C6
+Fl v2: C6/4 C6
+Ob v1: Ab5/4 G5
+Ob v2: Ab5/4 G5
+Cl: [Ab4 C5]/4 [G4 C5]
+Fa: F3/4 E3
+Co v1: Ab4/4 G4
+Co v2: Ab4/4 G4
+Tb: [C4 C5]/4 [C4 C5]
+Ti: C3/4 C3
+Vi1: Ab4/8 C5 G4 C5
+Vi2: Ab4/8 C5 G4 C5
+Va: F4/4 E4
+Vc: F3/4 E3
+Cb: F3/4 E3
+
+bar 420
+Fl v1: C6/4 [B5 F6]
+Fl v2: C6/4 s
+Ob v1: Ab5/4 [B4 F5]
+Ob v2: Ab5/4 s
+Cl: [Ab4 C5]/4 [B3 B4]
+Fa: F3/4 G3
+Co v1: Ab4/4 G4
+Co v2: Ab4/4 G4
+Tb: [C4 C5]/4 [G3 G4]
+Ti: C3/4 G2
+Vi1: Ab4/8 C5 B4 F5
+Vi2: Ab4/8 C5 B4 F5
+Va: F4/4 G4
+Vc: F3/4 G3
+Cb: F3/4 G3
+
+bar 421
+Fl: [C6 F6]/4 [B5 F6]
+Ob: [C5 F5]/4 [B4 F5]
+Cl: [C4 C5]/4 [B3 B4]
+Fa: [Ab2 Ab3]/4 [G2 G3]
+Co v1: r/4 G4
+Co v2: s/4 G4
+Tb: [G3 G4]/4 [G3 G4]
+Ti: G2/4 G2
+Vi1: C5/8 F5 B4 F5
+Vi2: C5/8 F5 B4 F5
+Va: Ab4/4 G3
+Vc: Ab3/4 G3
+Cb: Ab3/4 G3
+
+bar 422
+Fl: [C6 F6]/4 [D6 F6]
+Ob: [C5 F5]/4 [D5 F5]
+Cl: [C4 C5]/4 [D4 D5]
+Fa: [A2 A3]/4 [B2 B3]
+Co: [F4 G4]/4 [F4 G4]
+Tb: [G3 G4]/4 [G3 G4]
+Ti: G2/4 G2
+Vi1: C5/8 F5 D5 G5
+Vi2: C5/8 F5 D5 G5
+Va: A3/4 B3
+Vc: A3/4 B3
+Cb: A3/4 B3
+
+bar 423 rehearsal=T
+Fl: [C6 Eb6]/2~
+Ob: [C5 Eb5]/2~
+Cl: [Eb4 C5]/2~
+Fa: [C3 C4]/2~
+Co v1: Eb4/2~
+Co v2: Eb4/2~
+Tb: [C4 C5]/2~
+Ti: C3/2!trem8
+Vi1: <sf> (Eb5/4 C5)
+Vi2: <sf> (Eb5/4 C5)
+Va: C4/2
+Vc: C4/2~
+Cb: C4/2~
+
+bar 424
+Fl: [C6 Eb6]/2
+Ob: [C5 Eb5]/2
+Cl: [Eb4 C5]/2
+Fa: [C3 C4]/2
+Co v1: Eb4/2
+Co v2: Eb4/2
+Tb: [C4 C5]/2
+Ti: C3/4 r
+Vi1: D5/4!stacc Eb5!stacc
+Vi2: D5/4!stacc Eb5!stacc
+Va: D4/4!stacc Eb4!stacc
+Vc: C4/2
+Cb: C4/2
+
+bar 425
+Fl: [C6 F6]/2~
+Ob: [C5 F5]/2~
+Cl: [F4 C5]/2~
+Fa: [Ab2 Ab3]/2~
+Co v1: F4/2~
+Co v2: F4/2~
+Tb: [C4 C5]/2~
+Ti: C3/2!trem8
+Vi1: <sf> (F5/4 D5)
+Vi2: <sf> (F5/4 D5)
+Va: <sf> (F4/4 D4)
+Vc: Ab3/2~
+Cb: Ab3/2~
+
+bar 426
+Fl: [C6 F6]/2
+Ob: [C5 F5]/2
+Cl: [F4 C5]/2
+Fa: [Ab2 Ab3]/2
+Co v1: F4/2
+Co v2: F4/2
+Tb: [C4 C5]/2
+Ti: C3/4 r
+Vi1: Eb5/4!stacc F5!stacc
+Vi2: Eb5/4!stacc F5!stacc
+Va: Eb4/4!stacc F4!stacc
+Vc: Ab3/2
+Cb: Ab3/2
+
+bar 427
+Fl: [C6 G6]/2~
+Ob: [C5 G5]/2~
+Cl: [G4 C5]/2~
+Fa: [Eb2 Eb3]/2~
+Co v1: G4/2~
+Co v2: G4/2~
+Tb: [C4 C5]/2~
+Ti: C3/2!trem8
+Vi1: (G5/4 Eb5)
+Vi2: (G5/4 Eb5)
+Va: (G4/4 Eb4)
+Vc: Eb3/2~
+Cb: Eb3/2~
+
+bar 428
+Fl: [C6 G6]/2
+Ob: [C5 G5]/2
+Cl: [G4 C5]/2
+Fa: [Eb2 Eb3]/2
+Co v1: G4/2
+Co v2: G4/2
+Tb: [C4 C5]/2
+Ti: C3/4 r
+Vi1: F5/4!stacc G5!stacc
+Vi2: F5/4!stacc G5!stacc
+Va: F4/4!stacc G4!stacc
+Vc: Eb3/2
+Cb: Eb3/2
+
+bar 429
+Fl: [C6 F6]/2~
+Ob: ([C5 Ab5]/2
+Cl: ([Ab4 C5]/2
+Fa: [F2 F3]/2
+Co v1: Ab4/2
+Co v2: Ab4/2
+Tb: [C4 C5]/2~
+Ti: C3/2!trem8
+Vi1: (Ab5/4 F5)
+Vi2: (Ab5/4 F5)
+Va: (Ab4/4 F4)
+Vc: F3/2
+Cb: F3/2
+
+bar 430
+Fl: [C6 F6]/2
+Ob: [C5 F5]/2)
+Cl: [F4 C5]/2)
+Fa: [Eb2 Eb3]/2
+Co v1: F4/4 F4
+Co v2: F4/4 F4
+Tb: [C4 C5]/2
+Ti: C3/4 r
+Vi1: G5/4!stacc A5!stacc
+Vi2: G5/4!stacc A5!stacc
+Va: G4/4!stacc A4!stacc
+Vc: Eb3/2
+Cb: Eb3/2
+
+bar 431
+Fl: [D6 F6]/2
+Ob: [B4 F5]/2
+Cl: [F4 B4]/2
+Fa: [D2 D3]/2
+Co v1: F4/2
+Co v2: F4/2
+Tb: [G3 G4]/2
+Ti: G2/2!trem8
+Vi1: (B5/4 G5)
+Vi2: (B5/4 G5)
+Va: (B4/4 G4)
+Vc: D3/2
+Cb: D3/2
+
+bar 432
+Fl: [D6 G6]/2
+Ob: [D5 G5]/2
+Cl: [G4 B4]/2
+Fa: [F2 F3]/2
+Co v1: G4/2
+Co v2: G4/2
+Tb: [G3 G4]/2
+Ti: G2/4 r
+Vi1: A5/4!stacc B5!stacc
+Vi2: A5/4!stacc B5!stacc
+Va: A4/4!stacc B4!stacc
+Vc: F3/2
+Cb: F3/2
+
+bar 433
+Fl: [Eb6 G6]/4!stacc r
+Ob: [Eb5 G5]/4!stacc r
+Cl: [G4 C5]/4!stacc r
+Fa: [Eb2 Eb3]/4!stacc r
+Co v1: G4/4!stacc r
+Co v2: G4/4 s
+Tb: [C4 C5]/4!stacc r
+Ti: C3/4!stacc r
+Vi1: (C6/4 G5)
+Vi2: (C6/4 G5)
+Va: (C5/4 G4)
+Vc: Eb3/4!stacc r
+Cb: Eb3/4!stacc r
+
+bar 434
+Fl: [Eb6 Ab6]/4!stacc r
+Ob: [Eb5 C6]/4!stacc r
+Cl: [Ab4 C5]/4!stacc r
+Fa: [C2 C3]/4!stacc r
+Co v1: Ab4/4!stacc r
+Co v2: Ab4/4 s
+Tb: [C4 C5]/4!stacc r
+Ti: C3/4!stacc r
+Vi1: Ab5/4!stacc Eb5!stacc
+Vi2: Ab5/4!stacc Eb5!stacc
+Va: Ab4/4!stacc Eb4!stacc
+Vc: C3/4!stacc r
+Cb: C3/4!stacc r
+
+bar 435
+Fl: [D6 Ab6]/4!stacc r
+Ob: [Ab5 C6]/4!stacc r
+Cl: [Ab4 C5]/4!stacc r
+Fa: [F2 F3]/4!stacc r
+Co: [F4 Ab4]/4!stacc r
+Tb: [C4 C5]/4!stacc r
+Ti: C3/4!stacc r
+Vi1: F5/4!stacc D5!stacc
+Vi2: F5/4!stacc D5!stacc
+Va: F4/4!stacc D4!stacc
+Vc: F3/4!stacc r
+Cb: F3/4!stacc r
+
+bar 436
+Fl: [D6 Ab6]/4!stacc r
+Ob: [Ab5 C6]/4!stacc r
+Cl: [C5 D5]/4!stacc r
+Fa: [D2 D3]/4!stacc r
+Co: [F4 Ab4]/4!stacc r
+Tb: [C4 C5]/4!stacc r
+Ti: C3/4!stacc r
+Vi1: Eb5/4!stacc F5!stacc
+Vi2: Eb5/4!stacc F5!stacc
+Va: Eb4/4!stacc F4!stacc
+Vc: D3/4!stacc r
+Cb: D3/4!stacc r
+
+bar 437
+Fl: [D6 G6]/4!stacc r
+Ob: [G5 C6]/4!stacc r
+Cl: [C5 D5]/4!stacc r
+Fa: [G2 G3]/4!stacc r
+Co v1: G4/4!stacc r
+Co v2: G4/4 s
+Tb: [G3 G4]/4!stacc r
+Ti: G2/4!stacc r
+Vi1: G5/4!stacc F#5!stacc
+Vi2: G5/4!stacc F#5!stacc
+Va: G4/4!stacc F#4!stacc
+Vc: G3/4!stacc r
+Cb: G3/4!stacc r
+
+bar 438
+Fl: [D6 G6]/4!stacc r
+Ob: [G5 B5]/4!stacc r
+Cl: [B4 D5]/4!stacc r
+Fa v1: G2/4!stacc r
+Fa v2: G2/4 s
+Co v1: G4/4!stacc r
+Co v2: G4/4 s
+Tb: [G3 G4]/4!stacc r
+Ti: G2/4!stacc r
+Vi1: G5/4!stacc G4!stacc
+Vi2: G5/4!stacc G4!stacc
+Va: G4/4!stacc G3!stacc
+Vc: G2/4!stacc r
+Cb: G2/4!stacc r
+
+bar 439
+Fl v1: C6/2
+Fl v2: <ff> C6/2
+Ob: <ff> [C5 C6]/2
+Cl v1: C5/2
+Cl v2: <ff> C5/2
+Fa: <ff> [C3 C4]/2
+Co: R
+Tb: [C4 C5]/2
+Ti: C3/4!stacc r
+Vi1: C5/4!stacc r
+Vi2: C5/4!stacc r
+Va: C4/4!stacc r
+Vc: C3/4!stacc r
+Cb: C3/4!stacc r
+
+bar 440
+Fl v1: D6/4!stacc Eb6!stacc
+Fl v2: D6/4 Eb6
+Ob: [C5 C6]/4!stacc [C5 C6]!stacc
+Cl v1: D5/4!stacc Eb5!stacc
+Cl v2: D5/4 Eb5
+Fa: [D3 D4]/4!stacc [Eb3 Eb4]!stacc
+Co: R
+Tb: [C4 C5]/4 [C4 C5]
+Ti: C3/4 C3
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 441
+Fl v1: (F6/4 D6)
+Fl v2: F6/4 D6
+Ob: [C5 C6]/2
+Cl v1: (F5/4 D5)
+Cl v2: F5/4 D5
+Fa: ([F3 F4]/4 [D3 D4])
+Co: R
+Tb: [C4 C5]/2
+Ti: C3/4 r
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 442
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: [C4 C5]/4 [C4 C5]
+Ti: C3/4 C3
+Vi1: Eb4/4!stacc F4!stacc
+Vi2: Eb4/4!stacc F4!stacc
+Va: Eb3/4!stacc F3!stacc
+Vc: Eb3/4!stacc F3!stacc
+Cb: Eb3/4!stacc F3!stacc
+
+bar 443
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: [C4 C5]/2
+Ti: C3/4 r
+Vi1: (G4/4 Eb4)
+Vi2: (G4/4 Eb4)
+Va: (G3/4 Eb3)
+Vc: (G3/4 Eb3)
+Cb: (G3/4 Eb3)
+
+bar 444
+Fl: [F5 F6]/4!stacc [G5 G6]!stacc
+Ob: [C5 C6]/4!stacc [C5 C6]!stacc
+Cl v1: F5/4!stacc G5!stacc
+Cl v2: F5/4 G5
+Fa: [F3 F4]/4!stacc [G3 G4]!stacc
+Co: R
+Tb: [C4 C5]/4 [C4 C5]
+Ti: C3/4 C3
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 445
+Fl: ([Ab5 Ab6]/4 [F5 F6])
+Ob: [C5 C6]/2
+Cl v1: (Ab5/4 F5)
+Cl v2: Ab5/4 F5
+Fa: ([Ab3 Ab4]/4 [F3 F4])
+Co: R
+Tb: [C4 C5]/2
+Ti: C3/4 r
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 446
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: [G3 G4]/4 [G3 G4]
+Ti: G2/4 G2
+Vi1: B4/4!stacc C5!stacc
+Vi2: B3/4!stacc C4!stacc
+Va: G3/4!stacc A3!stacc
+Vc: G2/4!stacc A2!stacc
+Cb: G2/4!stacc A2!stacc
+
+bar 447
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: [G3 G4]/2
+Ti: G2/4 r
+Vi1: (D5/4 B4)
+Vi2: (D4/4 B3)
+Va: (B3/4 G3)
+Vc: (B2/4 G2)
+Cb: (B2/4 G2)
+
+bar 448
+Fl: [A5 C6]/4!stacc [B5 D6]!stacc
+Ob: [G4 G5]/4!stacc [G4 G5]!stacc
+Cl: [A4 C5]/4!stacc [B4 D5]!stacc
+Fa: [A3 C4]/4!stacc [B3 D4]!stacc
+Co v1: G4/4 G4
+Co v2: G4/4 G4
+Tb: [G3 G4]/4 [G3 G4]
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 449
+Fl: ([C6 Eb6]/4 [G5 C6])
+Ob: [G4 G5]/2
+Cl: ([C5 Eb5]/4 [G4 C5])
+Fa: ([C4 Eb4]/4 [G3 C4])
+Co v1: G4/2
+Co v2: G4/2
+Tb: [G3 G4]/2
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 450
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: [G3 G4]/4 [G3 G4]
+Ti: G2/4 G2
+Vi1: B4/4!stacc C5!stacc
+Vi2: B3/4!stacc C4!stacc
+Va: G3/4!stacc A3!stacc
+Vc: G2/4!stacc A2!stacc
+Cb: G2/4!stacc A2!stacc
+
+bar 451
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: [G3 G4]/2
+Ti: G2/4 r
+Vi1: (D5/4 B4)
+Vi2: (D4/4 B3)
+Va: (B3/4 G3)
+Vc: (B2/4 G2)
+Cb: (B2/4 G2)
+
+bar 452
+Fl: [A5 C6]/4!stacc [B5 D6]!stacc
+Ob: [G4 G5]/4!stacc [G4 G5]!stacc
+Cl: [A4 C5]/4!stacc [B4 D5]!stacc
+Fa: [A3 C4]/4!stacc [B3 D4]!stacc
+Co v1: G4/4 G4
+Co v2: G4/4 G4
+Tb: [G3 G4]/4 [G3 G4]
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 453
+Fl: ([C6 Eb6]/4 [Bb5 D6]
+Ob: [G4 G5]/2
+Cl: ([C5 Eb5]/4 [Bb4 D5]
+Fa: ([C4 Eb4]/4 [G3 D4]
+Co v1: G4/2
+Co v2: G4/2
+Tb: [C4 G4]/4 r
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 454
+Fl: [Ab5 C6]/4 [G5 Bb5]
+Ob: ([Ab5 C6]/4 [G5 Bb5]
+Cl: [Ab4 C5]/4 [G4 Bb4]
+Fa: [Ab3 C4]/4 [Eb3 Bb3]
+Co v1: Eb4/4 Eb4
+Co v2: Eb4/4 Eb4
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 455
+Fl: [F5 Ab5]/4 [Eb5 G5])
+Ob: [F5 Ab5]/4 [Eb5 G5])
+Cl: [F4 Ab4]/4 [Eb4 G4])
+Fa: [F3 Ab3]/4 [C3 G3])
+Co v1: F4/4 [Eb3 Eb4]
+Co v2: F4/4 s
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 456
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: [C4 C5]/4 [C4 C5]
+Ti: C3/4 C3
+Vi1: <sf> (Ab4/4 G4)
+Vi2: <sf> (F4/4 Eb4)
+Va: <sf> ([F3 Ab3]/4 [Eb3 G3])
+Vc: <sf> (F3/4 C3)
+Cb: <sf> (F3/4 C3)
+
+bar 457
+Fl: <sf> ([F5 Ab5]/4 [Eb5 G5])
+Ob: <sf> ([F5 Ab5]/4 [Eb5 G5])
+Cl: [C4 C5]/4 [C4 C5]
+Fa: <sf> ([F3 Ab3]/4 [C3 G3])
+Co: <sf> ([F4 Ab4]/4 [Eb4 G4])
+Tb: R
+Ti: R
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 458
+Fl: ([F6 Ab6]/4 [Eb6 G6])
+Ob: ([F5 C6]/4 [Eb5 C6])
+Cl: ([F5 Ab5]/4 [Eb5 G5])
+Fa: ([F3 Ab3]/4 [Eb3 G3])
+Co: ([F4 Ab4]/4 [Eb4 G4])
+Tb: [C4 C5]/4 [C4 C5]
+Ti: C3/4 C3
+Vi1: (Ab5/4 G5)
+Vi2: (F4/4 Eb4)
+Va: (F3/4 C4)
+Vc: (F3/4 C3)
+Cb: (F3/4 C3)
+
+bar 459
+Fl: r/4 [C6 G6]
+Ob: r/4 [Eb5 C6]
+Cl: r/4 [C5 Eb5]
+Fa: r/4 [C4 Eb4]
+Co v1: r/4 Eb4
+Co v2: s/4 Eb4
+Tb: r/4 [G3 G4]
+Ti: r/4 G2
+Vi1: [G3 Eb4 C5 G5]/4 r
+Vi2: [G3 Eb4 C5 G5]/4 r
+Va: [G3 G4]/4 r
+Vc: G3/4 r
+Cb: G3/4 r
+
+bar 460
+Fl: r/4 [D6 G6]
+Ob: r/4 [D5 B5]
+Cl: r/4 [B4 G5]
+Fa: r/4 [B3 D4]
+Co v1: r/4 G4
+Co v2: s/4 G4
+Tb: r/4 [G3 G4]
+Ti: r/4 G2
+Vi1: [G3 D4 B4 G5]/4 r
+Vi2: [G3 D4 B4 G5]/4 r
+Va: G3/4 r
+Vc: G2/4 r
+Cb: G2/4 r
+
+bar 461
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: (Eb5/4 D5
+Vi2: (Eb4/4 Bb4
+Va: (C4/4 Bb3
+Vc: (C4/4 G3
+Cb: (C4/4 G3
+
+bar 462
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: R
+Tb: R
+Ti: R
+Vi1: C5/4 Bb4
+Vi2: C4/4 G4
+Va: Ab3/4 G3
+Vc: Ab3/4 Eb3
+Cb: Ab3/4 Eb3
+
+bar 463
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: ([F4 Ab4]/4 [Eb4 G4])
+Tb: [C4 C5]/4 [C4 C5]
+Ti: C3/4 C3
+Vi1: Ab4/4 G4)
+Vi2: Ab3/4 Eb4)
+Va: F3/4 Eb3)
+Vc: F3/4 C3)
+Cb: F3/4 C3)
+
+bar 464
+Fl v1: (Ab5/4 G5)
+Fl v2: (Ab5/4 G5)
+Ob: ([F5 Ab5]/4 [Eb5 G5])
+Cl: [C4 C5]/4 [C4 C5]
+Fa: ([F3 Ab3]/4 [Eb3 G3])
+Co: ([F4 Ab4]/4 [Eb4 G4])
+Tb: [C4 C5]/4 [C4 C5]
+Ti: C3/4 C3
+Vi1: R
+Vi2: R
+Va: R
+Vc: R
+Cb: R
+
+bar 465
+Fl: R
+Ob: R
+Cl: R
+Fa: R
+Co: ([F4 Ab4]/4 [Eb4 G4])
+Tb: [C4 C5]/4 [C4 C5]
+Ti: C3/4 C3
+Vi1: (Ab4/4 G4)
+Vi2: (F4/4 Eb4)
+Va: ([F3 Ab3]/4 [Eb3 G3])
+Vc: (F3/4 C3)
+Cb: (F3/4 C3)
+
+bar 466
+Fl: ([F6 Ab6]/4 [Eb6 G6])
+Ob: ([F5 C6]/4 [Eb5 C6])
+Cl: ([F4 Ab4]/4 [Eb4 G4])
+Fa: ([F3 Ab3]/4 [Eb3 G3])
+Co: ([F4 Ab4]/4 [Eb4 G4])
+Tb: [C4 C5]/4 [C4 C5]
+Ti: C3/4 C3
+Vi1: (Ab5/4 G5)
+Vi2: (F5/4 Eb5)
+Va: (F4/4 C4)
+Vc: (F3/4 C3)
+Cb: (F3/4 C3)
+
+bar 467
+Fl: r/4 [Eb6 G6]
+Ob: r/4 [Eb5 C6]
+Cl: r/4 [Eb5 G5]
+Fa: r/4 [G3 C4]
+Co v1: r/4 G4
+Co v2: s/4 G4
+Tb: r/4 [G3 G4]
+Ti: r/4 G2
+Vi1: [G3 Eb4 C5 G5]/4 r
+Vi2: [G3 Eb4 C5 G5]/4 r
+Va: [G3 G4]/4 r
+Vc: G3/4 r
+Cb: G3/4 r
+
+bar 468
+Fl: r/4 [D6 G6]
+Ob: r/4 [D5 B5]
+Cl: r/4 [D5 G5]
+Fa: r/4 [G3 B3]
+Co v1: r/4 G4
+Co v2: s/4 G4
+Tb: r/4 [G3 G4]
+Ti: r/4 G2
+Vi1: [G3 D4 B4 G5]/4 r
+Vi2: [G3 D4 B4 G5]/4 r
+Va: [G3 G4]/4 r
+Vc: G2/4 r
+Cb: G2/4 r
+
+bar 469 rehearsal=U
+Fl v1: C6/4 r
+Fl v2: C6/4 s
+Ob: [Eb5 C6]/4 r
+Cl v1: C5/4 r
+Cl v2: C5/4 s
+Fa: [C3 C4]/4 r
+Co: [Eb4 G4]/4 r
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: [G3 Eb4 C5]/8 G5 G5 G5
+Vi2: [G3 Eb4 C5]/8 G4 G4 G4
+Va: [C3 C4]/8 G3 G3 G3
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 470
+Fl: r/8 [D6 G6] [D6 G6] [D6 G6]
+Ob: r/8 [D5 B5] [D5 B5] [D5 B5]
+Cl: r/8 [B4 D5] [B4 D5] [B4 D5]
+Fa: r/8 <clef=tenor> [D4 F4] [D4 F4] [D4 F4]
+Co: R
+Tb: R
+Ti: R
+Vi1: G5/2~
+Vi2: G4/2~
+Va: G3/2~
+Vc: R
+Cb: R
+
+bar 471
+Fl v1: G6/2~
+Fl v2: D6/2~
+Ob: [D5 B5]/2~
+Cl: [B4 D5]/2~
+Fa: [D4 F4]/2~
+Co: R
+Tb: R
+Ti: R
+Vi1: G5/2~
+Vi2: G4/2~
+Va: G3/2~
+Vc: R
+Cb: R
+
+bar 472
+Fl v1: G6/2~
+Fl v2: (D6/4 Eb6
+Ob: ([D5 B5]/4 [Eb5 C6]
+Cl: ([B4 D5]/4 [C5 Eb5]
+Fa: ([D4 F4]/4 [C4 Eb4]
+Co: R
+Tb: R
+Ti: R
+Vi1: G5/2~
+Vi2: G4/2~
+Va: G3/2~
+Vc: R
+Cb: R
+
+bar 473
+Fl v1: G6/2~
+Fl v2: F6/4 D6
+Ob: [F5 D6]/4 [D5 B5]
+Cl: [D5 F5]/4 [B4 D5]
+Fa: [B3 D4]/4 [D4 F4]
+Co: r/4 [F4 G4]
+Tb: R
+Ti: R
+Vi1: G5/2~
+Vi2: G4/2~
+Va: G3/2~
+Vc: R
+Cb: R
+
+bar 474
+Fl v1: G6/2
+Fl v2: Eb6/4 F6)
+Ob: [Eb5 C6]/4 [F5 D6])
+Cl: [C5 Eb5]/4 [D5 F5])
+Fa: [C4 Eb4]/4 [B3 D4])
+Co: [Eb4 G4]/4 [F4 G4]
+Tb: r/8 [G3 G4] [G3 G4] [G3 G4]
+Ti: r/8 G2 G2 G2
+Vi1: G5/2!trem8
+Vi2: G4/2!trem8
+Va: G3/8 G3 G3 G3
+Vc: r/8 G2 G2 G2
+Cb: r/8 G2 G2 G2
+
+bar 475
+Fl: [Eb6 G6]/4 r
+Ob: [Eb5 C6]/4 r
+Cl: [C5 Eb5]/4 r
+Fa: [C4 Eb4]/4 r
+Co v1: Eb4/4 r
+Co v2: Eb4/4 s
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: C5/8 G5 G5 G5
+Vi2: C4/8 G4 G4 G4
+Va: C4/8 G3 G3 G3
+Vc: C3/8 G2 G2 G2
+Cb: C3/8 G2 G2 G2
+
+bar 476
+Fl: r/8 [G5 G6] [G5 G6] [G5 G6]
+Ob v1: r/8 G5 G5 G5
+Ob v2: s/8 G5 G5 G5
+Cl: r/8 [G4 G5] [G4 G5] [G4 G5]
+Fa: <clef=bass> r/8 [G2 G3] [G2 G3] [G2 G3]
+Co v1: r/8 G4 G4 G4
+Co v2: s/8 G4 G4 G4
+Tb: R
+Ti: R
+Vi1: G5/2!trem8
+Vi2: G4/2!trem8
+Va: G3/2!trem8
+Vc: G2/2!trem8
+Cb: G2/2!trem8
+
+bar 477
+Fl: [G5 G6]/2!trem8
+Ob v1: G5/2!trem8
+Ob v2: G5/2!trem8
+Cl: [G4 G5]/2!trem8
+Fa: [G2 G3]/2!trem8
+Co v1: G4/2!trem8
+Co v2: G4/2!trem8
+Tb: R
+Ti: R
+Vi1: G5/2!trem8
+Vi2: G4/2!trem8
+Va: G3/2!trem8
+Vc: G2/2!trem8
+Cb: G2/2!trem8
+
+bar 478
+Fl: [G5 G6]/2!trem8
+Ob v1: G5/2!trem8
+Ob v2: G5/2!trem8
+Cl: [G4 G5]/2!trem8
+Fa: [G2 G3]/2!trem8
+Co v1: G4/2!trem8
+Co v2: G4/2!trem8
+Tb: r/8 [G3 G4] [G3 G4] [G3 G4]
+Ti: r/8 G2 G2 G2
+Vi1: G5/2!trem8
+Vi2: G4/2!trem8
+Va: G3/2!trem8
+Vc: G2/2!trem8
+Cb: G2/2!trem8
+
+bar 479
+Fl: <ff> [Eb6 G6]/2!ferm
+Ob: <ff> [Eb5 G5]/2!ferm
+Cl: <ff> [Eb4 Eb5]/2!ferm
+Fa: <ff> [Eb2 Eb3]/2!ferm
+Co v1: Eb4/2!ferm!trem8
+Co v2: <ff> Eb4/2!trem8
+Tb: <ff> [G3 G4]/2!ferm
+Ti: <ff> G2/2!ferm!tr
+Vi1: <ff> Eb5/2!ferm
+Vi2: <ff> Eb4/2!ferm
+Va: <ff> Eb3/2!ferm
+Vc: <ff> Eb2/2!ferm
+Cb: <ff> Eb2/2!ferm
+
+bar 480
+Fl: r/8 [F6 G6] [F6 G6] [F6 G6]
+Ob: r/8 [F5 G5] [F5 G5] [F5 G5]
+Cl: r/8 [F4 F5] [F4 F5] [F4 F5]
+Fa: r/8 [F2 F3] [F2 F3] [F2 F3]
+Co v1: r/8 G4 G4 G4
+Co v2: s/8 G4 G4 G4
+Tb: r/8 [G3 G4] [G3 G4] [G3 G4]
+Ti: r/8 G2 G2 tr( G2!tr
+Vi1: r/8 F5 F5 F5
+Vi2: r/8 F4 F4 F4
+Va: r/8 F3 F3 F3
+Vc: r/8 F2 F2 F2
+Cb: r/8 F2 F2 F2
+
+bar 481
+Fl: [D6 G6]/2~
+Ob: [D5 G5]/2~
+Cl: [D4 D5]/2~
+Fa: [D2 D3]/2~
+Co v1: G4/2~
+Co v2: G4/2~
+Tb: [G3 G4]/2~
+Ti: G2/2~
+Vi1: D5/2~
+Vi2: D4/2~
+Va: D3/2~
+Vc: D2/2~
+Cb: D2/2~
+
+bar 482
+Fl: [D6 G6]/2!ferm
+Ob: [D5 G5]/2!ferm
+Cl: [D4 D5]/2!ferm
+Fa: [D2 D3]/2!ferm
+Co v1: G4/2!ferm
+Co v2: G4/2
+Tb: [G3 G4]/2!ferm
+Ti: G2/2!ferm tr)
+Vi1: D5/2!ferm
+Vi2: D4/2!ferm
+Va: D3/2!ferm
+Vc: D2/2!ferm
+Cb: D2/2!ferm
+
+bar 483 rehearsal=V
+Fl: R
+Ob: R
+Cl: R
+Fa v1: <clef=tenor> r/4 <p> (G4
+Fa v2: R
+Co: R
+Tb: R
+Ti: R
+Vi1: R
+Vi2: r/8 <pp> G4 G4 G4
+Va: R
+Vc: R
+Cb: R
+
+bar 484
+Fl: R
+Ob: R
+Cl v1: r/4 <p> (Ab4
+Cl v2: R
+Fa v1: Eb4/2~)
+Fa v2: R
+Co: R
+Tb: R
+Ti: R
+Vi1: r/8 <pp> Ab4 Ab4 Ab4
+Vi2: Eb4/2~
+Va: R
+Vc v2: <pp> [C2 G2]/2~
+Cb: R
+
+bar 485
+Fl: R
+Ob: R
+Cl v1: G4/4 Eb5
+Cl v2: R
+Fa v1: Eb4/2~
+Fa v2: R
+Co: R
+Tb: R
+Ti: R
+Vi1: G4/8 Eb5 Eb5 Eb5
+Vi2: Eb4/2~
+Va: R
+Vc v2: [C2 G2]/2~
+Cb: R
+
+bar 486
+Fl: R
+Ob v1: r/4 <p> (Ab5
+Ob v2: R
+Cl v1: C5/2~)
+Cl v2: R
+Fa v1: Eb4/2~
+Fa v2: R
+Co: R
+Tb: R
+Ti: R
+Vi1: C5/2~
+Vi2: Eb4/2~
+Va: R
+Vc v2: [C2 G2]/2~
+Cb: R
+
+bar 487
+Fl: R
+Ob v1: G5/2)
+Ob v2: R
+Cl v1: C5/4 r
+Cl v2: R
+Fa v1: Eb4/4 (G4
+Fa v2: R
+Co: R
+Tb: R
+Ti: R
+Vi1: C5/4 r
+Vi2: Eb4/8 G4 G4 G4
+Va: R
+Vc v2: [C2 G2]/2~
+Cb: R
+
+bar 488
+Fl: R
+Ob: R
+Cl v1: r/4 (Ab4
+Cl v2: R
+Fa v1: Eb4/2~)
+Fa v2: R
+Co: R
+Tb: R
+Ti: R
+Vi1: r/8 Ab4 Ab4 Ab4
+Vi2: Eb4/2~
+Va: R
+Vc v2: [C2 G2]/2~
+Cb: R
+
+bar 489
+Fl: R
+Ob: R
+Cl v1: G4/4 Eb5
+Cl v2: R
+Fa v1: Eb4/2~
+Fa v2: R
+Co: R
+Tb: R
+Ti: R
+Vi1: G4/8 Eb5 Eb5 Eb5
+Vi2: Eb4/2~
+Va: R
+Vc v2: [C2 G2]/2~
+Cb: R
+
+bar 490
+Fl: R
+Ob v1: r/4 <p> (Ab5
+Ob v2: R
+Cl v1: C5/2~)
+Cl v2: R
+Fa v1: Eb4/2~
+Fa v2: R
+Co: R
+Tb: R
+Ti: R
+Vi1: C5/2~
+Vi2: Eb4/2~
+Va: R
+Vc v2: [C2 G2]/2
+Cb: R
+
+bar 491
+Fl: r/8 [B5 D6] [B5 D6] [B5 D6]
+Ob v1: G5/8) [D5 G5] [D5 G5] [D5 G5]
+Ob v2: r/8 s s/4
+Cl v1: C5/8 <ff> [B4 D5] [B4 D5] [B4 D5]
+Cl v2: r/8 s s/4
+Fa v1: Eb4/8 [B3 D4] [B3 D4] [B3 D4]
+Fa v2: r/8 s s/4
+Co v1: r/8 G4 G4 G4
+Co v2: s/8 <ff> G4 G4 G4
+Tb: r/8 <ff> [G3 G4] [G3 G4] [G3 G4]
+Ti: r/8 <ff> G2 G2 G2
+Vi1: C5/8 <ff> [B4 G5] [B4 G5] [B4 G5]
+Vi2: Eb4/8 <ff> [D4 B4] [D4 B4] [D4 B4]
+Va: r/8 <ff> G3 G3 G3
+Vc: [C2 G2]/8 <ff> G2 G2 G2
+Cb: r/8 <ff> G2 G2 G2
+
+bar 492
+Fl: [C6 Eb6]/4 r
+Ob: [Eb5 G5]/4 r
+Cl: [C5 Eb5]/4 r
+Fa: [C4 Eb4]/4 r
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: [C5 G5]/4 r
+Vi2: [Eb4 C5]/4 r
+Va: C4/4 r
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 493
+Fl: r/8 [B5 D6] [B5 D6] [B5 D6]
+Ob: r/8 [D5 B5] [D5 B5] [D5 B5]
+Cl: r/8 [B4 D5] [B4 D5] [B4 D5]
+Fa: r/8 [B3 D4] [B3 D4] [B3 D4]
+Co v1: r/8 G4 G4 G4
+Co v2: s/8 <ff> G4 G4 G4
+Tb: r/8 [G3 G4] [G3 G4] [G3 G4]
+Ti: r/8 G2 G2 G2
+Vi1: r/8 [B4 G5] [B4 G5] [B4 G5]
+Vi2: r/8 [D4 B4] [D4 B4] [D4 B4]
+Va: r/8 G3 G3 G3
+Vc: r/8 G2 G2 G2
+Cb: r/8 G2 G2 G2
+
+bar 494
+Fl: [C6 Eb6]/4 r
+Ob: [Eb5 C6]/4 r
+Cl: [C5 Eb5]/4 r
+Fa: [C4 Eb4]/4 r
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: [C5 G5]/4 r
+Vi2: [Eb4 C5]/4 r
+Va: C4/4 r
+Vc: C3/4 r
+Cb: C3/4 r
+
+bar 495
+Fl: r/8 [B5 D6] [B5 D6] [B5 D6]
+Ob: r/8 [D5 B5] [D5 B5] [D5 B5]
+Cl: r/8 [B4 D5] [B4 D5] [B4 D5]
+Fa: r/8 [B3 D4] [B3 D4] [B3 D4]
+Co v1: r/8 G4 G4 G4
+Co v2: s/8 <ff> G4 G4 G4
+Tb: r/8 [G3 G4] [G3 G4] [G3 G4]
+Ti: r/8 G2 G2 G2
+Vi1: r/8 [B4 G5] [B4 G5] [B4 G5]
+Vi2: r/8 [D4 B4] [D4 B4] [D4 B4]
+Va: r/8 G3 G3 G3
+Vc: r/8 G2 G2 G2
+Cb: r/8 G2 G2 G2
+
+bar 496
+Fl: [C6 Eb6]/4 [D6 G6]
+Ob: [Eb5 C6]/4 [D5 B5]
+Cl: [C5 Eb5]/4 [B4 D5]
+Fa: [C4 Eb4]/4 [B3 D4]
+Co v1: G4/4 G4
+Co v2: G4/4 G4
+Tb: [C4 C5]/4 [G3 G4]
+Ti: C3/4 G2
+Vi1: [C5 G5]/4 [D4 B4 G5]
+Vi2: [Eb4 C5]/4 [G3 D4 B4]
+Va: C4/4 G3
+Vc: C3/4 G2
+Cb: C3/4 G2
+
+bar 497
+Fl: [Eb6 G6]/4 [D6 G6]
+Ob: [Eb5 C6]/4 [D5 B5]
+Cl: [C5 Eb5]/4 [B4 D5]
+Fa: [C4 Eb4]/4 [B3 D4]
+Co v1: G4/4 G4
+Co v2: G4/4 G4
+Tb: [C4 C5]/4 [G3 G4]
+Ti: C3/4 G2
+Vi1: [Eb4 C5 G5]/4 [D4 B4 G5]
+Vi2: [G3 Eb4 C5]/4 [G3 D4 B4]
+Va: C4/4 G3
+Vc: C3/4 G2
+Cb: C3/4 G2
+
+bar 498
+Fl: [Eb6 G6]/4 [D6 G6]
+Ob: [Eb5 C6]/4 [D5 B5]
+Cl: [C5 Eb5]/4 [B4 D5]
+Fa: [C4 Eb4]/4 [B3 D4]
+Co v1: G4/4 G4
+Co v2: G4/4 G4
+Tb: [C4 C5]/4 [G3 G4]
+Ti: C3/4 G2
+Vi1: [Eb4 C5 G5]/4 [G4 D5 B5]
+Vi2: [G3 Eb4 C5]/4 [D4 B4 G5]
+Va: C4/4 G4
+Vc: C3/4 G3
+Cb: C3/4 G3
+
+bar 499
+Fl: [Eb6 G6]/4 [D6 G6]
+Ob: [Eb5 C6]/4 [D5 B5]
+Cl: [C5 Eb5]/4 [B4 D5]
+Fa: [C4 Eb4]/4 [B3 D4]
+Co v1: G4/4 G4
+Co v2: G4/4 G4
+Tb: [C4 C5]/4 [G3 G4]
+Ti: C3/4 G2
+Vi1: [G4 Eb5 C6]/4 [G4 D5 B5]
+Vi2: [Eb4 C5 G5]/4 [D4 B4 G5]
+Va: C5/4 G4
+Vc: C4/4 G3
+Cb: C4/4 G3
+
+bar 500
+Fl: [Eb6 G6]/4 r
+Ob: [Eb5 C6]/4 r
+Cl: [C5 Eb5]/4 r
+Fa: [C4 Eb4]/4 r
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [C4 C5]/4 r
+Ti: C3/4 r
+Vi1: [G4 Eb5 C6]/4 r
+Vi2: [Eb4 C5 G5]/4 r
+Va: C5/4 r
+Vc: C4/4 r
+Cb: C4/4 r
+
+bar 501
+Fl: [G5 B5]/4 r
+Ob: [D5 B5]/4 r
+Cl: [B4 D5]/4 r
+Fa: <clef=bass> [G3 B3]/4 r
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb: [G3 G4]/4 r
+Ti: G2/4 r
+Vi1: [G3 D4 B4]/4 r
+Vi2: [G3 D4 B4]/4 r
+Va: G3/4 r
+Vc: G2/4 r
+Cb: G2/4 r
+
+bar 502 barline=final
+Fl: [G5 C6]/4 r
+Ob: [Eb5 C6]/4 r
+Cl v1: C5/4 r
+Cl v2: C5/4 s
+Fa: [C3 C4]/4 r
+Co v1: G4/4 r
+Co v2: G4/4 s
+Tb v1: C4/4 r
+Tb v2: C4/4 s
+Ti: C3/4 r
+Vi1: [G3 Eb4 C5]/4 r
+Vi2: [G3 Eb4 C5]/4 r
+Va: C3/4 r
+Vc: C3/4 r
+Cb: C3/4 r

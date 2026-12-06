@@ -329,8 +329,15 @@ the header first:
 breve convert sketch.musicxml - --from musicxml --to breve | breve bars - --header
 ```
 
-What MusicXML holds that Breve cannot is reported when it is read, and is not
-written back. If a stage fails, the next one gets no input and refuses it, so
+A LilyPond file (2.6 and later) is read the same way, with the files it
+includes found beside it; LilyPond is read, never written:
+
+```sh
+breve convert prelude.ly prelude.breve --from lilypond --to breve
+```
+
+What MusicXML or LilyPond holds that Breve cannot is reported when it is
+read, and is not written back. If a stage fails, the next one gets no input and refuses it, so
 nothing is written.
 
 ## For developers
@@ -344,7 +351,7 @@ is the only thing to install. The rules for contributors and agents are in
 | Part                                 | What it is                                                                                                     | State                                                                                                                                                                                              |
 | ------------------------------------ | -------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [The language](spec/README.md)       | The Breve specification, versioned and licensed on its own, independent of any program                         | Draft 0.1                                                                                                                                                                                          |
-| The library, `crates/breve`          | Parses and validates Breve, prints it in canonical form, spells lengths as written values, and converts scores | Parser, validation, printer, spelling, MEI output, MusicXML both ways ([`docs/musicxml.md`](docs/musicxml.md)) and MIDI both ways ([`docs/midi.md`](docs/midi.md)) built; other converters planned |
+| The library, `crates/breve`          | Parses and validates Breve, prints it in canonical form, spells lengths as written values, and converts scores | Parser, validation, printer, spelling, MEI output, MusicXML both ways ([`docs/musicxml.md`](docs/musicxml.md)), MIDI both ways ([`docs/midi.md`](docs/midi.md)) and LilyPond in ([`docs/lilypond.md`](docs/lilypond.md)) built; other converters planned |
 | The command line, `crates/breve-cli` | `breve check`, `convert`, `bars`, `edit`, `render` and `serve` ([`docs/cli/`](docs/cli/README.md))                      | Built (`render` runs `breve-render`)                                                                                                                                                               |
 | Rendering, `crates/breve-render`     | Breve and MEI as SVG and PDF through Verovio ([`docs/rendering.md`](docs/rendering.md))                        | Built                                                                                                                                                                                              |
 | WebAssembly, `crates/breve-wasm`     | The library for browsers and Node                                                                              | `languageVersion`, `transpose`, `quantise`, `scale`, `copy` and `moveBars`, Breve text in and out (stories 110 to 112) |
@@ -423,6 +430,7 @@ docker compose run --rm dev cargo run-script <name>
 | `fmt-check`              | Fails if anything is not formatted                                                                                                                                                                                                       |
 | `lint`                   | Clippy on every crate, warnings as errors, natively and for WebAssembly                                                                                                                                                                  |
 | `check`                  | `fmt-check`, then `lint`                                                                                                                                                                                                                 |
+| `sweep`                  | Removes the oldest build output until the target volume is under 20 GB (`SWEEP_MAX`, `cargo-sweep`); `check`, `test`, `test-lib` and `build` run it first. Incremental builds are off in the container, as their output is never trimmed |
 | `test`                   | The tests of every crate, then `test-wasm`                                                                                                                                                                                               |
 | `test-lib`               | The library's tests alone (`crates/breve`): the language, its formats and MIDI, without Verovio                                                                                                                                          |
 | `coverage`               | The workspace's tests with line coverage (`cargo-llvm-cov`): an HTML report in `out/coverage/`, and a summary per file                                                                                                                   |
@@ -431,13 +439,16 @@ docker compose run --rm dev cargo run-script <name>
 | `build`                  | Builds every crate, then `wasm`                                                                                                                                                                                                          |
 | `mei-fixtures`           | Rewrites the golden MEI files in `tests/fixtures/mei/` from the writer; review the diff                                                                                                                                                  |
 | `musicxml-fixtures`      | Rewrites the golden MusicXML files in `tests/fixtures/musicxml/written/` from the writer; review the diff                                                                                                                                |
-| `library`                | Converts each source in `library/sources/` to `library/{name}.breve` (`.mxl` and MIDI read by `breve convert`), with a header file's title and composer where there is one, and what was skipped to `library/skipped/`; review the diff  |
+| `library`                | Converts each source in `library/sources/` to `library/{name}.breve` (`.mxl`, MIDI, and LilyPond as `{name}.ly` or a `{name}/` folder, read by `breve convert`), with a header file's title and composer where there is one, and what was skipped to `library/skipped/`; review the diff  |
 | `midi-audio`             | Renders each file in `tests/fixtures/midi/written/` (or `IN`) to `out/midi-audio/` (or `OUT`) as a WAV (FluidSynth, the MuseScore General SoundFont, or `SOUNDFONT`) and a spectrogram PNG (SoX), to listen to with `afplay` and inspect |
 | `midi-fixtures`          | Rewrites the golden MIDI dumps in `tests/fixtures/midi/written/` from the writer, with a `.mid` of each to listen to; review the diff                                                                                                    |
 | `midi-read-fixtures`     | Rewrites `tests/fixtures/midi/read/`, what each real MIDI file there reads as; review the diff                                                                                                                                           |
 | `musicxml-read-fixtures` | Rewrites `tests/fixtures/musicxml/read/`, what each file of the MusicXML test suite and `exports/` reads as; review the diff                                                                                                             |
+| `lilypond-fixtures`      | Rewrites `tests/fixtures/lilypond/`, what each LilyPond piece of `library/sources/` reads as; review the diff |
+| `lilypond-sample`        | Reads the 200 Mutopia pieces of `tests/fixtures/lilypond-sample.txt` from a Mutopia checkout (fetched into `out/mutopia`, or `MUTOPIA`), writes what each read as to `out/lilypond-sample.txt`, and fails below 80% read |
 | `cli-docs`               | Rewrites `docs/cli/` (a README and one file per command) from the help of `breve` and `breve-render`; a test fails when it is out of date                                                                                                |
-| `bump-version` | Sets the workspace's version to `VERSION` (`VERSION=0.1.1`), in `Cargo.toml` and `Cargo.lock`; the `release` skill uses it |
+| `bump-version` | Sets the workspace's version to `VERSION` (`VERSION=0.1.1`), in `Cargo.toml` and `Cargo.lock`, and dates the newest language version in `spec/CHANGELOG.md` if it is unreleased; the `release` skill uses it |
+| `release-notes` | Prints the opening of a release's notes: the language version it implements and that version's changes, linked to the spec at `TAG` |
 | `package`                | Builds the Linux release archive in `out/package/`, as the release workflow does, to try `install.sh` locally (`BREVE_ARCHIVE=…`)                                                                                                        |
 | `roundtrip-sweep`        | Round-trips `CASES` generated scores (5000) through MusicXML without stopping at a failure, and prints each kind of failure with its count and smallest example                                                                          |
 | `pdf-fixtures`           | Writes a PDF of every render fixture and spec example to `out/pdf/`, with a PNG of each first page (pdftoppm), for review                                                                                                                |
@@ -468,6 +479,11 @@ To cut a release, use the `release` skill (`/release` in Claude Code). It:
 - commits the bump to `main` (the `bump-version` script) and waits for CI;
 - tags it, pushes the tag, and watches the workflow through to the
   published release.
+
+A language version is released with the library (story 118): `bump-version`
+dates the newest heading of `spec/CHANGELOG.md` when it reads `unreleased`,
+and the release's notes open with the language version it implements and
+that version's changes (`release-notes`), before GitHub's own notes.
 
 The `package` script builds the Linux archive in the dev container, to try
 `install.sh` locally.

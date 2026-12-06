@@ -1,1 +1,11 @@
-skipped text, bar 1
+skipped slur across voices or on grace notes, bar 5, Piano.R
+skipped slur across voices or on grace notes, bar 8, Piano.R
+skipped slur across voices or on grace notes, bar 20, Piano.R
+layout \paper × 2
+layout \set midiInstrument × 1
+layout \set beamExceptions × 1
+layout \set baseMoment × 1
+layout \set beatStructure × 1
+layout \override × 2
+layout \set pedalSustainStyle × 1
+layout \hide × 1

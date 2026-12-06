@@ -38,7 +38,7 @@ Every error is printed as `FILE:LINE:COLUMN: bar N: message` (`<stdin>` for stan
     },
     /// Convert between Breve, MusicXML, MIDI and MEI.
     #[command(
-        long_about = "Convert between Breve, MusicXML, MIDI and MEI.
+        long_about = "Convert between Breve, MusicXML, MIDI and MEI, and from LilyPond.
 
 --from and --to name the formats: file names never choose one. IN `-` reads standard input, and OUT `-` writes standard output. OUT is overwritten.
 
@@ -54,6 +54,9 @@ What the reader could not hold prints to standard error as one summary line: `IN
 | `mxl` | Compressed MusicXML | yes | yes |
 | `midi` | Standard MIDI file | yes | yes |
 | `mei` | MEI | no | yes |
+| `lilypond` | LilyPond 2.6 and later | yes | no |
+
+A LilyPond file's `\\include`s are read from beside it; from standard input they are not found.
 
 Exits 0 when written, 1 when the input does not read, a range has no bars or --strict refused, and 2 for usage and I/O errors."
     )]
@@ -65,7 +68,7 @@ Exits 0 when written, 1 when the input does not read, a range has no bars or --s
         #[arg(value_name = "OUT")]
         output: String,
         /// IN's format.
-        #[arg(long, value_parser = ["breve", "musicxml", "mxl", "midi"])]
+        #[arg(long, value_parser = ["breve", "musicxml", "mxl", "midi", "lilypond"])]
         from: String,
         /// What to write.
         #[arg(long, value_parser = ["breve", "musicxml", "mxl", "midi", "mei"])]
@@ -595,14 +598,16 @@ fn read_breve(file: &str) -> Result<breve::model::Score, (u8, String)> {
         .extension()
         .map(|e| e.to_string_lossy().into_owned())
         .unwrap_or_default();
-    if let Some(format) = breve::export::Format::from_extension(&ext)
-        && format != breve::export::Format::Breve
+    if let Some(format) = breve::import::Format::from_extension(&ext)
+        .map(breve::import::Format::name)
+        .or_else(|| breve::export::Format::from_extension(&ext).map(breve::export::Format::name))
+        && format != "breve"
     {
         return Err((
             USAGE,
             format!(
                 "{file} is {}: convert it to Breve first (breve convert)",
-                format.name()
+                format
             ),
         ));
     }
@@ -1317,14 +1322,15 @@ struct Conversion<'a> {
 
 fn convert(c: &Conversion) -> Result<(), (u8, String)> {
     use breve::export::Format;
-    let named = |name: &str, which: &str| {
-        Format::from_name(name).ok_or_else(|| (USAGE, format!("--{which} {name} is not a format")))
-    };
-    let from = named(c.from, "from")?;
-    let to = named(c.to, "to")?;
-    let Some(reader) = from.reader() else {
-        return Err((USAGE, format!("{} is written, not read", from.name())));
-    };
+    let reader = breve::import::Format::from_name(c.from).ok_or_else(|| {
+        let why = match Format::from_name(c.from) {
+            Some(f) => format!("{} is written, not read", f.name()),
+            None => format!("--from {} is not a format", c.from),
+        };
+        (USAGE, why)
+    })?;
+    let to =
+        Format::from_name(c.to).ok_or_else(|| (USAGE, format!("--to {} is not a format", c.to)))?;
     let name = if c.input == "-" { "<stdin>" } else { c.input };
     let bytes = if c.input == "-" {
         let mut b = Vec::new();
@@ -1340,8 +1346,16 @@ fn convert(c: &Conversion) -> Result<(), (u8, String)> {
     if bytes.iter().all(u8::is_ascii_whitespace) {
         return Err((INVALID, format!("{name}: empty, nothing to convert")));
     }
-    let imported =
-        breve::import::read(&bytes, reader).map_err(|e| (INVALID, format!("{name}: {e}")))?;
+    let beside = std::path::Path::new(c.input)
+        .parent()
+        .map(std::path::Path::to_path_buf)
+        .filter(|_| c.input != "-");
+    let includes = |file: &str| {
+        let dir = beside.as_ref()?;
+        std::fs::read_to_string(dir.join(file)).ok()
+    };
+    let imported = breve::import::read_with(&bytes, reader, &includes)
+        .map_err(|e| (INVALID, format!("{name}: {e}")))?;
     let report = imported.report();
     if c.verbose {
         for s in imported
