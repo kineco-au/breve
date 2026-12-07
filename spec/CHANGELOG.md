@@ -5,7 +5,7 @@ listed here. Each heading gives the date a version was released, or
 `unreleased` for a version that may still change (see "Versions" in the
 [README](README.md)).
 
-## 0.4 — unreleased
+## 0.4 — 2026-12-07
 
 - Unpitched percussion. A staff with the clef `perc` (five lines) or `perc1`
   (one line) writes its notes as places on the staff with a notehead,
