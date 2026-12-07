@@ -1,4 +1,4 @@
-% expect 3:1: bar 1: unknown line type "tmepo", did you mean "tempo:"? Valid: breve, title, composer, instrument, group, subgroup, ext, movement, bar, tempo:, chords:, Staff:, Staff dyn:
+% expect 3:1: bar 1: unknown line type "tmepo", did you mean "tempo:"? Valid: breve, title, composer, instrument, perc, group, subgroup, ext, movement, bar, tempo:, chords:, Staff:, Staff dyn:
 bar 1  key=C  meter=4/4
 tmepo: @1 tempo=60
 Vn: C5/1

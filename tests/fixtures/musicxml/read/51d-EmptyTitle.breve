@@ -1,5 +1,5 @@
 % report: 1 × movement-number; 1 × work-number
-breve 0.3
+breve 0.4
 title "Empty work-title, non-empty movement-title"
 
 instrument MusicXMLPart name="MusicXML Part"

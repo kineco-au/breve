@@ -44,6 +44,23 @@ pub(crate) fn parse_line(raw: &str, line: usize) -> Result<Option<ParsedLine>, P
             Line::Composer(s)
         }
         "instrument" => instrument(&mut c)?,
+        "perc" => {
+            space(&mut c)?;
+            let mut staff = name(&mut c)?;
+            if c.eat('.') {
+                staff = format!("{staff}.{}", name(&mut c)?);
+            }
+            let mut sounds = Vec::new();
+            while c.skip_ws() && !c.at_end() {
+                let col = c.col();
+                let (place, sound) = place_sound(&mut c)?;
+                sounds.push((place, sound, col));
+            }
+            if sounds.is_empty() {
+                return Err(c.expected("a sound such as B5x=splash"));
+            }
+            Line::Perc { staff, sounds }
+        }
         "group" | "subgroup" => {
             let level = if first == "group" {
                 GroupLevel::Group
@@ -168,6 +185,35 @@ pub(crate) fn string(c: &mut Cursor) -> Result<String, ParseError> {
 }
 
 /// `[A-Z][A-Za-z0-9_]*`: a capital first, so no name is a keyword.
+/// `B5x=splash`: a percussion place and the sound it adds.
+pub(crate) fn place_sound(
+    c: &mut Cursor,
+) -> Result<(crate::model::Place, crate::model::Sound), ParseError> {
+    let col = c.col();
+    let place = c.take_while(|ch| ch.is_ascii_alphanumeric());
+    let place = place.parse::<crate::model::Place>().map_err(|_| {
+        c.error_at(
+            col,
+            ErrorKind::Expected {
+                expected: "a place such as B5x",
+                found: place.clone(),
+            },
+        )
+    })?;
+    if !c.eat('=') {
+        return Err(c.expected("'=' and a sound"));
+    }
+    let at = c.col();
+    let word = c.take_while(|ch| ch.is_ascii_alphanumeric() || ch == '-');
+    let sound = word.parse::<crate::model::Sound>().map_err(|_| {
+        c.error_at(
+            at,
+            ErrorKind::unknown("sound", &word, crate::model::Sound::NAMES),
+        )
+    })?;
+    Ok((place, sound))
+}
+
 pub(crate) fn name(c: &mut Cursor) -> Result<String, ParseError> {
     if !c.peek().is_some_and(|ch| ch.is_ascii_uppercase()) {
         return Err(c.expected("a name starting with a capital letter"));
@@ -664,7 +710,7 @@ mod tests {
 
     #[test]
     fn header_lines() {
-        assert!(matches!(line("breve 0.3"), Line::Version(v) if v == "0.3"));
+        assert!(matches!(line("breve 0.4"), Line::Version(v) if v == "0.4"));
         assert!(matches!(line("title \"Say \\\"hi\\\"\""), Line::Title(t) if t == "Say \"hi\""));
         match line(
             "instrument Pf name=\"Piano\" abbr=\"Pno. \\\"P\\\"\" staves=R,L clef=treble,bass",

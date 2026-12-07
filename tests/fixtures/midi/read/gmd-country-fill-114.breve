@@ -1,0 +1,9 @@
+% skipped: meta event, bar 1
+breve 0.4
+title "Midi Drums"
+
+instrument DrumSet name="Drum Set" clef=perc
+
+bar 1 key=C meter=4/4
+tempo: @1 tempo=114
+DrumSet: r/8 <f> [A4 C5]/16 C5 C5 C5 C5 C5 C5/8 D5 A4/4

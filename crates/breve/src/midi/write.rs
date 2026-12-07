@@ -119,6 +119,7 @@ pub fn perform(score: &Score, options: &MidiOptions) -> Performance {
                 instrument,
                 short: i.short.clone(),
                 name: i.name.clone(),
+                percussion: w.drums[instrument],
                 programs,
                 pedal,
                 notes: w.staff_notes(staff),
@@ -318,6 +319,8 @@ struct Writer<'a> {
     caesuras: Vec<BTreeSet<i64>>,
     programs: Vec<u8>,
     channels: Vec<u8>,
+    /// Percussion instruments, played on channel 10 with no program.
+    drums: Vec<bool>,
     /// Each event's notes, relative to its onset.
     sounds: HashMap<EventId, Vec<Sound>>,
     /// Program changes in a bar: `(offset ticks, instrument, program)`.
@@ -333,12 +336,18 @@ impl<'a> Writer<'a> {
         let programs: Vec<u8> = (0..score.instruments().len())
             .map(|i| program_for(score, options, i))
             .collect();
+        let drums: Vec<bool> = score
+            .instruments()
+            .iter()
+            .map(|i| i.staves.iter().all(|s| score.percussion_clef(*s).is_some()))
+            .collect();
         let mut w = Writer {
             score,
             timing,
             occurrences: Vec::new(),
             caesuras: vec![BTreeSet::new(); score.bars().len()],
-            channels: channels(&programs),
+            channels: channels(&programs, &drums),
+            drums,
             programs,
             sounds: HashMap::new(),
             changes: vec![Vec::new(); score.bars().len()],
@@ -668,9 +677,22 @@ impl<'a> Writer<'a> {
                     let tie_in = event.tied_in || previous_tie;
                     previous_tie = event.connector == Some(Connector::Tie);
                     let from = gliss_from.take();
+                    let mut ghosts = Vec::new();
                     let pitches = match &event.kind {
                         EventKind::Note { pitch, .. } => vec![*pitch],
                         EventKind::Chord { pitches, .. } => pitches.clone(),
+                        EventKind::Hit { hits, .. } => {
+                            let mut out = Vec::new();
+                            for h in hits {
+                                if let Some(p) = self.hit_pitch(key.0, h) {
+                                    if h.ghost {
+                                        ghosts.push(midi_key(p));
+                                    }
+                                    out.push(p);
+                                }
+                            }
+                            out
+                        }
                         _ => {
                             grace = None;
                             continue;
@@ -754,10 +776,25 @@ impl<'a> Writer<'a> {
                         .take()
                         .map_or(0, |g| self.graces(g, &spec, &mut sounds));
                     spec.main(lead, &mut sounds);
+                    for s in sounds.iter_mut().filter(|s| ghosts.contains(&s.key)) {
+                        s.vel = (s.vel / 2).max(1);
+                    }
                     self.sounds.insert(id, sounds);
                 }
             }
         }
+    }
+
+    /// The pitch whose MIDI key is a hit's General MIDI sound, the open
+    /// hi-hat for `!open`.
+    fn hit_pitch(&self, staff: StaffId, hit: &crate::model::Hit) -> Option<Pitch> {
+        let sound = self.score.sound(staff, hit.place)?;
+        let sound = if hit.open && sound == crate::model::Sound::ClosedHiHat {
+            crate::model::Sound::OpenHiHat
+        } else {
+            sound
+        };
+        Some(key_pitch(sound.gm()))
     }
 
     /// The grace notes before a note, from its onset; returns the time they take.
@@ -928,13 +965,15 @@ impl<'a> Writer<'a> {
         let first_staff = self.score.instruments()[instrument].staves[0] == staff;
         let index = self.text_index();
         let mut out = vec![(0, Out::TrackName(1 + staff.index()))];
-        out.push((
-            0,
-            Out::Program {
-                ch,
-                program: self.programs[instrument],
-            },
-        ));
+        if !self.drums[instrument] {
+            out.push((
+                0,
+                Out::Program {
+                    ch,
+                    program: self.programs[instrument],
+                },
+            ));
+        }
         let mut program = self.programs[instrument];
         let pedals: Vec<_> = self
             .score
@@ -944,7 +983,7 @@ impl<'a> Writer<'a> {
             .collect();
         for occ in &self.occurrences {
             let bar = &self.score.bars()[occ.bar];
-            if first_staff {
+            if first_staff && !self.drums[instrument] {
                 let wanted = self.bar_programs[occ.bar][instrument];
                 if wanted != program {
                     program = wanted;
@@ -1203,6 +1242,27 @@ fn time_signature(length: Fraction, unit: Fraction) -> (u8, u8) {
     (num.clamp(1, 255) as u8, den.max(1).trailing_zeros() as u8)
 }
 
+/// A pitch at MIDI key `key`, spelled with sharps.
+fn key_pitch(key: u8) -> Pitch {
+    const STEPS: [(Step, bool); 12] = [
+        (Step::C, false),
+        (Step::C, true),
+        (Step::D, false),
+        (Step::D, true),
+        (Step::E, false),
+        (Step::F, false),
+        (Step::F, true),
+        (Step::G, false),
+        (Step::G, true),
+        (Step::A, false),
+        (Step::A, true),
+        (Step::B, false),
+    ];
+    let (step, sharp) = STEPS[usize::from(key % 12)];
+    let accidental = sharp.then_some(crate::model::Accidental::Sharp);
+    Pitch::new(step, accidental, key / 12 - 1).expect("a MIDI key's octave is one digit")
+}
+
 fn midi_key(p: Pitch) -> u8 {
     p.semitone().clamp(0, 127) as u8
 }
@@ -1243,18 +1303,25 @@ pub(super) fn key_alter(key: Key, step: Step) -> i32 {
     }
 }
 
-fn channels(programs: &[u8]) -> Vec<u8> {
+/// Each instrument's channel: percussion on 10 (`9`), the others on the
+/// rest in turn, sharing one with the same program past fifteen.
+fn channels(programs: &[u8], drums: &[bool]) -> Vec<u8> {
     let free: Vec<u8> = (0..16).filter(|&c| c != 9).collect();
     let mut out: Vec<u8> = Vec::new();
+    let mut n = 0;
     for (i, p) in programs.iter().enumerate() {
-        let ch = if i < free.len() {
-            free[i]
+        if drums.get(i).copied().unwrap_or(false) {
+            out.push(9);
+            continue;
+        }
+        let ch = if n < free.len() {
+            free[n]
         } else {
-            programs[..i]
-                .iter()
-                .position(|q| q == p)
-                .map_or(free[i % free.len()], |j| out[j])
+            (0..i)
+                .find(|&j| programs[j] == *p && out[j] != 9)
+                .map_or(free[n % free.len()], |j| out[j])
         };
+        n += 1;
         out.push(ch);
     }
     out
@@ -1660,8 +1727,10 @@ mod tests {
         let mut programs = vec![1; 15];
         programs.push(1);
         programs.push(41);
-        let ch = channels(&programs);
+        let ch = channels(&programs, &[]);
         assert!(!ch.contains(&9));
         assert_eq!(ch[15], ch[0]);
+        let ch = channels(&[1, 1, 41], &[false, true, false]);
+        assert_eq!(ch, vec![0, 9, 1]);
     }
 }

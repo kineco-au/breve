@@ -48,7 +48,7 @@ fn a_tune_reads_with_its_header_and_marks() {
 "#;
     assert_eq!(
         breve(ly),
-        r#"breve 0.3
+        r#"breve 0.4
 title "Tune, Op. 1"
 composer "Anon"
 
@@ -141,7 +141,7 @@ words = \lyricmode { la -- la __ lu }
 "#;
     assert_eq!(
         breve(ly),
-        r#"breve 0.3
+        r#"breve 0.4
 
 instrument Voice name="Voice" clef=treble
 instrument Clarinet name="Clarinet" clef=treble sounds=-M2

@@ -1,8 +1,8 @@
 //! A score or fragment: instruments, staves, bars, events and spans.
 
 use super::{
-    BarForm, ChordItem, Clef, Event, EventId, Extension, Fraction, Interval, Key, Meter, Span,
-    TempoItem, Voice,
+    BarForm, ChordItem, Clef, Event, EventId, Extension, Fraction, Interval, Key, Marker, Meter,
+    Place, Sound, Span, TempoItem, Voice, VoiceItem, drum_set_sound,
 };
 
 /// The header of a full score (section 4). A fragment has none.
@@ -68,6 +68,8 @@ pub struct Staff {
     pub part: Option<String>,
     /// `None` for a staff inferred from a fragment.
     pub clef: Option<Clef>,
+    /// Sounds a percussion staff adds (`perc Dr B5x=splash`), lowest first.
+    pub added: Vec<(Place, Sound)>,
 }
 
 #[derive(Clone, PartialEq, Eq, Debug)]
@@ -233,6 +235,29 @@ impl Score {
             .find(|&id| self.staff_label(id) == label)
     }
 
+    /// The percussion clef of a staff: its header's, or in a fragment the
+    /// clef its first line states.
+    pub fn percussion_clef(&self, staff: StaffId) -> Option<Clef> {
+        percussion_clef(&self.staves, &self.bars, staff)
+    }
+
+    /// The sound at a place of a percussion staff: fixed on `perc`, or added.
+    pub fn sound(&self, staff: StaffId, place: Place) -> Option<Sound> {
+        let clef = self.percussion_clef(staff)?;
+        let fixed = if clef == Clef::Perc {
+            drum_set_sound(place)
+        } else {
+            None
+        };
+        fixed.or_else(|| {
+            self.staves[staff.index()]
+                .added
+                .iter()
+                .find(|(p, _)| *p == place)
+                .map(|(_, s)| *s)
+        })
+    }
+
     pub fn staff_label(&self, id: StaffId) -> String {
         let staff = &self.staves[id.index()];
         let short = &self.instruments[staff.instrument].short;
@@ -276,6 +301,23 @@ impl std::str::FromStr for BarRange {
             bars: a..=b,
         })
     }
+}
+
+/// A staff's clef if it is percussion: from the header, or else the first
+/// clef in its first voice-1 line.
+pub(crate) fn percussion_clef(staves: &[Staff], bars: &[Bar], staff: StaffId) -> Option<Clef> {
+    let clef = staves.get(staff.index())?.clef.or_else(|| {
+        bars.iter()
+            .flat_map(|b| &b.voices)
+            .find(|v| v.staff == staff && v.number == 1)
+            .and_then(|v| {
+                v.items.iter().find_map(|i| match i {
+                    VoiceItem::Marker(Marker::Clef(c)) => Some(*c),
+                    _ => None,
+                })
+            })
+    })?;
+    clef.is_percussion().then_some(clef)
 }
 
 #[cfg(test)]

@@ -1,6 +1,6 @@
 //! Notes, chords, rests and what attaches to them (sections 9–11 and 14).
 
-use super::{Duration, Pitch, StaffId, Tremolo, Value};
+use super::{Duration, Hit, Pitch, StaffId, Tremolo, Value};
 
 vocabulary!(
     /// A mark on one event (section 14).
@@ -126,6 +126,11 @@ pub enum EventKind {
         pitches: Vec<Pitch>,
         duration: Duration,
     },
+    /// Notes of a percussion staff struck together: one, or a chord.
+    Hit {
+        hits: Vec<Hit>,
+        duration: Duration,
+    },
     Rest(Duration),
     Spacer(Duration),
     /// `R`: rest for the whole bar, whatever its length.
@@ -138,6 +143,7 @@ impl EventKind {
         match self {
             EventKind::Note { duration, .. }
             | EventKind::Chord { duration, .. }
+            | EventKind::Hit { duration, .. }
             | EventKind::Rest(duration)
             | EventKind::Spacer(duration) => Some(*duration),
             EventKind::BarRest => None,
@@ -146,7 +152,10 @@ impl EventKind {
 
     /// Notes and chords: what can carry a connector or be a grace note.
     pub fn is_sounding(&self) -> bool {
-        matches!(self, EventKind::Note { .. } | EventKind::Chord { .. })
+        matches!(
+            self,
+            EventKind::Note { .. } | EventKind::Chord { .. } | EventKind::Hit { .. }
+        )
     }
 }
 

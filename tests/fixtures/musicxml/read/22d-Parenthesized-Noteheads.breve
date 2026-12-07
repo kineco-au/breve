@@ -1,5 +1,5 @@
 % report: 1 × notehead x (bar 1 on MusicXMLPart); 2 layout elements not kept
-breve 0.3
+breve 0.4
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

@@ -5,8 +5,8 @@ use std::fmt;
 use super::{
     Anchor, Bar, BarForm, ChordItem, Clef, Connector, Dynamic, Event, EventId, EventKind, Fraction,
     GraceGroup, Group, GroupLevel, Header, Instrument, Interval, Key, Location, Lyric, Mark,
-    Marker, Meter, Movement, Placement, Score, Span, SpanKind, SpanLine, Staff, StaffId, TempoItem,
-    Text, Tremolo, Tuplet, Voice, VoiceItem,
+    Marker, Meter, Movement, Place, Placement, Score, Sound, Span, SpanKind, SpanLine, Staff,
+    StaffId, TempoItem, Text, Tremolo, Tuplet, Voice, VoiceItem, drum_set_sound,
 };
 
 #[derive(Clone, PartialEq, Eq, Debug)]
@@ -56,6 +56,12 @@ pub enum BuildError {
     GroupsOverlap,
     /// A subgroup not inside a group.
     SubgroupOutsideGroup,
+    /// A sound added to a staff that is not percussion.
+    NotPercussion(StaffId),
+    /// A sound added at a place of the drum set, which is fixed.
+    FixedPlace(Place),
+    /// A place given a sound twice.
+    PlaceTwice(Place),
 }
 
 impl fmt::Display for BuildError {
@@ -102,6 +108,13 @@ impl fmt::Display for BuildError {
                 f.write_str("groups at one level cannot share an instrument")
             }
             BuildError::SubgroupOutsideGroup => f.write_str("a subgroup must lie inside a group"),
+            BuildError::NotPercussion(s) => {
+                write!(f, "staff number {} is not a percussion staff", s.index())
+            }
+            BuildError::FixedPlace(p) => {
+                write!(f, "{p} is a place of the drum set, whose sound is fixed")
+            }
+            BuildError::PlaceTwice(p) => write!(f, "{p} is given a sound twice"),
         }
     }
 }
@@ -266,6 +279,7 @@ impl ScoreBuilder {
                     instrument,
                     part: part.map(str::to_owned),
                     clef: *clef,
+                    added: Vec::new(),
                 });
                 StaffId(self.staves.len() as u32 - 1)
             })
@@ -289,6 +303,60 @@ impl ScoreBuilder {
             .ok_or_else(|| BuildError::UnknownInstrument(short.to_owned()))?;
         instrument.sounds = Some(by);
         Ok(())
+    }
+
+    /// Adds a sound at a place of a percussion staff (`perc Dr B5x=splash`).
+    pub fn add_sound(
+        &mut self,
+        staff: StaffId,
+        place: Place,
+        sound: Sound,
+    ) -> Result<(), BuildError> {
+        let clef = super::score::percussion_clef(&self.staves, &self.bars, staff)
+            .ok_or(BuildError::NotPercussion(staff))?;
+        if clef == Clef::Perc && drum_set_sound(place).is_some() {
+            return Err(BuildError::FixedPlace(place));
+        }
+        let added = &mut self.staves[staff.index()].added;
+        if added.iter().any(|(p, _)| *p == place) {
+            return Err(BuildError::PlaceTwice(place));
+        }
+        added.push((place, sound));
+        added.sort_by_key(|(p, _)| p.sort_key());
+        Ok(())
+    }
+
+    /// A staff's clef if it is percussion (section 7).
+    pub fn percussion_clef(&self, staff: StaffId) -> Option<Clef> {
+        super::score::percussion_clef(&self.staves, &self.bars, staff)
+    }
+
+    /// The sound at a place of a percussion staff, fixed or added.
+    pub fn sound(&self, staff: StaffId, place: Place) -> Option<Sound> {
+        let clef = self.percussion_clef(staff)?;
+        let fixed = (clef == Clef::Perc)
+            .then(|| drum_set_sound(place))
+            .flatten();
+        fixed.or_else(|| {
+            self.staves[staff.index()]
+                .added
+                .iter()
+                .find(|(p, _)| *p == place)
+                .map(|(_, s)| *s)
+        })
+    }
+
+    /// The places of a percussion staff that have a sound, lowest first.
+    pub fn sounding_places(&self, staff: StaffId) -> Vec<Place> {
+        let mut places: Vec<Place> = match self.percussion_clef(staff) {
+            Some(Clef::Perc) => super::DRUM_SET.iter().map(|(p, _)| *p).collect(),
+            _ => Vec::new(),
+        };
+        if let Some(s) = self.staves.get(staff.index()) {
+            places.extend(s.added.iter().map(|(p, _)| *p));
+        }
+        places.sort_by_key(|p| p.sort_key());
+        places
     }
 
     /// The name printed on systems after the first.
@@ -546,8 +614,10 @@ impl ScoreBuilder {
             return Err(BuildError::NotFirstEvent);
         }
         let mut kind = spec.kind;
-        if let EventKind::Chord { pitches, .. } = &mut kind {
-            pitches.sort_by(|a, b| a.cmp_pitch(*b));
+        match &mut kind {
+            EventKind::Chord { pitches, .. } => pitches.sort_by(|a, b| a.cmp_pitch(*b)),
+            EventKind::Hit { hits, .. } => hits.sort_by_key(|h| h.place.sort_key()),
+            _ => {}
         }
         let id = EventId(self.events.len() as u32);
         self.events.push(Event {

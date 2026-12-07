@@ -5,6 +5,17 @@ listed here. Each heading gives the date a version was released, or
 `unreleased` for a version that may still change (see "Versions" in the
 [README](README.md)).
 
+## 0.4 — unreleased
+
+- Unpitched percussion. A staff with the clef `perc` (five lines) or `perc1`
+  (one line) writes its notes as places on the staff with a notehead,
+  `F4`, `G5x`, `F5d`, `E5t`. On a `perc` staff the usual drum-set places are
+  fixed sounds that no score changes; a `perc` header line adds sounds at
+  other places, `perc Dr B5x=splash`, from General MIDI's percussion map, and
+  a fragment states what it adds after its clef, `<B5x=splash>`. New marks
+  `!open` (hi-hat) and `!ghost`, written on one note of a chord when needed:
+  `[C5!ghost G5x]` (sections 4, 7, 14, 16, 20, 21 and appendix A).
+
 ## 0.3 — 2026-12-06
 
 - A slur or hairpin takes a side with `^` or `_` before its opening, as text

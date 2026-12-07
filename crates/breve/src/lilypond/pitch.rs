@@ -1,5 +1,7 @@
 //! Note names in LilyPond's languages (`\language`, or `\include
-//! "english.ly"` before 2.14).
+//! "english.ly"` before 2.14), and drum-mode names.
+
+use crate::model::Sound;
 
 /// The note-name languages, as `\language` names them.
 pub(crate) const LANGUAGES: &[&str] = &[
@@ -154,6 +156,61 @@ fn solfege_suffix(language: &str, rest: &str) -> Option<i32> {
         r if r.len() == 2 * sharp.len() && r.chars().all(|c| sharp.starts_with(c)) => 4,
         "sd" | "qd" => 1,
         "sb" | "qb" => -1,
+        _ => return None,
+    })
+}
+
+/// The sound of a LilyPond drum-mode note name, short or long.
+pub(crate) fn drum_name(word: &str) -> Option<Sound> {
+    use Sound::*;
+    Some(match word {
+        "acousticbassdrum" | "bda" => AcousticBassDrum,
+        "bassdrum" | "bd" => BassDrum,
+        "sidestick" | "ss" => SideStick,
+        "acousticsnare" | "sna" | "snare" | "sn" => Snare,
+        "handclap" | "hc" => HandClap,
+        "electricsnare" | "sne" => ElectricSnare,
+        "lowfloortom" | "tomfl" => LowFloorTom,
+        "closedhihat" | "hhc" | "hihat" | "hh" => ClosedHiHat,
+        "highfloortom" | "tomfh" => HighFloorTom,
+        "pedalhihat" | "hhp" => PedalHiHat,
+        "lowtom" | "toml" => LowTom,
+        "openhihat" | "hho" | "halfopenhihat" | "hhho" => OpenHiHat,
+        "lowmidtom" | "tomml" => LowMidTom,
+        "himidtom" | "tommh" => HighMidTom,
+        "crashcymbala" | "cymca" | "crashcymbal" | "cymc" => Crash,
+        "hightom" | "tomh" => HighTom,
+        "ridecymbala" | "cymra" | "ridecymbal" | "cymr" => Ride,
+        "chinesecymbal" | "cymch" => China,
+        "ridebell" | "rb" => RideBell,
+        "tambourine" | "tamb" => Tambourine,
+        "splashcymbal" | "cyms" => Splash,
+        "cowbell" | "cb" => Cowbell,
+        "crashcymbalb" | "cymcb" => Crash2,
+        "vibraslap" | "vibs" => Vibraslap,
+        "ridecymbalb" | "cymrb" => Ride2,
+        "hibongo" | "boh" | "openhibongo" | "boho" | "mutehibongo" | "bohm" => HighBongo,
+        "lobongo" | "bol" | "openlobongo" | "bolo" | "mutelobongo" | "bolm" => LowBongo,
+        "mutehiconga" | "cghm" | "muteloconga" | "cglm" => MuteHighConga,
+        "openhiconga" | "cgho" | "hiconga" | "cgh" => OpenHighConga,
+        "openloconga" | "cglo" | "loconga" | "cgl" => LowConga,
+        "hitimbale" | "timh" => HighTimbale,
+        "lotimbale" | "timl" => LowTimbale,
+        "hiagogo" | "agh" => HighAgogo,
+        "loagogo" | "agl" => LowAgogo,
+        "cabasa" | "cab" => Cabasa,
+        "maracas" | "mar" => Maracas,
+        "shortwhistle" | "whs" => ShortWhistle,
+        "longwhistle" | "whl" => LongWhistle,
+        "shortguiro" | "guis" => ShortGuiro,
+        "longguiro" | "guil" | "guiro" | "gui" => LongGuiro,
+        "claves" | "cl" => Claves,
+        "hiwoodblock" | "wbh" => HighWoodBlock,
+        "lowoodblock" | "wbl" => LowWoodBlock,
+        "mutecuica" | "cuim" => MuteCuica,
+        "opencuica" | "cuio" => OpenCuica,
+        "mutetriangle" | "trim" => MuteTriangle,
+        "triangle" | "tri" | "opentriangle" | "trio" => OpenTriangle,
         _ => return None,
     })
 }

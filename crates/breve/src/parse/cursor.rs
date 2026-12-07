@@ -6,6 +6,7 @@ pub(crate) struct Cursor {
     chars: Vec<char>,
     pos: usize,
     line: usize,
+    base: usize,
 }
 
 /// Characters that make a token a word for [Separation] (appendix A).
@@ -19,11 +20,22 @@ impl Cursor {
             chars: text.chars().collect(),
             pos: 0,
             line,
+            base: 0,
         }
     }
 
     pub(crate) fn col(&self) -> usize {
-        self.pos + 1
+        self.pos + 1 + self.base
+    }
+
+    pub(crate) fn line(&self) -> usize {
+        self.line
+    }
+
+    /// Counts columns as if the text started after `col`: for a token re-read
+    /// on its own.
+    pub(crate) fn offset(&mut self, col: usize) {
+        self.base = col;
     }
 
     pub(crate) fn save(&self) -> usize {

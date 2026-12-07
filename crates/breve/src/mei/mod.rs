@@ -448,9 +448,12 @@ impl<'a> Mei<'a> {
         let mut def = El::new("staffDef")
             .attr("xml:id", format!("staffdef-{}", self.staff_n(staff)))
             .attr("n", self.staff_n(staff))
-            .attr("lines", 5)
+            .attr("lines", clef.lines())
             .attr("clef.shape", shape)
             .attr("clef.line", line);
+        if clef.is_percussion() {
+            def.set("keysig", "0");
+        }
         if let Some(by) = self.shift.get(&staff) {
             if !self.score.bars().is_empty() {
                 def.set("keysig", keysig(self.key(start, staff)));
@@ -825,6 +828,40 @@ impl<'a> Mei<'a> {
                 }
                 self.verses(&mut chord, id, &xml_id);
                 chord
+            }
+            EventKind::Hit { hits, duration } => {
+                let lines = self
+                    .score
+                    .percussion_clef(event.at.staff)
+                    .map_or(5, |c| c.lines());
+                let hit = |h: &crate::model::Hit, note_id: &str, artic: Option<String>| {
+                    let artic = match (artic, h.open) {
+                        (Some(a), true) => Some(format!("{a} open")),
+                        (None, true) => Some("open".to_owned()),
+                        (a, false) => a,
+                    };
+                    El::new("note")
+                        .attr("xml:id", note_id)
+                        .attr("loc", h.place.loc(lines))
+                        .attr_opt("head.shape", h.place.head.map(head_shape))
+                        .attr_opt("head.mod", h.ghost.then_some("paren"))
+                        .attr_opt("artic", artic)
+                        .attr_opt("tie", self.tie_attrs.get(note_id))
+                };
+                if let [one] = hits.as_slice() {
+                    let mut note = with_duration(hit(one, &xml_id, artic(event)), *duration);
+                    self.verses(&mut note, id, &xml_id);
+                    note
+                } else {
+                    let mut chord =
+                        with_duration(El::new("chord").attr("xml:id", &xml_id), *duration)
+                            .attr_opt("artic", artic(event));
+                    for (k, h) in hits.iter().enumerate() {
+                        chord.push(hit(h, &format!("{xml_id}-{k}"), None));
+                    }
+                    self.verses(&mut chord, id, &xml_id);
+                    chord
+                }
             }
             EventKind::Rest(d) => with_duration(El::new("rest").attr("xml:id", &xml_id), *d),
             EventKind::Spacer(d) => with_duration(El::new("space").attr("xml:id", &xml_id), *d),
@@ -1493,13 +1530,23 @@ fn page_heads(score: &Score, part: bool) -> Vec<El> {
 }
 
 /// Each pitch of a note or chord, with the ID of its `note`.
-fn note_ids(score: &Score, e: EventId) -> Vec<(crate::model::Pitch, String)> {
+/// Each note of an event, by what a tie matches it on (its pitch or
+/// place), with its ID.
+fn note_ids(score: &Score, e: EventId) -> Vec<(String, String)> {
     match &score.event(e).kind {
-        EventKind::Note { pitch, .. } => vec![(*pitch, event_id(e))],
+        EventKind::Note { pitch, .. } => vec![(pitch.to_string(), event_id(e))],
         EventKind::Chord { pitches, .. } => pitches
             .iter()
             .enumerate()
-            .map(|(k, p)| (*p, format!("{}-{k}", event_id(e))))
+            .map(|(k, p)| (p.to_string(), format!("{}-{k}", event_id(e))))
+            .collect(),
+        EventKind::Hit { hits, .. } if hits.len() == 1 => {
+            vec![(hits[0].place.to_string(), event_id(e))]
+        }
+        EventKind::Hit { hits, .. } => hits
+            .iter()
+            .enumerate()
+            .map(|(k, h)| (h.place.to_string(), format!("{}-{k}", event_id(e))))
             .collect(),
         _ => Vec::new(),
     }
@@ -1532,6 +1579,17 @@ fn clef_shape(clef: Clef) -> (&'static str, u8) {
         Clef::Bass => ("F", 4),
         Clef::Alto => ("C", 3),
         Clef::Tenor => ("C", 4),
+        Clef::Perc => ("perc", 3),
+        Clef::Perc1 => ("perc", 1),
+    }
+}
+
+/// MEI's notehead shape.
+fn head_shape(head: crate::model::Head) -> &'static str {
+    match head {
+        crate::model::Head::X => "x",
+        crate::model::Head::Diamond => "diamond",
+        crate::model::Head::Triangle => "isotriangle",
     }
 }
 

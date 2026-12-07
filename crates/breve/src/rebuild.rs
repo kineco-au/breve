@@ -341,7 +341,7 @@ mod tests {
 
     #[test]
     fn copying_gives_back_the_score() {
-        let text = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=C meter=4/4\ntempo: @1 tempo=96\nVn: <f> (C5/8 D5) 3{E5/8 F5 G5} {/A5/16} B5/4 trem16{C5/4 D5}\nVn lyrics: la la la la la la la la\n\nbar 2\nVn: B5/2~ B5/8 cresc( C6/8 D6/4 cresc)\n";
+        let text = "breve 0.4\n\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=C meter=4/4\ntempo: @1 tempo=96\nVn: <f> (C5/8 D5) 3{E5/8 F5 G5} {/A5/16} B5/4 trem16{C5/4 D5}\nVn lyrics: la la la la la la la la\n\nbar 2\nVn: B5/2~ B5/8 cresc( C6/8 D6/4 cresc)\n";
         let score = crate::parse(text).unwrap();
         let (out, lost) = rebuild(&score, &mut Copy);
         assert!(lost.is_empty());

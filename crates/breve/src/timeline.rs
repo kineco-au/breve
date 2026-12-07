@@ -7,10 +7,11 @@ use std::ops::RangeInclusive;
 
 use crate::model::{
     Anchor, BarForm, Barline, BeatScope, ChordItem, Clef, Connector, Duration, Dynamic, EventId,
-    EventKind, EventSpec, Exit, Fraction, GroupLevel, Header, Interval, Jump, JumpLabel,
-    JumpTarget, Key, Lyric, Mark, Marker, Meter, Pitch, Placement, Score, ScoreBuilder, Span,
-    SpanKind, SpanLine, StaffId, Step, Technique, TempoItem, Text, Tremolo, Value,
+    EventKind, EventSpec, Exit, Fraction, GroupLevel, Header, Hit, Interval, Jump, JumpLabel,
+    JumpTarget, Key, Lyric, Mark, Marker, Meter, Pitch, Place, Placement, Score, ScoreBuilder,
+    Sound, Span, SpanKind, SpanLine, StaffId, Step, Technique, TempoItem, Text, Tremolo, Value,
 };
+use crate::percussion::{HitIn, Kit};
 use crate::spell::{BarContext, SpellKind, spell};
 use crate::validate::{ProblemKind, validate};
 
@@ -34,6 +35,10 @@ pub(crate) struct NoteIn {
     pub(crate) chord: bool,
     pub(crate) grace: Option<bool>,
     pub(crate) pitch: Option<Pitch>,
+    /// A percussion note as read, and as drawn once its staff's sounds are
+    /// placed (story 120).
+    pub(crate) hit: Option<HitIn>,
+    pub(crate) drawn: Option<Hit>,
     pub(crate) measure_rest: bool,
     /// A rest not printed: a spacer.
     pub(crate) hidden: bool,
@@ -126,6 +131,8 @@ pub(crate) struct PartIn {
     pub(crate) staves: usize,
     pub(crate) transpose: Option<Interval>,
     pub(crate) measures: Vec<MeasureIn>,
+    /// Percussion sounds by the source's instrument id.
+    pub(crate) sounds: Vec<(String, Sound)>,
 }
 
 // ---- stage 2: laid out per bar and voice ----
@@ -244,6 +251,12 @@ pub(crate) struct Timeline {
     /// The title came from `movement-title`: movement 1's, if there are
     /// movements, not the score's.
     pub(crate) title_from_movement: bool,
+    /// Percussion staves by part and staff (from 1), and staves' numbers
+    /// of lines where the source gives them.
+    pub(crate) percussion: HashSet<(usize, usize)>,
+    pub(crate) staff_lines: HashMap<(usize, usize), u8>,
+    /// How each percussion staff's sounds are drawn.
+    pub(crate) kits: HashMap<(usize, usize), Kit>,
 }
 
 impl Timeline {
@@ -324,7 +337,103 @@ impl Timeline {
         out
     }
 
+    /// Tells each percussion staff's sounds and places them: its clef, its
+    /// notes' places, the sounds it adds. A note with no sound is a rest.
+    pub(crate) fn place_percussion(&mut self) {
+        let mut staves: Vec<(usize, usize)> = self.percussion.iter().copied().collect();
+        for (p, part) in self.parts.iter().enumerate() {
+            for m in &part.measures {
+                for n in m.notes.iter().filter(|n| n.hit.is_some()) {
+                    if !staves.contains(&(p, n.staff)) {
+                        staves.push((p, n.staff));
+                    }
+                }
+            }
+        }
+        staves.sort_unstable();
+        for (p, s) in staves {
+            let lines = self.staff_lines.get(&(p, s)).copied().unwrap_or(5);
+            let named = crate::percussion::sound_named(&self.parts[p].name);
+            let marked = self.percussion.contains(&(p, s));
+            let pitched = self.parts[p]
+                .measures
+                .iter()
+                .flat_map(|m| &m.notes)
+                .any(|n| n.staff == s && n.pitch.is_some());
+            if !marked && pitched {
+                let mut dropped = 0;
+                for m in &mut self.parts[p].measures {
+                    for n in m.notes.iter_mut().filter(|n| n.staff == s) {
+                        dropped += usize::from(n.hit.take().is_some());
+                    }
+                }
+                for _ in 0..dropped {
+                    self.skip(
+                        "unpitched note on a pitched staff, read as a rest",
+                        None,
+                        Some(self.staff_label(p, s)),
+                    );
+                }
+                continue;
+            }
+            let mut hits = Vec::new();
+            for m in &mut self.parts[p].measures {
+                for n in m.notes.iter_mut().filter(|n| n.staff == s) {
+                    if marked && let Some(pitch) = n.pitch.take() {
+                        n.hit = Some(HitIn {
+                            place: Some(Place::new(pitch.step(), pitch.octave(), None)),
+                            ..HitIn::default()
+                        });
+                    }
+                    if let Some(h) = &mut n.hit {
+                        if h.sound.is_none() {
+                            h.sound = named;
+                        }
+                        crate::percussion::resolve(h, lines);
+                        hits.push(*h);
+                    }
+                }
+            }
+            let kit = crate::percussion::kit(&hits);
+            let mut silent = 0;
+            for m in &mut self.parts[p].measures {
+                for n in m.notes.iter_mut().filter(|n| n.staff == s) {
+                    if let Some(h) = n.hit.take() {
+                        n.drawn = kit.as_ref().and_then(|k| k.hit(&h));
+                        if n.drawn.is_none() {
+                            silent += 1;
+                        }
+                    }
+                }
+                m.clefs.retain(|(_, staff, _, _)| *staff != s);
+            }
+            for _ in 0..silent {
+                self.skip(
+                    "unpitched note with no sound Breve knows, read as a rest",
+                    None,
+                    Some(self.staff_label(p, s)),
+                );
+            }
+            let Some(kit) = kit else { continue };
+            if let Some(m) = self.parts[p].measures.first_mut() {
+                m.clefs.push((Fraction::ZERO, s, kit.clef, 0));
+            }
+            for sound in &kit.moved {
+                self.skip_layout(&format!("percussion place of {sound}"));
+            }
+            if self
+                .staff_lines
+                .get(&(p, s))
+                .is_some_and(|l| *l != kit.clef.lines())
+            {
+                self.skip_layout("percussion staff lines");
+            }
+            self.kits.insert((p, s), kit);
+        }
+    }
+
     pub(crate) fn layout(&mut self) {
+        self.place_percussion();
         let parts = self.parts.clone();
         self.voice_map = vec![HashMap::new(); parts.len()];
         let mut used: Vec<HashMap<usize, u8>> = vec![HashMap::new(); parts.len()];
@@ -662,12 +771,18 @@ impl Timeline {
             while i < notes.len() {
                 let n = notes[i];
                 let mut chord_pitches: Vec<Pitch> = n.pitch.into_iter().collect();
+                let mut chord_hits: Vec<Hit> = n.drawn.into_iter().collect();
                 let mut j = i + 1;
                 while j < notes.len() && notes[j].chord {
                     if let Some(pp) = notes[j].pitch
                         && !chord_pitches.contains(&pp)
                     {
                         chord_pitches.push(pp);
+                    }
+                    if let Some(h) = notes[j].drawn
+                        && !chord_hits.iter().any(|c| c.place == h.place)
+                    {
+                        chord_hits.push(h);
                     }
                     j += 1;
                 }
@@ -784,7 +899,7 @@ impl Timeline {
                     None => match exact_duration(n.length / factor) {
                         Some(d) => vec![d],
                         None if tuplets.is_empty() => {
-                            let kind = if n.pitch.is_some() {
+                            let kind = if n.pitch.is_some() || n.drawn.is_some() {
                                 SpellKind::Note
                             } else {
                                 SpellKind::Rest
@@ -808,7 +923,12 @@ impl Timeline {
                 } else {
                     written.length() * factor
                 };
-                let kind = if chord_pitches.len() > 1 {
+                let kind = if !chord_hits.is_empty() {
+                    EventKind::Hit {
+                        hits: chord_hits.clone(),
+                        duration: written,
+                    }
+                } else if chord_pitches.len() > 1 {
                     EventKind::Chord {
                         pitches: chord_pitches.clone(),
                         duration: written,
@@ -1849,9 +1969,9 @@ impl Timeline {
                 let ok = match next {
                     Some(n) if n.kind.is_sounding() => {
                         c != Connector::Tie
-                            || pitches(&self.planned[pid].kind)
+                            || tie_keys(&self.planned[pid].kind)
                                 .iter()
-                                .any(|p| pitches(&n.kind).contains(p))
+                                .any(|p| tie_keys(&n.kind).contains(p))
                     }
                     None => true,
                     _ => false,
@@ -1864,9 +1984,9 @@ impl Timeline {
                     // Breve ties a chord as a whole: every note that goes on.
                     // A file tying only some of them, or one note to nothing,
                     // says more than that, and is said so.
-                    let going_on = pitches(&self.planned[pid].kind)
+                    let going_on = tie_keys(&self.planned[pid].kind)
                         .iter()
-                        .filter(|p| pitches(&n.kind).contains(p))
+                        .filter(|p| tie_keys(&n.kind).contains(p))
                         .count();
                     let tied = self
                         .note_refs
@@ -1959,6 +2079,14 @@ impl Timeline {
             let ids = b
                 .instrument(&self.shorts[p], Some(&name), &refs)
                 .map_err(|e| e.to_string())?;
+            for (s, id) in ids.iter().enumerate() {
+                if let Some(kit) = self.kits.get(&(p, s + 1)) {
+                    for (place, sound) in &kit.added {
+                        b.add_sound(*id, *place, *sound)
+                            .map_err(|e| e.to_string())?;
+                    }
+                }
+            }
             if let Some(t) = part.transpose {
                 b.sounds(&self.shorts[p], t).map_err(|e| e.to_string())?;
             }
@@ -2363,6 +2491,14 @@ pub(crate) fn span_name(kind: SpanKind) -> &'static str {
     }
 }
 
+/// What a tie matches an event's notes by: pitches as spelled, or places.
+fn tie_keys(kind: &EventKind) -> Vec<String> {
+    match kind {
+        EventKind::Hit { hits, .. } => hits.iter().map(|h| h.place.to_string()).collect(),
+        _ => pitches(kind).iter().map(ToString::to_string).collect(),
+    }
+}
+
 pub(crate) fn pitches(kind: &EventKind) -> &[Pitch] {
     match kind {
         EventKind::Note { pitch, .. } => std::slice::from_ref(pitch),
@@ -2432,6 +2568,10 @@ pub(crate) fn with_duration(kind: &EventKind, duration: Duration) -> EventKind {
         },
         EventKind::Chord { pitches, .. } => EventKind::Chord {
             pitches: pitches.clone(),
+            duration,
+        },
+        EventKind::Hit { hits, .. } => EventKind::Hit {
+            hits: hits.clone(),
             duration,
         },
         _ => EventKind::Rest(duration),

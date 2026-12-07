@@ -1,0 +1,20 @@
+skipped \repeat percent, written out
+skipped \repeat percent, written out
+skipped \repeat percent, written out
+skipped \repeat percent, written out
+skipped \repeat percent, written out
+skipped \repeat percent, written out
+skipped \repeat percent, written out
+skipped \repeat percent, written out
+skipped \repeat percent, written out
+skipped \repeat percent, written out
+skipped \repeat percent, written out
+skipped \repeat percent, written out
+skipped \repeat percent, written out
+layout Scheme expression × 19
+layout \paper × 1
+layout \set midiInstrument × 1
+layout \set skipBars × 1
+layout \override × 1
+layout \set countPercentRepeats × 1
+layout \set repeatCountVisibility × 1

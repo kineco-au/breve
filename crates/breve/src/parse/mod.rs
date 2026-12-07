@@ -192,6 +192,25 @@ pub enum ErrorKind {
     MissingName(String),
     /// An `ext` namespace and key, or a name within one line, given twice.
     ExtensionRepeated(String),
+    /// A note with an accidental on a percussion staff, and the place meant.
+    PercussionAccidental {
+        found: String,
+        write: String,
+    },
+    /// A percussion place with no sound, and the places that have one.
+    NoSound {
+        place: String,
+        valid: Vec<String>,
+    },
+    /// A notehead, `!open` or `!ghost` on a staff that is not percussion.
+    PercussionOnly(String),
+    /// `!open` or `!ghost` after a chord's brackets.
+    PercussionMarkOnChord(String),
+    /// `!open` on a note other than the closed hi-hat.
+    OpenOffHiHat(String),
+    /// `<B5x=splash>` other than at the start of a fragment's staff's first
+    /// voice-1 line.
+    SoundNotAtStart,
     Build(BuildError),
     /// A rule of section 16 checked on the built score.
     Invalid(Box<Problem>),
@@ -343,6 +362,28 @@ impl fmt::Display for ErrorKind {
                 )
             }
             ErrorKind::ExtensionRepeated(what) => write!(f, "{what} is given more than once"),
+            ErrorKind::PercussionAccidental { found, write } => write!(
+                f,
+                "a percussion staff's notes are places and take no accidental: write {write}, not {found}"
+            ),
+            ErrorKind::NoSound { place, valid } => write!(
+                f,
+                "{place} has no sound on this staff: add one with a perc line, or use a place that has one. Places with a sound: {}",
+                valid.join(", ")
+            ),
+            ErrorKind::PercussionOnly(w) => {
+                write!(f, "{w} is written only on a percussion staff")
+            }
+            ErrorKind::PercussionMarkOnChord(m) => write!(
+                f,
+                "{m} marks one note of a chord: write it inside the brackets, after the note"
+            ),
+            ErrorKind::OpenOffHiHat(p) => {
+                write!(f, "!open plays the closed hi-hat open, not {p}")
+            }
+            ErrorKind::SoundNotAtStart => f.write_str(
+                "a sound such as <B5x=splash> is stated only at the start of a fragment's staff's first line, after its clef; a score adds sounds in its header",
+            ),
             ErrorKind::Build(e) => write!(f, "{e}"),
             ErrorKind::Invalid(p) => write!(f, "{p}"),
         }

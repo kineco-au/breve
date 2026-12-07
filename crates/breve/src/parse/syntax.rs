@@ -1,9 +1,9 @@
 //! The syntax tree of one line, with columns kept for errors.
 
 use crate::model::{
-    BarForm, ChordItem, Clef, Connector, Duration, Dynamic, Extension, Fraction, GroupLevel,
-    Interval, Key, Lyric, Mark, Marker, Meter, Pitch, Placement, SpanKind, TempoItem, Text,
-    Tremolo,
+    BarForm, ChordItem, Clef, Connector, Duration, Dynamic, Extension, Fraction, GroupLevel, Head,
+    Interval, Key, Lyric, Mark, Marker, Meter, Pitch, Place, Placement, Sound, SpanKind, TempoItem,
+    Text, Tremolo,
 };
 
 #[derive(Debug)]
@@ -23,6 +23,11 @@ pub(crate) enum Line {
         abbr: Option<String>,
         staves: Vec<(Option<String>, Option<Clef>)>,
         sounds: Option<Interval>,
+    },
+    /// `perc Dr B5x=splash`: a staff's added sounds, each with its column.
+    Perc {
+        staff: String,
+        sounds: Vec<(Place, Sound, usize)>,
     },
     /// `group Fl Ob`, `subgroup Vn1 Vn2`: the names with their columns.
     Group {
@@ -135,6 +140,8 @@ pub(crate) enum ItemKind {
     Marker(Marker),
     /// `<staff=Pf.L>`, its staff not yet resolved.
     StaffChange(String),
+    /// `<B5x=splash>`: a sound a fragment's percussion staff adds.
+    Sound(Place, Sound),
 }
 
 #[derive(Debug)]
@@ -152,11 +159,29 @@ pub(crate) enum DurSyntax {
     Length(Fraction, usize),
 }
 
+/// A note as written, before its staff says whether it is a pitch or a
+/// percussion place: `C#5`, `G5x`, `C5!ghost`.
+#[derive(Clone, Copy, Debug)]
+pub(crate) struct NoteKey {
+    pub pitch: Pitch,
+    pub head: Option<Head>,
+    pub open: bool,
+    pub ghost: bool,
+    pub col: usize,
+}
+
+impl NoteKey {
+    /// Whether it uses what only a percussion staff has.
+    pub fn is_percussion(&self) -> bool {
+        self.head.is_some() || self.open || self.ghost
+    }
+}
+
 /// An event before sticky durations are resolved.
 #[derive(Debug)]
 pub(crate) enum EventSyntaxKind {
-    Note(Pitch, Option<DurSyntax>),
-    Chord(Vec<Pitch>, Option<DurSyntax>),
+    Note(NoteKey, Option<DurSyntax>),
+    Chord(Vec<NoteKey>, Option<DurSyntax>),
     Rest(Option<DurSyntax>),
     Spacer(Option<Duration>),
     BarRest,

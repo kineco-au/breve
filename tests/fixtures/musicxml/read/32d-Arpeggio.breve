@@ -1,5 +1,5 @@
 % report: 4 × non-arpeggiate (bars 2, 3 on P1)
-breve 0.3
+breve 0.4
 
 instrument P1 name="P1" clef=treble
 

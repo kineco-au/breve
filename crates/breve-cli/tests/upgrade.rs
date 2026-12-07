@@ -25,7 +25,8 @@ fn a_0_1_file_prints_in_the_current_version() {
     assert_eq!(out.status.code(), Some(0));
     assert_eq!(
         String::from_utf8_lossy(&out.stdout),
-        OLD.replace("0.1", "0.3").replace(" mf ", " <mf> ")
+        OLD.replace("0.1", breve::language_version())
+            .replace(" mf ", " <mf> ")
     );
 }
 

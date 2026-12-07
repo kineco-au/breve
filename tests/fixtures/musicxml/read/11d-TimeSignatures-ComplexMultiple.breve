@@ -1,5 +1,5 @@
 % report: 2 × composite time signature (bars 1, 2 on MusicXMLPart); 1 × note type longer than a whole note (bar 2 on MusicXMLPart); 1 × tie on only some of a chord's notes (bar 2); 5 layout elements not kept
-breve 0.3
+breve 0.4
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

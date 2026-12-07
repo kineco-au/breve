@@ -1,5 +1,5 @@
 % report: 1 × span that is never closed (MusicXMLPart)
-breve 0.3
+breve 0.4
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

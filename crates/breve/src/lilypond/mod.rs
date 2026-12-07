@@ -105,8 +105,10 @@ pub fn read_with(
         _ => title,
     });
     let composer = field(&parsed.header, "composer");
-    // Mutopia's list of instruments: `Voice, Piano`, `Violin and Piano`.
-    let instruments: Vec<String> = field(&parsed.header, "mutopiainstrument")
+    // A part's file names its instrument; otherwise Mutopia's list of
+    // instruments: `Voice, Piano`, `Violin and Piano`.
+    let instruments: Vec<String> = field(&parsed.header, "instrument")
+        .or_else(|| field(&parsed.header, "mutopiainstrument"))
         .map(|i| {
             i.replace(" and ", ",")
                 .split([',', '&', '/'])

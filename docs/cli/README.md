@@ -17,7 +17,7 @@ Two commands: `breve` needs only the library; `breve-render` links Verovio, so i
 | [`breve edit header`](edit-header.md) | Replace the header, keeping every bar |
 | [`breve copy`](copy.md) | Copy bars, or some parts' bars, to another place in a Breve file |
 | [`breve move`](move.md) | Move bars, or some parts' bars, to another place in a Breve file |
-| [`breve upgrade`](upgrade.md) | Upgrade a Breve 0.1 or 0.2 file to the current version |
+| [`breve upgrade`](upgrade.md) | Upgrade a Breve 0.1, 0.2 or 0.3 file to the current version |
 | [`breve transpose`](transpose.md) | Transpose a Breve file, or some of its bars and parts |
 | [`breve quantize`](quantize.md) | Snap a Breve file's rhythm to a coarser grid |
 | [`breve scale`](scale.md) | Multiply a Breve file's note values by a factor (not a musical scale) |

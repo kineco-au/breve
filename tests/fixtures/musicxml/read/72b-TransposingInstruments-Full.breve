@@ -1,5 +1,5 @@
 % report: 1 × clef-octave-change (bar 1 on Displayedcfi); 1 × transpose after the first measure (bar 1 on Displayedcfi)
-breve 0.3
+breve 0.4
 
 instrument EbCl name="Clarinet in Eb" abbr="Eb Cl." clef=treble sounds=+m3
 instrument BbCl name="Clarinet in Bb" abbr="Bb Cl." clef=treble sounds=-M2

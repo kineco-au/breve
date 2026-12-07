@@ -7,7 +7,7 @@ use breve::{edit, parse, print};
 use common::generate::{plan, realize};
 use proptest::prelude::*;
 
-const HEAD: &str = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\n";
+const HEAD: &str = "breve 0.4\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\n";
 
 fn score(bars: &str) -> Score {
     let text = format!("{HEAD}{bars}");

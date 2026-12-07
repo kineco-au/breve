@@ -12,9 +12,10 @@ use super::write::{LEVELS, key_alter};
 use crate::import::{Import, Skipped};
 use crate::model::{
     Accidental, Anchor, Clef, Connector, Duration, Dynamic, EventId, EventKind, EventSpec,
-    Fraction, Header, Key, Lyric, Marker, Meter, Pitch, ScoreBuilder, Span, SpanKind, StaffId,
-    Step, Technique, TempoItem, Value,
+    Fraction, Header, Hit, Key, Lyric, Marker, Meter, Pitch, ScoreBuilder, Sound, Span, SpanKind,
+    StaffId, Step, Technique, TempoItem, Value,
 };
+use crate::percussion::{HitIn, Kit};
 use crate::spell::{BarContext, SpellKind, spell};
 use crate::validate::validate;
 
@@ -41,7 +42,7 @@ pub enum ReadError {
     NotMidi(String),
     /// A type 2 file: independent sequences, not one score.
     Sequential,
-    /// No notes outside the drum channel.
+    /// No notes.
     Empty,
     /// A grid that is not a value from 1/1 to 1/128.
     Grid(Fraction),
@@ -134,6 +135,8 @@ struct StaffIn {
 }
 
 struct InstrumentIn {
+    /// Channel 10's drums, placed.
+    drums: Option<Kit>,
     short: String,
     name: String,
     program: u8,
@@ -146,6 +149,7 @@ struct InstrumentIn {
 
 /// A staff as it will be written.
 struct Plan {
+    drums: Option<Kit>,
     staff: StaffId,
     instrument: usize,
     /// Per bar, which beats are triplets.
@@ -626,11 +630,16 @@ impl Reader {
                 r.sources.push(merged);
             }
         }
-        let before = r.sources.len();
-        r.sources.retain(|s| s.channel != 9);
-        if r.sources.len() < before {
-            r.pending.push(("drums".into(), None, None));
+        // Channel 10's notes outside General MIDI's percussion map.
+        for s in r.sources.iter_mut().filter(|s| s.channel == 9) {
+            let before = s.notes.len();
+            s.notes.retain(|n| Sound::from_gm(n.key).is_some());
+            if s.notes.len() < before {
+                r.pending
+                    .push(("drum note with no General MIDI sound".into(), None, None));
+            }
         }
+        r.sources.retain(|s| !s.notes.is_empty());
         if r.sources.is_empty() {
             return Err(ReadError::Empty);
         }
@@ -733,7 +742,7 @@ impl Reader {
         ];
         const MAJOR_FIFTHS: [i32; 12] = [0, -5, 2, -3, 4, -1, 6, 1, -4, 3, -2, 5];
         let mut weight = [0.0; 12];
-        for s in &self.sources {
+        for s in self.sources.iter().filter(|s| s.channel != 9) {
             for n in &s.notes {
                 weight[usize::from(n.key % 12)] += (n.off - n.on).to_f64();
             }
@@ -787,6 +796,39 @@ impl Reader {
         let mut i = 0;
         while i < self.sources.len() {
             let s = &self.sources[i];
+            if s.channel == 9 {
+                let hits: Vec<HitIn> = s
+                    .notes
+                    .iter()
+                    .map(|n| HitIn {
+                        sound: Sound::from_gm(n.key),
+                        ..HitIn::default()
+                    })
+                    .collect();
+                let kit = crate::percussion::kit(&hits).expect("drum notes");
+                let name = s
+                    .name
+                    .clone()
+                    .filter(|n| !n.is_empty())
+                    .unwrap_or_else(|| "Drum Set".into());
+                let short = short_name(&name, out.len(), &shorts);
+                shorts.push(short.clone());
+                out.push(InstrumentIn {
+                    staves: vec![StaffIn {
+                        part: None,
+                        clef: kit.clef,
+                        raw: s.notes.clone(),
+                    }],
+                    drums: Some(kit),
+                    short,
+                    name,
+                    program: PIANO,
+                    source: i,
+                    sources: vec![i],
+                });
+                i += 1;
+                continue;
+            }
             let program = s.programs.first().map_or(PIANO, |p| p.1);
             let base = s.name.as_deref().and_then(split);
             let mut group = vec![i];
@@ -877,6 +919,7 @@ impl Reader {
             let short = short_name(&short_from, out.len(), &shorts);
             shorts.push(short.clone());
             out.push(InstrumentIn {
+                drums: None,
                 short,
                 name,
                 program,
@@ -1006,11 +1049,61 @@ impl Reader {
         notes
     }
 
+    /// Channel 10's hits as chords, hands in voice 1 and feet in voice 2.
+    /// A hit lasts to the next in its voice, at most a beat, unless the file
+    /// holds it longer (decided 2026-12-08).
+    fn drum_voices(
+        &self,
+        raw: &[RawNote],
+        triplets: &[Vec<bool>],
+    ) -> (Vec<Chord>, Vec<Vec<usize>>) {
+        let foot = |n: &RawNote| Sound::from_gm(n.key).is_some_and(Sound::is_foot);
+        let (feet, hands): (Vec<RawNote>, Vec<RawNote>) = raw.iter().cloned().partition(foot);
+        let mut chords = Vec::new();
+        let mut voices = Vec::new();
+        for mut part in [hands, feet] {
+            if part.is_empty() {
+                continue;
+            }
+            let onsets: Vec<Fraction> = {
+                let mut o: Vec<Fraction> = part.iter().map(|n| self.snap(triplets, n.on)).collect();
+                o.sort();
+                o.dedup();
+                o
+            };
+            for n in &mut part {
+                let on = self.snap(triplets, n.on);
+                let beat = beat_of(self.bars[self.bar_at(on)].meter);
+                let next = onsets.iter().copied().find(|&o| o > on);
+                let held = n.off - n.on;
+                let mut off = n.on + if held > beat { held } else { beat };
+                if let Some(next) = next {
+                    off = off.min(next);
+                }
+                n.off = off.min(self.end.max(on + beat));
+            }
+            let mut notes = self.quantise(&part, triplets);
+            let mut longest: BTreeMap<Fraction, Fraction> = BTreeMap::new();
+            for n in &notes {
+                let e = longest.entry(n.0).or_insert(n.1);
+                *e = (*e).max(n.1);
+            }
+            for n in &mut notes {
+                n.1 = longest[&n.0];
+            }
+            let from = chords.len();
+            chords.extend(chords_of(&notes));
+            voices.push((from..chords.len()).collect());
+        }
+        (chords, voices)
+    }
+
     fn build(mut self) -> Result<Import, ReadError> {
         let instruments = self.instruments();
         let choir = instruments.iter().any(|i| is_voice(&i.name));
         let programs: Vec<(String, u8)> = instruments
             .iter()
+            .filter(|i| i.drums.is_none())
             .filter(|i| i.program != program_in(Some(&i.name), &i.short, choir))
             .map(|i| (i.short.clone(), i.program))
             .collect();
@@ -1031,6 +1124,22 @@ impl Reader {
             let ids = b
                 .instrument(&inst.short, Some(&inst.name), &staves)
                 .map_err(invalid)?;
+            if let Some(kit) = &inst.drums {
+                for (place, sound) in &kit.added {
+                    b.add_sound(ids[0], *place, *sound).map_err(invalid)?;
+                }
+                let triplets = self.triplet_beats(&inst.staves[0].raw);
+                let (chords, voices) = self.drum_voices(&inst.staves[0].raw, &triplets);
+                plans.push(Plan {
+                    drums: Some(kit.clone()),
+                    staff: ids[0],
+                    instrument: i,
+                    triplets,
+                    chords,
+                    voices,
+                });
+                continue;
+            }
             for (s, staff) in inst.staves.iter().enumerate() {
                 let triplets = self.triplet_beats(&staff.raw);
                 let notes = self.quantise(&staff.raw, &triplets);
@@ -1044,6 +1153,7 @@ impl Reader {
                     ));
                 }
                 plans.push(Plan {
+                    drums: None,
                     staff: ids[s],
                     instrument: i,
                     triplets,
@@ -1134,7 +1244,23 @@ impl Reader {
                                 techniques[p].remove(0);
                             }
                         }
-                        let pitches = piece.chord.map(|c| {
+                        let hits: Option<Vec<Hit>> = plan.drums.as_ref().and_then(|kit| {
+                            let c = piece.chord?;
+                            let mut hits: Vec<Hit> = Vec::new();
+                            for key in &plan.chords[c].keys {
+                                let h = kit.hit(&HitIn {
+                                    sound: Sound::from_gm(*key),
+                                    ..HitIn::default()
+                                });
+                                if let Some(h) = h
+                                    && !hits.iter().any(|x| x.place == h.place)
+                                {
+                                    hits.push(h);
+                                }
+                            }
+                            Some(hits)
+                        });
+                        let pitches = piece.chord.filter(|_| hits.is_none()).map(|c| {
                             spelled
                                 .entry((p, c))
                                 .or_insert_with(|| {
@@ -1147,20 +1273,30 @@ impl Reader {
                         });
                         let mut onset = piece.start;
                         for (j, d) in lengths.iter().enumerate() {
-                            let kind = match &pitches {
-                                None => EventKind::Rest(*d),
-                                Some(ps) if ps.len() == 1 => EventKind::Note {
+                            // A drum hit is not held by a tie: what is left is rest.
+                            let hits = hits.as_ref().filter(|_| j == 0 && !piece.tie_in);
+                            let kind = match (&pitches, hits) {
+                                (None, None) if plan.drums.is_some() && piece.chord.is_some() => {
+                                    EventKind::Rest(*d)
+                                }
+                                (_, Some(hits)) => EventKind::Hit {
+                                    hits: hits.clone(),
+                                    duration: *d,
+                                },
+                                (None, None) => EventKind::Rest(*d),
+                                (Some(ps), None) if ps.len() == 1 => EventKind::Note {
                                     pitch: ps[0],
                                     duration: *d,
                                 },
-                                Some(ps) => EventKind::Chord {
+                                (Some(ps), None) => EventKind::Chord {
                                     pitches: ps.clone(),
                                     duration: *d,
                                 },
                             };
+                            let sounding = pitches.is_some() || hits.is_some();
                             let mut spec = EventSpec::new(kind);
-                            if pitches.is_some() {
-                                if j + 1 < lengths.len() || piece.tie_out {
+                            if sounding {
+                                if pitches.is_some() && (j + 1 < lengths.len() || piece.tie_out) {
                                     spec = spec.connector(Connector::Tie);
                                 }
                                 if j == 0
@@ -1171,7 +1307,7 @@ impl Reader {
                                 }
                             }
                             let id = b.event(spec).map_err(invalid)?;
-                            if pitches.is_some() && j == 0 && !piece.tie_in {
+                            if sounding && j == 0 && !piece.tie_in {
                                 placed.push((id, p, v, bar_index, onset));
                             }
                             onset = onset

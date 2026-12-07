@@ -1,8 +1,8 @@
-% report: 10 × technical (bars 1, 2, 5 on P1); 2 × unpitched note, read as a rest (bars 2, 11 on P1); 1 × key without fifths (bar 10 on P1); 1 × key change inside a measure (bar 10 on P1); 1 × percussion clef (bar 11 on P1); 2 × staff-details (bars 11, 12 on P1); 2 × a voice's bar Breve cannot spell, read as a whole-bar rest (bars 3, 4 on P1); 1 × pedal change (bar 6 on P1); 2 × bracket (bar 7 on P1); 27 layout elements not kept
+% report: 10 × technical (bars 1, 2, 5 on P1); 1 × key without fifths (bar 10 on P1); 1 × key change inside a measure (bar 10 on P1); 1 × percussion clef after the start (bar 11 on P1); 2 × staff-details (bars 11, 12 on P1); 2 × unpitched note on a pitched staff, read as a rest; 2 × a voice's bar Breve cannot spell, read as a whole-bar rest (bars 3, 4 on P1); 1 × pedal change (bar 6 on P1); 2 × bracket (bar 7 on P1); 27 layout elements not kept
 % break: system before bar 5
 % break: system before bar 7
 % break: system before bar 9
-breve 0.3
+breve 0.4
 
 instrument P1 name="P1" clef=treble
 

@@ -34,7 +34,7 @@ fn stderr(out: &Output) -> String {
     String::from_utf8_lossy(&out.stderr).into_owned()
 }
 
-const SCORE: &str = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\nbar 1 key=C meter=4/4\nVn: C5/16 D5/8. E5/16 F5/8. G5/2\nVc: C3/1\n\nbar 2\nVn: (C5/8 D5/32 E5 F5/16 G5/2.)\nVc: G2/1\n";
+const SCORE: &str = "breve 0.4\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\nbar 1 key=C meter=4/4\nVn: C5/16 D5/8. E5/16 F5/8. G5/2\nVc: C3/1\n\nbar 2\nVn: (C5/8 D5/32 E5 F5/16 G5/2.)\nVc: G2/1\n";
 
 fn bars_of(text: &str) -> String {
     text.split_once("\nbar ")
@@ -68,7 +68,7 @@ fn what_is_dropped_is_listed() {
     let json = breve(&["quantize", "-", "1/4", "--json"], SCORE);
     let value: serde_json::Value = serde_json::from_str(&stdout(&json)).unwrap();
     assert_eq!(value["valid"], true);
-    assert!(value["score"].as_str().unwrap().starts_with("breve 0.3"));
+    assert!(value["score"].as_str().unwrap().starts_with("breve 0.4"));
     assert_eq!(value["dropped"][0]["bar"], 1);
     assert_eq!(
         value["dropped"][0]["what"],
@@ -119,7 +119,7 @@ fn output_goes_to_a_file_and_the_input_is_kept() {
 
 #[test]
 fn a_triplet_grid_in_a_compound_meter_is_refused() {
-    let six = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=C meter=6/8\nVn: C5/4. D5\n";
+    let six = "breve 0.4\n\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=C meter=6/8\nVn: C5/4. D5\n";
     let out = breve(&["quantize", "-", "1/12"], six);
     assert_eq!(out.status.code(), Some(1));
     assert!(stderr(&out).contains("6/8"), "{}", stderr(&out));

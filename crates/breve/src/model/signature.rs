@@ -165,11 +165,32 @@ pub enum Clef {
     Bass,
     Alto,
     Tenor,
+    /// Five-line percussion: the drum set (section 7).
+    Perc,
+    /// One-line percussion.
+    Perc1,
 }
 
 impl Clef {
-    pub const ALL: [Clef; 4] = [Clef::Treble, Clef::Bass, Clef::Alto, Clef::Tenor];
-    pub const NAMES: &'static [&'static str] = &["treble", "bass", "alto", "tenor"];
+    pub const ALL: [Clef; 6] = [
+        Clef::Treble,
+        Clef::Bass,
+        Clef::Alto,
+        Clef::Tenor,
+        Clef::Perc,
+        Clef::Perc1,
+    ];
+    pub const NAMES: &'static [&'static str] =
+        &["treble", "bass", "alto", "tenor", "perc", "perc1"];
+
+    pub fn is_percussion(self) -> bool {
+        matches!(self, Clef::Perc | Clef::Perc1)
+    }
+
+    /// Staff lines drawn.
+    pub fn lines(self) -> u8 {
+        if self == Clef::Perc1 { 1 } else { 5 }
+    }
 
     pub fn name(self) -> &'static str {
         match self {
@@ -177,6 +198,8 @@ impl Clef {
             Clef::Bass => "bass",
             Clef::Alto => "alto",
             Clef::Tenor => "tenor",
+            Clef::Perc => "perc",
+            Clef::Perc1 => "perc1",
         }
     }
 }

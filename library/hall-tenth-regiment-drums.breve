@@ -1,0 +1,405 @@
+breve 0.4
+title "The Tenth Regiment March: drums"
+composer "R. B. Hall"
+
+instrument Drums name="Drums" clef=perc
+
+bar 1 key=C meter=6/8
+Drums v1: C5/4.!trem32 C5!trem32
+Drums v2: <ff> F4/4. F4
+
+bar 2
+Drums v1: C5/4.!trem32 C5!trem32
+Drums v2: F4/4. F4
+
+bar 3
+Drums v1: C5/8 r r C5/4.!trem32~
+Drums v2: F4/8 s/4 F4/4.
+
+bar 4
+Drums v1: C5/8 r r r/4 r/8
+Drums v2: F4/8 s/4 s/4.
+
+bar 5 rehearsal=A repeat=start
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: <p> F4/4 r/8 F4/4 r/8
+
+bar 6
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: <p> F4/4 r/8 F4/4 r/8
+
+bar 7
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: <p> F4/4 r/8 F4/4 r/8
+
+bar 8
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: <p> F4/4 r/8 F4/4 r/8
+
+bar 9
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: <p> F4/4 r/8 F4/4 r/8
+
+bar 10
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: <p> F4/4 r/8 F4/4 r/8
+
+bar 11
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: <p> F4/4 r/8 F4/4 r/8
+
+bar 12
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: <p> F4/4 r/8 F4/4 r/8
+
+bar 13
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: <p> F4/4 r/8 F4/4 r/8
+
+bar 14
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: <p> F4/4 r/8 F4/4 r/8
+
+bar 15
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: <p> F4/4 r/8 F4/4 r/8
+
+bar 16
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: <p> F4/4 r/8 F4/4 r/8
+
+bar 17
+Drums v1: C5/4 C5/8 C5/4.!trem32~
+Drums v2: <f> F4/4 r/8 r/4 F4/8
+
+bar 18
+Drums v1: C5/4 C5/8 C5/4.!trem32~
+Drums v2: F4/4 r/8 r/4 F4/8
+
+bar 19
+Drums v1: C5/8 r r C5/4.!acc!trem32~
+Drums v2: F4/8 s/4 F4/4.
+
+bar 20 repeat=end passes=1
+Drums v1: C5/4 r/8 r/4 r/8
+Drums v2: F4/4 s/8 s/4.
+
+bar 21 passes=2
+Drums v1: C5/4 r/8 r/4 r/8
+Drums v2: F4/4 s/8 s/4.
+
+bar 22 rehearsal=B repeat=start
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: <ff> F4/4 r/8 F4/4 r/8
+
+bar 23
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: <ff> F4/4 r/8 F4/4 r/8
+
+bar 24
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: <ff> F4/4 r/8 F4/4 r/8
+
+bar 25
+Drums v1: r/8 C5 C5 C5/4.!trem8
+Drums v2: F4/4 r/8 r/4 r/8
+
+bar 26
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 27
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 28
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 29
+Drums v1: r/8 C5 C5 C5/4.!trem8
+Drums v2: F4/4 r/8 r/4 r/8
+
+bar 30
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 31
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 32
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 33
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 34
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 35
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 36
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 37
+Drums v1: r/8 C5 C5 C5/4.!trem8
+Drums v2: F4/4 r/8 r/4 r/8
+
+bar 38 rehearsal=C
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 39
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 40
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 41
+Drums v1: r/8 C5 C5 C5/4.!trem8
+Drums v2: F4/4 r/8 r/4 r/8
+
+bar 42
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 43
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 44
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 45
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 46
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 47
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 48
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 49
+Drums v1: r/8 C5 C5 C5/4.!trem8
+Drums v2: F4/4 r/8 r/4 r/8
+
+bar 50
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 51
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 52
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 53 repeat=end passes=1
+Drums v1: C5/4 r/8 r/4 r/8
+Drums v2: F4/4 s/8 s/4.
+
+bar 54 passes=2
+Drums v1: C5/4 r/8 r/4 r/8
+Drums v2: F4/4 s/8 s/4.
+
+bar 55 rehearsal=TRIO repeat=start
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 56
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 57
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 58
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 59
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 60
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 61
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 62
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 63
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 64
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 65
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 66
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 67
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 68
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 69
+Drums v1: C5/4 C5/8 C5/4 C5/8
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 70 repeat=end passes=1
+Drums v1: C5/4 r/8 r/4 r/8
+Drums v2: F4/4 s/8 s/4.
+
+bar 71 passes=2
+Drums v1: C5/4 r/8 r/4 r/8
+Drums v2: F4/4 s/8 s/4.
+
+bar 72 rehearsal=D repeat=start
+Drums: R
+
+bar 73
+Drums: R
+
+bar 74
+Drums: R
+
+bar 75
+Drums: R
+
+bar 76
+Drums: R
+
+bar 77
+Drums: R
+
+bar 78
+Drums: R
+
+bar 79
+Drums: R
+
+bar 80
+Drums: R
+
+bar 81
+Drums: R
+
+bar 82
+Drums: R
+
+bar 83
+Drums: R
+
+bar 84
+Drums: R
+
+bar 85
+Drums: R
+
+bar 86
+Drums: R
+
+bar 87 barline=double
+Drums: R
+
+bar 88 rehearsal=E
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: <fff> F4/4 r/8 F4/4 r/8
+
+bar 89
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: <fff> F4/4 r/8 F4/4 r/8
+
+bar 90
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: <fff> F4/4 r/8 F4/4 r/8
+
+bar 91
+Drums v1: r/8 C5 C5 C5/4.!trem8
+Drums v2: F4/4 r/8 r/4 r/8
+
+bar 92
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 93
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 94
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 95
+Drums v1: r/8 C5 C5 C5/4.!trem8
+Drums v2: F4/4 r/8 r/4 r/8
+
+bar 96
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 97
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 98
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 99
+Drums v1: r/8 C5 C5 C5/4.!trem8
+Drums v2: F4/4 r/8 r/4 r/8
+
+bar 100
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 101
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 102
+Drums v1: r/8 C5 C5 r C5 C5
+Drums v2: F4/4 r/8 F4/4 r/8
+
+bar 103 repeat=end passes=1
+Drums v1: C5/4 r/8 r/4 r/8
+Drums v2: F4/4 s/8 s/4.
+
+bar 104 passes=2 barline=final
+Drums v1: C5/4 C5/16 C5 C5/4 r/8
+Drums v2: F4/4 r/8 F4/4 s/8

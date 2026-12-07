@@ -1,0 +1,5 @@
+skipped G^8 clef, read without its octave
+layout \set midiInstrument × 5
+layout \override × 1
+layout \stemUp × 1
+layout percussion place of snare × 1

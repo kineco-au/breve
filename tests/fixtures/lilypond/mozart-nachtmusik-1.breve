@@ -41,7 +41,7 @@
 % skipped: \break
 % skipped: \break
 % skipped: tie to no note of the same pitch
-breve 0.3
+breve 0.4
 
 instrument Violin1 name="Violin 1" clef=treble
 instrument Violin2 name="Violin 2" clef=treble

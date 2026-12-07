@@ -4,8 +4,8 @@ use std::collections::HashMap;
 use std::fmt;
 
 use crate::model::{
-    Anchor, Connector, Duration, EventId, EventKind, FormError, Fraction, Meter, Pitch, Score,
-    StaffId, Tremolo, VoiceItem,
+    Anchor, Connector, Duration, EventId, EventKind, FormError, Fraction, Mark, Marker, Meter,
+    Pitch, Place, Score, SpanKind, SpanLine, StaffId, Tremolo, VoiceItem,
 };
 
 /// A rule broken, and where in the model.
@@ -87,6 +87,13 @@ pub enum ProblemKind {
     CrossesMovement {
         to: usize,
     },
+    /// A pitched note on a percussion staff, or a hit on a pitched one.
+    WrongStaffKind,
+    /// A hit at a place with no sound.
+    NoSound(Place),
+    /// What a percussion staff does not take: `~gliss`, `!tr`, `8va(`, a
+    /// clef change to or from percussion.
+    NotOnPercussion(&'static str),
 }
 
 impl Problem {
@@ -117,6 +124,7 @@ pub fn validate(score: &Score) -> Vec<Problem> {
     spans(score, &mut problems);
     positions(score, &mut problems);
     form(score, &mut problems);
+    percussion(score, &mut problems);
     problems.sort_by_key(|p| p.bar(score));
     problems
 }
@@ -267,11 +275,107 @@ fn lengths(score: &Score, out: &mut Vec<Problem>) {
     }
 }
 
-fn pitches(kind: &EventKind) -> Option<&[Pitch]> {
+/// What a tie matches its notes by: each pitch as spelled, or each place.
+fn pitches(kind: &EventKind) -> Option<Vec<String>> {
     match kind {
-        EventKind::Note { pitch, .. } => Some(std::slice::from_ref(pitch)),
-        EventKind::Chord { pitches, .. } => Some(pitches),
+        EventKind::Note { pitch, .. } => Some(vec![pitch.to_string()]),
+        EventKind::Chord { pitches, .. } => Some(pitches.iter().map(Pitch::to_string).collect()),
+        EventKind::Hit { hits, .. } => Some(hits.iter().map(|h| h.place.to_string()).collect()),
         _ => None,
+    }
+}
+
+/// Percussion staves (section 7): hits only, each with a sound, and none of
+/// what a pitched staff alone takes.
+fn percussion(score: &Score, out: &mut Vec<Problem>) {
+    for (i, event) in score.events().iter().enumerate() {
+        let id = EventId(i as u32);
+        let mut problem = |kind| {
+            out.push(Problem {
+                site: Site::Event(id),
+                kind,
+            })
+        };
+        let clef = score.percussion_clef(event.at.staff);
+        match (&event.kind, clef) {
+            (EventKind::Hit { .. }, None)
+            | (EventKind::Note { .. } | EventKind::Chord { .. }, Some(_)) => {
+                problem(ProblemKind::WrongStaffKind);
+                continue;
+            }
+            (EventKind::Hit { hits, .. }, Some(_)) => {
+                if let Some(h) = hits
+                    .iter()
+                    .find(|h| score.sound(event.at.staff, h.place).is_none())
+                {
+                    problem(ProblemKind::NoSound(h.place));
+                }
+            }
+            _ => {}
+        }
+        if clef.is_none() {
+            continue;
+        }
+        if let Some(c @ (Connector::Gliss | Connector::Port)) = event.connector {
+            problem(ProblemKind::NotOnPercussion(c.token()));
+        }
+        for mark in &event.marks {
+            if matches!(mark, Mark::Tr | Mark::Turn | Mark::Mord | Mark::Arp) {
+                problem(ProblemKind::NotOnPercussion(match mark {
+                    Mark::Tr => "!tr",
+                    Mark::Turn => "!turn",
+                    Mark::Mord => "!mord",
+                    _ => "!arp",
+                }));
+            }
+        }
+    }
+    for (index, span) in score.spans().iter().enumerate() {
+        let name = match span.kind {
+            SpanKind::Ottava8va => "8va(",
+            SpanKind::Ottava8vb => "8vb(",
+            _ => continue,
+        };
+        let staff = match span.start {
+            Anchor::Event(id) => score.event(id).at.staff,
+            Anchor::Before(SpanLine::Notes { staff, .. }) => staff,
+            _ => continue,
+        };
+        if score.percussion_clef(staff).is_some() {
+            out.push(Problem {
+                site: Site::Span { index, end: false },
+                kind: ProblemKind::NotOnPercussion(name),
+            });
+        }
+    }
+    for (s, staff) in score.staves().iter().enumerate() {
+        let id = StaffId::from_index(s);
+        let percussion = score.percussion_clef(id).is_some();
+        let sounds = score.instruments()[staff.instrument].sounds.is_some();
+        if percussion && sounds {
+            out.push(Problem {
+                site: Site::Bar(0),
+                kind: ProblemKind::NotOnPercussion("sounds="),
+            });
+        }
+        for (b, bar) in score.bars().iter().enumerate() {
+            let Some(voice) = bar.voice(id, 1) else {
+                continue;
+            };
+            let changes = voice.items.iter().any(|i| {
+                matches!(i, VoiceItem::Marker(Marker::Clef(c)) if c.is_percussion() != percussion)
+            });
+            if changes {
+                out.push(Problem {
+                    site: Site::Voice {
+                        bar: b,
+                        staff: id,
+                        voice: 1,
+                    },
+                    kind: ProblemKind::NotOnPercussion("a clef change to or from percussion"),
+                });
+            }
+        }
     }
 }
 
@@ -500,6 +604,13 @@ impl fmt::Display for ProblemKind {
             }
             ProblemKind::CrossesMovement { .. } => {
                 f.write_str("ties, connectors and spans end in the movement they start in")
+            }
+            ProblemKind::WrongStaffKind => f.write_str(
+                "a percussion staff holds places such as G5x, and a pitched staff pitches",
+            ),
+            ProblemKind::NoSound(p) => write!(f, "{p} has no sound on this staff"),
+            ProblemKind::NotOnPercussion(what) => {
+                write!(f, "a percussion staff does not take {what}")
             }
             ProblemKind::BarRestNotAlone => f.write_str("R shares its line with another event"),
             ProblemKind::TieMismatch => f.write_str("a tie joins notes of different pitch"),

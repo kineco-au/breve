@@ -1,0 +1,16 @@
+breve 0.4
+
+instrument Dr name="Drum Set" clef=perc
+instrument Tri name="Triangle" clef=perc1
+perc Dr B5x=splash
+perc Tri B4=open-triangle
+
+bar 1 key=C meter=4/4
+Dr v1: G5x/8 G5x [C5 G5x] G5x G5x G5x [C5!ghost G5x] G5x!open
+Dr v2: F4/4 r F4 F4
+Tri: B4/2 B4
+
+bar 2
+Dr v1: A5x/4 E5/8 E5 D5 D5 [C5 B5x]/4
+Dr v2: F4/4 r F4 r
+Tri: B4/1

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title/>
+      </titleStmt>
+      <pubStmt/>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv xml:id="mdiv">
+        <score xml:id="score">
+          <scoreDef xml:id="scoredef" keysig="0" meter.count="4" meter.unit="4">
+            <pgHead func="first"/>
+            <pgHead func="all">
+              <rend halign="right" valign="top">
+                <num label="page">#</num>
+              </rend>
+            </pgHead>
+            <staffGrp xml:id="staffgrp">
+              <staffDef xml:id="staffdef-1" n="1" lines="5" clef.shape="perc" clef.line="3" keysig="0">
+                <label xml:id="label-1">Drum Set</label>
+              </staffDef>
+              <staffDef xml:id="staffdef-2" n="2" lines="1" clef.shape="perc" clef.line="1" keysig="0">
+                <label xml:id="label-2">Triangle</label>
+              </staffDef>
+            </staffGrp>
+          </scoreDef>
+          <section xml:id="section">
+            <measure n="1" xml:id="m0">
+              <staff xml:id="m0-s1" n="1">
+                <layer xml:id="m0-s1-l1" n="1">
+                  <beam xml:id="b0">
+                    <note xml:id="e0" loc="9" head.shape="x" dur="8"/>
+                    <note xml:id="e1" loc="9" head.shape="x" dur="8"/>
+                    <chord xml:id="e2" dur="8">
+                      <note xml:id="e2-0" loc="5"/>
+                      <note xml:id="e2-1" loc="9" head.shape="x"/>
+                    </chord>
+                    <note xml:id="e3" loc="9" head.shape="x" dur="8"/>
+                  </beam>
+                  <beam xml:id="b4">
+                    <note xml:id="e4" loc="9" head.shape="x" dur="8"/>
+                    <note xml:id="e5" loc="9" head.shape="x" dur="8"/>
+                    <chord xml:id="e6" dur="8">
+                      <note xml:id="e6-0" loc="5" head.mod="paren"/>
+                      <note xml:id="e6-1" loc="9" head.shape="x"/>
+                    </chord>
+                    <note xml:id="e7" loc="9" head.shape="x" artic="open" dur="8"/>
+                  </beam>
+                </layer>
+                <layer xml:id="m0-s1-l2" n="2">
+                  <note xml:id="e8" loc="1" dur="4"/>
+                  <rest xml:id="e9" dur="4"/>
+                  <note xml:id="e10" loc="1" dur="4"/>
+                  <note xml:id="e11" loc="1" dur="4"/>
+                </layer>
+              </staff>
+              <staff xml:id="m0-s2" n="2">
+                <layer xml:id="m0-s2-l1" n="1">
+                  <note xml:id="e12" loc="0" dur="2"/>
+                  <note xml:id="e13" loc="0" dur="2"/>
+                </layer>
+              </staff>
+            </measure>
+            <measure n="2" xml:id="m1">
+              <staff xml:id="m1-s1" n="1">
+                <layer xml:id="m1-s1-l1" n="1">
+                  <note xml:id="e14" loc="10" head.shape="x" dur="4"/>
+                  <beam xml:id="b15">
+                    <note xml:id="e15" loc="7" dur="8"/>
+                    <note xml:id="e16" loc="7" dur="8"/>
+                  </beam>
+                  <beam xml:id="b17">
+                    <note xml:id="e17" loc="6" dur="8"/>
+                    <note xml:id="e18" loc="6" dur="8"/>
+                  </beam>
+                  <chord xml:id="e19" dur="4">
+                    <note xml:id="e19-0" loc="5"/>
+                    <note xml:id="e19-1" loc="11" head.shape="x"/>
+                  </chord>
+                </layer>
+                <layer xml:id="m1-s1-l2" n="2">
+                  <note xml:id="e20" loc="1" dur="4"/>
+                  <rest xml:id="e21" dur="4"/>
+                  <note xml:id="e22" loc="1" dur="4"/>
+                  <rest xml:id="e23" dur="4"/>
+                </layer>
+              </staff>
+              <staff xml:id="m1-s2" n="2">
+                <layer xml:id="m1-s2-l1" n="1">
+                  <note xml:id="e24" loc="0" dur="1"/>
+                </layer>
+              </staff>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

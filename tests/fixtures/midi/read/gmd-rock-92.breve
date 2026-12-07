@@ -1,0 +1,14 @@
+% skipped: meta event, bar 1
+breve 0.4
+title "Midi Drums"
+
+instrument DrumSet name="Drum Set" clef=perc
+
+bar 1 key=C meter=4/4
+tempo: @1 tempo=92
+DrumSet v1: 3{<mp> F5x/8 F5x F5x} 3{[C5 F5x] F5x F5x} F5x/16 F5x r F5x 3{[C5 F5x]/4 F5x/8}
+DrumSet v2: 3{<mp> F4/4 F4/8} 3{r/4 F4/8} F4/8. F4/16 3{r/4 F4/8}
+
+bar 2
+DrumSet v1: 3{F5x/8 F5x F5x} 3{[C5 F5x] F5x F5x} 3{F5x F5x F5x} 3{[C5 F5x] F5x F5x}
+DrumSet v2: 3{<f> F4/4 F4/8} 3{r/4 F4/8} 3{F4/4 F4/8} 3{r/4 F4/8}

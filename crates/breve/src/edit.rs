@@ -841,7 +841,13 @@ impl<'a> Rebuild<'a> {
                     (staff.part.as_deref(), staff.clef)
                 })
                 .collect();
-            self.b.instrument(&i.short, i.name.as_deref(), &staves).ok();
+            if let Ok(ids) = self.b.instrument(&i.short, i.name.as_deref(), &staves) {
+                for (id, s) in ids.into_iter().zip(&i.staves) {
+                    for (place, sound) in &score.staves()[s.index()].added {
+                        self.b.add_sound(id, *place, *sound).ok();
+                    }
+                }
+            }
             if let Some(by) = i.sounds {
                 self.b.sounds(&i.short, by).ok();
             }

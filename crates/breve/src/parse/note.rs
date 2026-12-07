@@ -2,11 +2,11 @@
 
 use super::cursor::{Cursor, is_word};
 use super::line::string;
-use super::syntax::{DurSyntax, EventSyntax, EventSyntaxKind, Item, ItemKind};
-use super::words::{CONNECTORS, MARKERS, NOTE_WORDS};
+use super::syntax::{DurSyntax, EventSyntax, EventSyntaxKind, Item, ItemKind, NoteKey};
+use super::words::{CONNECTORS, MARK_WORDS, MARKERS, NOTE_WORDS};
 use super::{ErrorKind, ParseError};
 use crate::model::{
-    Accidental, Clef, Connector, Duration, Dynamic, Fraction, Mark, Marker, Pitch, Placement,
+    Accidental, Clef, Connector, Duration, Dynamic, Fraction, Head, Mark, Marker, Pitch, Placement,
     SpanKind, Step, Technique, Text, Tremolo, Value,
 };
 
@@ -282,9 +282,27 @@ fn attach(c: &mut Cursor, items: &mut [Item]) -> Result<(), ParseError> {
                 c.expected("a mark name after '!'")
             });
         }
+        if name == "open" || name == "ghost" {
+            return match &mut target.kind {
+                EventSyntaxKind::Note(key, _) => {
+                    key_mark(key, &name);
+                    Ok(())
+                }
+                EventSyntaxKind::Chord(..) => {
+                    Err(c.error_at(col, ErrorKind::PercussionMarkOnChord(format!("!{name}"))))
+                }
+                _ => Err(c.error_at(
+                    col,
+                    ErrorKind::Expected {
+                        expected: "a note before the mark",
+                        found: format!("!{name}"),
+                    },
+                )),
+            };
+        }
         let mark = name
             .parse::<Mark>()
-            .map_err(|_| c.error_at(col, ErrorKind::unknown("mark", &name, Mark::NAMES)))?;
+            .map_err(|_| c.error_at(col, ErrorKind::unknown("mark", &name, MARK_WORDS)))?;
         let allowed = !matches!(target.kind, EventSyntaxKind::Spacer(_));
         if !allowed || target.connector.is_some() {
             return Err(c.error_at(
@@ -437,17 +455,56 @@ fn opt_duration(c: &mut Cursor) -> Result<Option<Duration>, ParseError> {
         .ok_or_else(|| bad(c))
 }
 
+/// A pitch, or a percussion place with its notehead: `C#5`, `G5x`.
+fn key(c: &mut Cursor) -> Result<NoteKey, ParseError> {
+    let col = c.col();
+    let pitch = pitch(c)?;
+    let head = match c.peek() {
+        Some(h @ ('x' | 'd' | 't')) if !c.peek_at(1).is_some_and(|n| n.is_ascii_alphanumeric()) => {
+            c.bump();
+            h.to_string().parse::<Head>().ok()
+        }
+        _ => None,
+    };
+    Ok(NoteKey {
+        pitch,
+        head,
+        open: false,
+        ghost: false,
+        col,
+    })
+}
+
+fn key_mark(key: &mut NoteKey, name: &str) {
+    if name == "open" {
+        key.open = true;
+    } else {
+        key.ghost = true;
+    }
+}
+
 fn note(c: &mut Cursor) -> Result<EventSyntax, ParseError> {
     let col = c.col();
-    let p = pitch(c)?;
-    Ok(event(col, EventSyntaxKind::Note(p, opt_length(c)?)))
+    let k = key(c)?;
+    Ok(event(col, EventSyntaxKind::Note(k, opt_length(c)?)))
+}
+
+/// A chord member, with `!open` or `!ghost` after it.
+fn chord_key(c: &mut Cursor) -> Result<NoteKey, ParseError> {
+    let mut k = key(c)?;
+    while c.starts_with("!open") || c.starts_with("!ghost") {
+        c.bump();
+        let name = c.take_while(|ch| ch.is_ascii_alphanumeric());
+        key_mark(&mut k, &name);
+    }
+    Ok(k)
 }
 
 fn chord(c: &mut Cursor) -> Result<EventSyntax, ParseError> {
     let col = c.col();
     c.bump();
     c.skip_ws();
-    let mut pitches = vec![pitch(c)?];
+    let mut keys = vec![chord_key(c)?];
     loop {
         let spaced = c.skip_ws();
         if c.eat(']') {
@@ -456,9 +513,9 @@ fn chord(c: &mut Cursor) -> Result<EventSyntax, ParseError> {
         if !spaced {
             return Err(c.expected("a space or ']'"));
         }
-        pitches.push(pitch(c)?);
+        keys.push(chord_key(c)?);
     }
-    Ok(event(col, EventSyntaxKind::Chord(pitches, opt_length(c)?)))
+    Ok(event(col, EventSyntaxKind::Chord(keys, opt_length(c)?)))
 }
 
 fn grace(c: &mut Cursor) -> Result<ItemKind, ParseError> {
@@ -505,6 +562,18 @@ fn marker(c: &mut Cursor) -> Result<ItemKind, ParseError> {
         _ => {
             if let Some(label) = word.strip_prefix("staff=") {
                 return Ok(ItemKind::StaffChange(label.to_owned()));
+            }
+            if word.starts_with(|ch: char| ch.is_ascii_alphabetic())
+                && word.as_bytes().get(1).is_some_and(u8::is_ascii_digit)
+                && word.contains('=')
+            {
+                let mut inner = Cursor::new(&word, c.line());
+                inner.offset(col);
+                let (place, sound) = super::line::place_sound(&mut inner)?;
+                if !inner.at_end() {
+                    return Err(c.error_at(col, ErrorKind::unknown("change", &word, MARKERS)));
+                }
+                return Ok(ItemKind::Sound(place, sound));
             }
             let clef = word.strip_prefix("clef=").unwrap_or(&word);
             Marker::Clef(
@@ -634,7 +703,7 @@ mod tests {
         ));
         match &event_of(&items[2]).kind {
             EventSyntaxKind::Note(p, Some(DurSyntax::Written(d))) => {
-                assert_eq!(p.to_string(), "A5");
+                assert_eq!(p.pitch.to_string(), "A5");
                 assert_eq!(d.to_string(), "/8.");
             }
             _ => panic!(),
@@ -859,7 +928,7 @@ mod tests {
     #[test]
     fn pitches_read_in_either_case() {
         let pitch_of = |s: &str| match &event_of(&parse(s)[0]).kind {
-            EventSyntaxKind::Note(p, _) => p.to_string(),
+            EventSyntaxKind::Note(p, _) => p.pitch.to_string(),
             other => panic!("{other:?}"),
         };
         assert_eq!(pitch_of("c#5/4"), "C#5");

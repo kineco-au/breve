@@ -46,6 +46,9 @@ lossless is story 095's.
       read fixtures, round-trip tests and sweep are unchanged by the move.
       Done by story 115 (`crate::timeline`).
 - [ ] `import::read` and `breve convert` take `.mei`.
+- [ ] Percussion, once story 119 is done: `clef.shape="perc"` staves, `@loc`
+      and `@head.shape` as places, each sound from the staff's `instrDef`,
+      placed as story 120 places a converted sound.
 - [ ] Dropped elements are reported in story 024's shape: music by bar and
       staff, layout counted.
 

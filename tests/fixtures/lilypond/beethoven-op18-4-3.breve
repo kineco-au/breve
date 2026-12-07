@@ -17,7 +17,7 @@
 % skipped: \set midiInstrument
 % skipped: \break
 % skipped: tie or glissando to no matching note, bar 25
-breve 0.3
+breve 0.4
 title "Quartet No. 4 in C Minor - Opus 18 No. 4"
 composer "Ludwig van Beethoven"
 

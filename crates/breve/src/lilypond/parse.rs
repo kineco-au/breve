@@ -9,7 +9,7 @@ use crate::model::{Fraction, Placement};
 use super::ast::{
     ChordNote, Cmd, Dur, Event, EventKind, Function, Hairpin, LyPitch, Music, Post, Syllable, Value,
 };
-use super::pitch::{language_of_include, note_name};
+use super::pitch::{drum_name, language_of_include, note_name};
 use super::scan::{At, Scanner};
 
 /// Where a file could not be read, and why.
@@ -286,6 +286,8 @@ pub(crate) struct Parser<'a> {
     last_chord: Option<Vec<ChordNote>>,
     /// Inside `\lyricmode`, `\lyricsto` or `\addlyrics`.
     lyric: bool,
+    /// Inside `\drummode`: notes are drum names.
+    drums: bool,
     pub(crate) out: Parsed,
 }
 
@@ -303,6 +305,7 @@ impl<'a> Parser<'a> {
             last_dur: Dur::QUARTER,
             last_chord: None,
             lyric: false,
+            drums: false,
             out: Parsed::default(),
         }
     }
@@ -733,7 +736,11 @@ impl<'a> Parser<'a> {
                         self.s.skip_block();
                         Ok(Value::Other)
                     }
-                    "chordmode" | "chords" | "figuremode" | "figures" | "drummode" | "drums" => {
+                    "drummode" | "drums" => {
+                        self.s = save;
+                        Ok(Value::Music(Box::new(self.music()?)))
+                    }
+                    "chordmode" | "chords" | "figuremode" | "figures" => {
                         self.s.blank();
                         self.s.skip_block();
                         self.skip(format!("\\{name}"), false);
@@ -1071,6 +1078,10 @@ impl<'a> Parser<'a> {
                     return Ok(self.skipped("q with no chord before it", false, at));
                 }
             },
+            _ if self.drums => match drum_name(&word) {
+                Some(sound) => EventKind::Drums(vec![sound]),
+                None => return Ok(self.skipped(format!("drum \"{word}\""), false, at)),
+            },
             _ => match self.pitch_after(&word) {
                 Some((pitch, forced, check)) => EventKind::Note {
                     pitch,
@@ -1147,6 +1158,7 @@ impl<'a> Parser<'a> {
     fn chord(&mut self, at: At) -> R<Music> {
         self.s.bump();
         let mut notes = Vec::new();
+        let mut drums = Vec::new();
         loop {
             self.s.blank();
             match self.s.peek() {
@@ -1158,6 +1170,17 @@ impl<'a> Parser<'a> {
                 Some(c) if c.is_alphabetic() => {
                     let note_at = self.s.at();
                     let word = self.s.name();
+                    if self.drums {
+                        match drum_name(&word) {
+                            Some(sound) => {
+                                let mut posts = Vec::new();
+                                self.posts(&mut posts)?;
+                                drums.push(sound);
+                            }
+                            None => self.skip(format!("drum \"{word}\""), false),
+                        }
+                        continue;
+                    }
                     match self.pitch_after(&word) {
                         Some((p, forced, check)) => {
                             let mut posts = Vec::new();
@@ -1186,6 +1209,9 @@ impl<'a> Parser<'a> {
                     self.s.bump();
                 }
             }
+        }
+        if !drums.is_empty() {
+            return self.event(EventKind::Drums(drums), at);
         }
         if notes.is_empty() {
             return Ok(self.skipped("empty chord", false, at));
@@ -1750,8 +1776,25 @@ impl<'a> Parser<'a> {
                 self.music()?;
                 Ok(None)
             }
-            "chordmode" | "chords" | "figuremode" | "figures" | "drummode" | "drums"
-            | "markuplist" => {
+            "drummode" | "drums" => {
+                self.s.blank();
+                let drums = std::mem::replace(&mut self.drums, true);
+                let m = self.music();
+                self.drums = drums;
+                let m = m?;
+                Ok(Some(if name == "drums" {
+                    Music::Context {
+                        kind: "DrumStaff".into(),
+                        name: None,
+                        new: true,
+                        with: Vec::new(),
+                        body: Box::new(m),
+                    }
+                } else {
+                    m
+                }))
+            }
+            "chordmode" | "chords" | "figuremode" | "figures" | "markuplist" => {
                 self.s.blank();
                 if !self.s.skip_block() {
                     self.music()?;

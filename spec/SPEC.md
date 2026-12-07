@@ -1,6 +1,6 @@
 # Breve
 
-**Status:** draft 0.3, 2026-12-04. Everything here is changeable. Sections marked _Proposed_ are a first answer to a question that is still open; section 20 lists what is not specified at all. Appendix A is the formal grammar.
+**Status:** draft 0.4, 2026-12-08. Everything here is changeable. Sections marked _Proposed_ are a first answer to a question that is still open; section 20 lists what is not specified at all. Appendix A is the formal grammar.
 
 Breve is a plain-text notation for music, written and read a bar at a time. It is designed for agents and people to read and write fragments of a score: the content of an edit, the result of a query, the preview of a spoken command.
 
@@ -53,7 +53,7 @@ Consequences:
 _Proposed._ The header declares what the bar lines refer to. A fragment read from an existing score omits it.
 
 ```breve
-breve 0.3
+breve 0.4
 title "Sonatina"
 composer "A. Composer"
 
@@ -67,15 +67,16 @@ instrument Vc name="Cello"   clef=bass
 - `name="Violin"` is the full name, printed beside the first system; every instrument of a full score has one. `abbr="Vln."` is printed beside later systems; without it they carry no name. Both are quoted text.
 - A name is an ASCII capital letter followed by letters, digits or `_`: `Vn`, `Vln1`, `Hn_2`. Every keyword is lowercase, so no name can be one.
 - A multi-staff instrument names its staves, `staves=R,L`; they are addressed as `Pf.R` and `Pf.L`. A staff's name has the same form.
-- `clef=` gives each staff's starting clef, one per staff in the order of `staves=`: `clef=treble,bass`. Clefs: `treble`, `bass`, `alto`, `tenor`. A clef changes within a staff's line with `<clef=…>` (section 14), and a fragment, which has no header, states each staff's clef at the start of its first line.
+- `clef=` gives each staff's starting clef, one per staff in the order of `staves=`: `clef=treble,bass`. Clefs: `treble`, `bass`, `alto`, `tenor`, and for unpitched percussion `perc` (five lines) and `perc1` (one line), section 7. A clef changes within a staff's line with `<clef=…>` (section 14), and a fragment, which has no header, states each staff's clef at the start of its first line.
 - `sounds=` makes an instrument transposing: the interval its notes sound at from what the player reads. Breve is written at concert pitch whatever the instrument; a score is drawn at written pitch unless concert pitch is asked for, and the key signature moves with the notes, re-spelled when it would pass seven sharps or flats.
 - An interval is a sign, a quality and a number: `-M2` sounds a major second lower. Qualities are `P` (perfect), `M` (major), `m` (minor), `A` (augmented) and `d` (diminished). Perfect is for unisons, fourths, fifths, octaves and their compounds, major and minor for the rest; numbers run from 1 to 22, above 8 for compound intervals: clarinet in B♭ `-M2`, bass clarinet `-M9`, horn in F `-P5`, alto sax `-M6`, piccolo `+P8`, guitar `-P8`.
 - Attributes are written `key=value` with no spaces around `=`; a list is joined with commas, and quoted text may hold spaces.
 - Instrument order in the header is score order.
+- A `perc` line adds sounds to a percussion staff, after the instruments: `perc Dr B5x=splash` (section 7, Percussion).
 - `group` joins neighbouring instruments with a bracket, and `subgroup` joins instruments inside a group with a sub-bracket. They come after the instruments, list them in score order, and never overlap at one level. A multi-staff instrument's own staves get a brace without being grouped.
 
 ```breve
-breve 0.3
+breve 0.4
 
 instrument Fl name="Flute"      clef=treble
 instrument Ob name="Oboe"       clef=treble
@@ -90,7 +91,7 @@ subgroup Vn1 Vn2
 ```
 
 ```breve
-breve 0.3
+breve 0.4
 
 instrument Fl name="Flute"              clef=treble
 instrument Cl name="Clarinet in B♭"     clef=treble  sounds=-M2
@@ -107,7 +108,7 @@ Hn: F4/2 C4
 An `ext` line carries a setting that is not notation, such as the sound a part plays, so that it travels with the score. It names a namespace and a key, then its values.
 
 ```breve
-breve 0.3
+breve 0.4
 
 instrument Vn name="Violin" clef=treble
 instrument Pf name="Piano"  staves=R,L clef=treble,bass
@@ -115,7 +116,7 @@ instrument Pf name="Piano"  staves=R,L clef=treble,bass
 ext midi program Vn=41 Pf=1
 ```
 
-- `ext` lines come last in the header, after the `group` and `subgroup` lines. A namespace and a key are lowercase words, letters, digits and `-`, starting with a letter; each pair appears once in a score.
+- `ext` lines come last in the header, after the `perc`, `group` and `subgroup` lines. A namespace and a key are lowercase words, letters, digits and `-`, starting with a letter; each pair appears once in a score.
 - Values are words, quoted text or `name=value` pairs, separated by spaces. A word is letters, digits and `_ . + # -`.
 - A namespace is defined outside this document. A reader that knows it checks its lines and reports errors in them as for any other line; a reader that does not keeps them unchanged through a read and a write. An extension never changes what the notation means.
 - A fragment has no header, so no extensions.
@@ -147,7 +148,7 @@ Pf.L:    D3/2 B2
 A score in several movements starts each with a `movement` line, its number and an optional title. Bar numbers start again in each movement.
 
 ```breve
-breve 0.3
+breve 0.4
 title "Sonatina"
 
 instrument Vn name="Violin" clef=treble
@@ -206,7 +207,7 @@ The form of a piece is written on its bar lines, each feature as `name=value`:
 | `rehearsal=` | letters and digits | A boxed rehearsal mark at the bar's start |
 
 ```breve
-breve 0.3
+breve 0.4
 
 instrument Vn name="Violin" clef=treble
 
@@ -324,6 +325,55 @@ Gn4     G natural, forcing the sign to print
 - Accidentals: `#`, `b`, `x`, `bb`, `n`.
 - In D major, F sharp is still written `F#5`. The key signature only decides which signs are printed.
 - Pitches are at concert pitch. A transposing instrument (section 4, `sounds=`) is transposed only where it is drawn.
+
+### Percussion
+
+A staff whose clef is `perc` or `perc1` is a percussion staff. Its notes are not pitches but places on the staff, each a sound: a letter and an octave naming the line or space it is drawn on, as in the treble clef, then the notehead when it is not the normal one.
+
+```
+F4      the bottom space, a normal notehead: bass drum
+G5x     the space above the staff, a cross: closed hi-hat
+F5d     the top line, a diamond: ride bell
+```
+
+- Noteheads: `x` a cross, `d` a diamond, `t` a triangle. A place never takes an accidental: `Gx5` on a percussion staff is an error that names `G5x`.
+- On a `perc` staff, five lines, these places are the drum set. They mean the same sound in every score, and no score changes them:
+
+| Place | Sound | Place | Sound |
+|---|---|---|---|
+| `D4x` | `pedal-hi-hat` | `C5x` | `side-stick` |
+| `F4` | `bass-drum` | `D5` | `high-mid-tom` |
+| `G4` | `low-floor-tom` | `E5` | `high-tom` |
+| `A4` | `high-floor-tom` | `F5x` | `ride` |
+| `B4` | `low-mid-tom` | `F5d` | `ride-bell` |
+| `C5` | `snare` | `G5x` | `closed-hi-hat` |
+| | | `A5x` | `crash` |
+
+- A score adds sounds at other places with a `perc` line in the header, after the instruments: `perc Dr E5t=cowbell B5x=splash`. A `perc1` staff is one line, drawn where `B4` is; nothing on it is fixed, so every sound it uses is added: `perc Tri B4=open-triangle`. A place of the table above cannot be added, a place is added once, and a note at a place with no sound is an error that lists the places that have one.
+- Sounds are those of the General MIDI percussion map: `acoustic-bass-drum`, `bass-drum`, `side-stick`, `snare`, `hand-clap`, `electric-snare`, `low-floor-tom`, `closed-hi-hat`, `high-floor-tom`, `pedal-hi-hat`, `low-tom`, `open-hi-hat`, `low-mid-tom`, `high-mid-tom`, `crash`, `high-tom`, `ride`, `china`, `ride-bell`, `tambourine`, `splash`, `cowbell`, `crash-2`, `vibraslap`, `ride-2`, `high-bongo`, `low-bongo`, `mute-high-conga`, `open-high-conga`, `low-conga`, `high-timbale`, `low-timbale`, `high-agogo`, `low-agogo`, `cabasa`, `maracas`, `short-whistle`, `long-whistle`, `short-guiro`, `long-guiro`, `claves`, `high-wood-block`, `low-wood-block`, `mute-cuica`, `open-cuica`, `mute-triangle`, `open-triangle`.
+- A fragment has no header, so it states the sounds its staff adds at the start of the staff's first line, after its clef: `Dr: <clef=perc> <B5x=splash> A5x/4 …` (section 14).
+- `!open` plays the closed hi-hat open, drawn with a small circle above it; `!ghost` plays a note softly, its notehead drawn in brackets. Each belongs to one note, so in a chord it is written after the note it marks: `[C5!ghost G5x]`.
+- Chords, ties, rests, tremolos (a roll: `C5/2!trem32`), grace notes (a flam: `{C5/8} C5/4`), dynamics and voices are written as on any staff. A drum set usually writes the hands in voice 1, stems up, and the feet in voice 2.
+- A percussion staff has no key signature and no `sounds=`, and its clef does not change. `~gliss`, `~port`, `8va(`, `8vb(`, `!tr`, `!turn`, `!mord` and `!arp` are not written on it.
+
+```breve
+breve 0.4
+
+instrument Dr name="Drum Set" clef=perc
+instrument Tri name="Triangle" clef=perc1
+perc Dr B5x=splash
+perc Tri B4=open-triangle
+
+bar 1 key=C meter=4/4
+Dr v1: G5x/8 G5x [C5 G5x] G5x G5x G5x [C5!ghost G5x] G5x!open
+Dr v2: F4/4 r F4 F4
+Tri: B4/2 B4
+
+bar 2
+Dr v1: A5x/4 E5/8 E5 D5 D5 [C5 B5x]/4
+Dr v2: F4/4 r F4 r
+Tri: B4/1
+```
 
 ---
 
@@ -474,8 +524,10 @@ Text is printed below the staff unless placed: `^"solo"` prints above, `_"sotto 
 | `!arp` | Arpeggiated chord |
 | `!trem8` `!trem16` `!trem32` | Tremolo: repeated in eighths, sixteenths, thirty-seconds |
 | `!trem` | Tremolo, unmeasured: repeated as fast as possible |
+| `!open` | Hi-hat played open, on a percussion staff's `G5x` (section 7) |
+| `!ghost` | Ghost note, played softly and drawn in brackets, on a percussion staff (section 7) |
 
-Marks combine: `C5/4!stacc!acc`.
+Marks combine: `C5/4!stacc!acc`. On a percussion staff, `!open` and `!ghost` mark one note of a chord, written inside the brackets after it: `[C5!ghost G5x]`.
 
 ### Tremolos
 
@@ -554,6 +606,7 @@ Vc: F4/2 G4
 - `<pizz>` and `<arco>` change the playing technique, `<mute=on>` and `<mute=off>` put a mute on or take it off ("con sord.", "senza sord."); each holds until changed, is printed above the next event, and needs an event after it in the line. One that repeats what is in force is dropped.
 - `<breath>` and `<caesura>` mark a breath or a caesura after the event before them, attached to neither event; they need an event before them in the line.
 - `<staff=Pf.L>` draws the voice's following events on another staff of the same instrument, until the next `<staff=…>` or the end of the line: cross-staff notes in a piano part.
+- `<B5x=splash>` states a sound a percussion staff adds (section 7). It is written only in a fragment, at the start of the staff's first voice-1 line, after its clef; a score adds sounds in its header.
 - An unknown name is an error that lists the valid ones.
 
 ```breve
@@ -671,6 +724,10 @@ A bar is rejected, with the bar, line, column and token named, when:
 - a clef change `<clef=…>` is in a voice other than voice 1
 - `<pizz>`, `<arco>` or `<mute=…>` has no event after it in its line, or `<breath>` or `<caesura>` none before it
 - `<staff=…>` names a staff of another instrument
+- on a percussion staff: a note takes an accidental, sits at a place with no sound, or carries `~gliss`, `~port`, `!tr`, `!turn`, `!mord` or `!arp`; `8va(` or `8vb(` covers it; its instrument has `sounds=`; or its clef changes. Elsewhere: a note has a notehead suffix, or a clef changes to `perc` or `perc1`
+- `!open` is on a note other than the closed hi-hat, or `!open` or `!ghost` is on a chord's brackets or off a percussion staff
+- a `perc` line names a staff that is not a percussion staff, adds a sound at a place of the `perc` table, adds a place twice, or names an unknown sound (the error lists them); a staff has two `perc` lines
+- `<place=sound>` is anywhere but at the start of a fragment's staff's first voice-1 line, or in a full score
 - a tremolo mark is on a rest, a grace note, or an event that already has one; a tremolo group does not hold exactly two notes or chords of one written length; or a measured tremolo's value does not fit its note's written length a whole number of times, at least twice (section 14, Tremolos)
 - in a full score, a repeat, ending or jump breaks a rule of section 5: a repeat inside a repeat, a start never ended, endings that do not cover passes 1 to N, `repeats=` with endings or with `repeat=end`, `barline=` on a bar ending a repeat, `then=` or `retake=` without `goto=`, a second segno or coda, or a jump whose label or exit is missing
 
@@ -750,7 +807,7 @@ The Breve carried is a document like any other: a full score, or a fragment that
 ## 19. Complete example
 
 ```breve
-breve 0.3
+breve 0.4
 title "Example"
 
 instrument Vn name="Violin"  clef=treble
@@ -799,7 +856,6 @@ What a program keeps beside Breve, and the requests it takes (section 1), are sp
 ### Needed for real scores
 
 - Lyrics, with verses and syllables that span several notes.
-- Unpitched percussion and drum kit mapping.
 - Playing techniques that change the sound: harmonics, bowing.
 - Trills and turns with an accidental.
 - Overriding a span's printed text ("rall." for `rit(`).
@@ -809,6 +865,7 @@ What a program keeps beside Breve, and the requests it takes (section 1), are sp
 ### Can wait
 
 - Beaming overrides, cue notes, fingering, microtones.
+- Percussion staves of two or three lines, sticking (R and L), choked cymbals, slash and rhythm notation.
 - Multi-bar rests, which are derived when parts are printed and not stored.
 
 ---
@@ -822,7 +879,7 @@ Every read prints Breve in one form only, so that output is deterministic and a 
 - UTF-8, LF line endings, a final newline, no trailing spaces, no tabs.
 - One space between tokens on every line. Never column alignment.
 - Comments are not printed.
-- A full score starts with its header: `breve`, `title` and `composer` (each only if present), a blank line, then the `instrument` lines in score order (`name=`, `abbr=`, `staves=`, `clef=` and `sounds=`, in that order), then `group` lines and then `subgroup` lines, each in score order, then `ext` lines in the order written. A fragment has no header.
+- A full score starts with its header: `breve`, `title` and `composer` (each only if present), a blank line, then the `instrument` lines in score order (`name=`, `abbr=`, `staves=`, `clef=` and `sounds=`, in that order), then `perc` lines, one per percussion staff in score order with its places lowest first, then `group` lines and then `subgroup` lines, each in score order, then `ext` lines in the order written. A fragment has no header.
 - One blank line before each bar line, except at the very start of a fragment, and before and after each `movement` line. A movement's first bar states its key and meter.
 - A range of bars printed from a score is a fragment: no header, `key=` and `meter=` on its first bar, `...` before each span cut at its start and `~` before each note tied into it. A span cut at its end is printed open, with no close.
 
@@ -871,13 +928,14 @@ Every read prints Breve in one form only, so that output is deterministic and a 
 ### Pitches
 
 - Accidentals as written; `n` only where a natural is forced.
+- A percussion place with a capital letter and a lowercase notehead: `G5x`. A fragment's `<place=sound>` markers follow the staff's clef, places lowest first.
 
 ### Example
 
 Section 19's example in canonical form:
 
 ```
-breve 0.3
+breve 0.4
 title "Example"
 
 instrument Vn name="Violin" clef=treble
@@ -942,7 +1000,8 @@ String        ::= '"' ([^"#x5C#xA#xD] | '\"' | '\\')* '"'    /* #x5C is the back
 ### Header (section 4)
 
 ```ebnf
-HeaderLine    ::= S? (VersionLine | TitleLine | ComposerLine | InstrumentLine | GroupLine | ExtLine)
+HeaderLine    ::= S? (VersionLine | TitleLine | ComposerLine | InstrumentLine | PercLine | GroupLine | ExtLine)
+PercLine      ::= 'perc' S Name ('.' Name)? (S Place '=' Sound)+
 ExtLine       ::= 'ext' S ExtName S ExtName (S ExtValue)*
 ExtName       ::= [a-z] [a-z0-9-]*
 ExtValue      ::= ExtWord ('=' (ExtWord | String))? | String
@@ -954,7 +1013,9 @@ ComposerLine  ::= 'composer' S String
 InstrumentLine ::= 'instrument' S Name (S InstrumentAttr)*   /* name= once, required in a full score */
 InstrumentAttr ::= 'name=' String | 'abbr=' String | 'clef=' Clef (',' Clef)* | 'staves=' Name (',' Name)* | 'sounds=' Interval
 Interval      ::= ('+' | '-') ('P' | 'M' | 'm' | 'A' | 'd') Digits   /* 1 to 22; P only for 1, 4, 5 and compounds */
-Clef          ::= 'treble' | 'bass' | 'alto' | 'tenor'
+Clef          ::= 'treble' | 'bass' | 'alto' | 'tenor' | 'perc1' | 'perc'
+Place         ::= [A-Ga-g] [0-9] ('x' | 'd' | 't')?    /* section 7, Percussion */
+Sound         ::= [a-z] [a-z0-9-]*                 /* one of section 7's sounds */
 ```
 
 ### Bars (section 5)
@@ -985,8 +1046,11 @@ Item          ::= Event | Text | SpanOpen | SpanClose | SlurOpen | SlurClose | M
 
 Event         ::= Sounding | Rest | Spacer | BarRest | Tuplet | TremoloGroup | GraceGroup
 Sounding      ::= (Note | Chord) (S? Mark)* (S? Connector)?
-Note          ::= Pitch (Duration | Shorthand)?
-Chord         ::= '[' S? Pitch (S Pitch)* S? ']' (Duration | Shorthand)?
+Note          ::= Key (Duration | Shorthand)?
+Chord         ::= '[' S? ChordNote (S ChordNote)* S? ']' (Duration | Shorthand)?
+ChordNote     ::= Key (S? NoteMark)*
+Key           ::= Pitch | Place             /* a Place on a percussion staff, a Pitch elsewhere */
+NoteMark      ::= '!open' | '!ghost'
 Rest          ::= 'r' (Duration | Shorthand)? (S? Mark)*
 Spacer        ::= 's' Duration?
 BarRest       ::= 'R' (S? Mark)*
@@ -1002,7 +1066,7 @@ GraceGroup    ::= '{' S? ('/' S?)? (Note | Chord) (S (Note | Chord))* S? '}'
 
 Mark          ::= '!' MarkName
 MarkName      ::= 'stacc' | 'stacciss' | 'ten' | 'acc' | 'marc' | 'ferm' | 'tr' | 'turn' | 'mord' | 'arp'
-                | 'trem' | 'trem8' | 'trem16' | 'trem32'
+                | 'trem' | 'trem8' | 'trem16' | 'trem32' | 'open' | 'ghost'
 Connector     ::= '~' ('gliss' | 'port')?
 
 Dynamic       ::= '<' DynamicName '>'
@@ -1015,7 +1079,7 @@ Side          ::= '^' | '_'
 SpanClose     ::= SpanName S? ')'
 Marker        ::= Dynamic | '<' MarkerBody '>'     /* sections 13 and 14; no spaces inside */
 MarkerBody    ::= 'clef=' Clef | Clef | 'pizz' | 'arco' | 'mute=on' | 'mute=off'
-                | 'breath' | 'caesura' | 'staff=' Name ('.' Name)?
+                | 'breath' | 'caesura' | 'staff=' Name ('.' Name)? | Place '=' Sound
 SlurOpen      ::= (Side S?)? '('
 SlurClose     ::= ')'
 ContinuedOpen ::= '...' S? (SpanOpen | SlurOpen)

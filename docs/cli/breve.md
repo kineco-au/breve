@@ -18,7 +18,7 @@ Every command exits 0 on success, 1 when the input does not check or read, and 2
 * [`edit`](edit.md) — Edit a Breve file's bars or header, or apply a batch of edits
 * [`copy`](copy.md) — Copy bars, or some parts' bars, to another place in a Breve file
 * [`move`](move.md) — Move bars, or some parts' bars, to another place in a Breve file
-* [`upgrade`](upgrade.md) — Upgrade a Breve 0.1 or 0.2 file to the current version
+* [`upgrade`](upgrade.md) — Upgrade a Breve 0.1, 0.2 or 0.3 file to the current version
 * [`transpose`](transpose.md) — Transpose a Breve file, or some of its bars and parts
 * [`quantize`](quantize.md) — Snap a Breve file's rhythm to a coarser grid
 * [`scale`](scale.md) — Multiply a Breve file's note values by a factor (not a musical scale)

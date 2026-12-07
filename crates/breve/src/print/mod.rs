@@ -168,6 +168,9 @@ pub(crate) struct Printer<'a> {
     techniques: std::cell::RefCell<std::collections::HashMap<(StaffId, u8), Vec<&'static str>>>,
     /// What is in force is stated as markings, not `...` reminders.
     plain: bool,
+    /// For a fragment, the percussion staves whose added sounds are still to
+    /// be stated, after the clef of their first voice 1 line.
+    sounds: std::cell::RefCell<HashSet<StaffId>>,
 }
 
 /// What a range inherits from the bars before it in its movement.
@@ -204,6 +207,14 @@ impl<'a> Printer<'a> {
             context,
             techniques: std::cell::RefCell::new(techniques),
             plain: false,
+            sounds: std::cell::RefCell::new(if fragment {
+                (0..score.staves().len())
+                    .map(StaffId::from_index)
+                    .filter(|s| !score.staves()[s.index()].added.is_empty())
+                    .collect()
+            } else {
+                HashSet::new()
+            }),
         }
     }
 
@@ -287,6 +298,21 @@ impl<'a> Printer<'a> {
             }
             lines.push(line);
         }
+        for (i, staff) in self.score.staves().iter().enumerate() {
+            if staff.added.is_empty() {
+                continue;
+            }
+            let sounds: Vec<String> = staff
+                .added
+                .iter()
+                .map(|(p, s)| format!("{p}={s}"))
+                .collect();
+            lines.push(format!(
+                "perc {} {}",
+                self.score.staff_label(StaffId::from_index(i)),
+                sounds.join(" ")
+            ));
+        }
         for g in self.score.groups() {
             let names: Vec<&str> = self.score.instruments()[g.instruments.clone()]
                 .iter()
@@ -369,6 +395,21 @@ impl<'a> Printer<'a> {
                     && !starts_with_clef
                 {
                     line = format!("<clef={clef}> {line}");
+                }
+                if number == 1 && self.sounds.borrow_mut().remove(&staff) {
+                    let sounds: Vec<String> = self.score.staves()[staff.index()]
+                        .added
+                        .iter()
+                        .map(|(p, s)| format!("<{p}={s}>"))
+                        .collect();
+                    let (first, rest) = line.split_once(' ').unwrap_or((&line, ""));
+                    line = if first.starts_with("<clef=") {
+                        format!("{first} {} {rest}", sounds.join(" "))
+                    } else {
+                        format!("{} {line}", sounds.join(" "))
+                    }
+                    .trim_end()
+                    .to_owned();
                 }
                 lines.push(format!("{label}: {line}"));
                 for (verse, syllables) in self.lyrics(index, voice)? {
@@ -763,6 +804,7 @@ pub(crate) fn print_excerpt(
     printer.context = context;
     printer.techniques = std::cell::RefCell::new(techniques);
     printer.clefs = std::cell::RefCell::new(clefs);
+    printer.sounds = Default::default();
     printer.plain = true;
     printer.run()
 }

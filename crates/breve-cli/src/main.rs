@@ -164,9 +164,9 @@ Exits 0 when written, 1 when the file does not read or the move is refused, and 
         #[command(flatten)]
         args: CopyArgs,
     },
-    /// Upgrade a Breve 0.1 or 0.2 file to the current version.
+    /// Upgrade a Breve 0.1, 0.2 or 0.3 file to the current version.
     #[command(
-        long_about = "Upgrade a file written in an older Breve to the current version, and print it. Since 0.2, dynamics are written in angle brackets and 0.1's bare ones are refused: each is bracketed where it stands (`mf` becomes `<mf>`, `...f` becomes `...<f>`). The `breve 0.1` or `breve 0.2` line becomes the current one. Everything else, comments and spacing included, is kept as written; a file in the current version comes back unchanged.
+        long_about = "Upgrade a file written in an older Breve to the current version, and print it. Since 0.2, dynamics are written in angle brackets and 0.1's bare ones are refused: each is bracketed where it stands (`mf` becomes `<mf>`, `...f` becomes `...<f>`). An older `breve 0.x` line becomes the current one. Everything else, comments and spacing included, is kept as written; a file in the current version comes back unchanged.
 
 The result goes to standard output unless -o names another file, or --in-place rewrites FILE. A file that still does not read once upgraded prints its errors, as `breve check` does, and nothing is written.",
         after_long_help = "With --json, a file that does not read prints `{\"valid\": false, \"errors\": [{\"line\", \"column\", \"bar\", \"token\", \"message\"}, …]}` on standard output.
@@ -1445,7 +1445,11 @@ mod tests {
     fn version_names_tool_and_language() {
         assert_eq!(
             version_text(),
-            format!("{} (Breve 0.3)", env!("CARGO_PKG_VERSION"))
+            format!(
+                "{} (Breve {})",
+                env!("CARGO_PKG_VERSION"),
+                breve::language_version()
+            )
         );
     }
 

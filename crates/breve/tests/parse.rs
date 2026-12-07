@@ -364,7 +364,7 @@ fn structure_errors() {
     assert_eq!(kind("title \"T\"\n"), ErrorKind::HeaderWithoutVersion);
     assert_eq!(
         kind(
-            "breve 0.3\ninstrument Vn name=\"Violin\" clef=treble\nbar 1 key=C meter=4/4\nVa: C4/1\n"
+            "breve 0.4\ninstrument Vn name=\"Violin\" clef=treble\nbar 1 key=C meter=4/4\nVa: C4/1\n"
         ),
         ErrorKind::UnknownStaff {
             label: "Va".into(),
@@ -445,7 +445,7 @@ fn continuation_markers_in_fragments() {
 #[test]
 fn continuation_markers_only_start_a_fragment() {
     let kind = |s: &str| errors(s)[0].kind.clone();
-    let full = "breve 0.3\ninstrument Vn name=\"Violin\" clef=treble\n";
+    let full = "breve 0.4\ninstrument Vn name=\"Violin\" clef=treble\n";
     assert_eq!(
         kind(&format!(
             "{full}bar 1 key=C meter=4/4\nVn: ...cresc( C5/1 cresc)\n"
@@ -492,7 +492,7 @@ fn chord_pitches_are_kept_in_ascending_order() {
 
 #[test]
 fn clef_changes_keep_one_form() {
-    let full = "breve 0.3\ninstrument Vc name=\"Cello\" clef=bass\nbar 1 key=C meter=4/4\n";
+    let full = "breve 0.4\ninstrument Vc name=\"Cello\" clef=bass\nbar 1 key=C meter=4/4\n";
     let score = ok(&format!(
         "{full}Vc: <clef=bass> C3/4 <tenor> D4 <clef=tenor> E4 F4\n"
     ));
@@ -552,7 +552,7 @@ fn changes_hold_until_changed_and_sit_beside_events() {
 
 #[test]
 fn notes_cross_only_to_their_own_instruments_staves() {
-    let head = "breve 0.3\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\ninstrument Vc name=\"Cello\" clef=bass\nbar 1 key=C meter=4/4\n";
+    let head = "breve 0.4\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\ninstrument Vc name=\"Cello\" clef=bass\nbar 1 key=C meter=4/4\n";
     let score = ok(&format!(
         "{head}Pf.R: C5/2 <staff=Pf.L> C3 \nPf.L: R\nVc: R\n"
     ));
@@ -568,7 +568,7 @@ fn notes_cross_only_to_their_own_instruments_staves() {
 
 #[test]
 fn groups_join_neighbours() {
-    let head = "breve 0.3\ninstrument Fl name=\"Flute\"\ninstrument Ob name=\"Oboe\"\ninstrument Vn name=\"Violin\"\ninstrument Vc name=\"Cello\"\n";
+    let head = "breve 0.4\ninstrument Fl name=\"Flute\"\ninstrument Ob name=\"Oboe\"\ninstrument Vn name=\"Violin\"\ninstrument Vc name=\"Cello\"\n";
     let score = ok(&format!("{head}subgroup Fl Ob\ngroup Fl Ob Vn\n"));
     let groups: Vec<(GroupLevel, std::ops::Range<usize>)> = score
         .groups()
@@ -613,11 +613,11 @@ fn groups_join_neighbours() {
 #[test]
 fn instruments_say_what_they_sound_at() {
     let score = ok(
-        "breve 0.3\ninstrument Cl name=\"Clarinet\" sounds=-M2\nbar 1 key=C meter=4/4\nCl: C5/1\n",
+        "breve 0.4\ninstrument Cl name=\"Clarinet\" sounds=-M2\nbar 1 key=C meter=4/4\nCl: C5/1\n",
     );
     let sounds = score.instruments()[0].sounds.unwrap();
     assert_eq!((sounds.steps(), sounds.semitones()), (-1, -2));
-    let e = &errors("breve 0.3\ninstrument Cl name=\"Clarinet\" sounds=-M5\n")[0];
+    let e = &errors("breve 0.4\ninstrument Cl name=\"Clarinet\" sounds=-M5\n")[0];
     assert_eq!(e.column, 38);
     assert!(
         e.kind.to_string().contains("an interval such as -M2"),
@@ -702,7 +702,7 @@ fn bar_lines_carry_the_form() {
             retake: false
         })
     );
-    let head = "breve 0.3\ninstrument Vn name=\"Violin\"\n";
+    let head = "breve 0.4\ninstrument Vn name=\"Violin\"\n";
     let message = |s: &str| {
         let e = &errors(&format!("{head}{s}"))[0];
         format!("{}:{} {}", e.line, e.column, e.kind)
@@ -759,7 +759,7 @@ fn bar_lines_carry_the_form() {
 #[test]
 fn instruments_are_named_with_attributes() {
     let score = ok(
-        "breve 0.3\ninstrument Vn name=\"Violin I\" abbr=\"Vln. I\" clef=treble\nbar 1 key=C meter=4/4\nVn: C5/1\n",
+        "breve 0.4\ninstrument Vn name=\"Violin I\" abbr=\"Vln. I\" clef=treble\nbar 1 key=C meter=4/4\nVn: C5/1\n",
     );
     let vn = &score.instruments()[0];
     assert_eq!(
@@ -771,11 +771,11 @@ fn instruments_are_named_with_attributes() {
         format!("{}:{} {}", e.line, e.column, e.kind)
     };
     assert_eq!(
-        message("breve 0.3\ninstrument Vn clef=treble\nbar 1 key=C meter=4/4\nVn: C5/1\n"),
+        message("breve 0.4\ninstrument Vn clef=treble\nbar 1 key=C meter=4/4\nVn: C5/1\n"),
         "2:1 instrument Vn has no name=; a full score names every instrument"
     );
     assert_eq!(
-        message("breve 0.3\ninstrument Vn \"Violin\"\n"),
+        message("breve 0.4\ninstrument Vn \"Violin\"\n"),
         "2:15 an instrument's full name is an attribute: write name=\"Violin\""
     );
 }
@@ -813,7 +813,7 @@ fn movements_restart_bar_numbers() {
 
 #[test]
 fn movement_errors() {
-    let head = "breve 0.3\ninstrument Vn name=\"Violin\"\n";
+    let head = "breve 0.4\ninstrument Vn name=\"Violin\"\n";
     let message = |s: &str| {
         let e = &errors(&format!("{head}{s}"))[0];
         format!("{}:{} {}", e.line, e.column, e.kind)

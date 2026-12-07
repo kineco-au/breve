@@ -34,7 +34,7 @@ fn stderr(out: &Output) -> String {
     String::from_utf8_lossy(&out.stderr).into_owned()
 }
 
-const SCORE: &str = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\nbar 1 key=C meter=4/4\ntempo: @1 tempo=60\nVn: C5/4. D5/8 E5/2\nVc: C3/1\n\nbar 2\nVn: G5/1\nVc: G2/1\n";
+const SCORE: &str = "breve 0.4\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\nbar 1 key=C meter=4/4\ntempo: @1 tempo=60\nVn: C5/4. D5/8 E5/2\nVc: C3/1\n\nbar 2\nVn: G5/1\nVc: G2/1\n";
 
 fn bars_of(text: &str) -> String {
     text.split_once("\nbar ")
@@ -92,7 +92,7 @@ fn some_parts_gain_bars_and_say_so() {
     assert_eq!(value["valid"], true);
     assert_eq!(value["added"], 1);
     assert_eq!(value["notes"][0], "1 bar added after bar 1");
-    assert!(value["score"].as_str().unwrap().starts_with("breve 0.3"));
+    assert!(value["score"].as_str().unwrap().starts_with("breve 0.4"));
 }
 
 #[test]

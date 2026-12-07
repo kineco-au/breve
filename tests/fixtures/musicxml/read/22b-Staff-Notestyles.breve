@@ -1,6 +1,6 @@
 % report: 4 × slash (bars 2, 3 on MusicXMLPart); 2 × staff-details (bars 5, 6 on MusicXMLPart)
 % break: system before bar 4
-breve 0.3
+breve 0.4
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

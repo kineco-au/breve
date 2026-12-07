@@ -103,12 +103,12 @@ pub(crate) fn grace_beamed(score: &Score, events: &[crate::model::EventId]) -> b
     events.len() > 1 && events.iter().all(|id| beamable(score, *id))
 }
 
-/// A note or chord of an eighth or shorter.
+/// A note, chord or hit of an eighth or shorter.
 fn beamable(score: &Score, id: crate::model::EventId) -> bool {
     match &score.event(id).kind {
-        EventKind::Note { duration, .. } | EventKind::Chord { duration, .. } => {
-            duration.value().denominator() >= 8
-        }
+        EventKind::Note { duration, .. }
+        | EventKind::Chord { duration, .. }
+        | EventKind::Hit { duration, .. } => duration.value().denominator() >= 8,
         _ => false,
     }
 }
@@ -208,7 +208,7 @@ mod tests {
 
     #[test]
     fn a_pickup_beams_on_the_bar_s_real_beats() {
-        let score = parse("breve 0.3\ninstrument Vn name=\"V\"\n\nbar 0 key=C meter=4/4 len=3/8\nVn: C5/8 D5 E5\n\nbar 1\nVn: C5/1\n").unwrap();
+        let score = parse("breve 0.4\ninstrument Vn name=\"V\"\n\nbar 0 key=C meter=4/4 len=3/8\nVn: C5/8 D5 E5\n\nbar 1\nVn: C5/1\n").unwrap();
         let timing = score.timing();
         let items = &score.bars()[0].voices[0].items;
         assert_eq!(groups(&score, &timing, 0, items), vec![0..3]);

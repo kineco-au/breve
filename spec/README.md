@@ -13,7 +13,7 @@ repository.
 
 ## Versions
 
-A document states the version it is written in on its first line, `breve 0.3`.
+A document states the version it is written in on its first line, `breve 0.4`.
 The version changes when the language does, not when an implementation does:
 
 - **0.x** — the language is still being designed; any version may change what
@@ -26,8 +26,8 @@ A version is released on a date, recorded in [`CHANGELOG.md`](CHANGELOG.md).
 Until then its heading reads `unreleased`, and what it adds may still change;
 a released version does not change.
 
-The current version is **0.3**, unreleased. The latest released version is
-**0.2**, released on 2026-12-02.
+The current version is **0.4**, unreleased. The latest released version is
+**0.3**, released on 2026-12-06.
 
 ## Conformance
 

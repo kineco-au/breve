@@ -6,10 +6,10 @@ use crate::mei::accidentals::Accidentals;
 use crate::mei::{SylAttrs, staff_key, syllables, transposed, written_shift};
 use crate::model::{
     Accidental, Alteration, Anchor, BarForm, Barline, BeatScope, ChordItem, ChordSymbol, Clef,
-    Connector, Duration, Dynamic, EventId, EventKind, Exit, Fraction, GroupLevel, Interval,
-    JumpLabel, JumpTarget, Lyric, Mark, Marker, Pitch, Placement, Quality, Root, Score, SpanKind,
-    SpanLine, StaffId, Technique, TempoItem, Text, Timing, Tremolo, Value, Voice, VoiceItem,
-    score_repeats,
+    Connector, Duration, Dynamic, EventId, EventKind, Exit, Fraction, GroupLevel, Head, Hit,
+    Interval, JumpLabel, JumpTarget, Lyric, Mark, Marker, Pitch, Placement, Quality, Root, Score,
+    Sound, SpanKind, SpanLine, StaffId, Technique, TempoItem, Text, Timing, Tremolo, Value, Voice,
+    VoiceItem, score_repeats,
 };
 use crate::xml::{self, El};
 
@@ -1122,7 +1122,24 @@ impl<'a> Writer<'a> {
                 .child(
                     El::new("part-abbreviation").text(inst.abbr.as_deref().unwrap_or(&inst.short)),
                 );
-            if let Some(program) = self.program(i) {
+            let sounds = self.sounds_of(i);
+            for s in &sounds {
+                let sound = format!("{id}-I{}", s.gm());
+                part.push(
+                    El::new("score-instrument")
+                        .attr("id", &sound)
+                        .child(El::new("instrument-name").text(s.name())),
+                );
+            }
+            for s in &sounds {
+                part.push(
+                    El::new("midi-instrument")
+                        .attr("id", format!("{id}-I{}", s.gm()))
+                        .child(El::new("midi-channel").text("10"))
+                        .child(El::new("midi-unpitched").text(&(s.gm() + 1).to_string())),
+                );
+            }
+            if let (true, Some(program)) = (sounds.is_empty(), self.program(i)) {
                 let sound = format!("{id}-I1");
                 part.push(El::new("score-instrument").attr("id", &sound).child(
                     El::new("instrument-name").text(inst.name.as_deref().unwrap_or(&inst.short)),
@@ -1149,6 +1166,26 @@ impl<'a> Writer<'a> {
             }
         }
         list
+    }
+
+    /// The sounds an instrument's percussion staves play, in General MIDI order.
+    fn sounds_of(&self, instrument: usize) -> Vec<Sound> {
+        let score = self.score;
+        let mut out: Vec<Sound> = score
+            .events()
+            .iter()
+            .filter(|e| score.staves()[e.at.staff.index()].instrument == instrument)
+            .flat_map(|e| match &e.kind {
+                EventKind::Hit { hits, .. } => hits
+                    .iter()
+                    .filter_map(|h| score.sound(e.at.staff, h.place))
+                    .collect(),
+                _ => Vec::new(),
+            })
+            .collect();
+        out.sort();
+        out.dedup();
+        out
     }
 
     fn measure(&self, part: usize, b: usize) -> El {
@@ -1277,6 +1314,7 @@ impl<'a> Writer<'a> {
         for &s in &staves {
             if let Some((clef, _)) = self.opening.get(&s) {
                 a.push(clef_el(*clef, staves.len() > 1, self.staff_n(s)));
+                a.push_opt(staff_details(*clef, staves.len() > 1, self.staff_n(s)));
             }
         }
         if let Some(sounds) = self.score.instruments().get(part).and_then(|i| i.sounds) {
@@ -1325,6 +1363,10 @@ impl<'a> Writer<'a> {
             for &s in staves {
                 let (clef, _) = self.opening[&s];
                 a.push(clef_el(clef, staves.len() > 1, self.staff_n(s)));
+            }
+            for &s in staves {
+                let (clef, _) = self.opening[&s];
+                a.push_opt(staff_details(clef, staves.len() > 1, self.staff_n(s)));
             }
             if let Some(sounds) = self.score.instruments().get(part).and_then(|i| i.sounds) {
                 a.push(transpose(sounds));
@@ -1428,6 +1470,13 @@ impl<'a> Writer<'a> {
                 el.set("print-object", "no");
                 m.push(el);
             }
+            EventKind::Hit { hits, .. } => {
+                for (k, hit) in hits.iter().enumerate() {
+                    let mut el = self.note(id, k, None, voice, staff_n, many, ratio, length, grace);
+                    self.hit(&mut el, id, *hit);
+                    m.push(el);
+                }
+            }
             kind => {
                 let notes: Vec<Option<Pitch>> = match kind {
                     EventKind::Note { pitch, .. } => vec![Some(*pitch)],
@@ -1442,6 +1491,68 @@ impl<'a> Writer<'a> {
         *position += length;
         for d in self.after.get(&id).into_iter().flatten() {
             m.push(d.clone());
+        }
+    }
+
+    /// Makes a note written as a rest a percussion hit: `unpitched` in the
+    /// rest's place, its instrument, notehead, ties and `<open/>`.
+    fn hit(&self, n: &mut El, id: EventId, hit: Hit) {
+        let score = self.score;
+        let event = score.event(id);
+        let staff = event.at.staff;
+        let place = hit.place;
+        let unpitched = El::new("unpitched")
+            .child(El::new("display-step").text(&place.step.letter().to_string()))
+            .child(El::new("display-octave").text(&place.octave.to_string()));
+        n.replace_child("rest", unpitched);
+        let has = |e: EventId| match &score.event(e).kind {
+            EventKind::Hit { hits, .. } => hits.iter().any(|h| h.place == place),
+            _ => false,
+        };
+        let tied_from = event.tied_in
+            || self.previous.get(&id).is_some_and(|prev| {
+                score.event(*prev).connector == Some(Connector::Tie) && has(*prev)
+            });
+        let tied_to = event.connector == Some(Connector::Tie)
+            && self.next.get(&id).is_none_or(|next| has(*next));
+        let mut after_duration = Vec::new();
+        if tied_from {
+            after_duration.push(El::new("tie").attr("type", "stop"));
+        }
+        if tied_to {
+            after_duration.push(El::new("tie").attr("type", "start"));
+        }
+        if let Some(sound) = score.sound(staff, place) {
+            let part = score.staves()[staff.index()].instrument;
+            after_duration.push(
+                El::new("instrument").attr("id", format!("{}-I{}", self.part_id(part), sound.gm())),
+            );
+        }
+        n.insert_after("duration", after_duration);
+        if place.head.is_some() || hit.ghost {
+            let shape = match place.head {
+                Some(Head::X) => "x",
+                Some(Head::Diamond) => "diamond",
+                Some(Head::Triangle) => "triangle",
+                None => "normal",
+            };
+            let el = El::new("notehead")
+                .attr_opt("parentheses", hit.ghost.then_some("yes"))
+                .text(shape);
+            n.insert_before_any(&["staff", "beam", "notations", "lyric"], el);
+        }
+        let mut notations = Vec::new();
+        if tied_from {
+            notations.push(El::new("tied").attr("type", "stop"));
+        }
+        if tied_to {
+            notations.push(El::new("tied").attr("type", "start"));
+        }
+        if hit.open {
+            notations.push(El::new("technical").child(El::new("open")));
+        }
+        if !notations.is_empty() {
+            n.prepend_to("notations", &["lyric", "play", "listen"], notations);
         }
     }
 
@@ -1919,12 +2030,34 @@ fn misc(name: &str, value: &str) -> El {
         .text(value)
 }
 
+/// `staff-details` for a one-line staff.
+fn staff_details(clef: Clef, numbered: bool, staff: usize) -> Option<El> {
+    (clef.lines() != 5).then(|| {
+        let el = El::new("staff-details");
+        let el = if numbered {
+            el.attr("number", staff)
+        } else {
+            el
+        };
+        el.child(El::new("staff-lines").text(&clef.lines().to_string()))
+    })
+}
+
 fn clef_el(clef: Clef, numbered: bool, staff: usize) -> El {
     let (sign, line) = match clef {
         Clef::Treble => ("G", 2),
         Clef::Bass => ("F", 4),
         Clef::Alto => ("C", 3),
         Clef::Tenor => ("C", 4),
+        Clef::Perc | Clef::Perc1 => {
+            let el = El::new("clef");
+            let el = if numbered {
+                el.attr("number", staff)
+            } else {
+                el
+            };
+            return el.child(El::new("sign").text("percussion"));
+        }
     };
     let el = El::new("clef");
     let el = if numbered {

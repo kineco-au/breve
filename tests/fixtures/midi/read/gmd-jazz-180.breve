@@ -1,0 +1,67 @@
+% skipped: controller 4, bar 1
+% skipped: controller 4, bar 2
+% skipped: controller 4, bar 3
+% skipped: controller 4, bar 4
+% skipped: controller 4, bar 5
+% skipped: controller 4, bar 6
+% skipped: controller 4, bar 7
+% skipped: controller 4, bar 8
+% skipped: controller 4, bar 9
+% skipped: controller 4, bar 10
+% skipped: controller 4, bar 11
+% skipped: controller 4, bar 12
+% skipped: controller 4, bar 13
+% skipped: controller 4, bar 14
+breve 0.4
+
+instrument DrumSet name="Drum Set" clef=perc
+perc DrumSet B5=low-tom B5x=ride-2
+
+bar 1 key=C meter=4/4
+tempo: @1 tempo=180
+DrumSet v1: r/8 <mf> C5/16 C5 F5x/8 F5x/16 C5 F5x/4 F5x/8 F5x
+DrumSet v2: r/4 <f> D4x r D4x
+
+bar 2
+DrumSet v1: <mp> F5x/8 C5 F5x F5x/16 C5 F5x/8. C5/16 [C5 F5x]/8. F5x/16
+DrumSet v2: r/4 D4x r D4x
+
+bar 3
+DrumSet v1: F5x/16 C5 C5/8 F5x/16 C5 r F5x F5x C5 r/8 F5x/16 C5 F5x/8
+DrumSet v2: r/4 <p> D4x/8 F4 r F4 [D4x F4] F4
+
+bar 4
+DrumSet v1: F5x/16 D5 r/8 3{F5x A4 F5x} F5x/16 B5 A4 A4 D5 C5 C5 C5
+DrumSet v2: r/8. <mf> F4/16 3{D4x/4.} r/4 D4x
+
+bar 5
+DrumSet v1: <mf> B5x/4 F5x/8. [C5 F5x]/16 F5x/8. C5/16 3{F5x/4 [C5 F5x]/8}
+DrumSet v2: <mp> F4/4 D4x/8. D4x/16 r/8. r/16 3{D4x/8. D4x}
+
+bar 6
+DrumSet v1: <f> F5x/8. C5/16 3{F5x/4 [C5 F5x]/8} r/8. r/16 r/4
+DrumSet v2: r/8 r 3{<f> D4x/4.} r/2
+
+bar 7
+DrumSet: R
+
+bar 8
+DrumSet: R
+
+bar 9
+DrumSet: R
+
+bar 10
+DrumSet: R
+
+bar 11
+DrumSet: R
+
+bar 12
+DrumSet: R
+
+bar 13
+DrumSet: R
+
+bar 14
+DrumSet: R

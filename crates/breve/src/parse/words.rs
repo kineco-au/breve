@@ -5,6 +5,7 @@ pub(crate) const LINE_TYPES: &[&str] = &[
     "title",
     "composer",
     "instrument",
+    "perc",
     "group",
     "subgroup",
     "ext",
@@ -31,6 +32,12 @@ pub(crate) const TEMPO_WORDS: &[&str] = &["tempo=", "a-tempo", "rit(", "accel(",
 pub(crate) const TEMPO_MARKS: &[&str] = &["!ferm"];
 
 pub(crate) const CONNECTORS: &[&str] = &["~", "~gliss", "~port"];
+
+/// Marks after `!`: section 14's table, then the percussion marks of one note.
+pub(crate) const MARK_WORDS: &[&str] = &[
+    "stacc", "stacciss", "ten", "acc", "marc", "ferm", "tr", "turn", "mord", "arp", "trem",
+    "trem8", "trem16", "trem32", "open", "ghost",
+];
 
 /// What `<…>` accepts in a note line: the dynamics, then the changes (section 14).
 pub(crate) const MARKERS: &[&str] = &[

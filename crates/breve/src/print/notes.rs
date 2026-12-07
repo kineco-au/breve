@@ -131,6 +131,15 @@ impl Printer<'_> {
                 let names: Vec<String> = pitches.iter().map(ToString::to_string).collect();
                 token.push_str(&format!("[{}]{}", names.join(" "), duration(*d)));
             }
+            EventKind::Hit { hits, duration: d } => {
+                let names: Vec<String> = hits.iter().map(hit_token).collect();
+                if names.len() == 1 {
+                    token.push_str(&format!("{}{}", hit_place(&hits[0]), duration(*d)));
+                    token.push_str(&hit_marks(&hits[0]));
+                } else {
+                    token.push_str(&format!("[{}]{}", names.join(" "), duration(*d)));
+                }
+            }
             EventKind::Rest(d) => token.push_str(&format!("r{}", duration(*d))),
             EventKind::Spacer(d) => token.push_str(&format!("s{}", duration(*d))),
             EventKind::BarRest => token.push('R'),
@@ -210,4 +219,24 @@ pub(crate) fn side(place: Option<Placement>) -> &'static str {
         Some(Placement::Below) => "_",
         None => "",
     }
+}
+
+fn hit_place(hit: &crate::model::Hit) -> String {
+    hit.place.to_string()
+}
+
+fn hit_marks(hit: &crate::model::Hit) -> String {
+    let mut s = String::new();
+    if hit.open {
+        s.push_str("!open");
+    }
+    if hit.ghost {
+        s.push_str("!ghost");
+    }
+    s
+}
+
+/// A chord member as written: `G5x!open`.
+fn hit_token(hit: &crate::model::Hit) -> String {
+    format!("{}{}", hit_place(hit), hit_marks(hit))
 }

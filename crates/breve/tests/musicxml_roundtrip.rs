@@ -228,7 +228,7 @@ fn a_span_keeps_its_number_beside_another_staffs() {
 #[test]
 fn a_transposing_score_keeps_its_enharmonic_keys() {
     let mut bad = Vec::new();
-    let head = "breve 0.3\ntitle \"t\"\n\ninstrument Vc name=\"Vc\" clef=treble sounds=-M9\n\n";
+    let head = "breve 0.4\ntitle \"t\"\n\ninstrument Vc name=\"Vc\" clef=treble sounds=-M9\n\n";
     for body in [
         "bar 1 key=C meter=4/4\nVc: D4/2 [D4 F#4 C5]/2~\n\nbar 2 key=D#m\nVc: D4/1\n",
         "bar 1 key=F# meter=4/4\nVc: {G4/16} G4/1~\n\nbar 2\nVc: G4/1\n",

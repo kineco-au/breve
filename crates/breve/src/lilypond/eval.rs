@@ -2,6 +2,7 @@
 //! worked out, contexts made into parts, staves and voices, and the result
 //! cut into bars as the notated timeline the MusicXML reader also fills.
 
+use crate::percussion::HitIn;
 use std::collections::HashMap;
 
 use crate::model::{
@@ -50,6 +51,10 @@ struct Staff {
     number: usize,
     name: Option<String>,
     clef_set: bool,
+    /// A `DrumStaff`, `RhythmicStaff` or one with a percussion clef, and
+    /// its lines where known.
+    percussion: bool,
+    lines: Option<u8>,
 }
 
 #[derive(Default)]
@@ -231,6 +236,8 @@ impl Eval {
             number: self.parts[part].staves,
             name,
             clef_set: false,
+            percussion: false,
+            lines: None,
         });
         self.staves.len() - 1
     }
@@ -457,7 +464,7 @@ impl Eval {
             if !own && has_notes(p) {
                 noteful += 1;
             }
-            if !own && i > 0 && inner.staff.is_none() {
+            if !own && i > 0 && inner.staff.is_none() && !leads_with_drum_staff(p) {
                 // Music side by side with no staff: one staff for them all.
                 let (s, _) = self.place(ctx);
                 inner.staff = Some(s);
@@ -493,6 +500,7 @@ impl Eval {
         match kind {
             "Staff"
             | "RhythmicStaff"
+            | "DrumStaff"
             | "VaticanaStaff"
             | "MensuralStaff"
             | "PetrucciStaff"
@@ -523,11 +531,25 @@ impl Eval {
                 };
                 inner.staff = Some(staff);
                 inner.voice = None;
+                match kind {
+                    "DrumStaff" => self.staves[staff].percussion = true,
+                    "RhythmicStaff" => {
+                        self.staves[staff].percussion = true;
+                        self.staves[staff].lines = Some(1);
+                    }
+                    _ => {}
+                }
                 let part = self.staves[staff].part;
                 self.apply_with(part, with);
-                self.walk(body, &mut inner, t)
+                let end = self.walk(body, &mut inner, t);
+                // `\new DrumStaff s4 \music`: what follows goes on in it.
+                if matches!(kind, "DrumStaff" | "RhythmicStaff") && ctx.staff.is_none() {
+                    ctx.staff = inner.staff;
+                    ctx.voice = inner.voice;
+                }
+                end
             }
-            "Voice" | "CueVoice" => {
+            "Voice" | "CueVoice" | "DrumVoice" => {
                 // `\context Voice = "one"` finds its voice in this staff.
                 if let Some(n) = name
                     && !new
@@ -891,6 +913,19 @@ impl Eval {
                     self.partials.push((t, len));
                 }
             }
+            Cmd::Clef(name) if name == "percussion" => {
+                let (staff, _) = self.place(ctx);
+                let s = &self.staves[staff];
+                let begun = self
+                    .evs
+                    .iter()
+                    .any(|e| e.part == s.part && e.note.staff == s.number);
+                if begun {
+                    self.skip("percussion clef after the start");
+                } else {
+                    self.staves[staff].percussion = true;
+                }
+            }
             Cmd::Clef(name) => {
                 let (clef, note) = clef_of(name);
                 if let Some(n) = note {
@@ -1137,6 +1172,18 @@ impl Eval {
                 n.value = None;
                 n.dots = 0;
                 self.push(n, part);
+            }
+            EventKind::Drums(sounds) => {
+                for (i, sound) in sounds.iter().enumerate() {
+                    let mut n = base.clone();
+                    n.chord = i > 0;
+                    n.hit = Some(HitIn {
+                        sound: Some(*sound),
+                        ..HitIn::default()
+                    });
+                    self.push(n, part);
+                }
+                self.parts[part].has_notes = true;
             }
             EventKind::Note { .. } | EventKind::Chord(_) => {
                 let resolved = self.resolve(&pitches, ctx);
@@ -1761,6 +1808,7 @@ impl Eval {
                 staves: p.staves.max(1),
                 transpose: p.transpose,
                 measures: Vec::new(),
+                sounds: Vec::new(),
             })
             .collect();
         // Staves with no clef at the start are treble, as LilyPond takes them.
@@ -1884,6 +1932,12 @@ impl Eval {
             }
         }
         let mut tl = std::mem::take(&mut self.timeline);
+        for s in self.staves.iter().filter(|s| s.percussion) {
+            tl.percussion.insert((s.part, s.number));
+            if let Some(lines) = s.lines {
+                tl.staff_lines.insert((s.part, s.number), lines);
+            }
+        }
         tl.parts = parts;
         tl.groups = self.groups;
         tl.title = title;
@@ -2018,6 +2072,19 @@ impl Eval {
             at = piece_end;
             b += 1;
         }
+    }
+}
+
+/// Music that starts with `\new DrumStaff` or `RhythmicStaff`, which what
+/// follows goes on in.
+fn leads_with_drum_staff(m: &Music) -> bool {
+    match m {
+        Music::Context { kind, .. } => matches!(kind.as_str(), "DrumStaff" | "RhythmicStaff"),
+        Music::Seq(items) => items
+            .iter()
+            .find(|i| !matches!(i, Music::Cmd(..) | Music::Skipped { .. }))
+            .is_some_and(leads_with_drum_staff),
+        _ => false,
     }
 }
 

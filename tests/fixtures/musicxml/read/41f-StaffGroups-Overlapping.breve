@@ -1,5 +1,5 @@
 % report: 2 × group-name; 2 × group-abbreviation; 1 × part-group Breve cannot draw; 4 layout elements not kept
-breve 0.3
+breve 0.4
 
 instrument P1 name="P1" clef=treble
 instrument P2 name="P2" clef=treble

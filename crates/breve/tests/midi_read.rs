@@ -296,7 +296,7 @@ fn what_breve_cannot_hold_is_reported() {
             },
         ),
     ));
-    events.extend(notes(9, &[(36, 100, 0, 120)]));
+    events.extend(notes(9, &[(36, 100, 0, 120), (20, 100, 0, 120)]));
     let import = midi::read(
         &smf(Format::SingleTrack, vec![events]),
         &ReadOptions::default(),
@@ -311,7 +311,10 @@ fn what_breve_cannot_hold_is_reported() {
         skipped.contains(&("pitch bend".into(), Some(2))),
         "{skipped:?}"
     );
-    assert!(skipped.contains(&("drums".into(), None)), "{skipped:?}");
+    assert!(
+        skipped.contains(&("drum note with no General MIDI sound".into(), None)),
+        "{skipped:?}"
+    );
 }
 
 fn u14(v: u16) -> midly::num::u14 {
@@ -327,8 +330,8 @@ fn files_that_are_not_scores_are_refused() {
     ));
     let seq = smf(Format::Sequential, vec![notes(0, &[(60, 80, 0, 480)])]);
     assert_eq!(midi::read(&seq, &opts).unwrap_err(), ReadError::Sequential);
-    let drums = smf(Format::SingleTrack, vec![notes(9, &[(36, 80, 0, 480)])]);
-    assert_eq!(midi::read(&drums, &opts).unwrap_err(), ReadError::Empty);
+    let unknown = smf(Format::SingleTrack, vec![notes(9, &[(20, 80, 0, 480)])]);
+    assert_eq!(midi::read(&unknown, &opts).unwrap_err(), ReadError::Empty);
     let odd = ReadOptions {
         grid: Fraction::new(1, 12),
         ..opts
@@ -384,4 +387,43 @@ fn lilypond_files_read_as_their_instruments() {
     );
     assert!(instruments[1].contains("name=\"Flute\""), "{text}");
     assert!(!text.contains("rh") && !text.contains("One"), "{text}");
+}
+
+#[test]
+fn channel_10_reads_as_a_drum_set_with_hands_over_feet() {
+    let beat = |k: u8, at: u32| (k, 90, at, at + 30);
+    let mut played = Vec::new();
+    for b in 0..4 {
+        played.push(beat(42, b * 480));
+        played.push(beat(42, b * 480 + 240));
+    }
+    played.extend([beat(36, 0), beat(38, 480), beat(36, 960), beat(38, 1440)]);
+    let text = read(&smf(Format::SingleTrack, vec![notes(9, &played)]));
+    assert!(
+        text.contains("key=C meter=4/4"),
+        "drums tell no key: {text}"
+    );
+    assert!(
+        text.contains("instrument DrumSet name=\"Drum Set\" clef=perc"),
+        "{text}"
+    );
+    assert!(
+        text.contains("v1: <f> G5x/8 G5x [C5 G5x] G5x G5x G5x [C5 G5x] G5x"),
+        "{text}"
+    );
+    assert!(text.contains("v2: <f> F4/4 r F4 r"), "{text}");
+}
+
+#[test]
+fn a_drum_hit_lasts_a_beat_at_most_unless_the_file_holds_it() {
+    let short = read(&smf(
+        Format::SingleTrack,
+        vec![notes(9, &[(49, 90, 0, 30), (49, 90, 1440, 1470)])],
+    ));
+    assert!(short.contains("<f> B4/4 r r B4"), "{short}");
+    let held = read(&smf(
+        Format::SingleTrack,
+        vec![notes(9, &[(49, 90, 0, 1200), (49, 90, 1440, 1470)])],
+    ));
+    assert!(held.contains("<f> B4/2. B4"), "{held}");
 }

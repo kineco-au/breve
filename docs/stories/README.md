@@ -165,4 +165,6 @@ epics below.
 | `091` | Tremolos | should | M | done | 011, 030 |
 | `116` | Mutopia's pieces are a local library by composer | could | M | ready | 115 |
 | `117` | Slurs and hairpins take a side | should | M | done | 011, 021 |
+| `119` | Percussion is written on staff places | should | L | done | 011, 030 |
+| `120` | Percussion reads as Breve | should | M | done | 119 |
 

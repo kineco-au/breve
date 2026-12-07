@@ -12,7 +12,7 @@ fn root() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..")
 }
 
-const SCORE: &str = "breve 0.3\ntitle \"Zipped\"\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=G meter=3/4\nVn: G4/4 A4 B4\n\nbar 2\nVn: D5/2.\n";
+const SCORE: &str = "breve 0.4\ntitle \"Zipped\"\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=G meter=3/4\nVn: G4/4 A4 B4\n\nbar 2\nVn: D5/2.\n";
 
 fn zipped(files: &[(&str, &str)]) -> Vec<u8> {
     let mut zip = zip::ZipWriter::new(Cursor::new(Vec::new()));

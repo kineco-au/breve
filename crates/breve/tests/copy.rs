@@ -5,7 +5,7 @@ use breve::model::BarRange;
 use common::generate::{plan, realize};
 use proptest::prelude::*;
 
-const SCORE: &str = "breve 0.3
+const SCORE: &str = "breve 0.4
 
 instrument Vn name=\"Violin\" clef=treble
 instrument Va name=\"Viola\" clef=alto
@@ -142,7 +142,7 @@ Va: G3/2.
 
 #[test]
 fn a_tempo_span_crossing_out_ends_on_the_last_beat() {
-    let text = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=C meter=4/4\ntempo: @1 tempo=96 @3 rit(\nVn: C5/1\n\nbar 2\ntempo: @3 rit) tempo=60\nVn: D5/1\n";
+    let text = "breve 0.4\n\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=C meter=4/4\ntempo: @1 tempo=96 @3 rit(\nVn: C5/1\n\nbar 2\ntempo: @3 rit) tempo=60\nVn: D5/1\n";
     let score = breve::parse(text).unwrap();
     let out = copy(&score, None, &passage("1", &[], &[]), &after(2)).unwrap();
     let printed = breve::print(&out.score).unwrap();
@@ -212,7 +212,7 @@ fn a_part_copies_to_the_same_part_without_to() {
 
 #[test]
 fn a_voice_is_copied_to_a_voice() {
-    let text = "breve 0.3\n\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\nbar 1 key=C meter=4/4\nPf.R v1: C5/1\nPf.R v2: E4/1\nPf.L: C3/1\n\nbar 2\nPf.R: D5/1\nPf.L: G2/1\n";
+    let text = "breve 0.4\n\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\nbar 1 key=C meter=4/4\nPf.R v1: C5/1\nPf.R v2: E4/1\nPf.L: C3/1\n\nbar 2\nPf.R: D5/1\nPf.L: G2/1\n";
     let score = breve::parse(text).unwrap();
     let out = copy(
         &score,
@@ -230,7 +230,7 @@ fn a_voice_is_copied_to_a_voice() {
 
 #[test]
 fn a_copy_comes_from_another_score() {
-    let other = breve::parse("breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=C meter=4/4\nVn: E5/1\n").unwrap();
+    let other = breve::parse("breve 0.4\n\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=C meter=4/4\nVn: E5/1\n").unwrap();
     let score = breve::parse(SCORE).unwrap();
     let out = copy(&score, Some(&other), &passage("1", &["Vn"], &[]), &at(1)).unwrap();
     let printed = breve::print(&out.score).unwrap();

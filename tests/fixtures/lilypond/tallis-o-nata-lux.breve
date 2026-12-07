@@ -10,7 +10,7 @@
 % skipped: \set midiInstrument
 % skipped: Scheme expression #(set-accidental-style 'modern-c…
 % skipped: \set midiInstrument
-breve 0.3
+breve 0.4
 title "O nata lux de lumine"
 composer "Thomas Tallis"
 

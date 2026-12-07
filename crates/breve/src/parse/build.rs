@@ -3,14 +3,14 @@
 use std::collections::HashMap;
 
 use super::syntax::{
-    DurSyntax, DynItem, EventSyntax, EventSyntaxKind, Group, Item, ItemKind, Label, Line,
+    DurSyntax, DynItem, EventSyntax, EventSyntaxKind, Group, Item, ItemKind, Label, Line, NoteKey,
     ParsedLine, TempoEntry, span_key,
 };
 use super::{ErrorKind, ParseError};
 use crate::model::{
     Anchor, BarForm, BeatScope, BuildError, ChordItem, Clef, Connector, Duration, Dynamic, EventId,
-    EventKind, EventSpec, Fraction, Header, Key, Lyric, Mark, Marker, Meter, Placement, Score,
-    ScoreBuilder, SpanKind, SpanLine, SpanRef, StaffId, Technique, Text,
+    EventKind, EventSpec, Fraction, Header, Hit, Key, Lyric, Mark, Marker, Meter, Place, Placement,
+    Score, ScoreBuilder, Sound, SpanKind, SpanLine, SpanRef, StaffId, Technique, Text,
 };
 use crate::spell::{BarContext, SpellKind, spell};
 use crate::validate::{BeatLine, Problem, Site};
@@ -148,6 +148,7 @@ fn is_header(line: &Line) -> bool {
             | Line::Title(_)
             | Line::Composer(_)
             | Line::Instrument { .. }
+            | Line::Perc { .. }
             | Line::Group { .. }
             | Line::Ext { .. }
     )
@@ -168,6 +169,7 @@ impl Build {
         let mut groups = Vec::new();
         let mut shorts = Vec::new();
         let mut exts = Vec::new();
+        let mut percs = Vec::new();
         for l in &lines[..first_bar] {
             match &l.content {
                 Line::Version(v) => {
@@ -216,6 +218,7 @@ impl Build {
                             }
                         }
                         Line::Group { level, names } => groups.push((l.line, *level, names)),
+                        Line::Perc { staff, sounds } => percs.push((l.line, staff, sounds)),
                         Line::Ext { ext, cols } => {
                             if h.extension(&ext.namespace, &ext.key).is_some() {
                                 self.fail(
@@ -241,6 +244,30 @@ impl Build {
             if let Err((arg, kind)) = crate::midi::check_extension(ext, &shorts) {
                 let col = arg.and_then(|i| cols.get(i).copied()).unwrap_or(1);
                 self.fail(line, col, kind);
+            }
+        }
+        let mut perc_staves = Vec::new();
+        for (line, label, sounds) in percs {
+            let Some(staff) = self.builder.staff(label) else {
+                self.fail(
+                    line,
+                    6,
+                    ErrorKind::UnknownStaff {
+                        label: label.clone(),
+                        declared: self.builder.staff_labels(),
+                    },
+                );
+                continue;
+            };
+            if perc_staves.contains(&staff) {
+                self.fail(line, 1, ErrorKind::DuplicateLine(format!("perc {label}")));
+                continue;
+            }
+            perc_staves.push(staff);
+            for (place, sound, col) in sounds {
+                if let Err(e) = self.builder.add_sound(staff, *place, *sound) {
+                    self.fail(line, *col, ErrorKind::Build(e));
+                }
             }
         }
         groups.sort_by_key(|(_, level, _)| *level);
@@ -635,6 +662,22 @@ impl Build {
                         self.builder.marker(Marker::Staff(target)).map_err(at)?;
                     }
                 }
+                ItemKind::Sound(place, sound) => {
+                    let first = !ctx.had_event
+                        && ctx.voice == 1
+                        && self
+                            .voices
+                            .get(&(ctx.staff, 1))
+                            .is_none_or(|s| s.last.is_none());
+                    if self.full || !first {
+                        return Err(error(line, col, ErrorKind::SoundNotAtStart));
+                    }
+                    if self.builder.sound(ctx.staff, *place) != Some(*sound) {
+                        self.builder
+                            .add_sound(ctx.staff, *place, *sound)
+                            .map_err(at)?;
+                    }
+                }
                 ItemKind::TieIn => {
                     self.continuation(line, col)?;
                     ctx.tie_in = Some(col);
@@ -730,15 +773,28 @@ impl Build {
                 }
             }
         };
+        let hits = match &e.kind {
+            EventSyntaxKind::Note(k, _) => self.hits(ctx, std::slice::from_ref(k))?,
+            EventSyntaxKind::Chord(ks, _) => self.hits(ctx, ks)?,
+            _ => None,
+        };
         let last = durations.len() - 1;
         for (i, duration) in durations.into_iter().enumerate() {
             let kind = match (&e.kind, duration) {
-                (EventSyntaxKind::Note(pitch, _), Some(d)) => EventKind::Note {
-                    pitch: *pitch,
+                (EventSyntaxKind::Note(..) | EventSyntaxKind::Chord(..), Some(d))
+                    if hits.is_some() =>
+                {
+                    EventKind::Hit {
+                        hits: hits.clone().unwrap_or_default(),
+                        duration: d,
+                    }
+                }
+                (EventSyntaxKind::Note(key, _), Some(d)) => EventKind::Note {
+                    pitch: key.pitch,
                     duration: d,
                 },
-                (EventSyntaxKind::Chord(pitches, _), Some(d)) => EventKind::Chord {
-                    pitches: pitches.clone(),
+                (EventSyntaxKind::Chord(keys, _), Some(d)) => EventKind::Chord {
+                    pitches: keys.iter().map(|k| k.pitch).collect(),
                     duration: d,
                 },
                 (EventSyntaxKind::Rest(_), Some(d)) => EventKind::Rest(d),
@@ -792,6 +848,71 @@ impl Build {
             }
         }
         Ok(())
+    }
+
+    /// On a percussion staff, a note's keys as hits, each checked for its
+    /// sound; elsewhere `None`, refusing what only percussion has.
+    fn hits(&self, ctx: &LineCtx, keys: &[NoteKey]) -> Result<Option<Vec<Hit>>, ParseError> {
+        let staff = ctx.staff_now;
+        if self.builder.percussion_clef(staff).is_none() {
+            if let Some(k) = keys.iter().find(|k| k.is_percussion()) {
+                let what = match k.head {
+                    Some(h) => format!("{}{}{h}", k.pitch.step().letter(), k.pitch.octave()),
+                    None if k.open => "!open".to_owned(),
+                    None => "!ghost".to_owned(),
+                };
+                return Err(error(ctx.line, k.col, ErrorKind::PercussionOnly(what)));
+            }
+            return Ok(None);
+        }
+        let mut hits = Vec::new();
+        for k in keys {
+            let p = k.pitch;
+            if let Some(acc) = p.accidental() {
+                let head = if acc == crate::model::Accidental::DoubleSharp {
+                    "x".to_owned()
+                } else {
+                    k.head.map(|h| h.name().to_owned()).unwrap_or_default()
+                };
+                return Err(error(
+                    ctx.line,
+                    k.col,
+                    ErrorKind::PercussionAccidental {
+                        found: p.to_string(),
+                        write: format!("{}{}{head}", p.step().letter(), p.octave()),
+                    },
+                ));
+            }
+            let place = Place::new(p.step(), p.octave(), k.head);
+            let Some(sound) = self.builder.sound(staff, place) else {
+                return Err(error(
+                    ctx.line,
+                    k.col,
+                    ErrorKind::NoSound {
+                        place: place.to_string(),
+                        valid: self
+                            .builder
+                            .sounding_places(staff)
+                            .iter()
+                            .map(Place::to_string)
+                            .collect(),
+                    },
+                ));
+            };
+            if k.open && sound != Sound::ClosedHiHat {
+                return Err(error(
+                    ctx.line,
+                    k.col,
+                    ErrorKind::OpenOffHiHat(place.to_string()),
+                ));
+            }
+            hits.push(Hit {
+                place,
+                open: k.open,
+                ghost: k.ghost,
+            });
+        }
+        Ok(Some(hits))
     }
 
     /// What starts at an event: the dynamic, texts and leading `~` before it.

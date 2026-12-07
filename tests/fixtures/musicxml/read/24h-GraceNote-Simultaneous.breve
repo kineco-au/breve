@@ -1,5 +1,5 @@
 % report: 4 layout elements not kept
-breve 0.3
+breve 0.4
 
 instrument Part1 name="Part 1" staves=S1,S2,S3 clef=treble,treble,treble
 instrument Part2 name="Part 2" staves=R,L clef=treble,treble

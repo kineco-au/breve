@@ -2,11 +2,11 @@
 
 use wasm_bindgen_test::wasm_bindgen_test;
 
-const SCORE: &str = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=C meter=4/4\nVn: C5/16 D5/8. E5/2.\n";
+const SCORE: &str = "breve 0.4\n\ninstrument Vn name=\"Violin\" clef=treble\n\nbar 1 key=C meter=4/4\nVn: C5/16 D5/8. E5/2.\n";
 
 #[wasm_bindgen_test]
 fn exports_language_version() {
-    assert_eq!(breve_wasm::language_version(), "0.3");
+    assert_eq!(breve_wasm::language_version(), "0.4");
 }
 
 #[wasm_bindgen_test]

@@ -1,5 +1,5 @@
 % report: 4 layout elements not kept
-breve 0.3
+breve 0.4
 
 instrument MusicXMLPart name="MusicXML Part" staves=R,L clef=treble,treble
 

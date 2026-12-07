@@ -1,5 +1,5 @@
 % report: 1 × notehead triangle (bar 1 on MusicXMLPart); 1 × notehead slash (bar 1 on MusicXMLPart); 1 × notehead cross (bar 3 on MusicXMLPart); 1 × notehead square (bar 3 on MusicXMLPart); 1 × notehead diamond (bar 3 on MusicXMLPart); 1 × notehead inverted triangle (bar 5 on MusicXMLPart); 1 × notehead circle-x (bar 5 on MusicXMLPart); 1 × notehead x (bar 5 on MusicXMLPart); 1 × notehead slashed (bar 7 on MusicXMLPart); 1 × notehead arrow up (bar 7 on MusicXMLPart); 1 × notehead arrow down (bar 7 on MusicXMLPart)
-breve 0.3
+breve 0.4
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

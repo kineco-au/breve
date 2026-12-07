@@ -1,5 +1,5 @@
-% report: 7 × group-name; 7 × group-abbreviation; 2 × clef-octave-change (bars 1, 1 on Picc, CBn); 1 × instruments (bar 1 on Perc); 1 × percussion clef (bar 1 on Perc); 1 × unpitched note, read as a rest (bar 1 on Perc); 4 × part-group Breve cannot draw; 19 layout elements not kept
-breve 0.3
+% report: 7 × group-name; 7 × group-abbreviation; 2 × clef-octave-change (bars 1, 1 on Picc, CBn); 1 × instruments (bar 1 on Perc); 4 × part-group Breve cannot draw; 18 layout elements not kept
+breve 0.4
 
 instrument Picc name="Piccolo" abbr="Picc." clef=treble sounds=+P8
 instrument P2 name="1, 2" clef=treble
@@ -18,7 +18,7 @@ instrument P14 name="1" clef=bass
 instrument P15 name="2" clef=bass
 instrument Tuba name="Tuba" clef=bass
 instrument Timp name="Timpani" abbr="Timp." clef=bass
-instrument Perc name="Percussion" abbr="Perc."
+instrument Perc name="Percussion" abbr="Perc." clef=perc1
 instrument Hp name="Harp" abbr="Hp." staves=R,L clef=treble,bass
 instrument Org name="Organ" abbr="Org." staves=S1,S2,S3 clef=treble,bass,bass
 instrument I name="I" clef=treble
@@ -26,6 +26,7 @@ instrument II name="II" clef=treble
 instrument Vla name="Viola" abbr="Vla." clef=alto
 instrument Vc name="Cello" abbr="Vc." clef=bass
 instrument Cb name="Contrabass" abbr="Cb." clef=bass sounds=-P8
+perc Perc B4=high-tom
 group Picc P2 Ob EHn EbCl P6 BCl P8 CBn
 group P10 P11 P12 P13 P14 P15 Tuba
 group I II Vla Vc Cb
@@ -52,7 +53,7 @@ P14: B2/4 r r/2
 P15: E3/4 r r/2
 Tuba: E3/4 r r/2
 Timp: F3/4 r r/2
-Perc: r/4 r r/2
+Perc: B4/4 r r/2
 Hp.R: D5/4 r r/2
 Hp.L: A2/4 r r/2
 Org.S1: G4/4 r r/2

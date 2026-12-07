@@ -49,7 +49,7 @@ performance written out, byte for byte as before.
 | File | Type 1, 480 ticks per quarter |
 | Track 0 | The title as its name; tempo, time and key signatures; a marker for each rehearsal mark and `label=` |
 | A staff | A track, named after the instrument, and the staff when there are several ("Piano R"); its program at tick 0 |
-| Instrument | One channel, skipping channel 10 (drums). Past 15 instruments, one with the same program shares its channel, else they wrap |
+| Instrument | One channel, skipping channel 10, which a percussion instrument takes ([percussion](percussion.md)). Past 15 instruments, one with the same program shares its channel, else they wrap |
 | Bars | In `Score::play_order()`: repeats, endings and jumps are played out, each movement after the last |
 | Movements | A marker with each movement's title; time and key signatures restated at each |
 | `len=` bars | Their own time signature (1/4 for a quarter-note pickup), then the meter again |
@@ -100,8 +100,8 @@ These amounts are a starting point to tune by ear.
 A type 0 or type 1 file is read; type 2 is refused.
 
 - **Tracks:** each track with notes is an instrument; a type 0 file is split
-  by channel. Channel 10 is drums, which Breve cannot write yet, and is
-  skipped. Neighbouring tracks named "Piano R", "Piano L" on one channel are
+  by channel. Channel 10 is one drum-set staff, hands over feet
+  ([percussion](percussion.md)). Neighbouring tracks named "Piano R", "Piano L" on one channel are
   one instrument with those staves, so the writer's files read back.
 - **Names:** the track name, else the program's General MIDI name, its last
   word as the short name (`Piano`). Track 0's name is the title when it has no
@@ -185,7 +185,7 @@ What is dropped is listed in `Import::skipped` with its bar and staff, as the
 MusicXML reader does, and shaped into a report (story 024), where all of it
 is music: controllers other than pedal, volume, pan, bank select and the
 pitch-bend range; pitch bend; aftertouch; sysex; text, marker and copyright
-events; drums; program changes other than pizz. and arco;
+events; drum notes outside General MIDI's map; program changes other than pizz. and arco;
 notes cut to fit four voices; pedals and lyrics with no note to attach to.
 
 ## What a round trip keeps

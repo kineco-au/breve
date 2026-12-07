@@ -1,5 +1,5 @@
 % report: 1 × key without fifths (bar 1 on MusicXMLPart)
-breve 0.3
+breve 0.4
 
 instrument MusicXMLPart name="MusicXML Part" clef=treble
 

@@ -6,9 +6,10 @@ use std::fmt;
 use roxmltree::{Document, Node};
 
 use crate::model::{
-    Accidental, Alteration, Barline, ChordItem, ChordSymbol, Clef, Fraction, GroupLevel, Interval,
-    Mark, Marker, Pitch, Placement, Quality, Root, SpanKind, Step, Value,
+    Accidental, Alteration, Barline, ChordItem, ChordSymbol, Clef, Fraction, GroupLevel, Head,
+    Interval, Mark, Marker, Pitch, Place, Placement, Quality, Root, Sound, SpanKind, Step, Value,
 };
+use crate::percussion::HitIn;
 use crate::timeline::*;
 
 pub use crate::import::{Import, Kind, Skipped};
@@ -117,7 +118,9 @@ pub fn read(text: &str) -> Result<Import, ReadError> {
     };
     let mut reader = Timeline::default();
     for n in root.descendants() {
-        if DEEP_LAYOUT.contains(&n.tag_name().name()) {
+        // An unpitched note's display step is where it is drawn, which is read.
+        let unpitched = n.parent().is_some_and(|u| u.has_tag_name("unpitched"));
+        if DEEP_LAYOUT.contains(&n.tag_name().name()) && !unpitched {
             reader.skip_layout(n.tag_name().name());
         }
     }
@@ -296,12 +299,14 @@ impl Timeline {
                         .filter(|m| m.has_tag_name("midi-instrument"))
                         .find_map(|m| number_of::<u8>(m, "midi-program"))
                         .filter(|p| (1..=128).contains(p));
+                    let sounds = instrument_sounds(c);
                     self.parts.push(PartIn {
                         id,
                         name,
                         abbreviation,
                         program,
                         staves: 1,
+                        sounds,
                         ..PartIn::default()
                     });
                     index += 1;
@@ -415,7 +420,7 @@ impl Timeline {
                     }
                 }
                 "note" => {
-                    let note = self.note(c, *divisions, pos, last_start);
+                    let note = self.note(p, c, *divisions, pos, last_start);
                     if let Some(mut note) = note {
                         note.order = order;
                         if !note.chord {
@@ -539,6 +544,15 @@ impl Timeline {
                         .and_then(|n| n.parse().ok())
                         .unwrap_or(1);
                     let sign = text_of(c, "sign").unwrap_or_default();
+                    if sign == "percussion" {
+                        // Breve's percussion is a staff's from its start.
+                        if pos.is_zero() && self.parts[p].measures.is_empty() {
+                            self.percussion.insert((p, staff));
+                        } else {
+                            self.skip("percussion clef after the start", None, None);
+                        }
+                        continue;
+                    }
                     let line = number_of::<u8>(c, "line");
                     let clef = match (sign.as_str(), line) {
                         ("G", None | Some(2)) => Some(Clef::Treble),
@@ -570,6 +584,18 @@ impl Timeline {
                         _ => self.skip("transpose after the first measure", None, None),
                     }
                 }
+                "staff-details" => {
+                    let staff = c
+                        .attribute("number")
+                        .and_then(|n| n.parse().ok())
+                        .unwrap_or(1);
+                    match number_of::<u8>(c, "staff-lines") {
+                        Some(lines) if self.percussion.contains(&(p, staff)) => {
+                            self.staff_lines.insert((p, staff), lines);
+                        }
+                        _ => self.skip("staff-details", None, None),
+                    }
+                }
                 "measure-style" => self.unread(c, &[]),
                 other => self.dropped(other),
             }
@@ -578,6 +604,7 @@ impl Timeline {
 
     fn note(
         &mut self,
+        p: usize,
         n: Node,
         divisions: i64,
         pos: Fraction,
@@ -591,8 +618,8 @@ impl Timeline {
         for c in n.children().filter(Node::is_element) {
             match c.tag_name().name() {
                 "chord" | "grace" | "duration" | "staff" | "voice" | "pitch" | "unpitched"
-                | "rest" | "type" | "dot" | "time-modification" | "tie" | "notations" | "lyric" => {
-                }
+                | "rest" | "type" | "dot" | "time-modification" | "tie" | "notations" | "lyric"
+                | "instrument" => {}
                 // Breve spells accidentals from the pitch. A cautionary natural
                 // is a forced `n`; other reminders are lost.
                 "accidental" => {
@@ -603,6 +630,7 @@ impl Timeline {
                         self.skip("cautionary accidental", None, None);
                     }
                 }
+                "notehead" if child(n, "unpitched").is_some() => {}
                 "notehead" => match c.text().map(str::trim) {
                     Some("normal") | None => {}
                     Some(shape) => self.skip(&format!("notehead {shape}"), None, None),
@@ -654,8 +682,8 @@ impl Timeline {
                 (Some(s), Some(o)) => Pitch::new(s, accidental, o),
                 _ => None,
             };
-        } else if child(n, "unpitched").is_some() {
-            self.skip("unpitched note, read as a rest", None, None);
+        } else if let Some(u) = child(n, "unpitched") {
+            out.hit = Some(self.unpitched(p, n, u));
         } else if let Some(r) = child(n, "rest") {
             out.measure_rest = r.attribute("measure") == Some("yes");
             out.hidden = n.attribute("print-object") == Some("no");
@@ -826,6 +854,18 @@ impl Timeline {
                             if !out.marks.contains(&Mark::Tr) {
                                 out.marks.push(Mark::Tr);
                             }
+                        }
+                    }
+                }
+                "technical" if out.hit.is_some() => {
+                    for a in c.children().filter(Node::is_element) {
+                        match a.tag_name().name() {
+                            "open" => {
+                                if let Some(h) = &mut out.hit {
+                                    h.open = true;
+                                }
+                            }
+                            other => self.skip(other, None, None),
                         }
                     }
                 }
@@ -1063,4 +1103,61 @@ fn harmony(h: Node) -> Option<ChordItem> {
         alterations,
         bass,
     }))
+}
+
+/// Each `score-instrument`'s sound, by its id: from its `midi-unpitched`,
+/// else its name.
+fn instrument_sounds(part: Node) -> Vec<(String, Sound)> {
+    part.children()
+        .filter(|c| c.has_tag_name("score-instrument"))
+        .filter_map(|i| {
+            let id = i.attribute("id")?;
+            let gm = part
+                .children()
+                .filter(|m| m.has_tag_name("midi-instrument") && m.attribute("id") == Some(id))
+                .find_map(|m| number_of::<u8>(m, "midi-unpitched"))
+                .and_then(|k| Sound::from_gm(k.checked_sub(1)?));
+            let sound = gm.or_else(|| {
+                text_of(i, "instrument-name").and_then(|n| crate::percussion::sound_named(&n))
+            })?;
+            Some((id.to_owned(), sound))
+        })
+        .collect()
+}
+
+impl Timeline {
+    /// An `unpitched` note: its place and notehead as drawn, and its sound
+    /// from its `instrument`, or the part's only one.
+    fn unpitched(&mut self, p: usize, n: Node, u: Node) -> HitIn {
+        let step = text_of(u, "display-step")
+            .and_then(|s| s.chars().next())
+            .and_then(Step::from_letter);
+        let octave = number_of::<u8>(u, "display-octave");
+        let notehead = child(n, "notehead");
+        let head = match notehead.and_then(|h| h.text()).map(str::trim) {
+            Some("x" | "cross" | "circle-x") => Some(Head::X),
+            Some("diamond") => Some(Head::Diamond),
+            Some("triangle" | "inverted triangle") => Some(Head::Triangle),
+            Some("normal") | None => None,
+            Some(shape) => {
+                self.skip(&format!("notehead {shape}"), None, None);
+                None
+            }
+        };
+        let part = &self.parts[p];
+        let sound = match child(n, "instrument").and_then(|i| i.attribute("id")) {
+            Some(id) => part.sounds.iter().find(|(i, _)| i == id).map(|(_, s)| *s),
+            None if part.sounds.len() == 1 => Some(part.sounds[0].1),
+            None => None,
+        };
+        HitIn {
+            sound,
+            place: match (step, octave) {
+                (Some(s), Some(o)) => Some(Place::new(s, o, head)),
+                _ => None,
+            },
+            ghost: notehead.and_then(|h| h.attribute("parentheses")) == Some("yes"),
+            open: false,
+        }
+    }
 }

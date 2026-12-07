@@ -13,6 +13,7 @@ pub mod model;
 pub mod musicxml;
 pub mod parse;
 mod part;
+mod percussion;
 pub mod print;
 pub mod quantise;
 mod rebuild;
@@ -33,7 +34,7 @@ pub use validate::{Problem, ProblemKind, validate};
 
 /// The version of the Breve language this library implements.
 pub fn language_version() -> &'static str {
-    "0.3"
+    "0.4"
 }
 
 #[cfg(test)]
@@ -42,6 +43,6 @@ mod tests {
 
     #[test]
     fn implements_spec_version() {
-        assert_eq!(language_version(), "0.3");
+        assert_eq!(language_version(), "0.4");
     }
 }

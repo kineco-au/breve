@@ -26,7 +26,7 @@ Pf.L: D3/2 B2
 2. Write a score, `hello.breve`:
 
     ```
-    breve 0.3
+    breve 0.4
     title "Hello"
 
     instrument Pf name="Piano" clef=treble
@@ -112,7 +112,7 @@ Keep the score in a shell variable:
 
 ```sh
 score=$(cat <<'EOF'
-breve 0.3
+breve 0.4
 title "Sketch"
 
 instrument Vn name="Violin" clef=treble
@@ -218,7 +218,7 @@ echo "$score" | breve edit - --steps steps.json | breve convert - sketch-short.m
 
 #### Upgrading older files
 
-`breve upgrade` rewrites a file written in Breve 0.1 or 0.2 in the current
+`breve upgrade` rewrites a file written in Breve 0.1, 0.2 or 0.3 in the current
 version: it brackets 0.1's dynamics where they stand (`mf` becomes `<mf>`),
 makes the version line current, and keeps the rest as written:
 
@@ -351,7 +351,7 @@ is the only thing to install. The rules for contributors and agents are in
 | Part                                 | What it is                                                                                                     | State                                                                                                                                                                                              |
 | ------------------------------------ | -------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [The language](spec/README.md)       | The Breve specification, versioned and licensed on its own, independent of any program                         | Draft 0.1                                                                                                                                                                                          |
-| The library, `crates/breve`          | Parses and validates Breve, prints it in canonical form, spells lengths as written values, and converts scores | Parser, validation, printer, spelling, MEI output, MusicXML both ways ([`docs/musicxml.md`](docs/musicxml.md)), MIDI both ways ([`docs/midi.md`](docs/midi.md)) and LilyPond in ([`docs/lilypond.md`](docs/lilypond.md)) built; other converters planned |
+| The library, `crates/breve`          | Parses and validates Breve, prints it in canonical form, spells lengths as written values, and converts scores | Parser, validation, printer, spelling, MEI output, MusicXML both ways ([`docs/musicxml.md`](docs/musicxml.md)), MIDI both ways ([`docs/midi.md`](docs/midi.md)) and LilyPond in ([`docs/lilypond.md`](docs/lilypond.md)) built, percussion in each ([`docs/percussion.md`](docs/percussion.md)); other converters planned |
 | The command line, `crates/breve-cli` | `breve check`, `convert`, `bars`, `edit`, `render` and `serve` ([`docs/cli/`](docs/cli/README.md))                      | Built (`render` runs `breve-render`)                                                                                                                                                               |
 | Rendering, `crates/breve-render`     | Breve and MEI as SVG and PDF through Verovio ([`docs/rendering.md`](docs/rendering.md))                        | Built                                                                                                                                                                                              |
 | WebAssembly, `crates/breve-wasm`     | The library for browsers and Node                                                                              | `languageVersion`, `transpose`, `quantise`, `scale`, `copy` and `moveBars`, Breve text in and out (stories 110 to 112) |

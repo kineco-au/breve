@@ -8,11 +8,13 @@ also the MusicXML-first round-trip corpus (story 023).
 All the music is long out of copyright. Each encoding's licence is below:
 - **CC0** (public domain) for OpenScore;
 - **public domain** for the Mutopia pieces, but for Brahms's *In stiller
-  Nacht*, which is **CC BY 4.0**: its credit is in the table below and
-  stays with the converted Breve.
+  Nacht*, which is **CC BY 4.0**, and Szervác's *Tritto*, which its composer
+  licensed under both the **GPLv3** and **CC BY-SA 3.0**: their credits are
+  in the table below and stay with the converted Breve.
 
-None is under a share-alike licence, so the converted Breve carries no terms
-beyond that credit.
+*Tritto* is the only piece under a share-alike licence: its converted Breve
+(`szervac-tritto.breve`) is shared under CC BY-SA 3.0, crediting Attila
+Szervác. The others carry no terms beyond their credit.
 
 | File | Piece | Source | Licence |
 |---|---|---|---|
@@ -43,6 +45,10 @@ beyond that credit.
 | `beethoven-ode-to-joy` | Beethoven, Ode to Joy, a hymn setting from Symphony No. 9 | [Mutopia 528](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=528) | Public domain |
 | `schubert-d703` | Schubert, String Quartet No. 12 in C minor, D. 703 "Quartettsatz" | [Mutopia 1196](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1196) | Public domain |
 | `beethoven-op18-4-3` | Beethoven, String Quartet in C minor, Op. 18 No. 4: III. Menuetto | [Mutopia 792](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=792) | Public domain |
+| `arbeau-belle-qui-tiens` | Arbeau, Pavane *Belle qui tiens ma vie*, from *Orchésographie*: four voices and a tambour on a one-line staff | Mutopia, `ArbeauT/Orch/belle`, typeset by Peter Chubb | Public domain |
+| `tchaikovsky-danse-napolitaine` | Tchaikovsky, *Danse napolitaine* from *Swan Lake*, Op. 20, for trumpet, tambourine and piano | Mutopia, `TchaikovskyPI/dansenapolitaine`, typeset by Laurence Sardain | Public domain |
+| `hall-tenth-regiment-drums` | Hall, *The Tenth Regiment March*: the drum part (snare and bass drum) | Mutopia, `HallRB/TenthRegimentMarch`, typeset by Garrett Fitzgerald | Public domain |
+| `szervac-tritto` | Attila Szervác, *Tritto*, for three strings and hi-hat | Mutopia, `SzervacA/Tritto`, by the composer | GPLv3 or CC BY-SA 3.0 |
 
 ## How it is made
 
@@ -72,6 +78,12 @@ beyond that credit.
   Scheme, figured bass, and slurs on grace notes. The Mutopia pieces were
   first read from Mutopia's MIDI, and since story 115 from their LilyPond
   source, which keeps their dynamics, articulations, slurs and names.
+
+The last four are the percussion pieces (story 120). The Hall march is its
+drum part only: Mutopia's full band score writes its wind parts with
+`\changePitch`, a pattern function the LilyPond reader cannot expand, while
+the drum part reads whole. Its directory keeps the march's shared file and
+`changePitch.ly`, which the part includes.
 
 Two OpenScore songs first chosen, Schubert's *Erlkönig* and Schumann's *Im
 wunderschönen Monat Mai*, were replaced. Their voice part is encoded as

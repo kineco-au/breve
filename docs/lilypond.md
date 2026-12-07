@@ -125,8 +125,8 @@ Breve has no place for these, and each is reported:
   arguments are read in turn).
 - Layout: `\override`, `\set` of a layout property, `\once`, `\tweak`,
   `\shape`, stem and tie directions, `\paper`, `\layout`.
-- Chord names, figured bass and drum notation (`\chordmode`, `\figuremode`,
-  `\drummode`, and their contexts).
+- Chord names and figured bass (`\chordmode`, `\figuremode`, and their
+  contexts). Drum notation is read ([percussion](percussion.md)).
 - Quarter tones, read as the nearest semitone; an octave clef (`"G_8"`),
   read without its octave; `\pitchedTrill`'s second pitch; ornaments Breve
   has no mark for, such as `\prall`.

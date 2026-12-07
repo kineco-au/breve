@@ -115,10 +115,12 @@ measure; those laid out as Breve bars and voices; the score built with
   are `!trem`. `start` and `stop` on two notes timed 2:1 are a group,
   `trem16{…}`, its beams giving the value. They are written back the same
   way, the group without a tuplet bracket.
+- **Percussion.** `unpitched` notes, their instruments and noteheads, and
+  the `percussion` clef ([percussion](percussion.md)).
 - **Text.** Line breaks inside names, words and lyrics become spaces.
 
 Everything else — layout (`print`, `defaults`, `credit`), technical marks,
-figured bass, percussion, microtones, unknown chord kinds — goes in
+figured bass, microtones, unknown chord kinds — goes in
 `Import::skipped`, with its bar and part where known. Story 024 turns that
 list into a report.
 

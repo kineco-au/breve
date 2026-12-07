@@ -6,7 +6,7 @@ use breve::{parse, print};
 use common::generate::{plan, realize};
 use proptest::prelude::*;
 
-const HEAD: &str = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\n";
+const HEAD: &str = "breve 0.4\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\n";
 
 fn score(bars: &str) -> Score {
     let text = format!("{HEAD}{bars}");
@@ -164,7 +164,7 @@ fn errors_point_into_the_content() {
 const CRESC: &str = "bar 1 key=C meter=4/4\nVn: C5/4 cresc( D5 E5 F5\n\nbar 2\nVn: G5/1\n\nbar 3\nVn: A5/1 cresc)\n";
 
 fn vn(bars: &str) -> Score {
-    let text = format!("breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\n\n{bars}");
+    let text = format!("breve 0.4\n\ninstrument Vn name=\"Violin\" clef=treble\n\n{bars}");
     parse(&text).unwrap_or_else(|e| panic!("{e:?}\n{text}"))
 }
 
@@ -427,10 +427,10 @@ fn an_edit_says_where_each_bar_came_from() {
 #[test]
 fn a_header_is_replaced_and_the_bars_kept() {
     let s = score(THREE);
-    let new = "breve 0.3\ntitle \"Sonata\"\n\ninstrument Vn name=\"Violino\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\ninstrument Vc name=\"Cello\" clef=bass";
+    let new = "breve 0.4\ntitle \"Sonata\"\n\ninstrument Vn name=\"Violino\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\ninstrument Vc name=\"Cello\" clef=bass";
     let edited = edit::header(&s, new).unwrap_or_else(|e| panic!("{}", messages(&e)));
     let text = print(&edited.score).unwrap();
-    assert!(text.starts_with("breve 0.3\ntitle \"Sonata\"\n"), "{text}");
+    assert!(text.starts_with("breve 0.4\ntitle \"Sonata\"\n"), "{text}");
     assert!(text.contains("name=\"Violino\""), "{text}");
     assert!(text.ends_with(THREE), "{text}");
     assert_eq!(edited.origin, [Some(0), Some(1), Some(2)]);
@@ -440,17 +440,17 @@ fn a_header_is_replaced_and_the_bars_kept() {
 fn a_header_must_keep_the_instruments_the_bars_use() {
     let s = score(THREE);
     let dropped =
-        edit::header(&s, "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble").unwrap_err();
+        edit::header(&s, "breve 0.4\n\ninstrument Vn name=\"Violin\" clef=treble").unwrap_err();
     assert!(messages(&dropped).contains("Pf"), "{}", messages(&dropped));
     let renamed = edit::header(
         &s,
-        "breve 0.3\n\ninstrument Vl name=\"Violin\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass",
+        "breve 0.4\n\ninstrument Vl name=\"Violin\" clef=treble\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass",
     )
     .unwrap_err();
     assert!(!renamed.is_empty());
-    let bars = edit::header(&s, "breve 0.3\n\nbar 1 key=C meter=4/4").unwrap_err();
+    let bars = edit::header(&s, "breve 0.4\n\nbar 1 key=C meter=4/4").unwrap_err();
     assert!(messages(&bars).contains("no bars"), "{}", messages(&bars));
-    let unread = edit::header(&s, "breve 0.3\n\ninstrument vn clef=treble").unwrap_err();
+    let unread = edit::header(&s, "breve 0.4\n\ninstrument vn clef=treble").unwrap_err();
     assert!(unread[0].line.is_some(), "{}", messages(&unread));
 }
 

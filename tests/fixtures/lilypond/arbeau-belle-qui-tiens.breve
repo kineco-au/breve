@@ -1,0 +1,244 @@
+% skipped: \set midiInstrument
+% skipped: \override
+% skipped: \stemUp
+% skipped: \set midiInstrument
+% skipped: G^8 clef, read without its octave
+% skipped: \set midiInstrument
+% skipped: \set midiInstrument
+% skipped: \set midiInstrument
+% skipped: percussion place of snare
+breve 0.4
+title "Belle qui tiens ma vie, Orchésographie"
+composer "Thoinot Arbeau"
+
+instrument Tambour name="Tambour" clef=perc1
+instrument Descant name="Descant" clef=treble
+instrument Treble name="Treble" clef=treble
+instrument Tenor name="Tenor" clef=treble
+instrument Bass name="Bass" clef=bass
+perc Tambour B4=snare
+group Descant Treble Tenor Bass
+
+bar 1 key=F meter=2/4
+Tambour: B4/4 B4/8 B4
+Descant: G5/2
+Treble: D5/2
+Tenor: Bb4/2
+Bass: G3/2
+
+bar 2
+Tambour: B4/4 B4/8 B4
+Descant: G5/4 F#5
+Treble: D5/4 D5
+Tenor: Bb4/4 A4
+Bass: G3/4 D3
+
+bar 3
+Tambour: B4/4 B4/8 B4
+Descant: G5/4 A5
+Treble: D5/4 F5
+Tenor: Bb4/4 C5
+Bass: G3/4 F3
+
+bar 4
+Tambour: B4/4 B4/8 B4
+Descant: Bb5/2
+Treble: F5/2
+Tenor: D5/2
+Bass: Bb2/2
+
+bar 5
+Tambour: B4/4 B4/8 B4
+Descant: Bb5/4 D6
+Treble: F5/4 F5
+Tenor: D5/4 Bb4
+Bass: Bb2/4 Bb2
+
+bar 6
+Tambour: B4/4 B4/8 B4
+Descant: C6/4 Bb5
+Treble: E5/4 F5
+Tenor: G4/4 D5
+Bass: C3/4 D3
+
+bar 7
+Tambour: B4/4 B4/8 B4
+Descant: Bb5/4 A5
+Treble: G5/4 F5
+Tenor: C5/4 C5
+Bass: Eb3/4 F3
+
+bar 8
+Tambour: B4/4 B4/8 B4
+Descant: Bb5/2
+Treble: F5/2
+Tenor: D5/2
+Bass: Bb2/2
+
+bar 9
+Tambour: B4/4 B4/8 B4
+Descant: G5/2
+Treble: D5/2
+Tenor: Bb4/2
+Bass: G3/2
+
+bar 10
+Tambour: B4/4 B4/8 B4
+Descant: G5/4 F#5
+Treble: D5/4 D5
+Tenor: Bb4/4 A4
+Bass: G3/4 D3
+
+bar 11
+Tambour: B4/4 B4/8 B4
+Descant: G5/4 A5
+Treble: D5/4 F5
+Tenor: Bb4/4 C5
+Bass: G3/4 F3
+
+bar 12
+Tambour: B4/4 B4/8 B4
+Descant: Bb5/2
+Treble: F5/2
+Tenor: D5/2
+Bass: Bb2/2
+
+bar 13
+Tambour: B4/4 B4/8 B4
+Descant: Bb5/4 D6
+Treble: F5/4 F5
+Tenor: D5/4 Bb4
+Bass: Bb2/4 Bb2
+
+bar 14
+Tambour: B4/4 B4/8 B4
+Descant: C6/4 Bb5
+Treble: E5/4 F5
+Tenor: G4/4 D5
+Bass: C3/4 D3
+
+bar 15
+Tambour: B4/4 B4/8 B4
+Descant: Bb5/4 A5
+Treble: G5/4 F5
+Tenor: C5/4 C5
+Bass: Eb3/4 F3
+
+bar 16
+Tambour: B4/4 B4/8 B4
+Descant: Bb5/2
+Treble: F5/2
+Tenor: D5/2
+Bass: Bb2/2
+
+bar 17
+Tambour: B4/4 B4/8 B4
+Descant: Bb5/2
+Treble: F5/2
+Tenor: D5/2
+Bass: Bb3/2
+
+bar 18
+Tambour: B4/4 B4/8 B4
+Descant: A5/4 A5
+Treble: F5/4 F5
+Tenor: C5/4 D5
+Bass: F3/4 D3
+
+bar 19
+Tambour: B4/4 B4/8 B4
+Descant: G5/4 G5
+Treble: D5/4 Eb5
+Tenor: Bb4/4 C5
+Bass: G3/4 C3
+
+bar 20
+Tambour: B4/4 B4/8 B4
+Descant: F#5/2
+Treble: D5/2
+Tenor: A4/2
+Bass: D3/2
+
+bar 21
+Tambour: B4/4 B4/8 B4
+Descant: D5/2
+Treble: F5/2
+Tenor: Bb4/2
+Bass: Bb2/2
+
+bar 22
+Tambour: B4/4 B4/8 B4
+Descant: (E5/8 F5) G5/4
+Treble: C5/4 D5
+Tenor: G4/4 Bb4
+Bass: C3/4 G2
+
+bar 23
+Tambour: B4/4 B4/8 B4
+Descant: G5/4 F#5
+Treble: D5/4 D5
+Tenor: A4/4 A4
+Bass: D3/4 D3
+
+bar 24
+Tambour: B4/4 B4/8 B4
+Descant: G5/2
+Treble: B4/2
+Tenor: G4/2
+Bass: G2/2
+
+bar 25
+Tambour: B4/4 B4/8 B4
+Descant: Bb5/2
+Treble: Bb4/2
+Tenor: D5/2
+Bass: Bb3/2
+
+bar 26
+Tambour: B4/4 B4/8 B4
+Descant: A5/4 A5
+Treble: F5/4 F5
+Tenor: C5/4 D5
+Bass: F3/4 D3
+
+bar 27
+Tambour: B4/4 B4/8 B4
+Descant: G5/4 G5
+Treble: D5/4 Eb5
+Tenor: Bb4/4 C5
+Bass: G3/4 C3
+
+bar 28
+Tambour: B4/4 B4/8 B4
+Descant: F#5/2
+Treble: D5/2
+Tenor: A4/2
+Bass: D3/2
+
+bar 29
+Tambour: B4/4 B4/8 B4
+Descant: D5/2
+Treble: F5/2
+Tenor: Bb4/2
+Bass: Bb2/2
+
+bar 30
+Tambour: B4/4 B4/8 B4
+Descant: (E5/8 F5) G5/4
+Treble: E5/4 D5
+Tenor: G4/4 Bb4
+Bass: C3/4 G2
+
+bar 31
+Tambour: B4/4 B4/8 B4
+Descant: G5/4 F#5
+Treble: D5/4 D5
+Tenor: A4/4 A4
+Bass: D3/4 D3
+
+bar 32 barline=final
+Tambour: B4/4 B4/8 B4
+Descant: G5/2
+Treble: D5/2
+Tenor: G4/2
+Bass: G2/2

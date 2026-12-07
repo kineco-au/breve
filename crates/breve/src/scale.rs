@@ -233,6 +233,10 @@ fn with_duration(kind: &EventKind, d: Duration) -> EventKind {
             pitches: pitches.clone(),
             duration: d,
         },
+        EventKind::Hit { hits, .. } => EventKind::Hit {
+            hits: hits.clone(),
+            duration: d,
+        },
         EventKind::Spacer(_) => EventKind::Spacer(d),
         EventKind::Rest(_) => EventKind::Rest(d),
         EventKind::BarRest => EventKind::BarRest,

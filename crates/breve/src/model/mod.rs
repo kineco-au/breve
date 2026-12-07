@@ -53,6 +53,7 @@ pub(crate) mod extension;
 mod form;
 mod fraction;
 mod interval;
+mod percussion;
 mod pitch;
 mod score;
 mod signature;
@@ -71,6 +72,7 @@ pub use form::{BarForm, Barline, Exit, FormError, Jump, JumpLabel, JumpTarget};
 pub(crate) use form::{score_jumps, score_repeats};
 pub use fraction::Fraction;
 pub use interval::{Interval, IntervalQuality};
+pub use percussion::{DRUM_SET, Head, Hit, Place, Sound, drum_set_place, drum_set_sound};
 pub use pitch::{Accidental, Pitch, Step};
 pub use score::{
     Bar, BarRange, Group, GroupLevel, Header, Instrument, Movement, Score, Staff, StaffId,

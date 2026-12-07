@@ -1,7 +1,7 @@
 //! LilyPond music as parsed: its own constructs, before variables' music is
 //! timed, `\relative` resolved or contexts made.
 
-use crate::model::{Fraction, Placement};
+use crate::model::{Fraction, Placement, Sound};
 
 use super::scan::At;
 
@@ -206,6 +206,8 @@ pub(crate) enum EventKind {
     Skip,
     /// `R`: rests filling whole bars.
     BarRest,
+    /// Drum-mode notes: one, or a chord's.
+    Drums(Vec<Sound>),
 }
 
 /// What follows a note: `~`, `(`, `\p`, `-.`, `^\markup`, `:16`.

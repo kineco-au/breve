@@ -435,7 +435,7 @@ mod tests {
         assert_eq!(body(&reply)["pages"][0], "title \"Preview\"");
         assert_eq!(std::fs::read_to_string(&file).unwrap(), GOOD);
 
-        let bad = ask(&s, "POST", "/preview", None, "breve 0.3\nbar 1\nVn: Q9\n");
+        let bad = ask(&s, "POST", "/preview", None, "breve 0.4\nbar 1\nVn: Q9\n");
         assert_eq!(bad.status, 422);
         assert!(!body(&bad)["errors"].as_array().unwrap().is_empty());
         assert_eq!(std::fs::read_to_string(&file).unwrap(), GOOD);
@@ -457,7 +457,7 @@ mod tests {
         assert_eq!(reply.body, b"%PDF-1.7 title \"Exported\"");
         assert_eq!(std::fs::read_to_string(&file).unwrap(), GOOD);
 
-        let bad = ask(&s, "POST", "/pdf", None, "breve 0.3\nbar 1\nVn: Q9\n");
+        let bad = ask(&s, "POST", "/pdf", None, "breve 0.4\nbar 1\nVn: Q9\n");
         assert_eq!(bad.status, 422);
         assert!(!body(&bad)["errors"].as_array().unwrap().is_empty());
         assert_eq!(ask(&s, "GET", "/pdf", None, "").status, 405);

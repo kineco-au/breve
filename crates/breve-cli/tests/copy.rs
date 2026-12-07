@@ -34,7 +34,7 @@ fn stderr(out: &Output) -> String {
     String::from_utf8_lossy(&out.stderr).into_owned()
 }
 
-const SCORE: &str = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\nbar 1 key=C meter=4/4\nVn: C5/2 E5\nVc: C3/1\n\nbar 2\nVn: G5/1\nVc: G2/1\n";
+const SCORE: &str = "breve 0.4\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Vc name=\"Cello\" clef=bass\n\nbar 1 key=C meter=4/4\nVn: C5/2 E5\nVc: C3/1\n\nbar 2\nVn: G5/1\nVc: G2/1\n";
 
 fn bars_of(text: &str) -> String {
     text.split_once("\nbar ")

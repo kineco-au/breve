@@ -1,0 +1,336 @@
+% skipped: Scheme expression
+% skipped: \paper
+% skipped: \override
+% skipped: percussion place of tambourine
+breve 0.4
+title "Le Lac des Cygnes"
+composer "Piotr Ilitch Tchaïkovski"
+
+instrument TrompetteSib name="Trompette Si b " clef=treble
+instrument Tambourin name="Tambourin  " clef=perc1
+instrument Piano name="Piano  " staves=S1,S2,S3 clef=treble,treble,bass
+perc Tambourin B4=tambourine
+
+bar 1 key=Eb meter=2/4
+TrompetteSib: ^"Comodo" R
+Tambourin: r/8 B4/16 B4 B4/8 B4
+Piano.S2: <p> r/8 [G3 Bb3 Eb4]/16!stacc [G3 Bb3 Eb4]!stacc [G3 Bb3 Eb4]/8!stacc [G3 Bb3 Eb4]!stacc
+Piano.S3: Eb3/4!stacc r
+
+bar 2
+TrompetteSib: r/8 ^"p grazioso" C5/16!stacc D5!stacc (F5 E5!stacc) D5!stacc C5!stacc
+Tambourin: r/8 B4/16 B4 B4/8 B4
+Piano.S2: r/8 [G3 Bb3 Eb4]/16!stacc [G3 Bb3 Eb4]!stacc [G3 Bb3 Eb4]/8!stacc [G3 Bb3 Eb4]!stacc
+Piano.S3: Bb2/4!stacc r
+
+bar 3
+TrompetteSib: E5/8!stacc r (E5/4!acc
+Tambourin: r/8 B4 r B4
+Piano.S2: r/8 [Ab3 Bb3 D4]/16!stacc [Ab3 Bb3 D4]!stacc [Ab3 Bb3 D4]/8!stacc [Ab3 Bb3 D4]!stacc
+Piano.S3: F3/4!stacc r
+
+bar 4
+TrompetteSib: E5/8) D5/16!stacc E5!stacc (F5 E5) D5!stacc E5!stacc
+Tambourin: r/8 B4/16 B4 B4/8 B4
+Piano.S2: r/8 [Ab3 Bb3 D4]/16!stacc [Ab3 Bb3 D4]!stacc [Ab3 Bb3 D4]/8!stacc [Ab3 Bb3 D4]!stacc
+Piano.S3: Bb2/4 r
+
+bar 5
+TrompetteSib: D5/8!stacc r (C5/4!acc
+Tambourin: r/8 B4 r B4
+Piano.S2: r/8 [G3 Bb3 Eb4]/16!stacc [G3 Bb3 Eb4]!stacc [G3 Bb3 Eb4]/8!stacc [G3 Bb3 Eb4]!stacc
+Piano.S3: Eb3/4!stacc r
+
+bar 6
+TrompetteSib: C5/8) C5/16!stacc C5!stacc (D5 C5) Bb4!stacc A4!stacc
+Tambourin: r/8 B4/16 B4 B4/8 B4
+Piano.S2: r/8 [G3 Bb3 Eb4]/16!stacc [G3 Bb3 Eb4]!stacc [G3 Bb3 Eb4]/8!stacc [G3 Bb3 Eb4]!stacc
+Piano.S3: Bb2/4!stacc r
+
+bar 7
+TrompetteSib: C5/8!stacc r (Bb4/4!acc
+Tambourin: r/8 B4 r B4
+Piano.S2: r/8 [Ab3 Bb3 D4]/16!stacc [Ab3 Bb3 D4]!stacc [Ab3 Bb3 D4]/8!stacc [Ab3 Bb3 D4]!stacc
+Piano.S3: F3/4!stacc r
+
+bar 8
+TrompetteSib: Bb4/8) Bb4/16!stacc Bb4!stacc (C5 Bb4) A4!stacc G4!stacc
+Tambourin: r/8 B4/16 B4 B4/8 B4
+Piano.S2: r/8 [Ab3 Bb3 D4]/16!stacc [Ab3 Bb3 D4]!stacc [Ab3 Bb3 D4]/8!stacc [Ab3 Bb3 D4]!stacc
+Piano.S3: Bb2/4 r
+
+bar 9
+TrompetteSib: A4/8!stacc r (F4/4!acc
+Tambourin: r/8 B4 r B4
+Piano.S2: r/8 [G3 Bb3]/16!stacc [G3 Bb3]!stacc [G3 Bb3]/8!stacc [G3 Bb3]!stacc
+Piano.S3: Eb3/4 r
+
+bar 10
+TrompetteSib: dim( (F4/2) dim)
+Tambourin: r/8 B4/16 B4 B4/8 B4
+Piano.S2: r/8 [G3 Bb3]/16!stacc [G3 Bb3]!stacc [G3 Bb3]/8!stacc [G3 Bb3]!stacc
+Piano.S3: Bb2/4 r
+
+bar 11
+TrompetteSib: F4/8) r r/4
+Tambourin: r/8 B4/16 B4 B4/8 B4
+Piano.S2: r/8 [G3 Bb3 Eb4]/16!stacc [G3 Bb3 Eb4]!stacc [G3 Bb3 Eb4]/8!stacc [G3 Bb3 Eb4]!stacc
+Piano.S3: Eb3/4 r
+
+bar 12
+TrompetteSib: r/8 C5/16!stacc D5!stacc (F5 E5!stacc) D5!stacc C5!stacc
+Tambourin: r/8 B4/16 B4 B4/8 B4
+Piano.S2: r/8 [G3 Bb3 Eb4]/16!stacc [G3 Bb3 Eb4]!stacc [G3 Bb3 Eb4]/8!stacc [G3 Bb3 Eb4]!stacc
+Piano.S3: Bb2/4 r
+
+bar 13
+TrompetteSib: E5/8!stacc r (E5/4!acc
+Tambourin: r/8 B4 r B4
+Piano.S2: r/8 [Ab3 Bb3 D4]/16!stacc [Ab3 Bb3 D4]!stacc [Ab3 Bb3 D4]/8!stacc [Ab3 Bb3 D4]!stacc
+Piano.S3: F3/4!stacc r
+
+bar 14
+TrompetteSib: E5/8) D5/16!stacc E5!stacc (F5 E5) D5!stacc E5!stacc
+Tambourin: r/8 B4/16 B4 B4/8 B4
+Piano.S2: r/8 [Ab3 Bb3 D4]/16!stacc [Ab3 Bb3 D4]!stacc [Ab3 Bb3 D4]/8!stacc [Ab3 Bb3 D4]!stacc
+Piano.S3: Bb2/4 r
+
+bar 15
+TrompetteSib: D5/8!stacc r (C5/4!acc
+Tambourin: r/8 B4 r B4
+Piano.S2: r/8 [G3 Bb3 Eb4]/16!stacc [G3 Bb3 Eb4]!stacc [G3 Bb3 Eb4]/8!stacc [G3 Bb3 Eb4]!stacc
+Piano.S3: Eb3/4!stacc r
+
+bar 16
+TrompetteSib: C5/8) C5/16!stacc C5!stacc (D5 C5) Bb4!stacc A4!stacc
+Tambourin: r/8 B4/16 B4 B4/8 B4
+Piano.S2: r/8 [G3 Bb3 Eb4]/16!stacc [G3 Bb3 Eb4]!stacc [G3 Bb3 Eb4]/8!stacc [G3 Bb3 Eb4]!stacc
+Piano.S3: Bb2/4!stacc r
+
+bar 17
+TrompetteSib: C5/8!stacc r (Bb4/4!acc
+Tambourin: r/8 B4 r B4
+Piano.S2: r/8 [Ab3 Bb3 D4]/16!stacc [Ab3 Bb3 D4]!stacc [Ab3 Bb3 D4]/8!stacc [Ab3 Bb3 D4]!stacc
+Piano.S3: F3/4!stacc r
+
+bar 18
+TrompetteSib: Bb4/8) Bb4/16!stacc Bb4!stacc (C5 Bb4) A4!stacc G4!stacc
+Tambourin: r/8 B4/16 B4 B4/8 B4
+Piano.S2: r/8 [Ab3 Bb3 D4]/16!stacc [Ab3 Bb3 D4]!stacc [Ab3 Bb3 D4]/8!stacc [Ab3 Bb3 D4]!stacc
+Piano.S3: Bb2/4 r
+
+bar 19
+TrompetteSib: dim( (F4/2!acc
+Tambourin: B4/4 r
+Piano.S2: r/8 [G3 Bb3]/16!stacc [G3 Bb3]!stacc [G3 Bb3]/8!stacc [G3 Bb3]!stacc
+Piano.S3: Eb3/4!stacc r
+
+bar 20
+TrompetteSib: F4/4) F4/8. dim) (F4/16
+Tambourin: R
+Piano.S2: R
+Piano.S3: [G3 Bb3]/4 r
+
+bar 21
+TrompetteSib: D5/8!stacc) r (D5/4!acc
+Tambourin: r/8 B4 r B4
+Piano.S2: r/8 [C4 Eb4]/16!stacc [C4 Eb4]!stacc [C4 Eb4]/8!stacc [C4 Eb4]!stacc
+Piano.S3: Ab3/4!stacc r
+
+bar 22
+TrompetteSib: D5/8) E5/16!stacc F5!stacc (G5 F5) E5!stacc D5!stacc
+Tambourin: B4/4 r
+Piano.S2: r/8 [C4 Eb4]/16!stacc [C4 Eb4]!stacc [C4 Eb4]/8!stacc [C4 Eb4]!stacc
+Piano.S3: Ab3/4!stacc r
+
+bar 23
+TrompetteSib: D5/8!stacc r (C5/4!acc
+Tambourin: r/8 B4 r B4
+Piano.S2: r/8 [G3 Bb3 Eb4]/16!stacc [G3 Bb3 Eb4]!stacc [G3 Bb3 Eb4]/8!stacc [G3 Bb3 Eb4]!stacc
+Piano.S3: Eb3/4!stacc r
+
+bar 24
+TrompetteSib: C5/8) (B4/16 C5) (B4 C5) E5!stacc D5!stacc
+Tambourin: B4/4 r
+Piano.S2: r/8 [G3 Bb3 Eb4]/16!stacc [G3 Bb3 Eb4]!stacc [G3 Bb3 Eb4]/8!stacc [G3 Bb3 Eb4]!stacc
+Piano.S3: Eb3/4!stacc r
+
+bar 25
+TrompetteSib: C5/8!stacc r (Bb4/4!acc
+Tambourin: r/8 B4 r B4
+Piano.S2: r/8 [F3 Bb3 D4]/16!stacc [F3 Bb3 D4]!stacc [F3 Bb3 D4]/8!stacc [F3 Bb3 D4]!stacc
+Piano.S3: Bb2/4!stacc r
+
+bar 26
+TrompetteSib: Bb4/8) (A4/16 Bb4) (A4 Bb4) D5!stacc C5!stacc
+Tambourin: B4/4 r
+Piano.S2: r/8 [F3 Bb3 D4]/16!stacc [F3 Bb3 D4]!stacc [F3 Bb3 D4]/8!stacc [F3 Bb3 D4]!stacc
+Piano.S3: Bb2/4!stacc r
+
+bar 27
+TrompetteSib: dim( (F4/2!acc dim)
+Tambourin: R
+Piano.S2: r/8 [G3 Bb3]/16!stacc [G3 Bb3]!stacc [G3 Bb3]/8!stacc [G3 Bb3]!stacc
+Piano.S3: Eb3/4!stacc r
+
+bar 28
+TrompetteSib: F4/4) F4/8. (F4/16
+Tambourin: R
+Piano.S2: r/8 [G3 Bb3]/16!stacc [G3 Bb3]!stacc [G3 Bb3]/8!stacc [G3 Bb3]!stacc
+Piano.S3: Eb3/4!stacc r
+
+bar 29
+TrompetteSib: D5/8!stacc) r (D5/4!acc
+Tambourin: r/8 B4 r B4
+Piano.S2: r/8 [C4 Eb4]/16!stacc [C4 Eb4]!stacc [C4 Eb4]/8!stacc [C4 Eb4]!stacc
+Piano.S3: Ab3/4!stacc r
+
+bar 30
+TrompetteSib: D5/8) E5/16!stacc F5!stacc (G5 F5) E5!stacc D5!stacc
+Tambourin: B4/4 r
+Piano.S2: r/8 [C4 Eb4]/16!stacc [C4 Eb4]!stacc [C4 Eb4]/8!stacc [C4 Eb4]!stacc
+Piano.S3: Ab3/4!stacc r
+
+bar 31
+TrompetteSib: D5/8!stacc r (C5/4!acc
+Tambourin: r/8 B4 r B4
+Piano.S2: r/8 [G3 Bb3 Eb4]/16!stacc [G3 Bb3 Eb4]!stacc [G3 Bb3 Eb4]/8!stacc [G3 Bb3 Eb4]!stacc
+Piano.S3: Eb3/4!stacc r
+
+bar 32
+TrompetteSib: C5/8) (B4/16 C5) (B4 C5) E5!stacc D5!stacc
+Tambourin: B4/4 r
+Piano.S2: r/8 [G3 Bb3 Eb4]/16!stacc [G3 Bb3 Eb4]!stacc [G3 Bb3 Eb4]/8!stacc [G3 Bb3 Eb4]!stacc
+Piano.S3: Eb3/4!stacc r
+
+bar 33
+TrompetteSib: C5/8!stacc r (Bb4/4!acc
+Tambourin: r/8 B4 r B4
+Piano.S2: r/8 [F3 Bb3 D4]/16!stacc [F3 Bb3 D4]!stacc [F3 Bb3 D4]/8!stacc [F3 Bb3 D4]!stacc
+Piano.S3: Bb2/4!stacc r
+
+bar 34
+TrompetteSib: Bb4/8) (A4/16 Bb4) (A4 Bb4) D5!stacc C5!stacc
+Tambourin: B4/4 r
+Piano.S2: r/8 [F3 Bb3 D4]/16!stacc [F3 Bb3 D4]!stacc [F3 Bb3 D4]/8!stacc [F3 Bb3 D4]!stacc
+Piano.S3: Bb2/4!stacc r
+
+bar 35
+TrompetteSib: dim( (F4/2!acc dim)
+Tambourin: R
+Piano.S2: r/8 [G3 Bb3]/16!stacc [G3 Bb3]!stacc [G3 Bb3]/8!stacc [G3 Bb3]!stacc
+Piano.S3: Eb3/4!stacc r
+
+bar 36
+TrompetteSib: F4/4.) <f> (F5/8
+Tambourin: R
+Piano.S2: r/8 [G3 Bb3]!stacc r/4
+Piano.S3: Eb3/4!stacc r
+
+bar 37
+TrompetteSib: D5/8!stacc) (F5 D5!stacc) (F5
+Tambourin: B4/4 B4
+Piano.S2: <f> r/8 [C4 Eb4]!stacc r [C4 Eb4]!stacc
+Piano.S3: Ab3/8!stacc r Ab3!stacc r
+
+bar 38
+TrompetteSib: D5/8!stacc) F5!stacc (G5/16 F5 E5 D5)
+Tambourin: B4/4 B4
+Piano.S2: r/8 [C4 Eb4]!stacc r [C4 Eb4]!stacc
+Piano.S3: Ab3/8!stacc r Ab3!stacc r
+
+bar 39
+TrompetteSib: (D5/16 C5) C5!stacc C5!stacc (D5 C5) C5!stacc C5!stacc
+Tambourin: B4/4 B4
+Piano.S2: r/8 [G3 Bb3 Eb4]!stacc r [G3 Bb3 Eb4]!stacc
+Piano.S3: Eb3/8!stacc r Eb3!stacc r
+
+bar 40
+TrompetteSib: (D5/16 C5) C5!stacc C5!stacc (D5 C5 Bb4 A4)
+Tambourin: B4/4 B4
+Piano.S2: r/8 [G3 Bb3 Eb4]!stacc r [G3 Bb3 Eb4]!stacc
+Piano.S3: Eb3/8!stacc r Eb3!stacc r
+
+bar 41
+TrompetteSib: (C5/16 Bb4) Bb4!stacc Bb4!stacc (C5 Bb4) Bb4!stacc Bb4!stacc
+Tambourin: B4/4 B4
+Piano.S2: r/8 [F3 Bb3 D4]!stacc r [F3 Bb3 D4]!stacc
+Piano.S3: Bb2/8!stacc r Bb2!stacc r
+
+bar 42
+TrompetteSib: (C5/16 Bb4) Bb4!stacc Bb4!stacc (C5 Bb4 A4 G4
+Tambourin: B4/4 B4
+Piano.S2: r/8 [F3 Bb3 D4]!stacc r [F3 Bb3 D4]!stacc
+Piano.S3: Bb2/8!stacc r Bb2!stacc r
+
+bar 43
+TrompetteSib: F4/16!stacc) (F4 G4 A4 Bb4 C5 D5 E5
+Tambourin: B4/4 r
+Piano.S2: r/8 [G3 Bb3]!stacc r/4
+Piano.S3: Eb3/8!stacc r r/4
+
+bar 44
+TrompetteSib: F5/8!stacc) r r (F5
+Tambourin: B4/8 B4 B4 r
+Piano.S2: r/8 Bb3!stacc [Bb3 Eb4]!stacc Bb3!stacc
+Piano.S3: r/8 [Eb3 G3]!stacc G3!stacc [Eb3 G3]!stacc
+
+bar 45
+TrompetteSib: <f> D5/8!stacc) (F5 D5!stacc) (F5
+Tambourin: B4/4 B4
+Piano.S2: r/8 [C4 Eb4]!stacc r [C4 Eb4]!stacc
+Piano.S3: Ab3/8!stacc r Ab3!stacc r
+
+bar 46
+TrompetteSib: D5/8!stacc) F5!stacc (G5/16 F5 E5 D5)
+Tambourin: B4/4 B4
+Piano.S2: r/8 [C4 Eb4]!stacc r [C4 Eb4]!stacc
+Piano.S3: Ab3/8!stacc r Ab3!stacc r
+
+bar 47
+TrompetteSib: (D5/16 C5) C5!stacc C5!stacc (D5 C5) C5!stacc C5!stacc
+Tambourin: B4/4 B4
+Piano.S2: r/8 [G3 Bb3 Eb4]!stacc r [G3 Bb3 Eb4]!stacc
+Piano.S3: Eb3/8!stacc r Eb3!stacc r
+
+bar 48
+TrompetteSib: (D5/16 C5) C5!stacc C5!stacc (D5 C5 Bb4 A4)
+Tambourin: B4/4 B4
+Piano.S2: r/8 [G3 Bb3 Eb4]!stacc r [G3 Bb3 Eb4]!stacc
+Piano.S3: Eb3/8!stacc r Eb3!stacc r
+
+bar 49
+TrompetteSib: (C5/16 Bb4) Bb4!stacc Bb4!stacc (C5 Bb4) Bb4!stacc Bb4!stacc
+Tambourin: B4/4 B4
+Piano.S2: r/8 [F3 Bb3 D4]!stacc r [F3 Bb3 D4]!stacc
+Piano.S3: Bb2/8!stacc r Bb2!stacc r
+
+bar 50
+TrompetteSib: (C5/16 Bb4) Bb4!stacc Bb4!stacc (C5 Bb4 A4 G4
+Tambourin: B4/4 B4
+Piano.S2: r/8 [F3 Bb3 D4]!stacc r [F3 Bb3 D4]!stacc
+Piano.S3: Bb2/8!stacc r Bb2!stacc r
+
+bar 51
+TrompetteSib: F4/16!stacc) (F4 G4 A4 Bb4 C5 D5 E5
+Tambourin: B4/4 r
+Piano.S2: r/4 [Bb3 D4 F4]/8!stacc r
+Piano.S3: [Eb3 G3 Bb3]/8!stacc r r/4
+
+bar 52
+TrompetteSib: F5/16!stacc) (F4 G4 A4 Bb4 C5 D5 E5
+Tambourin: B4/4 r
+Piano.S2: [Eb4 G4]/8!stacc r [Bb3 D4 F4]!stacc r
+Piano.S3: R
+
+bar 53
+TrompetteSib: F5/8!stacc) r F5!stacc!acc r
+Tambourin: B4/4 B4
+Piano.S2: [Eb4 G4]/8!stacc r G4!stacc!acc r
+Piano.S3: r/4 [Eb3 Bb3]/8!stacc!acc r
+
+bar 54 barline=final
+TrompetteSib: F4/8!stacc!acc r r/4!ferm
+Tambourin: B4/4 r
+Piano.S2: [G3 Eb4]/8!stacc!acc r r/4!ferm
+Piano.S3: [Eb3 Bb3]/8!stacc!acc r r/4!ferm

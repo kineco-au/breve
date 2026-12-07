@@ -1122,6 +1122,10 @@ pub(crate) fn piece(
             pitches: pitches.clone(),
             duration: d,
         },
+        EventKind::Hit { hits, .. } => EventKind::Hit {
+            hits: hits.clone(),
+            duration: d,
+        },
         EventKind::Spacer(_) => EventKind::Spacer(d),
         _ => EventKind::Rest(d),
     };
@@ -1181,10 +1185,12 @@ pub(crate) fn blank(kind: EventKind, at: Location) -> Event {
     }
 }
 
-fn pitches(kind: &EventKind) -> Vec<crate::model::Pitch> {
+/// Its notes as a tie matches them: pitches, or percussion places.
+fn pitches(kind: &EventKind) -> Vec<String> {
     match kind {
-        EventKind::Note { pitch, .. } => vec![*pitch],
-        EventKind::Chord { pitches, .. } => pitches.clone(),
+        EventKind::Note { pitch, .. } => vec![pitch.to_string()],
+        EventKind::Chord { pitches, .. } => pitches.iter().map(ToString::to_string).collect(),
+        EventKind::Hit { hits, .. } => hits.iter().map(|h| h.place.to_string()).collect(),
         _ => Vec::new(),
     }
 }
@@ -1198,6 +1204,14 @@ pub(crate) fn name(kind: &EventKind) -> String {
             pitches
                 .iter()
                 .map(ToString::to_string)
+                .collect::<Vec<_>>()
+                .join(" ")
+        ),
+        EventKind::Hit { hits, .. } if hits.len() == 1 => hits[0].place.to_string(),
+        EventKind::Hit { hits, .. } => format!(
+            "[{}]",
+            hits.iter()
+                .map(|h| h.place.to_string())
                 .collect::<Vec<_>>()
                 .join(" ")
         ),

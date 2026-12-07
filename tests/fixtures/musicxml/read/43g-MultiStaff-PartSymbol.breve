@@ -1,5 +1,5 @@
 % report: 1 layout element not kept
-breve 0.3
+breve 0.4
 
 instrument Test name="Test" staves=S1,S2,S3,S4 clef=treble,treble,bass,bass
 

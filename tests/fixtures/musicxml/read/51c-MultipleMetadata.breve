@@ -1,5 +1,5 @@
 % report: 2 × rights
-breve 0.3
+breve 0.4
 composer "Joe User"
 
 instrument MusicXMLPart name="MusicXML Part"

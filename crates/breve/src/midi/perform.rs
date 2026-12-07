@@ -36,6 +36,9 @@ pub struct PerformedStaff {
     pub instrument: usize,
     pub short: String,
     pub name: Option<String>,
+    /// A percussion staff: its keys are General MIDI percussion sounds,
+    /// played on channel 10, and it has no programs.
+    pub percussion: bool,
     /// General MIDI programs, 1–128, as they change: `(tick, program)`.
     pub programs: Vec<(i64, u8)>,
     /// The sustain pedal: `(tick, down)`.

@@ -1,0 +1,42 @@
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped tie to no note of the same pitch
+skipped \bar "||" in the middle of a bar
+skipped \bar "||" in the middle of a bar
+skipped \bar "|." in the middle of a bar
+skipped \bar "|." in the middle of a bar
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 22, Oboa
+skipped gap Breve cannot spell, bar 69
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 69, Flautodolce
+skipped gap Breve cannot spell, bar 70
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 70, Flautodolce
+skipped gap Breve cannot spell, bar 70
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 70, Viola
+skipped gap Breve cannot spell, bar 70
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 70, Viola
+skipped gap Breve cannot spell, bar 70
+skipped a voice's bar Breve cannot spell, read as a whole-bar rest, bar 70, Viola
+skipped rehearsal mark that is not letters and digits, bar 73, Oboa
+skipped rehearsal mark that is not letters and digits, bar 68, Oboa
+skipped slur across voices or on grace notes, bar 136, Viola
+skipped rehearsal mark that is not letters and digits, bar 142, Oboa
+layout \paper × 1
+layout \break × 1
+layout \stemDown × 2
+layout \stemUp × 2

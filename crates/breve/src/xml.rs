@@ -64,6 +64,60 @@ impl El {
         self.children.push(Node::El(el));
     }
 
+    pub fn push_opt(&mut self, el: Option<El>) {
+        if let Some(el) = el {
+            self.push(el);
+        }
+    }
+
+    fn position(&self, name: &str) -> Option<usize> {
+        self.children
+            .iter()
+            .position(|c| matches!(c, Node::El(e) if e.name == name))
+    }
+
+    /// Replaces the first child named `name` with `el`.
+    pub fn replace_child(&mut self, name: &str, el: El) {
+        if let Some(at) = self.position(name) {
+            self.children[at] = Node::El(el);
+        }
+    }
+
+    /// Puts `els` after the first child named `name`, or last.
+    pub fn insert_after(&mut self, name: &str, els: Vec<El>) {
+        let at = self.position(name).map_or(self.children.len(), |i| i + 1);
+        for (k, el) in els.into_iter().enumerate() {
+            self.children.insert(at + k, Node::El(el));
+        }
+    }
+
+    /// Puts `el` before the first child named any of `names`, or last.
+    pub fn insert_before_any(&mut self, names: &[&str], el: El) {
+        let at = names
+            .iter()
+            .filter_map(|n| self.position(n))
+            .min()
+            .unwrap_or(self.children.len());
+        self.children.insert(at, Node::El(el));
+    }
+
+    /// Puts `els` first in the child named `name`, made before the first of
+    /// `later` (or last) if missing.
+    pub fn prepend_to(&mut self, name: &'static str, later: &[&str], els: Vec<El>) {
+        let at = match self.position(name) {
+            Some(at) => at,
+            None => {
+                self.insert_before_any(later, El::new(name));
+                self.position(name).expect("just inserted")
+            }
+        };
+        if let Node::El(parent) = &mut self.children[at] {
+            for (k, el) in els.into_iter().enumerate() {
+                parent.children.insert(k, Node::El(el));
+            }
+        }
+    }
+
     /// Appends `suffix` to every `xml:id` in the tree, for a copy that must
     /// not repeat the original's IDs.
     pub fn suffix_ids(&mut self, suffix: &str) {

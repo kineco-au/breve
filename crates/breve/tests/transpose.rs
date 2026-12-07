@@ -6,7 +6,7 @@ use breve::{edit, parse, print};
 use common::generate::{plan, realize};
 use proptest::prelude::*;
 
-const HEAD: &str = "breve 0.3\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Cl name=\"Clarinet in B♭\" clef=treble sounds=-M2\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\n";
+const HEAD: &str = "breve 0.4\n\ninstrument Vn name=\"Violin\" clef=treble\ninstrument Cl name=\"Clarinet in B♭\" clef=treble sounds=-M2\ninstrument Pf name=\"Piano\" staves=R,L clef=treble,bass\n\n";
 
 const THREE: &str = "bar 1 key=C meter=4/4\nchords: @1 C @3 G/B\nVn: {C#5/8} D5/4 E5 [F5 A5]/2\nCl: C5/1\nPf.R: E5/1\nPf.L: C3/1\n\nbar 2\nVn: G5/1\nCl: D5/1\nPf.R: B4/1\nPf.L: G2/1\n\nbar 3\nVn: Gn5/1\nCl: E5/1\nPf.R: C5/1\nPf.L: C3/1\n";
 
